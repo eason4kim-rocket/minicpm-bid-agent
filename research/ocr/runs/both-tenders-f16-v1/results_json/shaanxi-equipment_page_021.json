@@ -1,0 +1,337 @@
+{
+  "image_id": "shaanxi-equipment_page_021",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_021",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 20
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        192,
+        159,
+        364,
+        193
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "4.3 投标报价",
+      "raw_content": "4.3 投标报价",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        135,
+        202,
+        1051,
+        394
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "4.3.1 投标报价是投标人响应招标项目要求的全部内容的价格体现，包括完成采购内容所需的直接费、间接费、利润、税金及其它相关的一切费用。投标人在报价时应充分考虑所有可能发生的费用，招标文件未列明，而投标人认为应当计取的费用均应列入报价中。报价时不论是否计取，采购人均按已计取对待。",
+      "raw_content": "4.3.1 投标报价是投标人响应招标项目要求的全部内容的价格体现，包括完成采购内容所需的直接费、间接费、利润、税金及其它相关的一切费用。投标人在报价时应充分考虑所有可能发生的费用，招标文件未列明，而投标人认为应当计取的费用均应列入报价中。报价时不论是否计取，采购人均按已计取对待。",
+      "inline_formula_mixed": false,
+      "output_token_count": 81
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        143,
+        402,
+        1046,
+        475
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "4.3.2 投标人应严格按照《投标文件构成及格式》中《开标一览表》、《分项报价表》的相关要求填写需要响应的内容。",
+      "raw_content": "4.3.2 投标人应严格按照《投标文件构成及格式》中《开标一览表》、《分项报价表》的相关要求填写需要响应的内容。",
+      "inline_formula_mixed": false,
+      "output_token_count": 35
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        191,
+        489,
+        962,
+        523
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "4.3.3 投标报价货币：人民币；单位：元，保留小数点后两位。",
+      "raw_content": "4.3.3 投标报价货币：人民币；单位：元，保留小数点后两位。",
+      "inline_formula_mixed": false,
+      "output_token_count": 22
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        137,
+        532,
+        1049,
+        605
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "4.3.4 投标报价只能提交唯一报价，并且在合同履行过程中是固定不变的，任何有选择的报价将不予接受，按无效投标处理。",
+      "raw_content": "4.3.4 投标报价只能提交唯一报价，并且在合同履行过程中是固定不变的，任何有选择的报价将不予接受，按无效投标处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 35
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        137,
+        612,
+        1051,
+        684
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "4.3.5 投标文件报价出现前后不一致的，除招标文件另有规定外，按照下列规定修正：",
+      "raw_content": "4.3.5 投标文件报价出现前后不一致的，除招标文件另有规定外，按照下列规定修正：",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        137,
+        692,
+        1051,
+        764
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "(1) 投标文件中开标一览表内容与投标文件中相应内容不一致的，以开标一览表为准；",
+      "raw_content": "(1) 投标文件中开标一览表内容与投标文件中相应内容不一致的，以开标一览表为准；",
+      "inline_formula_mixed": false,
+      "output_token_count": 22
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        208,
+        771,
+        880,
+        804
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "(2) 大写金额和小写金额不一致的，以大写金额为准；",
+      "raw_content": "(2) 大写金额和小写金额不一致的，以大写金额为准；",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        137,
+        812,
+        1051,
+        884
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "(3) 单价金额小数点或者百分比有明显错位的，以开标一览表的总价为准，并修改单价；",
+      "raw_content": "(3) 单价金额小数点或者百分比有明显错位的，以开标一览表的总价为准，并修改单价；",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        203,
+        892,
+        1051,
+        924
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "(4) 总价金额与按单价汇总金额不一致的, 以单价金额计算结果为准;",
+      "raw_content": "(4) 总价金额与按单价汇总金额不一致的, 以单价金额计算结果为准;",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        137,
+        925,
+        1050,
+        1007
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "同时出现两种以上不一致的，按照前款规定的顺序修正。修正后的报价经投标人确认后产生约束力，投标人不确认的，其投标无效。",
+      "raw_content": "同时出现两种以上不一致的，按照前款规定的顺序修正。修正后的报价经投标人确认后产生约束力，投标人不确认的，其投标无效。",
+      "inline_formula_mixed": false,
+      "output_token_count": 35
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        136,
+        1012,
+        1051,
+        1086
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "4.3.6 因投标人对招标文件理解不透、误解、疏漏或对市场行情了解不清造成的后果和风险，均由投标人自己负责。",
+      "raw_content": "4.3.6 因投标人对招标文件理解不透、误解、疏漏或对市场行情了解不清造成的后果和风险，均由投标人自己负责。",
+      "inline_formula_mixed": false,
+      "output_token_count": 32
+    },
+    {
+      "label": "paragraph_title",
+      "order": 13,
+      "bbox": [
+        191,
+        1100,
+        406,
+        1133
+      ],
+      "crop_filename": "013_paragraph_title.png",
+      "status": "ok",
+      "content": "4.4 投标保证金",
+      "raw_content": "4.4 投标保证金",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        192,
+        1150,
+        554,
+        1183
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "信用承诺书代替投标保证金。",
+      "raw_content": "信用承诺书代替投标保证金。",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "paragraph_title",
+      "order": 15,
+      "bbox": [
+        192,
+        1200,
+        534,
+        1232
+      ],
+      "crop_filename": "015_paragraph_title.png",
+      "status": "ok",
+      "content": "4.5 投标文件的签署及规定",
+      "raw_content": "4.5 投标文件的签署及规定",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        137,
+        1242,
+        1051,
+        1314
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "4.5.1 投标人在投标文件中指定的页面落款处，按招标文件要求加盖公章或签字。",
+      "raw_content": "4.5.1 投标人在投标文件中指定的页面落款处，按招标文件要求加盖公章或签字。",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        136,
+        1322,
+        1051,
+        1435
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "4.5.2 由被授权人签字的投标文件需同时提交经投标人法定代表人签署的授权委托书，格式、内容均应符合招标文件要求，否则投标文件无效；投标人为自然人的，应当由本人签字并附身份证明。",
+      "raw_content": "4.5.2 由被授权人签字的投标文件需同时提交经投标人法定代表人签署的授权委托书，格式、内容均应符合招标文件要求，否则投标文件无效；投标人为自然人的，应当由本人签字并附身份证明。",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        190,
+        1442,
+        764,
+        1475
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "4.5.3 投标人名称应填写全称，同时加盖公章。",
+      "raw_content": "4.5.3 投标人名称应填写全称，同时加盖公章。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "number",
+      "order": 19,
+      "bbox": [
+        520,
+        1562,
+        669,
+        1585
+      ],
+      "crop_filename": "019_number.png",
+      "status": "ok",
+      "content": "第19页 共113页",
+      "raw_content": "第19页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 4.3 投标报价\n\n4.3.1 投标报价是投标人响应招标项目要求的全部内容的价格体现，包括完成采购内容所需的直接费、间接费、利润、税金及其它相关的一切费用。投标人在报价时应充分考虑所有可能发生的费用，招标文件未列明，而投标人认为应当计取的费用均应列入报价中。报价时不论是否计取，采购人均按已计取对待。\n\n4.3.2 投标人应严格按照《投标文件构成及格式》中《开标一览表》、《分项报价表》的相关要求填写需要响应的内容。\n\n4.3.3 投标报价货币：人民币；单位：元，保留小数点后两位。\n\n4.3.4 投标报价只能提交唯一报价，并且在合同履行过程中是固定不变的，任何有选择的报价将不予接受，按无效投标处理。\n\n4.3.5 投标文件报价出现前后不一致的，除招标文件另有规定外，按照下列规定修正：\n\n(1) 投标文件中开标一览表内容与投标文件中相应内容不一致的，以开标一览表为准；\n\n(2) 大写金额和小写金额不一致的，以大写金额为准；\n\n(3) 单价金额小数点或者百分比有明显错位的，以开标一览表的总价为准，并修改单价；\n\n(4) 总价金额与按单价汇总金额不一致的, 以单价金额计算结果为准;\n\n同时出现两种以上不一致的，按照前款规定的顺序修正。修正后的报价经投标人确认后产生约束力，投标人不确认的，其投标无效。\n\n4.3.6 因投标人对招标文件理解不透、误解、疏漏或对市场行情了解不清造成的后果和风险，均由投标人自己负责。\n\n## 4.4 投标保证金\n\n信用承诺书代替投标保证金。\n\n## 4.5 投标文件的签署及规定\n\n4.5.1 投标人在投标文件中指定的页面落款处，按招标文件要求加盖公章或签字。\n\n4.5.2 由被授权人签字的投标文件需同时提交经投标人法定代表人签署的授权委托书，格式、内容均应符合招标文件要求，否则投标文件无效；投标人为自然人的，应当由本人签字并附身份证明。\n\n4.5.3 投标人名称应填写全称，同时加盖公章。",
+  "result_stage": "infer_final"
+}

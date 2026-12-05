@@ -1,0 +1,372 @@
+{
+  "metadata": {
+    "page_index": 8
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 第二章 投标人须知\n\n## 一、定义\n\n采购人：府谷县教育和体育局\n\n监督机构：府谷县财政局\n\n集中采购机构：府谷县政府投资和采购服务中心\n\n投标人：拟向采购人提供货物、工程或者服务的符合招标文件规定资格条件的法人、其他组织或者自然人。\n\n## 二、投标人注意事项\n\n## 2.1 询问\n\n投标人对政府采购活动事项有疑问的，可以向采购人或府谷县政府投资和采购服务中心提出询问。采购人或府谷县政府投资和采购服务中心将在3个工作日内对投标人依法提出的询问做出答复。询问内容超出采购人对府谷县政府投资和采购服务中心委托授权范围的，投标人应当向采购人提出。\n\n## 2.2 现场踏勘及标前答疑会\n\n采购项目安排现场踏勘和标前答疑的，潜在投标人的项目主要负责人等应按时出席，出席时需持介绍信及本人身份证件。需要答疑的问题各投标人可以口头或书面形式提出。采购人应尽量在现场予以解答（口头提问可口头答复），现场不能做出解答的，应在三个工作日内书面答复，并交由府谷县政府投资和采购服务中心在财政部门制定的媒体发布。答复内容与招标文件中相关内容不一致的，以书答复内容为准。\n\n答复内容可能影响投标文件编制的，将按相关规定顺延开标时间。凡未参加现场踏勘和标前答疑的投标人，由此造成的偏差或评标结果不利于投标人的，由各投标人自行负责。\n\n本项目不组织集中踏勘和答疑。\n\n## 2.3 质疑和投诉"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          86,
+          995,
+          116
+        ],
+        "regions": [
+          [
+            191,
+            86,
+            995,
+            116
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          451,
+          205,
+          739,
+          242
+        ],
+        "regions": [
+          [
+            451,
+            205,
+            739,
+            242
+          ]
+        ],
+        "content": "第二章 投标人须知",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "paragraph_title",
+        "bbox": [
+          527,
+          257,
+          661,
+          291
+        ],
+        "regions": [
+          [
+            527,
+            257,
+            661,
+            291
+          ]
+        ],
+        "content": "一、定义",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          193,
+          309,
+          600,
+          343
+        ],
+        "regions": [
+          [
+            193,
+            309,
+            600,
+            343
+          ]
+        ],
+        "content": "采购人：府谷县教育和体育局",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          194,
+          359,
+          515,
+          393
+        ],
+        "regions": [
+          [
+            194,
+            359,
+            515,
+            393
+          ]
+        ],
+        "content": "监督机构：府谷县财政局",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          192,
+          409,
+          798,
+          444
+        ],
+        "regions": [
+          [
+            192,
+            409,
+            798,
+            444
+          ]
+        ],
+        "content": "集中采购机构：府谷县政府投资和采购服务中心",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          136,
+          464,
+          1052,
+          555
+        ],
+        "regions": [
+          [
+            136,
+            464,
+            1052,
+            555
+          ]
+        ],
+        "content": "投标人：拟向采购人提供货物、工程或者服务的符合招标文件规定资格条件的法人、其他组织或者自然人。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "paragraph_title",
+        "bbox": [
+          451,
+          568,
+          737,
+          604
+        ],
+        "regions": [
+          [
+            451,
+            568,
+            737,
+            604
+          ]
+        ],
+        "content": "二、投标人注意事项",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "paragraph_title",
+        "bbox": [
+          191,
+          621,
+          301,
+          655
+        ],
+        "regions": [
+          [
+            191,
+            621,
+            301,
+            655
+          ]
+        ],
+        "content": "2.1 询问",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          133,
+          672,
+          1053,
+          906
+        ],
+        "regions": [
+          [
+            133,
+            672,
+            1053,
+            906
+          ]
+        ],
+        "content": "投标人对政府采购活动事项有疑问的，可以向采购人或府谷县政府投资和采购服务中心提出询问。采购人或府谷县政府投资和采购服务中心将在3个工作日内对投标人依法提出的询问做出答复。询问内容超出采购人对府谷县政府投资和采购服务中心委托授权范围的，投标人应当向采购人提出。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "paragraph_title",
+        "bbox": [
+          191,
+          921,
+          528,
+          955
+        ],
+        "regions": [
+          [
+            191,
+            921,
+            528,
+            955
+          ]
+        ],
+        "content": "2.2 现场踏勘及标前答疑会",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          133,
+          972,
+          1052,
+          1257
+        ],
+        "regions": [
+          [
+            133,
+            972,
+            1052,
+            1257
+          ]
+        ],
+        "content": "采购项目安排现场踏勘和标前答疑的，潜在投标人的项目主要负责人等应按时出席，出席时需持介绍信及本人身份证件。需要答疑的问题各投标人可以口头或书面形式提出。采购人应尽量在现场予以解答（口头提问可口头答复），现场不能做出解答的，应在三个工作日内书面答复，并交由府谷县政府投资和采购服务中心在财政部门制定的媒体发布。答复内容与招标文件中相关内容不一致的，以书答复内容为准。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          136,
+          1272,
+          1053,
+          1406
+        ],
+        "regions": [
+          [
+            136,
+            1272,
+            1053,
+            1406
+          ]
+        ],
+        "content": "答复内容可能影响投标文件编制的，将按相关规定顺延开标时间。凡未参加现场踏勘和标前答疑的投标人，由此造成的偏差或评标结果不利于投标人的，由各投标人自行负责。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          192,
+          1421,
+          585,
+          1455
+        ],
+        "regions": [
+          [
+            192,
+            1421,
+            585,
+            1455
+          ]
+        ],
+        "content": "本项目不组织集中踏勘和答疑。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "paragraph_title",
+        "bbox": [
+          191,
+          1472,
+          387,
+          1505
+        ],
+        "regions": [
+          [
+            191,
+            1472,
+            387,
+            1505
+          ]
+        ],
+        "content": "2.3 质疑和投诉",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "number",
+        "bbox": [
+          520,
+          1562,
+          660,
+          1585
+        ],
+        "regions": [
+          [
+            520,
+            1562,
+            660,
+            1585
+          ]
+        ],
+        "content": "第7页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5985,
+    "completion_tokens": 340,
+    "total_tokens": 6325
+  }
+}

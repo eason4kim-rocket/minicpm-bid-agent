@@ -1,0 +1,289 @@
+{
+  "image_id": "henan-software_page_043",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_043",
+    "original_stem": "henan-software",
+    "page_index": 42
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        525,
+        146,
+        650,
+        187
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "目录",
+      "raw_content": "目录",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        180,
+        249,
+        463,
+        286
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "一、投标函及投标函附录",
+      "raw_content": "一、投标函及投标函附录",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        180,
+        306,
+        954,
+        347
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "二、法定代表人（单位负责人）身份证明（适用于无委托代理人的情况）",
+      "raw_content": "二、法定代表人（单位负责人）身份证明（适用于无委托代理人的情况）",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        180,
+        367,
+        692,
+        406
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "三、授权委托书（适用于有委托代理人的情况）",
+      "raw_content": "三、授权委托书（适用于有委托代理人的情况）",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "paragraph_title",
+      "order": 4,
+      "bbox": [
+        182,
+        428,
+        368,
+        465
+      ],
+      "crop_filename": "004_paragraph_title.png",
+      "status": "ok",
+      "content": "四、分项报价表",
+      "raw_content": "四、分项报价表",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        192,
+        488,
+        439,
+        526
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "（一）分项报价一览表",
+      "raw_content": "（一）分项报价一览表",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        133,
+        548,
+        1054,
+        644
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "（二）小型、微型（监狱、残疾人福利性单位）企业产品明细表（非专门面向中小企业适用）",
+      "raw_content": "（二）小型、微型（监狱、残疾人福利性单位）企业产品明细表（非专门面向中小企业适用）",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        180,
+        668,
+        440,
+        707
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "五、商务及技术偏差表",
+      "raw_content": "五、商务及技术偏差表",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        180,
+        728,
+        345,
+        767
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "六、技术部分",
+      "raw_content": "六、技术部分",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        180,
+        788,
+        347,
+        827
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "七、综合部分",
+      "raw_content": "七、综合部分",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        181,
+        847,
+        391,
+        887
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "八、资格审查资料",
+      "raw_content": "八、资格审查资料",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        181,
+        907,
+        498,
+        947
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "九、中小企业声明函（如有）",
+      "raw_content": "九、中小企业声明函（如有）",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        180,
+        967,
+        904,
+        1007
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "十、残疾人福利性单位声明函（如有）（非专门面向中小企业适用）",
+      "raw_content": "十、残疾人福利性单位声明函（如有）（非专门面向中小企业适用）",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        181,
+        1088,
+        464,
+        1127
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "十二、反商业贿赂承诺书",
+      "raw_content": "十二、反商业贿赂承诺书",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        180,
+        1027,
+        860,
+        1066
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "十一、监狱企业证明文件（如有）（非专门面向中小企业适用）",
+      "raw_content": "十一、监狱企业证明文件（如有）（非专门面向中小企业适用）",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        181,
+        1147,
+        368,
+        1185
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "十三、其他材料",
+      "raw_content": "十三、其他材料",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "number",
+      "order": 16,
+      "bbox": [
+        601,
+        1565,
+        625,
+        1585
+      ],
+      "crop_filename": "016_number.png",
+      "status": "ok",
+      "content": "43",
+      "raw_content": "43",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 目录\n\n一、投标函及投标函附录\n\n二、法定代表人（单位负责人）身份证明（适用于无委托代理人的情况）\n\n三、授权委托书（适用于有委托代理人的情况）\n\n## 四、分项报价表\n\n（一）分项报价一览表\n\n（二）小型、微型（监狱、残疾人福利性单位）企业产品明细表（非专门面向中小企业适用）\n\n五、商务及技术偏差表\n\n六、技术部分\n\n七、综合部分\n\n八、资格审查资料\n\n九、中小企业声明函（如有）\n\n十、残疾人福利性单位声明函（如有）（非专门面向中小企业适用）\n\n十二、反商业贿赂承诺书\n\n十一、监狱企业证明文件（如有）（非专门面向中小企业适用）\n\n十三、其他材料",
+  "result_stage": "infer_final"
+}

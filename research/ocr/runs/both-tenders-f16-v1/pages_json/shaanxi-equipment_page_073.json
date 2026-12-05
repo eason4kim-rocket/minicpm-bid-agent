@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "page_index": 72
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "# 2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目\n\n# 采购合同\n\n甲方：\n\n乙方：\n\n时间： 年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          207,
+          87,
+          1012,
+          115
+        ],
+        "regions": [
+          [
+            207,
+            87,
+            1012,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "doc_title",
+        "bbox": [
+          173,
+          347,
+          1045,
+          465
+        ],
+        "regions": [
+          [
+            173,
+            347,
+            1045,
+            465
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "doc_title",
+        "bbox": [
+          317,
+          674,
+          902,
+          750
+        ],
+        "regions": [
+          [
+            317,
+            674,
+            902,
+            750
+          ]
+        ],
+        "content": "采购合同",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          359,
+          1228,
+          451,
+          1270
+        ],
+        "regions": [
+          [
+            359,
+            1228,
+            451,
+            1270
+          ]
+        ],
+        "content": "甲方：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          359,
+          1291,
+          450,
+          1331
+        ],
+        "regions": [
+          [
+            359,
+            1291,
+            450,
+            1331
+          ]
+        ],
+        "content": "乙方：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          357,
+          1415,
+          702,
+          1456
+        ],
+        "regions": [
+          [
+            357,
+            1415,
+            702,
+            1456
+          ]
+        ],
+        "content": "时间： 年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "number",
+        "bbox": [
+          558,
+          1563,
+          708,
+          1585
+        ],
+        "regions": [
+          [
+            558,
+            1563,
+            708,
+            1585
+          ]
+        ],
+        "content": "第71页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1973,
+    "completion_tokens": 75,
+    "total_tokens": 2048
+  }
+}

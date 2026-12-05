@@ -1,0 +1,162 @@
+{
+  "image_id": "henan-software_page_001",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_001",
+    "original_stem": "henan-software",
+    "page_index": 0
+  },
+  "crop_blocks": [
+    {
+      "label": "doc_title",
+      "order": 0,
+      "bbox": [
+        209,
+        272,
+        973,
+        409
+      ],
+      "crop_filename": "000_doc_title.png",
+      "status": "ok",
+      "content": "信阳市中心医院医保智能审核监管系统项目\n招标文件",
+      "raw_content": "信阳市中心医院医保智能审核监管系统项目\n招标文件",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        389,
+        497,
+        819,
+        531
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "采购编号：信财公开招标-2025-43",
+      "raw_content": "采购编号：信财公开招标-2025-43",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "image",
+      "order": 2,
+      "bbox": [
+        483,
+        660,
+        773,
+        847
+      ],
+      "crop_filename": "002_image.png",
+      "status": "ok",
+      "content": "Z",
+      "raw_content": "Z",
+      "inline_formula_mixed": false,
+      "output_token_count": 2,
+      "image_path": "imgs/henan-software_page_001/002_img_in_image_box_483_660_773_847.png"
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        373,
+        888,
+        861,
+        1034
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "中弘天合\n\nZHONGHONGTIANHE",
+      "raw_content": "中弘天合\nZHONGHONGTIANHE",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        338,
+        1198,
+        730,
+        1235
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "采购人：信阳市中心医院",
+      "raw_content": "采购人：信阳市中心医院",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        339,
+        1261,
+        890,
+        1297
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "代理机构：中弘天合工程咨询有限公司",
+      "raw_content": "代理机构：中弘天合工程咨询有限公司",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "seal",
+      "order": 6,
+      "bbox": [
+        735,
+        1179,
+        965,
+        1403
+      ],
+      "crop_filename": "006_seal.png",
+      "status": "ok",
+      "content": "中弘未合工程咨询有限公司\n4101045240679",
+      "raw_content": "中弘未合工程咨询有限公司\n4101045240679",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        343,
+        1325,
+        728,
+        1362
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "日期：二〇二五年六月",
+      "raw_content": "日期：二〇二五年六月",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "number",
+      "order": 8,
+      "bbox": [
+        607,
+        1565,
+        620,
+        1584
+      ],
+      "crop_filename": "008_number.png",
+      "status": "ok",
+      "content": "1",
+      "raw_content": "1",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    }
+  ],
+  "markdown": "# 信阳市中心医院医保智能审核监管系统项目\n招标文件\n\n采购编号：信财公开招标-2025-43\n\n![image](imgs/henan-software_page_001/002_img_in_image_box_483_660_773_847.png)\n\nZ\n\n中弘天合\n\nZHONGHONGTIANHE\n\n采购人：信阳市中心医院\n\n代理机构：中弘天合工程咨询有限公司\n\n中弘未合工程咨询有限公司\n4101045240679\n\n日期：二〇二五年六月",
+  "result_stage": "infer_final"
+}

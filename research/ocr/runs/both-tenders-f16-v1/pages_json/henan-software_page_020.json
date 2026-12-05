@@ -1,0 +1,498 @@
+{
+  "metadata": {
+    "page_index": 19
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "则将存在投标文件被拒绝的风险。\n\n3.5.5 投标人编辑电子投标文件时，最后一步生成电子投标文件（*.XYTF 格式和 *.NXYTF 格式）时，请使用本单位的企业 CA 数字证书。\n\n3.5.6 投标文件应按第六章 “投标文件格式” 进行编写，如有必要，可以增加附页，作为投标文件的组成部分。\n\n3.5.7 投标文件应当对招标文件有关合同履行期限、投标有效期、技术标准和要求、采购内容等实质性内容作出响应。\n\n3.5.8 投标文件应由投标人的法定代表人或其委托代理人签字且盖单位公章。委托代理人签字的，投标文件应附法定代表人签署的授权委托书。签字或盖章的具体要求见投标人须知前附表。\n\n3.5.9 投标文件份数见投标人须知前附表。\n\n3.5.10 投标人应按照招标文件的要求，规范、明确、准时的提交投标文件。如果没有按照招标文件的要求保证所提供全部资料的真实性，或没有对招标文件作出实质性响应，其风险应由投标人自行承担。\n\n## 4. 投标\n\n## 4.1 投标文件的上传\n\n4.1.1 网上上传的电子投标文件应使用投标人数字证书认证并加密。\n\n## 4.2 投标文件的递交\n\n## 4.2.1 电子投标文件的递交\n\n各投标人应在投标截止时间前上传加密的电子投标文件（*.XYTF）到会员系统的指定位置。上传的电子投标文件应使用投标人 CA 数字证书认证并加密。上传时必须得到交易系统 “上传成功” 的确认回复后方为上传成功。请投标人在上传前务必认真检查上传投标文件是否完整、正确。\n\n## 4.3 投标文件的修改与撤回\n\n4.3.1 在第一章 “招标公告” 规定的投标截止时间前，投标人可以多次修改或撤回已递交的投标文件，最终投标文件以投标截止时间前完成上传至信阳市公共资源交易中心交易系统最后一份投标文件为准。\n\n4.3.2 修改的投标文件应按照本章第 3.5 条、第 4.2 条规定进行制作和递交。\n\n## 5. 开标\n\n## 5.1 开标时间和地点\n\n采购人在规定的投标截止时间（开标时间）和投标人须知前附表规定的地点公开开标。\n\n## 5.2 开标程序\n\n5.2.1 本项目采用“不见面开标”交易方式，不见面开标大厅网址为"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          137,
+          154,
+          493,
+          182
+        ],
+        "regions": [
+          [
+            137,
+            154,
+            493,
+            182
+          ]
+        ],
+        "content": "则将存在投标文件被拒绝的风险。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          136,
+          194,
+          1051,
+          264
+        ],
+        "regions": [
+          [
+            136,
+            194,
+            1051,
+            264
+          ]
+        ],
+        "content": "3.5.5 投标人编辑电子投标文件时，最后一步生成电子投标文件（*.XYTF 格式和 *.NXYTF 格式）时，请使用本单位的企业 CA 数字证书。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          137,
+          274,
+          1052,
+          343
+        ],
+        "regions": [
+          [
+            137,
+            274,
+            1052,
+            343
+          ]
+        ],
+        "content": "3.5.6 投标文件应按第六章 “投标文件格式” 进行编写，如有必要，可以增加附页，作为投标文件的组成部分。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          137,
+          354,
+          1052,
+          423
+        ],
+        "regions": [
+          [
+            137,
+            354,
+            1052,
+            423
+          ]
+        ],
+        "content": "3.5.7 投标文件应当对招标文件有关合同履行期限、投标有效期、技术标准和要求、采购内容等实质性内容作出响应。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          137,
+          434,
+          1053,
+          543
+        ],
+        "regions": [
+          [
+            137,
+            434,
+            1053,
+            543
+          ]
+        ],
+        "content": "3.5.8 投标文件应由投标人的法定代表人或其委托代理人签字且盖单位公章。委托代理人签字的，投标文件应附法定代表人签署的授权委托书。签字或盖章的具体要求见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          184,
+          554,
+          629,
+          583
+        ],
+        "regions": [
+          [
+            184,
+            554,
+            629,
+            583
+          ]
+        ],
+        "content": "3.5.9 投标文件份数见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          136,
+          594,
+          1053,
+          704
+        ],
+        "regions": [
+          [
+            136,
+            594,
+            1053,
+            704
+          ]
+        ],
+        "content": "3.5.10 投标人应按照招标文件的要求，规范、明确、准时的提交投标文件。如果没有按照招标文件的要求保证所提供全部资料的真实性，或没有对招标文件作出实质性响应，其风险应由投标人自行承担。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          713,
+          280,
+          742
+        ],
+        "regions": [
+          [
+            184,
+            713,
+            280,
+            742
+          ]
+        ],
+        "content": "4. 投标",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          753,
+          410,
+          783
+        ],
+        "regions": [
+          [
+            184,
+            753,
+            410,
+            783
+          ]
+        ],
+        "content": "4.1 投标文件的上传",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          183,
+          794,
+          892,
+          823
+        ],
+        "regions": [
+          [
+            183,
+            794,
+            892,
+            823
+          ]
+        ],
+        "content": "4.1.1 网上上传的电子投标文件应使用投标人数字证书认证并加密。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          834,
+          412,
+          863
+        ],
+        "regions": [
+          [
+            184,
+            834,
+            412,
+            863
+          ]
+        ],
+        "content": "4.2 投标文件的递交",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "paragraph_title",
+        "bbox": [
+          185,
+          874,
+          476,
+          902
+        ],
+        "regions": [
+          [
+            185,
+            874,
+            476,
+            902
+          ]
+        ],
+        "content": "4.2.1 电子投标文件的递交",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          135,
+          914,
+          1053,
+          1064
+        ],
+        "regions": [
+          [
+            135,
+            914,
+            1053,
+            1064
+          ]
+        ],
+        "content": "各投标人应在投标截止时间前上传加密的电子投标文件（*.XYTF）到会员系统的指定位置。上传的电子投标文件应使用投标人 CA 数字证书认证并加密。上传时必须得到交易系统 “上传成功” 的确认回复后方为上传成功。请投标人在上传前务必认真检查上传投标文件是否完整、正确。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          1074,
+          484,
+          1103
+        ],
+        "regions": [
+          [
+            184,
+            1074,
+            484,
+            1103
+          ]
+        ],
+        "content": "4.3 投标文件的修改与撤回",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          136,
+          1114,
+          1053,
+          1223
+        ],
+        "regions": [
+          [
+            136,
+            1114,
+            1053,
+            1223
+          ]
+        ],
+        "content": "4.3.1 在第一章 “招标公告” 规定的投标截止时间前，投标人可以多次修改或撤回已递交的投标文件，最终投标文件以投标截止时间前完成上传至信阳市公共资源交易中心交易系统最后一份投标文件为准。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          184,
+          1234,
+          990,
+          1264
+        ],
+        "regions": [
+          [
+            184,
+            1234,
+            990,
+            1264
+          ]
+        ],
+        "content": "4.3.2 修改的投标文件应按照本章第 3.5 条、第 4.2 条规定进行制作和递交。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          1274,
+          280,
+          1303
+        ],
+        "regions": [
+          [
+            184,
+            1274,
+            280,
+            1303
+          ]
+        ],
+        "content": "5. 开标",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          1314,
+          406,
+          1343
+        ],
+        "regions": [
+          [
+            184,
+            1314,
+            406,
+            1343
+          ]
+        ],
+        "content": "5.1 开标时间和地点",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          137,
+          1354,
+          1052,
+          1422
+        ],
+        "regions": [
+          [
+            137,
+            1354,
+            1052,
+            1422
+          ]
+        ],
+        "content": "采购人在规定的投标截止时间（开标时间）和投标人须知前附表规定的地点公开开标。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          1434,
+          339,
+          1463
+        ],
+        "regions": [
+          [
+            184,
+            1434,
+            339,
+            1463
+          ]
+        ],
+        "content": "5.2 开标程序",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 20,
+        "label": "text",
+        "bbox": [
+          184,
+          1476,
+          1053,
+          1506
+        ],
+        "regions": [
+          [
+            184,
+            1476,
+            1053,
+            1506
+          ]
+        ],
+        "content": "5.2.1 本项目采用“不见面开标”交易方式，不见面开标大厅网址为",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 21,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          626,
+          1584
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            626,
+            1584
+          ]
+        ],
+        "content": "20",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5994,
+    "completion_tokens": 513,
+    "total_tokens": 6507
+  }
+}

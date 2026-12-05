@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "page_index": 50
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## （二）技术偏差表\n\n项目名称：\n\n项目编号：\n\n<table><tr><td rowspan=\"2\">序号</td><td rowspan=\"2\">名称</td><td colspan=\"2\">技术参数及要求</td><td rowspan=\"2\">对招标文件偏差</td><td rowspan=\"2\">偏差说明</td></tr><tr><td>招标技术要求</td><td>投标技术指标</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>6</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td></tr></table>\n\n注：投标人应按招标文件中的采购项目产品技术标准与要求，根据投报产品进行相应响应，投标人必须根据所投产品的实际情况如实填写，照抄、复制招标文件主要技术指标要求的按无效投标处理。偏差情况填写“负偏差”或“正偏差”或“无偏差”。投标人保证：除商务和技术偏差表列出的偏差外，投标人响应招标文件的全部要求，投标人须在投标文件中提供相关承诺，格式自拟，否则投标将被否决。\n\n投标人：（单位电子签章）\n\n法定代表人或其委托代理人：（电子签名或盖章）\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          505,
+          184,
+          696,
+          214
+        ],
+        "regions": [
+          [
+            505,
+            184,
+            696,
+            214
+          ]
+        ],
+        "content": "（二）技术偏差表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          185,
+          268,
+          298,
+          296
+        ],
+        "regions": [
+          [
+            185,
+            268,
+            298,
+            296
+          ]
+        ],
+        "content": "项目名称：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          186,
+          308,
+          298,
+          336
+        ],
+        "regions": [
+          [
+            186,
+            308,
+            298,
+            336
+          ]
+        ],
+        "content": "项目编号：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "table",
+        "bbox": [
+          114,
+          337,
+          1075,
+          926
+        ],
+        "regions": [
+          [
+            114,
+            337,
+            1075,
+            926
+          ]
+        ],
+        "content": "<table><tr><td rowspan=\"2\">序号</td><td rowspan=\"2\">名称</td><td colspan=\"2\">技术参数及要求</td><td rowspan=\"2\">对招标文件偏差</td><td rowspan=\"2\">偏差说明</td></tr><tr><td>招标技术要求</td><td>投标技术指标</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>6</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          134,
+          996,
+          1055,
+          1188
+        ],
+        "regions": [
+          [
+            134,
+            996,
+            1055,
+            1188
+          ]
+        ],
+        "content": "注：投标人应按招标文件中的采购项目产品技术标准与要求，根据投报产品进行相应响应，投标人必须根据所投产品的实际情况如实填写，照抄、复制招标文件主要技术指标要求的按无效投标处理。偏差情况填写“负偏差”或“正偏差”或“无偏差”。投标人保证：除商务和技术偏差表列出的偏差外，投标人响应招标文件的全部要求，投标人须在投标文件中提供相关承诺，格式自拟，否则投标将被否决。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          471,
+          1235,
+          759,
+          1264
+        ],
+        "regions": [
+          [
+            471,
+            1235,
+            759,
+            1264
+          ]
+        ],
+        "content": "投标人：（单位电子签章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          471,
+          1276,
+          998,
+          1306
+        ],
+        "regions": [
+          [
+            471,
+            1276,
+            998,
+            1306
+          ]
+        ],
+        "content": "法定代表人或其委托代理人：（电子签名或盖章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          604,
+          1316,
+          734,
+          1345
+        ],
+        "regions": [
+          [
+            604,
+            1316,
+            734,
+            1345
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            625,
+            1584
+          ]
+        ],
+        "content": "51",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2963,
+    "completion_tokens": 236,
+    "total_tokens": 3199
+  }
+}

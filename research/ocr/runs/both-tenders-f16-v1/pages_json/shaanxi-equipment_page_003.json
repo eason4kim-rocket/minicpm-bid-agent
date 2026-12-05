@@ -1,0 +1,498 @@
+{
+  "metadata": {
+    "page_index": 2
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 第一章 招标公告\n\n2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目的潜在投标人可在全国公共资源交易平台（陕西省·榆林市）使用数字认证证书（CA 锁）报名后自行下载获取招标文件，并于 2024 年 7 月 17 日上午 9 点 30 分前递交投标文件。\n\n## 一、项目基本情况\n\n1、项目编号：： FGCG-GKZB-2024-005\n\n2、项目名称：2024年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目\n\n3、采购方式：公开招标\n\n4、预算金额：N1标段智慧黑板：4064000.00元\n\nN2标段电子白板：651000.00元\n\nN3标段触控一体机：2667000.00元\n\n5、最高限价： N1 标段智慧黑板：4064000.00 元\n\nN2 标段电子白板：651000.00 元\n\nN3 标段触控一体机：2667000.00 元\n\n## 6、采购需求：\n\n全县中小学幼儿园现有智慧黑板、电子白板、触控一体机为2012年配备，设备陈旧，维修费用昂贵，按照固定资产管理办法，均已达到报废年限。为了改善办学条件，提高教育教学质量，需要对全县中小学幼儿园智慧黑板、电子白板、触控一体机设备进行更换。\n\n本项目共设三个采购包其中：\n\nN1标段的采购内容为：电子白板一批\n\nN2 标段的采购内容为：智慧黑板一批\n\nN3 标段的采购内容为：触控一体机一批\n\n具体情况详见招标文件第四章〈采购内容及采购要求〉\n\n7、合同履行期限：自合同签订之日起30日内完成供货、安装及调试\n\n8、本项目不接受联合体投标。\n\n## 二、申请人的资格要求\n\n1、满足《中华人民共和国政府采购法》第二十二条规定；\n\n2、落实政府采购政策需满足的资格要求：无\n\n执行的其他政府采购政策："
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          86,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            86,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          461,
+          164,
+          728,
+          202
+        ],
+        "regions": [
+          [
+            461,
+            164,
+            728,
+            202
+          ]
+        ],
+        "content": "第一章 招标公告",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          135,
+          235,
+          1052,
+          420
+        ],
+        "regions": [
+          [
+            135,
+            235,
+            1052,
+            420
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目的潜在投标人可在全国公共资源交易平台（陕西省·榆林市）使用数字认证证书（CA 锁）报名后自行下载获取招标文件，并于 2024 年 7 月 17 日上午 9 点 30 分前递交投标文件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "paragraph_title",
+        "bbox": [
+          193,
+          437,
+          403,
+          467
+        ],
+        "regions": [
+          [
+            193,
+            437,
+            403,
+            467
+          ]
+        ],
+        "content": "一、项目基本情况",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          191,
+          478,
+          675,
+          509
+        ],
+        "regions": [
+          [
+            191,
+            478,
+            675,
+            509
+          ]
+        ],
+        "content": "1、项目编号：： FGCG-GKZB-2024-005",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          135,
+          517,
+          1052,
+          591
+        ],
+        "regions": [
+          [
+            135,
+            517,
+            1052,
+            591
+          ]
+        ],
+        "content": "2、项目名称：2024年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          191,
+          598,
+          500,
+          629
+        ],
+        "regions": [
+          [
+            191,
+            598,
+            500,
+            629
+          ]
+        ],
+        "content": "3、采购方式：公开招标",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          189,
+          638,
+          833,
+          749
+        ],
+        "regions": [
+          [
+            189,
+            638,
+            833,
+            749
+          ]
+        ],
+        "content": "4、预算金额：N1标段智慧黑板：4064000.00元\n\nN2标段电子白板：651000.00元\n\nN3标段触控一体机：2667000.00元",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          189,
+          757,
+          837,
+          870
+        ],
+        "regions": [
+          [
+            189,
+            757,
+            837,
+            870
+          ]
+        ],
+        "content": "5、最高限价： N1 标段智慧黑板：4064000.00 元\n\nN2 标段电子白板：651000.00 元\n\nN3 标段触控一体机：2667000.00 元",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "paragraph_title",
+        "bbox": [
+          192,
+          878,
+          371,
+          909
+        ],
+        "regions": [
+          [
+            192,
+            878,
+            371,
+            909
+          ]
+        ],
+        "content": "6、采购需求：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          135,
+          919,
+          1052,
+          1070
+        ],
+        "regions": [
+          [
+            135,
+            919,
+            1052,
+            1070
+          ]
+        ],
+        "content": "全县中小学幼儿园现有智慧黑板、电子白板、触控一体机为2012年配备，设备陈旧，维修费用昂贵，按照固定资产管理办法，均已达到报废年限。为了改善办学条件，提高教育教学质量，需要对全县中小学幼儿园智慧黑板、电子白板、触控一体机设备进行更换。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          192,
+          1078,
+          554,
+          1110
+        ],
+        "regions": [
+          [
+            192,
+            1078,
+            554,
+            1110
+          ]
+        ],
+        "content": "本项目共设三个采购包其中：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          193,
+          1118,
+          666,
+          1150
+        ],
+        "regions": [
+          [
+            193,
+            1118,
+            666,
+            1150
+          ]
+        ],
+        "content": "N1标段的采购内容为：电子白板一批",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          192,
+          1158,
+          666,
+          1190
+        ],
+        "regions": [
+          [
+            192,
+            1158,
+            666,
+            1190
+          ]
+        ],
+        "content": "N2 标段的采购内容为：智慧黑板一批",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          193,
+          1198,
+          694,
+          1229
+        ],
+        "regions": [
+          [
+            193,
+            1198,
+            694,
+            1229
+          ]
+        ],
+        "content": "N3 标段的采购内容为：触控一体机一批",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          193,
+          1238,
+          866,
+          1270
+        ],
+        "regions": [
+          [
+            193,
+            1238,
+            866,
+            1270
+          ]
+        ],
+        "content": "具体情况详见招标文件第四章〈采购内容及采购要求〉",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          192,
+          1277,
+          1050,
+          1350
+        ],
+        "regions": [
+          [
+            192,
+            1277,
+            1050,
+            1350
+          ]
+        ],
+        "content": "7、合同履行期限：自合同签订之日起30日内完成供货、安装及调试\n\n8、本项目不接受联合体投标。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "paragraph_title",
+        "bbox": [
+          195,
+          1366,
+          452,
+          1398
+        ],
+        "regions": [
+          [
+            195,
+            1366,
+            452,
+            1398
+          ]
+        ],
+        "content": "二、申请人的资格要求",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          205,
+          1408,
+          922,
+          1440
+        ],
+        "regions": [
+          [
+            205,
+            1408,
+            922,
+            1440
+          ]
+        ],
+        "content": "1、满足《中华人民共和国政府采购法》第二十二条规定；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "text",
+        "bbox": [
+          207,
+          1448,
+          769,
+          1479
+        ],
+        "regions": [
+          [
+            207,
+            1448,
+            769,
+            1479
+          ]
+        ],
+        "content": "2、落实政府采购政策需满足的资格要求：无",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 20,
+        "label": "text",
+        "bbox": [
+          207,
+          1488,
+          539,
+          1520
+        ],
+        "regions": [
+          [
+            207,
+            1488,
+            539,
+            1520
+          ]
+        ],
+        "content": "执行的其他政府采购政策：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 21,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          660,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            660,
+            1585
+          ]
+        ],
+        "content": "第1页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 6031,
+    "completion_tokens": 498,
+    "total_tokens": 6529
+  }
+}

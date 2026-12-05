@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"items\": [\n    {\n      \"requirement\": \"培训方案\",\n      \"condition\": \"具体至方式、内容、地点、时间、准备资料、承诺达到的效果等因素\",\n      \"materials\": [\n        \"形式\",\n        \"内容\",\n        \"地点\",\n        \"时间\",\n        \"准备资料\",\n        \"承诺达到的效果\"\n      ],\n      \"consequence\": \"优秀（5 分），良好（3 分），一般（1 分），不提供不得分\",\n      \"quote\": \"具体至方式、内容、地点、时间、准备资料、承诺达到的效果等因素进行评审\",\n      \"pdf_page\": 27\n    },\n    {\n      \"requirement\": \"产品自主知识版权\",\n      \"condition\": \"具有医保智能管理、出院费用审核、医保统筹支付对账、物价管理、临床决策、飞行检查等相关著作权\",\n      \"materials\": [\n        \"医保智能管理\",\n        \"出院费用审核\",\n        \"医保统筹支付对账\",\n        \"物价管理\",\n        \"临床决策\",\n        \"飞行检查\"\n      ],\n      \"consequence\": \"每提供一项得1 分，总分6 分\",\n      \"quote\": \"具有医保智能管理、出院费用审核、医保统筹支付对账、物价管理、临床决策、飞行检查等相关著作权\",\n      \"pdf_page\": 27\n    },\n    {\n      \"requirement\": \"业绩\",\n      \"condition\": \"近三年完成类似医保相关项目业绩\",\n      \"materials\": [\n        \"销售合同\",\n        \"验收报告复印件\",\n        \"合同首款发票\"\n      ],\n      \"consequence\": \"每具备一项得2 分，最高为6 分\",\n      \"quote\": \"以提供的销售合同、验收报告复印件及合同首款发票为准\",\n      \"pdf_page\": 27\n    },\n    {\n      \"requirement\": \"售后服务\",\n      \"condition\": \"服务方式、现场支持、应急预案水平\",\n      \"materials\": [\n        \"服务方式\",\n        \"现场支持\",\n        \"应急预案水平\"\n      ],\n      \"consequence\": \"优秀（5 分），良好（3 分），一般（1 分），不提供不得分\",\n      \"quote\": \"根据服务方式、现场支持、应急预案水平等方面进行评审\",\n      \"pdf_page\": 27\n    },\n    {\n      \"requirement\": \"免费质保时间\",\n      \"condition\": \"四年得1 分，五年得2 分，六年得3 分\",\n      \"materials\": [\n        \"免费质保期\"\n      ],\n      \"consequence\": \"四年得1 分，五年得2 分，六年得3 分\",\n      \"quote\": \"根据投标人承诺的免费质保期\",\n      \"pdf_page\": 27\n    }\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1793861596,
+  "model": "MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+  "system_fingerprint": "b8500-342d6125b",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 653,
+    "prompt_tokens": 750,
+    "total_tokens": 1403,
+    "prompt_tokens_details": {
+      "cached_tokens": 56
+    }
+  },
+  "id": "chatcmpl-8GBIgQhbQmgXZ2VMN10O185xqSggU1pd",
+  "timings": {
+    "cache_n": 56,
+    "prompt_n": 694,
+    "prompt_ms": 361.941,
+    "prompt_per_token_ms": 0.5215288184438039,
+    "prompt_per_second": 1917.4395826944171,
+    "predicted_n": 653,
+    "predicted_ms": 8686.821,
+    "predicted_per_token_ms": 13.30294180704441,
+    "predicted_per_second": 75.17134288826719
+  }
+}

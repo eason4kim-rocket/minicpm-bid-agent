@@ -1,0 +1,351 @@
+{
+  "metadata": {
+    "page_index": 82
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 附件一：\n\n# 法定代表人授权委托书\n\n府谷县政府投资和采购服务中心：\n\n本人____（法定代表人姓名）系____（投标人全称）____的法定代表人，现委派（授权代表姓名）为本公司的授权代表，参加贵中心组织的《项目名称》（项目编号：____）第____标段政府采购活动。代理人在该项目的投标及合同的执行和完成过程中，以本公司的名义处理的一切与之有关的事宜，我方均予以承认，其法律后果由我方承担。\n\n本授权自开标之日起生效，有效期与响应文件有效期一致。\n\n授权代表姓名：____ 性别：____\n\n职务：____ 电话：____\n\n通讯地址：____ 邮政编码：____\n\n<table><tr><td>法定代表人身份证复印件(有人像面粘贴处)</td><td>授权代表身份证复印件(有人像面粘贴处)</td></tr><tr><td>法定代表人身份证复印件(有国徽面粘贴处)</td><td>授权代表身份证复印件(有国徽面粘贴处)</td></tr></table>\n\n投标人全称：（公章）\n\n法定代表人：（签字）\n\n年 月 日\n\n备注：1、法定代表人亲自参加投标的，无需提供该委托授权书，但须提供法定代表人本人身份证（正反面）扫描件。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          86,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            86,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          138,
+          238,
+          257,
+          276
+        ],
+        "regions": [
+          [
+            138,
+            238,
+            257,
+            276
+          ]
+        ],
+        "content": "附件一：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "doc_title",
+        "bbox": [
+          427,
+          307,
+          741,
+          343
+        ],
+        "regions": [
+          [
+            427,
+            307,
+            741,
+            343
+          ]
+        ],
+        "content": "法定代表人授权委托书",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          137,
+          378,
+          559,
+          412
+        ],
+        "regions": [
+          [
+            137,
+            378,
+            559,
+            412
+          ]
+        ],
+        "content": "府谷县政府投资和采购服务中心：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          135,
+          440,
+          1032,
+          675
+        ],
+        "regions": [
+          [
+            135,
+            440,
+            1032,
+            675
+          ]
+        ],
+        "content": "本人____（法定代表人姓名）系____（投标人全称）____的法定代表人，现委派（授权代表姓名）为本公司的授权代表，参加贵中心组织的《项目名称》（项目编号：____）第____标段政府采购活动。代理人在该项目的投标及合同的执行和完成过程中，以本公司的名义处理的一切与之有关的事宜，我方均予以承认，其法律后果由我方承担。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          192,
+          690,
+          933,
+          725
+        ],
+        "regions": [
+          [
+            192,
+            690,
+            933,
+            725
+          ]
+        ],
+        "content": "本授权自开标之日起生效，有效期与响应文件有效期一致。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          192,
+          740,
+          946,
+          775
+        ],
+        "regions": [
+          [
+            192,
+            740,
+            946,
+            775
+          ]
+        ],
+        "content": "授权代表姓名：____ 性别：____",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          192,
+          790,
+          947,
+          825
+        ],
+        "regions": [
+          [
+            192,
+            790,
+            947,
+            825
+          ]
+        ],
+        "content": "职务：____ 电话：____",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          195,
+          840,
+          960,
+          874
+        ],
+        "regions": [
+          [
+            195,
+            840,
+            960,
+            874
+          ]
+        ],
+        "content": "通讯地址：____ 邮政编码：____",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "table",
+        "bbox": [
+          185,
+          876,
+          1005,
+          1315
+        ],
+        "regions": [
+          [
+            185,
+            876,
+            1005,
+            1315
+          ]
+        ],
+        "content": "<table><tr><td>法定代表人身份证复印件(有人像面粘贴处)</td><td>授权代表身份证复印件(有人像面粘贴处)</td></tr><tr><td>法定代表人身份证复印件(有国徽面粘贴处)</td><td>授权代表身份证复印件(有国徽面粘贴处)</td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          195,
+          1321,
+          473,
+          1354
+        ],
+        "regions": [
+          [
+            195,
+            1321,
+            473,
+            1354
+          ]
+        ],
+        "content": "投标人全称：（公章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          195,
+          1361,
+          473,
+          1395
+        ],
+        "regions": [
+          [
+            195,
+            1361,
+            473,
+            1395
+          ]
+        ],
+        "content": "法定代表人：（签字）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          792,
+          1406,
+          1024,
+          1437
+        ],
+        "regions": [
+          [
+            792,
+            1406,
+            1024,
+            1437
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          136,
+          1449,
+          1031,
+          1517
+        ],
+        "regions": [
+          [
+            136,
+            1449,
+            1031,
+            1517
+          ]
+        ],
+        "content": "备注：1、法定代表人亲自参加投标的，无需提供该委托授权书，但须提供法定代表人本人身份证（正反面）扫描件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          669,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            669,
+            1585
+          ]
+        ],
+        "content": "第81页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5286,
+    "completion_tokens": 283,
+    "total_tokens": 5569
+  }
+}

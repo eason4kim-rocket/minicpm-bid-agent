@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"result\": \"missing_material\",\n    \"source_pages\": [\n        \"38\",\n        \"70\"\n    ]\n}"
+      }
+    }
+  ],
+  "created": 1793861582,
+  "model": "MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+  "system_fingerprint": "b8500-342d6125b",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 822,
+    "total_tokens": 857,
+    "prompt_tokens_details": {
+      "cached_tokens": 56
+    }
+  },
+  "id": "chatcmpl-qgDeQQCSsnBvgqrPsGLgKc3C5YEkfXH2",
+  "timings": {
+    "cache_n": 56,
+    "prompt_n": 766,
+    "prompt_ms": 391.8,
+    "prompt_per_token_ms": 0.5114882506527415,
+    "prompt_per_second": 1955.079122001021,
+    "predicted_n": 35,
+    "predicted_ms": 425.45,
+    "predicted_per_token_ms": 12.155714285714286,
+    "predicted_per_second": 82.26583617346338
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "image_id": "henan-software_page_020",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_020",
+    "original_stem": "henan-software",
+    "page_index": 19
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        137,
+        154,
+        493,
+        182
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "则将存在投标文件被拒绝的风险。",
+      "raw_content": "则将存在投标文件被拒绝的风险。",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        194,
+        1051,
+        264
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "3.5.5 投标人编辑电子投标文件时，最后一步生成电子投标文件（*.XYTF 格式和 *.NXYTF 格式）时，请使用本单位的企业 CA 数字证书。",
+      "raw_content": "3.5.5 投标人编辑电子投标文件时，最后一步生成电子投标文件（*.XYTF 格式和 *.NXYTF 格式）时，请使用本单位的企业 CA 数字证书。",
+      "inline_formula_mixed": false,
+      "output_token_count": 43
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        137,
+        274,
+        1052,
+        343
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "3.5.6 投标文件应按第六章 “投标文件格式” 进行编写，如有必要，可以增加附页，作为投标文件的组成部分。",
+      "raw_content": "3.5.6 投标文件应按第六章 “投标文件格式” 进行编写，如有必要，可以增加附页，作为投标文件的组成部分。",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        137,
+        354,
+        1052,
+        423
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "3.5.7 投标文件应当对招标文件有关合同履行期限、投标有效期、技术标准和要求、采购内容等实质性内容作出响应。",
+      "raw_content": "3.5.7 投标文件应当对招标文件有关合同履行期限、投标有效期、技术标准和要求、采购内容等实质性内容作出响应。",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        137,
+        434,
+        1053,
+        543
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "3.5.8 投标文件应由投标人的法定代表人或其委托代理人签字且盖单位公章。委托代理人签字的，投标文件应附法定代表人签署的授权委托书。签字或盖章的具体要求见投标人须知前附表。",
+      "raw_content": "3.5.8 投标文件应由投标人的法定代表人或其委托代理人签字且盖单位公章。委托代理人签字的，投标文件应附法定代表人签署的授权委托书。签字或盖章的具体要求见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 46
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        184,
+        554,
+        629,
+        583
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "3.5.9 投标文件份数见投标人须知前附表。",
+      "raw_content": "3.5.9 投标文件份数见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        594,
+        1053,
+        704
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "3.5.10 投标人应按照招标文件的要求，规范、明确、准时的提交投标文件。如果没有按照招标文件的要求保证所提供全部资料的真实性，或没有对招标文件作出实质性响应，其风险应由投标人自行承担。",
+      "raw_content": "3.5.10 投标人应按照招标文件的要求，规范、明确、准时的提交投标文件。如果没有按照招标文件的要求保证所提供全部资料的真实性，或没有对招标文件作出实质性响应，其风险应由投标人自行承担。",
+      "inline_formula_mixed": false,
+      "output_token_count": 47
+    },
+    {
+      "label": "paragraph_title",
+      "order": 7,
+      "bbox": [
+        184,
+        713,
+        280,
+        742
+      ],
+      "crop_filename": "007_paragraph_title.png",
+      "status": "ok",
+      "content": "4. 投标",
+      "raw_content": "4. 投标",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "paragraph_title",
+      "order": 8,
+      "bbox": [
+        184,
+        753,
+        410,
+        783
+      ],
+      "crop_filename": "008_paragraph_title.png",
+      "status": "ok",
+      "content": "4.1 投标文件的上传",
+      "raw_content": "4.1 投标文件的上传",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        183,
+        794,
+        892,
+        823
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "4.1.1 网上上传的电子投标文件应使用投标人数字证书认证并加密。",
+      "raw_content": "4.1.1 网上上传的电子投标文件应使用投标人数字证书认证并加密。",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 10,
+      "bbox": [
+        184,
+        834,
+        412,
+        863
+      ],
+      "crop_filename": "010_paragraph_title.png",
+      "status": "ok",
+      "content": "4.2 投标文件的递交",
+      "raw_content": "4.2 投标文件的递交",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "paragraph_title",
+      "order": 11,
+      "bbox": [
+        185,
+        874,
+        476,
+        902
+      ],
+      "crop_filename": "011_paragraph_title.png",
+      "status": "ok",
+      "content": "4.2.1 电子投标文件的递交",
+      "raw_content": "4.2.1 电子投标文件的递交",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        135,
+        914,
+        1053,
+        1064
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "各投标人应在投标截止时间前上传加密的电子投标文件（*.XYTF）到会员系统的指定位置。上传的电子投标文件应使用投标人 CA 数字证书认证并加密。上传时必须得到交易系统 “上传成功” 的确认回复后方为上传成功。请投标人在上传前务必认真检查上传投标文件是否完整、正确。",
+      "raw_content": "各投标人应在投标截止时间前上传加密的电子投标文件（*.XYTF）到会员系统的指定位置。上传的电子投标文件应使用投标人 CA 数字证书认证并加密。上传时必须得到交易系统 “上传成功” 的确认回复后方为上传成功。请投标人在上传前务必认真检查上传投标文件是否完整、正确。",
+      "inline_formula_mixed": false,
+      "output_token_count": 74
+    },
+    {
+      "label": "paragraph_title",
+      "order": 13,
+      "bbox": [
+        184,
+        1074,
+        484,
+        1103
+      ],
+      "crop_filename": "013_paragraph_title.png",
+      "status": "ok",
+      "content": "4.3 投标文件的修改与撤回",
+      "raw_content": "4.3 投标文件的修改与撤回",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        136,
+        1114,
+        1053,
+        1223
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "4.3.1 在第一章 “招标公告” 规定的投标截止时间前，投标人可以多次修改或撤回已递交的投标文件，最终投标文件以投标截止时间前完成上传至信阳市公共资源交易中心交易系统最后一份投标文件为准。",
+      "raw_content": "4.3.1 在第一章 “招标公告” 规定的投标截止时间前，投标人可以多次修改或撤回已递交的投标文件，最终投标文件以投标截止时间前完成上传至信阳市公共资源交易中心交易系统最后一份投标文件为准。",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        184,
+        1234,
+        990,
+        1264
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "4.3.2 修改的投标文件应按照本章第 3.5 条、第 4.2 条规定进行制作和递交。",
+      "raw_content": "4.3.2 修改的投标文件应按照本章第 3.5 条、第 4.2 条规定进行制作和递交。",
+      "inline_formula_mixed": false,
+      "output_token_count": 33
+    },
+    {
+      "label": "paragraph_title",
+      "order": 16,
+      "bbox": [
+        184,
+        1274,
+        280,
+        1303
+      ],
+      "crop_filename": "016_paragraph_title.png",
+      "status": "ok",
+      "content": "5. 开标",
+      "raw_content": "5. 开标",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "paragraph_title",
+      "order": 17,
+      "bbox": [
+        184,
+        1314,
+        406,
+        1343
+      ],
+      "crop_filename": "017_paragraph_title.png",
+      "status": "ok",
+      "content": "5.1 开标时间和地点",
+      "raw_content": "5.1 开标时间和地点",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        137,
+        1354,
+        1052,
+        1422
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "采购人在规定的投标截止时间（开标时间）和投标人须知前附表规定的地点公开开标。",
+      "raw_content": "采购人在规定的投标截止时间（开标时间）和投标人须知前附表规定的地点公开开标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "paragraph_title",
+      "order": 19,
+      "bbox": [
+        184,
+        1434,
+        339,
+        1463
+      ],
+      "crop_filename": "019_paragraph_title.png",
+      "status": "ok",
+      "content": "5.2 开标程序",
+      "raw_content": "5.2 开标程序",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 20,
+      "bbox": [
+        184,
+        1476,
+        1053,
+        1506
+      ],
+      "crop_filename": "020_text.png",
+      "status": "ok",
+      "content": "5.2.1 本项目采用“不见面开标”交易方式，不见面开标大厅网址为",
+      "raw_content": "5.2.1 本项目采用“不见面开标”交易方式，不见面开标大厅网址为",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "number",
+      "order": 21,
+      "bbox": [
+        601,
+        1565,
+        626,
+        1584
+      ],
+      "crop_filename": "021_number.png",
+      "status": "ok",
+      "content": "20",
+      "raw_content": "20",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "则将存在投标文件被拒绝的风险。\n\n3.5.5 投标人编辑电子投标文件时，最后一步生成电子投标文件（*.XYTF 格式和 *.NXYTF 格式）时，请使用本单位的企业 CA 数字证书。\n\n3.5.6 投标文件应按第六章 “投标文件格式” 进行编写，如有必要，可以增加附页，作为投标文件的组成部分。\n\n3.5.7 投标文件应当对招标文件有关合同履行期限、投标有效期、技术标准和要求、采购内容等实质性内容作出响应。\n\n3.5.8 投标文件应由投标人的法定代表人或其委托代理人签字且盖单位公章。委托代理人签字的，投标文件应附法定代表人签署的授权委托书。签字或盖章的具体要求见投标人须知前附表。\n\n3.5.9 投标文件份数见投标人须知前附表。\n\n3.5.10 投标人应按照招标文件的要求，规范、明确、准时的提交投标文件。如果没有按照招标文件的要求保证所提供全部资料的真实性，或没有对招标文件作出实质性响应，其风险应由投标人自行承担。\n\n## 4. 投标\n\n## 4.1 投标文件的上传\n\n4.1.1 网上上传的电子投标文件应使用投标人数字证书认证并加密。\n\n## 4.2 投标文件的递交\n\n## 4.2.1 电子投标文件的递交\n\n各投标人应在投标截止时间前上传加密的电子投标文件（*.XYTF）到会员系统的指定位置。上传的电子投标文件应使用投标人 CA 数字证书认证并加密。上传时必须得到交易系统 “上传成功” 的确认回复后方为上传成功。请投标人在上传前务必认真检查上传投标文件是否完整、正确。\n\n## 4.3 投标文件的修改与撤回\n\n4.3.1 在第一章 “招标公告” 规定的投标截止时间前，投标人可以多次修改或撤回已递交的投标文件，最终投标文件以投标截止时间前完成上传至信阳市公共资源交易中心交易系统最后一份投标文件为准。\n\n4.3.2 修改的投标文件应按照本章第 3.5 条、第 4.2 条规定进行制作和递交。\n\n## 5. 开标\n\n## 5.1 开标时间和地点\n\n采购人在规定的投标截止时间（开标时间）和投标人须知前附表规定的地点公开开标。\n\n## 5.2 开标程序\n\n5.2.1 本项目采用“不见面开标”交易方式，不见面开标大厅网址为",
+  "result_stage": "infer_final"
+}

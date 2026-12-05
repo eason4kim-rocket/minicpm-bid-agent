@@ -1,0 +1,193 @@
+{
+  "image_id": "shaanxi-equipment_page_097",
+  "image_width": 1684,
+  "image_height": 1191,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_097",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 96
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        436,
+        86,
+        1244,
+        114
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        673,
+        238,
+        980,
+        276
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "三、技术指标偏离表",
+      "raw_content": "三、技术指标偏离表",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        137,
+        301,
+        273,
+        333
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "项目编号：",
+      "raw_content": "项目编号：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        137,
+        341,
+        359,
+        374
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "项目名称及标段：",
+      "raw_content": "项目名称及标段：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "vision_footnote",
+      "order": 4,
+      "bbox": [
+        1314,
+        376,
+        1517,
+        403
+      ],
+      "crop_filename": "004_vision_footnote.png",
+      "status": "ok",
+      "content": "共 页，第 页",
+      "raw_content": "共 页，第 页",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "table",
+      "order": 5,
+      "bbox": [
+        126,
+        401,
+        1554,
+        618
+      ],
+      "crop_filename": "005_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>序号</td><td>产品名称</td><td>型号</td><td>招标文件技术参数需求</td><td>投标文件技术参数响应情况</td><td>偏离情况</td><td>偏离说明</td><td>佐证资料说明(如有)</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "raw_content": "<otsl><fcel>序号<fcel>产品名称<fcel>型号<fcel>招标文件技术参数需求<fcel>投标文件技术参数响应情况<fcel>偏离情况<fcel>偏离说明<fcel>佐证资料说明(如有)<nl><fcel>1<ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><fcel>2<ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><fcel>...<ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 70
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        131,
+        627,
+        1519,
+        738
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "注：1、技术指标偏离表应按照招标文件第四章“采购清单”要求，内容及顺序★参数和▲标逐条响应，未逐条响应或缺项的按无效投标处理。投标文件技术参数响应内容必须按照投标产品实际参数指标填写，★参数与佐证材料不一致，按无效投标处理（响应参数和佐证材料均满足招标文件要求的除外）。▲标佐证材料不能证明其为正偏离或性能满足的不予加分。",
+      "raw_content": "注：1、技术指标偏离表应按照招标文件第四章“采购清单”要求，内容及顺序★参数和▲标逐条响应，未逐条响应或缺项的按无效投标处理。投标文件技术参数响应内容必须按照投标产品实际参数指标填写，★参数与佐证材料不一致，按无效投标处理（响应参数和佐证材料均满足招标文件要求的除外）。▲标佐证材料不能证明其为正偏离或性能满足的不予加分。",
+      "inline_formula_mixed": false,
+      "output_token_count": 94
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        135,
+        747,
+        1519,
+        857
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "2、“偏离情况”填写要求为优于招标文件要求的填“正偏离”，与招标文件要求完全一致的填“响应”，不满足招标文件要求的填“负偏离”。正偏离的需提供佐证材料予以证明，否则不予计分。本项目技术参数不接受“负偏离”，出现负偏离的按无效投标处理。",
+      "raw_content": "2、“偏离情况”填写要求为优于招标文件要求的填“正偏离”，与招标文件要求完全一致的填“响应”，不满足招标文件要求的填“负偏离”。正偏离的需提供佐证材料予以证明，否则不予计分。本项目技术参数不接受“负偏离”，出现负偏离的按无效投标处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 64
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        135,
+        867,
+        1519,
+        978
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "3、佐证材料说明（如有）应按所提交的技术指标佐证资料逐项填写，佐证材料例如：第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等。并将佐证材料按佐证项目编号后，附在“技术指标偏离表”后，以便评审查阅。如未按要求编号，导致评标委员会无法认定为哪项参数的佐证材料的，不予计分。",
+      "raw_content": "3、佐证材料说明（如有）应按所提交的技术指标佐证资料逐项填写，佐证材料例如：第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等。并将佐证材料按佐证项目编号后，附在“技术指标偏离表”后，以便评审查阅。如未按要求编号，导致评标委员会无法认定为哪项参数的佐证材料的，不予计分。",
+      "inline_formula_mixed": false,
+      "output_token_count": 82
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        183,
+        986,
+        1518,
+        1018
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "4、附所投电脑、液晶显示器的节能认证证书，未附的按无效投标处理；所投产品的环境标志产品认证证书，未提供不计分。",
+      "raw_content": "4、附所投电脑、液晶显示器的节能认证证书，未附的按无效投标处理；所投产品的环境标志产品认证证书，未提供不计分。",
+      "inline_formula_mixed": false,
+      "output_token_count": 37
+    },
+    {
+      "label": "number",
+      "order": 10,
+      "bbox": [
+        519,
+        1068,
+        671,
+        1091
+      ],
+      "crop_filename": "010_number.png",
+      "status": "ok",
+      "content": "第95页 共113页",
+      "raw_content": "第95页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 三、技术指标偏离表\n\n项目编号：\n\n项目名称及标段：\n\n共 页，第 页\n\n<table><tr><td>序号</td><td>产品名称</td><td>型号</td><td>招标文件技术参数需求</td><td>投标文件技术参数响应情况</td><td>偏离情况</td><td>偏离说明</td><td>佐证资料说明(如有)</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>\n\n注：1、技术指标偏离表应按照招标文件第四章“采购清单”要求，内容及顺序★参数和▲标逐条响应，未逐条响应或缺项的按无效投标处理。投标文件技术参数响应内容必须按照投标产品实际参数指标填写，★参数与佐证材料不一致，按无效投标处理（响应参数和佐证材料均满足招标文件要求的除外）。▲标佐证材料不能证明其为正偏离或性能满足的不予加分。\n\n2、“偏离情况”填写要求为优于招标文件要求的填“正偏离”，与招标文件要求完全一致的填“响应”，不满足招标文件要求的填“负偏离”。正偏离的需提供佐证材料予以证明，否则不予计分。本项目技术参数不接受“负偏离”，出现负偏离的按无效投标处理。\n\n3、佐证材料说明（如有）应按所提交的技术指标佐证资料逐项填写，佐证材料例如：第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等。并将佐证材料按佐证项目编号后，附在“技术指标偏离表”后，以便评审查阅。如未按要求编号，导致评标委员会无法认定为哪项参数的佐证材料的，不予计分。\n\n4、附所投电脑、液晶显示器的节能认证证书，未附的按无效投标处理；所投产品的环境标志产品认证证书，未提供不计分。",
+  "result_stage": "infer_final"
+}

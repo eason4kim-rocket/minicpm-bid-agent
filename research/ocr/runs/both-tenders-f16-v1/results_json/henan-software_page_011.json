@@ -1,0 +1,273 @@
+{
+  "image_id": "henan-software_page_011",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_011",
+    "original_stem": "henan-software",
+    "page_index": 10
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        137,
+        159,
+        1052,
+        236
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "提醒需要在线答疑澄清时在规定时间内进行相关操作，未在规定时间内操作造成的一切后果由投标人自行承担。",
+      "raw_content": "提醒需要在线答疑澄清时在规定时间内进行相关操作，未在规定时间内操作造成的一切后果由投标人自行承担。",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        185,
+        254,
+        683,
+        282
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "八、对本次招标提出询问，请按以下方式联系：",
+      "raw_content": "八、对本次招标提出询问，请按以下方式联系：",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        186,
+        301,
+        349,
+        329
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "1、采购人信息",
+      "raw_content": "1、采购人信息",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        185,
+        348,
+        457,
+        376
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "采购人：信阳市中心医院",
+      "raw_content": "采购人：信阳市中心医院",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        185,
+        394,
+        480,
+        423
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "地址：信阳市四一路1号",
+      "raw_content": "地址：信阳市四一路1号",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        186,
+        441,
+        361,
+        470
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "联系人：贾瑞杰",
+      "raw_content": "联系人：贾瑞杰",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        187,
+        489,
+        421,
+        517
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "电话：19837621535",
+      "raw_content": "电话：19837621535",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        185,
+        536,
+        420,
+        564
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "2、采购代理机构信息",
+      "raw_content": "2、采购代理机构信息",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        185,
+        583,
+        647,
+        611
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "采购代理机构：中弘天合工程咨询有限公司",
+      "raw_content": "采购代理机构：中弘天合工程咨询有限公司",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        185,
+        630,
+        732,
+        658
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "地址：光山县紫水大街与健康路交叉口向西50米",
+      "raw_content": "地址：光山县紫水大街与健康路交叉口向西50米",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        186,
+        677,
+        361,
+        705
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "联系人：张树亮",
+      "raw_content": "联系人：张树亮",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        187,
+        724,
+        421,
+        752
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "电话：17633766309",
+      "raw_content": "电话：17633766309",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        186,
+        771,
+        373,
+        799
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "3、项目联系方式",
+      "raw_content": "3、项目联系方式",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        187,
+        818,
+        362,
+        846
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "联系人：张树亮",
+      "raw_content": "联系人：张树亮",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        187,
+        865,
+        422,
+        892
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "电话：17633766309",
+      "raw_content": "电话：17633766309",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "number",
+      "order": 15,
+      "bbox": [
+        602,
+        1566,
+        625,
+        1584
+      ],
+      "crop_filename": "015_number.png",
+      "status": "ok",
+      "content": "11",
+      "raw_content": "11",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "提醒需要在线答疑澄清时在规定时间内进行相关操作，未在规定时间内操作造成的一切后果由投标人自行承担。\n\n## 八、对本次招标提出询问，请按以下方式联系：\n\n1、采购人信息\n\n采购人：信阳市中心医院\n\n地址：信阳市四一路1号\n\n联系人：贾瑞杰\n\n电话：19837621535\n\n2、采购代理机构信息\n\n采购代理机构：中弘天合工程咨询有限公司\n\n地址：光山县紫水大街与健康路交叉口向西50米\n\n联系人：张树亮\n\n电话：17633766309\n\n3、项目联系方式\n\n联系人：张树亮\n\n电话：17633766309",
+  "result_stage": "infer_final"
+}

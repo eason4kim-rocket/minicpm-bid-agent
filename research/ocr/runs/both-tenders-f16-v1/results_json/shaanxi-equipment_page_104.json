@@ -1,0 +1,177 @@
+{
+  "image_id": "shaanxi-equipment_page_104",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_104",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 103
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        459,
+        239,
+        730,
+        276
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "六、供货服务方案",
+      "raw_content": "六、供货服务方案",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        310,
+        1039,
+        444
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "按照第三章第（三）项《综合评估打分》评审条款的要求，结合第四章《招标内容及采购要求》、第五章《商务响应及合同主要条款》编制，编制内容应全面、完整。（格式自拟）包括但不限于",
+      "raw_content": "按照第三章第（三）项《综合评估打分》评审条款的要求，结合第四章《招标内容及采购要求》、第五章《商务响应及合同主要条款》编制，编制内容应全面、完整。（格式自拟）包括但不限于",
+      "inline_formula_mixed": false,
+      "output_token_count": 51
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        193,
+        460,
+        357,
+        491
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "1、质量保证",
+      "raw_content": "1、质量保证",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        192,
+        510,
+        412,
+        542
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "2、供货实施方案",
+      "raw_content": "2、供货实施方案",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        191,
+        559,
+        523,
+        592
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "3、培训及售后服务等内容",
+      "raw_content": "3、培训及售后服务等内容",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        1249,
+        411,
+        1282
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "投标人全称：（公章）",
+      "raw_content": "投标人全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        137,
+        1298,
+        549,
+        1331
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "法定代表人或授权代表（签字）：",
+      "raw_content": "法定代表人或授权代表（签字）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        875,
+        1399,
+        1048,
+        1432
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 9,
+      "bbox": [
+        521,
+        1562,
+        679,
+        1585
+      ],
+      "crop_filename": "009_number.png",
+      "status": "ok",
+      "content": "第102页 共113页",
+      "raw_content": "第102页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    }
+  ],
+  "markdown": "## 六、供货服务方案\n\n按照第三章第（三）项《综合评估打分》评审条款的要求，结合第四章《招标内容及采购要求》、第五章《商务响应及合同主要条款》编制，编制内容应全面、完整。（格式自拟）包括但不限于\n\n1、质量保证\n\n2、供货实施方案\n\n3、培训及售后服务等内容\n\n投标人全称：（公章）\n\n法定代表人或授权代表（签字）：\n\n年 月 日",
+  "result_stage": "infer_final"
+}

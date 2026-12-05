@@ -1,0 +1,17 @@
+/research/models/
+/research/runtime/
+/research/node_modules
+/research/data/visual-audit-*.png
+/outputs/**/previews/
+__pycache__/
+*.pyc
+
+# Local caches and inspection output; keep OCR text, regions and run records.
+/research/ocr/runs/**/runtime/intermediate/
+/outputs/**/*.inspect.ndjson
+.DS_Store
+.env
+.env.*
+!.env.example
+*.gguf
+*.safetensors

@@ -1,0 +1,414 @@
+{
+  "metadata": {
+    "page_index": 84
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "附件二：\n\n# 投标人书面声明函\n\n府谷县政府投资和采购服务中心：\n\n我方作为《项目名称标段》（项目编号：____）第____标段的投标人，在此郑重声明：\n\n1、在参加本次政府采购活动前3年内的经营活动中____（填“没有”或“有”）重大违法记录。\n\n2、我方____（填“未被列入”或“被列入”）失信被执行人名单。\n\n3、我方____（填“未被列入”或“被列入”）重大税收违法案件当事人名单。\n\n4、我方____（填“未被列入”或“被列入”）政府采购严重违法失信行为记录名单。\n\n如有不实，我方将无条件地退出本项目的采购活动，并遵照《政府采购法》有关“提供虚假材料的规定”接受处罚。\n\n特此声明。\n\n法定代表人或授权代表（签字）：\n\n投标人全称：（公章）\n\n年 月 日\n\n备注：\n\n1、附【“信用中国”网站(www.creditchina.gov.cn)】、【“中国政府采购网” (www.ccgp.gov.cn)】查询的以上承诺相关信用记录的企业信用报告或完整截图；查询时段为本项目招标公告发布之日起至提交投标文件截止之日至。\n\n2、投标人在参加政府采购活动前3年内因违法经营被禁止在一定期限内参加政府采购活动，期限届满的，可以参加政府采购活动，但应提供期限届满的证明材料。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          86,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            86,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          138,
+          184,
+          250,
+          219
+        ],
+        "regions": [
+          [
+            138,
+            184,
+            250,
+            219
+          ]
+        ],
+        "content": "附件二：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "doc_title",
+        "bbox": [
+          450,
+          240,
+          717,
+          277
+        ],
+        "regions": [
+          [
+            450,
+            240,
+            717,
+            277
+          ]
+        ],
+        "content": "投标人书面声明函",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          137,
+          312,
+          559,
+          344
+        ],
+        "regions": [
+          [
+            137,
+            312,
+            559,
+            344
+          ]
+        ],
+        "content": "府谷县政府投资和采购服务中心：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          136,
+          362,
+          1030,
+          445
+        ],
+        "regions": [
+          [
+            136,
+            362,
+            1030,
+            445
+          ]
+        ],
+        "content": "我方作为《项目名称标段》（项目编号：____）第____标段的投标人，在此郑重声明：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          138,
+          460,
+          1031,
+          544
+        ],
+        "regions": [
+          [
+            138,
+            460,
+            1031,
+            544
+          ]
+        ],
+        "content": "1、在参加本次政府采购活动前3年内的经营活动中____（填“没有”或“有”）重大违法记录。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          191,
+          561,
+          1030,
+          596
+        ],
+        "regions": [
+          [
+            191,
+            561,
+            1030,
+            596
+          ]
+        ],
+        "content": "2、我方____（填“未被列入”或“被列入”）失信被执行人名单。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          140,
+          611,
+          1030,
+          694
+        ],
+        "regions": [
+          [
+            140,
+            611,
+            1030,
+            694
+          ]
+        ],
+        "content": "3、我方____（填“未被列入”或“被列入”）重大税收违法案件当事人名单。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          138,
+          711,
+          1029,
+          795
+        ],
+        "regions": [
+          [
+            138,
+            711,
+            1029,
+            795
+          ]
+        ],
+        "content": "4、我方____（填“未被列入”或“被列入”）政府采购严重违法失信行为记录名单。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          137,
+          812,
+          1031,
+          895
+        ],
+        "regions": [
+          [
+            137,
+            812,
+            1031,
+            895
+          ]
+        ],
+        "content": "如有不实，我方将无条件地退出本项目的采购活动，并遵照《政府采购法》有关“提供虚假材料的规定”接受处罚。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          193,
+          912,
+          331,
+          944
+        ],
+        "regions": [
+          [
+            193,
+            912,
+            331,
+            944
+          ]
+        ],
+        "content": "特此声明。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          137,
+          1151,
+          558,
+          1183
+        ],
+        "regions": [
+          [
+            137,
+            1151,
+            558,
+            1183
+          ]
+        ],
+        "content": "法定代表人或授权代表（签字）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          136,
+          1074,
+          415,
+          1107
+        ],
+        "regions": [
+          [
+            136,
+            1074,
+            415,
+            1107
+          ]
+        ],
+        "content": "投标人全称：（公章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          782,
+          1220,
+          956,
+          1252
+        ],
+        "regions": [
+          [
+            782,
+            1220,
+            956,
+            1252
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          137,
+          1275,
+          197,
+          1301
+        ],
+        "regions": [
+          [
+            137,
+            1275,
+            197,
+            1301
+          ]
+        ],
+        "content": "备注：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          135,
+          1318,
+          1027,
+          1423
+        ],
+        "regions": [
+          [
+            135,
+            1318,
+            1027,
+            1423
+          ]
+        ],
+        "content": "1、附【“信用中国”网站(www.creditchina.gov.cn)】、【“中国政府采购网” (www.ccgp.gov.cn)】查询的以上承诺相关信用记录的企业信用报告或完整截图；查询时段为本项目招标公告发布之日起至提交投标文件截止之日至。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          136,
+          1433,
+          1031,
+          1496
+        ],
+        "regions": [
+          [
+            136,
+            1433,
+            1031,
+            1496
+          ]
+        ],
+        "content": "2、投标人在参加政府采购活动前3年内因违法经营被禁止在一定期限内参加政府采购活动，期限届满的，可以参加政府采购活动，但应提供期限届满的证明材料。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "number",
+        "bbox": [
+          521,
+          1563,
+          669,
+          1584
+        ],
+        "regions": [
+          [
+            521,
+            1563,
+            669,
+            1584
+          ]
+        ],
+        "content": "第83页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 4890,
+    "completion_tokens": 336,
+    "total_tokens": 5226
+  }
+}

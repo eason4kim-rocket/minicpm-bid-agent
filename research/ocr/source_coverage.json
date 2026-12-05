@@ -1,0 +1,4598 @@
+{
+  "sources": [
+    {
+      "source_id": "henan-software",
+      "pages": 66,
+      "blocks": 787,
+      "tables": 20
+    },
+    {
+      "source_id": "shaanxi-equipment",
+      "pages": 115,
+      "blocks": 1026,
+      "tables": 43
+    }
+  ],
+  "status_counts": {
+    "ok": 1813
+  },
+  "reference_anchors": 508,
+  "covered_exact": 373,
+  "covered_nfkc": 491,
+  "covered_math_notation": 505,
+  "records": [
+    {
+      "requirement_id": "HN-R001",
+      "source_id": "henan-software",
+      "pdf_page": 7,
+      "anchor": "最高限价：918000.00",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R002",
+      "source_id": "henan-software",
+      "pdf_page": 12,
+      "anchor": "投标报价超过预算价（最高限价）按无效投标处理",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R003",
+      "source_id": "henan-software",
+      "pdf_page": 7,
+      "anchor": "本次采购共分为一个包",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R004",
+      "source_id": "henan-software",
+      "pdf_page": 12,
+      "anchor": "接口完成后6个月内",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R005",
+      "source_id": "henan-software",
+      "pdf_page": 12,
+      "anchor": "达到国家及相关行业合格标准",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R006",
+      "source_id": "henan-software",
+      "pdf_page": 7,
+      "anchor": "是否接受联合体投标：否",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R007",
+      "source_id": "henan-software",
+      "pdf_page": 7,
+      "anchor": "是否接受进口产品：否",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R008",
+      "source_id": "henan-software",
+      "pdf_page": 8,
+      "anchor": "本项目非专门面向中小企业采购",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R009",
+      "source_id": "henan-software",
+      "pdf_page": 8,
+      "anchor": "本项目的特定资格要求：无",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R010",
+      "source_id": "henan-software",
+      "pdf_page": 8,
+      "anchor": "单位负责人为同一人或者存在直接控股",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R011",
+      "source_id": "henan-software",
+      "pdf_page": 8,
+      "anchor": "提供查询网页截图",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R012",
+      "source_id": "henan-software",
+      "pdf_page": 8,
+      "anchor": "不再需要提供以下证明材料",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R013",
+      "source_id": "henan-software",
+      "pdf_page": 8,
+      "anchor": "2023 年度或2024 年度财务审计报告",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R014",
+      "source_id": "henan-software",
+      "pdf_page": 8,
+      "anchor": "任意3 个月纳税证明",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R015",
+      "source_id": "henan-software",
+      "pdf_page": 8,
+      "anchor": "任意3 个月缴纳社会保障证明",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R016",
+      "source_id": "henan-software",
+      "pdf_page": 9,
+      "anchor": "经核验无误后，由采购人发出中标",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R017",
+      "source_id": "henan-software",
+      "pdf_page": 9,
+      "anchor": "必须办理CA 数字证书",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R018",
+      "source_id": "henan-software",
+      "pdf_page": 10,
+      "anchor": "是否有新的答疑澄清文件或控制价文件",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R019",
+      "source_id": "henan-software",
+      "pdf_page": 14,
+      "anchor": "在收到相应澄清文件后24小时内",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R020",
+      "source_id": "henan-software",
+      "pdf_page": 14,
+      "anchor": "在收到相应修改文件后24小时内",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R021",
+      "source_id": "henan-software",
+      "pdf_page": 18,
+      "anchor": "以最后在信阳市公共资源交易系统发出的文件为准",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R022",
+      "source_id": "henan-software",
+      "pdf_page": 14,
+      "anchor": "60日历天（从投标截止之日算起）",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R023",
+      "source_id": "henan-software",
+      "pdf_page": 14,
+      "anchor": "都须加盖投标人的CA印章",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R024",
+      "source_id": "henan-software",
+      "pdf_page": 14,
+      "anchor": "加密的电子投标文件壹份",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R025",
+      "source_id": "henan-software",
+      "pdf_page": 15,
+      "anchor": "上传成功",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R026",
+      "source_id": "henan-software",
+      "pdf_page": 15,
+      "anchor": "无需到达现场提交原件资料",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R027",
+      "source_id": "henan-software",
+      "pdf_page": 15,
+      "anchor": "履约保证金",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R028",
+      "source_id": "henan-software",
+      "pdf_page": 15,
+      "anchor": "文件制作机器码、文件创建标识码有相同",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R029",
+      "source_id": "henan-software",
+      "pdf_page": 15,
+      "anchor": "供应商报价应当包含该项目代理服务费",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R030",
+      "source_id": "henan-software",
+      "pdf_page": 25,
+      "anchor": "与营业执照一致",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R031",
+      "source_id": "henan-software",
+      "pdf_page": 25,
+      "anchor": "只有一个有效报价",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R032",
+      "source_id": "henan-software",
+      "pdf_page": 26,
+      "anchor": "投标报价得分=（评标基准价/投标报价）×30 分",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R033",
+      "source_id": "henan-software",
+      "pdf_page": 26,
+      "anchor": "本项目的扣除比例为",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R034",
+      "source_id": "henan-software",
+      "pdf_page": 26,
+      "anchor": "不作为废标处理",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R034",
+      "source_id": "henan-software",
+      "pdf_page": 29,
+      "anchor": "明显不符合技术规格、技术标准的要求",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R035",
+      "source_id": "henan-software",
+      "pdf_page": 26,
+      "anchor": "证明材料所在标书中的具体页码",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R036",
+      "source_id": "henan-software",
+      "pdf_page": 26,
+      "anchor": "实施方案（3 分）",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R037",
+      "source_id": "henan-software",
+      "pdf_page": 26,
+      "anchor": "接口方案合理性",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R038",
+      "source_id": "henan-software",
+      "pdf_page": 27,
+      "anchor": "培训方案（5 分）",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R039",
+      "source_id": "henan-software",
+      "pdf_page": 27,
+      "anchor": "版权所有人必须与申请人公司名称完全相符",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R040",
+      "source_id": "henan-software",
+      "pdf_page": 27,
+      "anchor": "合同首款发票",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R041",
+      "source_id": "henan-software",
+      "pdf_page": 27,
+      "anchor": "售后服务（5 分）",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R042",
+      "source_id": "henan-software",
+      "pdf_page": 27,
+      "anchor": "免费质保时间四年得1 分",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R043",
+      "source_id": "henan-software",
+      "pdf_page": 29,
+      "anchor": "以第二章“投标人须知”和本章正文部分的规定为准",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R044",
+      "source_id": "henan-software",
+      "pdf_page": 33,
+      "anchor": "所有接口费用",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R045",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "以项目验收报告文件为准",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R046",
+      "source_id": "henan-software",
+      "pdf_page": 41,
+      "anchor": "培训不少5 场次",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R047",
+      "source_id": "henan-software",
+      "pdf_page": 41,
+      "anchor": "联调、集成测试和试运行服务",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R048",
+      "source_id": "henan-software",
+      "pdf_page": 41,
+      "anchor": "每次全面巡检服务后",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R049",
+      "source_id": "henan-software",
+      "pdf_page": 41,
+      "anchor": "指派技术人员到场免费实施保障",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R050",
+      "source_id": "henan-software",
+      "pdf_page": 41,
+      "anchor": "提供免费维护服务36 个月",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R051",
+      "source_id": "henan-software",
+      "pdf_page": 51,
+      "anchor": "照抄、复制招标文件主要技术指标要求的按无效投标处理",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R052",
+      "source_id": "henan-software",
+      "pdf_page": 51,
+      "anchor": "格式自拟，否则投标将被否决",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R053",
+      "source_id": "henan-software",
+      "pdf_page": 56,
+      "anchor": "按此模板提供承诺函",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R054",
+      "source_id": "henan-software",
+      "pdf_page": 56,
+      "anchor": "应提供“法定代表人授权书”",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R055",
+      "source_id": "henan-software",
+      "pdf_page": 57,
+      "anchor": "不属于的无需填写此项内容",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R056",
+      "source_id": "henan-software",
+      "pdf_page": 60,
+      "anchor": "不属于的无需填写此项内容",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R057",
+      "source_id": "henan-software",
+      "pdf_page": 61,
+      "anchor": "否则评审时不予价格扣除优惠",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R058",
+      "source_id": "henan-software",
+      "pdf_page": 62,
+      "anchor": "反商业贿赂承诺书",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R059",
+      "source_id": "henan-software",
+      "pdf_page": 66,
+      "anchor": "无须附到投标文件中",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R001",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 44,
+      "anchor": "N1 标段的采购内容为",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R002",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 5,
+      "anchor": "本项目不接受联合体投标，不允许分包",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R003",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 34,
+      "anchor": "2023 年企业年度报告书",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R004",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 34,
+      "anchor": "开标时间前三个月内资信证明",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R005",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 34,
+      "anchor": "设备和专业技术能力的承诺",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R006",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 35,
+      "anchor": "2024 年5、6、7 月",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R007",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 35,
+      "anchor": "至少1 个季度",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R008",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 35,
+      "anchor": "投标人书面声明函",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R009",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 35,
+      "anchor": "被授权人必须在投标人提供的社保机构",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R010",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 36,
+      "anchor": "网上上报截图",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R011",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 36,
+      "anchor": "投标人企业关系关联承诺书",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R012",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 36,
+      "anchor": "邮件寄出证明材料",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R013",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 37,
+      "anchor": "与所投项目名称、项目编号、标段",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R014",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 37,
+      "anchor": "分项报价表包含采购全部内容，无缺项",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R015",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 37,
+      "anchor": "未作出承诺的按无效投标处理",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R016",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 37,
+      "anchor": "★参数不接受负偏离",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R017",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 38,
+      "anchor": "现无负偏离情况≤10%",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R018",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 38,
+      "anchor": "3C 强制认证证书",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R019",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 38,
+      "anchor": "交货期、质保期、付款",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R020",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 39,
+      "anchor": "评审价格=投标报价×（1-20%）",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R021",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 39,
+      "anchor": "电子白板▲参数8 项",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R022",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 39,
+      "anchor": "▲参数未全部响应按无效投标处理",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R023",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 39,
+      "anchor": "所有产品全部提供的得3 分",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R024",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 40,
+      "anchor": "质量保证方案",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R025",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 40,
+      "anchor": "供货及物流运输、安装及调试",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R026",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 41,
+      "anchor": "专业技术人员投入、岗位职责制度",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R027",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 41,
+      "anchor": "培训目的",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R028",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 41,
+      "anchor": "提供一种产品的认证证书得1 分",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R029",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 42,
+      "anchor": "故障维修及应对措施",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R030",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 42,
+      "anchor": "每增加一年原厂质保得1 分",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R031",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 42,
+      "anchor": "两种证明材料同时提供方可得分",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R032",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 42,
+      "anchor": "由货物购买单位加盖公章",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R033",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 70,
+      "anchor": "国产原装合格产品",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R034",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 70,
+      "anchor": "附于投标文件《技术指标偏离表》后",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R035",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 70,
+      "anchor": "附于投标文件《供货服务方案》中",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R036",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 71,
+      "anchor": "供货商免费给使用单位技术管理人员",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R037",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 71,
+      "anchor": "行业类别为：工业",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R038",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 74,
+      "anchor": "从合同签订后的30 日内",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R039",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 75,
+      "anchor": "全部验收合格后付80%",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R040",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 76,
+      "anchor": "48 小时内免费完成修复",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R041",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 77,
+      "anchor": "每六个月派专业技术人员",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R042",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 77,
+      "anchor": "软件终身免费升级服务",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R043",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 82,
+      "anchor": "逐页电子签章",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R044",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 82,
+      "anchor": "须按下文给定附件格式填写",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R045",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 82,
+      "anchor": "可不提供法定代表人授权委托书",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R046",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 97,
+      "anchor": "本项目技术参数不接受“负偏离”",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R046",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 39,
+      "anchor": "每有一项负偏离扣5 分",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R047",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 97,
+      "anchor": "投标文件技术参数响应情况",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R048",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 97,
+      "anchor": "正偏离的需提供佐证材料予以证明",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R049",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 108,
+      "anchor": "不能享受招标文件",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R050",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 6,
+      "anchor": "发出解密指令后30 分钟内",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R060",
+      "source_id": "henan-software",
+      "pdf_page": 14,
+      "anchor": "2025年6 月26 日09时30分",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-R061",
+      "source_id": "henan-software",
+      "pdf_page": 14,
+      "anchor": "合同总金额的50%",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R051",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 3,
+      "anchor": "预算金额：N1",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R052",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 3,
+      "anchor": "N1 标段的采购内容为：电子白板一批",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R052",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 44,
+      "anchor": "N1 标段的采购内容为：智慧黑板127 台",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R053",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 3,
+      "anchor": "自合同签订之日起30 日内完成供货、安装及调试",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R053",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 74,
+      "anchor": "从合同签订后的30 日内",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R054",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 6,
+      "anchor": "2024年7月17日上午9时30分",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R055",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 22,
+      "anchor": "签章后PDF 版文件一式3 份",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-R056",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 22,
+      "anchor": "在电子投标文件递交前",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T001",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "1. ▲整机采用全金属外壳，三拼接平面一体化设计，整体外观尺寸≥90 寸。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T002",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "2.★主屏支持普通粉笔直接书写，整机两侧副屏可支持以下媒介（普通粉笔、液体粉笔、成膜笔）进行板书书写。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T003",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "3.侧置输入接口具备 2 路 HDMI、1 路RS232、1 路 USB 接口。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T004",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "4.整机采用防眩光玻璃，钢化玻璃表面硬度≥9H。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T005",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "5.整机内置扬声器采用缝隙发声技术，喇叭采用槽式开口设计，不大于 5.8mm",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T006",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "6.整机屏幕蓝光占比（有害蓝光 415～455nm 能量综合）/（整体蓝光 400～500 能量综合）＜50%",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T007",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "7.▲整机内置扬声器采用缝隙发声技术，喇叭采用槽式开口设计，不大于 5.8mm。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T008",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "8.采用电容触控技术，满足不少于 20 点触控，方便教学使用。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T009",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "9.▲整机背光系统支持 DC 调光方式，多级亮度调节，支持白颜色背景下最暗亮度≤100nit，用于提升显示对比度。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T010",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "1.整机具备前置按键，支持通过前置按键进行开关机等操作。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T011",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "2.★支持通过前置面板物理按键一键启动录屏功能，可将屏幕中显示的课件、音频内容与老师人声同时录制。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T012",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "3.整机触控书写功能集成预测算法，在书写速度≥50cm/s，支持笔迹距离笔的距离小于 20mm。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T013",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 45,
+      "anchor": "1.▲采用抽拉内置式模块化电脑，可实现无单独接线的插拔，按压式卡扣方式，无需工具即可快速拆卸电脑模块。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T014",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "2.▲CPU 采用国产自主可控芯片；兆芯 KX-U6780A（核显） 8 核 8 线程，主频率 2.7Ghz；内存：8 GB DDR4 笔记本内",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T015",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "3.预装正版国产操作系统，UOS 1050 教育版。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T016",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "1.教学软件提供备课及授课模式，方便老师教学。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T017",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "2.提供拼音卡片、古诗词、汉字卡片、 中文听写、字母卡片、英汉词典、英 文听写、化学实验、化学方程式、物 理",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T018",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "3.具备交互表格功能，课件可插入表格，预置不少于 5 种表格样式，支持 边框、底纹设置，可合并单元格。表 格支",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T019",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "4.★支持对多对象的叠放层级、对齐方式 进行设置，可批量组合、锁定课件对 象。对象移动时自动弹出对齐线及等 距",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T020",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "5.支持给课件内所有的元素对象创建超链接，可链接到对象所在课件的相 关页面、网页。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T021",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "6.★软件支持电子化听评课功能，可在我的学校中查看历史评课记录并进行文档导出，至少支持 word 及 pdf 或其他",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T022",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "7.支持将互动课件导出为 pptx、pdf、 H5 或 web 链接。导出的课件支持在多终端(包含 Macos、iOS、 安卓、麒麟桌面",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T023",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "8.互动课件内容的编辑修改无需人为保存，可自动同步至云空间。本地课件不会自动同步到云空间。编辑多份 互动课",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T024",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "9.★内置不少于 70 个课件主题模板供教 师选用，且教师可自定义课件背景。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T025",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 46,
+      "anchor": "10.支持插入文本框输入文本。支持文本 样式设置：字体、字号、颜色、加粗、 倾斜、下划线、上下角标、项目符",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T025",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 47,
+      "anchor": "支 持格式刷复制。预置不少于 15 种艺术字效果，用来调用美化课件。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T026",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 47,
+      "anchor": "11.支持学校校本资源建设，方便共享，可支持多种类型资源上传，如doc,pdf,ppt,xls,mp4,wac,ogg 等，同时支持批",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T027",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 47,
+      "anchor": "12.内置图片处理功能，无需借助图片处 理软件，可对课件内的图片进行抠图，图片主体处理后边缘无明显毛边。内",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T028",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 47,
+      "anchor": "13.可一键为课件文本、图片、形状等对 象添加蒙层将其隐藏，授课模式下可通过橡皮擦工具或手势擦除蒙层展 现隐",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T029",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 47,
+      "anchor": "14.★能够为教师提供 100T 的云存储空间， 教师可在个人云空间中上传存储互动课件、云教案。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T030",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 47,
+      "anchor": "15.为使用方全体教师配备个人账号，形 成一体的信息化教学账号体系；根据 教师账号信息将教师个人云空间匹配至",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T031",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 47,
+      "anchor": "16.支持 PPT 解析课件、互动云课件和云端资源调用等多种备课方式。教师可 直接在课件中调取试题、微课视频、 仿",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T032",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 47,
+      "anchor": "17.支持创建互动分类游戏，可自定义不 同类别及相对应的对象，将不同对象 拖拽到对应类别容器中系统自动辨识分",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T033",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 47,
+      "anchor": "18.支持创建智能选词填空游戏，填空选 项支持并列选项，并列选项支持答案 互换，教师可编辑填空题、题干以及 相",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T034",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 47,
+      "anchor": "19.支持创建配对游戏，教师可将知识点 进行配对。当开始配对游戏时，拖动 知识点进行配对，系统将自动判断是 否",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T035",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 47,
+      "anchor": "20.支持创建分组竞争游戏，教师可设置 正确项/干扰项，让两组学生开展竞争 游戏。提供不少于 3 种难度、10 种游",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T036",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "21.采用备授课一体化框架设计，教师可 根据教学场景切换类 PPT 界面的备课模式和触控交互教学模式。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T037",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "22.具备云端静默推送下载功能，无需用户手动下载就可实现应用的在线升 级，升级具有信息验证机制。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T038",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "23.提供至少 30 种应用于文本、形状、图片等课件元素的触发动画。可对动 画的设置触发条件、动画声效、动画 时",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T039",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "24.支持课件内嵌图片、音视频等多媒体 文件，可插入并播放以下格式：mp3、wav、ogg、aac、mp4、rmvb、wmv、3gp、",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T040",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "1、校本资源管理：可统一审核发布、移动/删除教师上传至校本库的课件、教案、胶囊及多媒体等资源。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T041",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "2、课件制作数据：支持按本周、本月、自定义时间查看全校教师课件制作的数据排行，教师榜单支持按照课件数、上",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T042",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "3、★为学校提供教研全流程管理服务，包含目标计划、教学设计、集体备课、听课评课、班级氛围等流程管理和数据",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T043",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "4、学校目标与计划：可以在系统中录入学校教学计划，计划可以和教案的课时数相关联，方便管理者掌握学校教学进",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T044",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "5、教研组计划：以不同学科不同年级教研组为单位，可以在系统中录入教研组教学计划，计划可以和教案的课时数相",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T045",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "6、教案模板管理：支持管理者自定义学校的教案模板，可以设置必填项和选填项，有效规范教师教案的编写。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T046",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "7.★信息化数据雷达图：将信息化教学数据分五个维度进行评估，分别为资源建设、校影响力、班级氛围、学情分析、",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T047",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "8.学校通知：管理员可根据组织架构信息，自由选定教师发送学校通知。发送后，管理员可实时查阅教师已读、未读",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T048",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 48,
+      "anchor": "9.班级氛围数据情况：支持查看不同时间段班级氛围数据情况，包含全校课堂点评情况、班级总分榜、教师榜单等，",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T048",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 49,
+      "anchor": "方便管理者一目了然把控全校数据。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T049",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 49,
+      "anchor": "10.听评课数据统计导出：支持对不同评课维度得分进行统计，计算平均分并找出评分薄弱项，方便管理者针对性优化",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T050",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 49,
+      "anchor": "11.★教师考勤：具备教师 GPS 定位打卡考勤功能。学校管理员可设置考勤时间、考勤范围，还可以查看和导出考勤数",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T051",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 49,
+      "anchor": "12.组织架构：管理员可自定义构建部门，亦可将教师导入相应的部门，方便进行分组管理。支持管理者在移动端审核",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T052",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 49,
+      "anchor": "13.听评课数据查看：教师可以查看个人听评课数据，包括个人平均分，累计听课节数，累计评课节数，同时可以分析",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T053",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 49,
+      "anchor": "14.★校本课件管理：可统一审核发布、删除教师上传至校本库的课件，支持查看更新时间、大小、下载次数等数据。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T054",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 49,
+      "anchor": "15.校本课件数据详情：支持查看校本课件数据，包括新增数据，各年级和学科的对比，可查看校本课件列表，校本课",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T055",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 49,
+      "anchor": "16.为保证软件稳定性，需与智慧黑板为同一品牌。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T056",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 50,
+      "anchor": "1. 采用≥800 万像素摄像头；采用 USB 五伏电源直接供电，无需额外配置电源适配器，环保无辐射；箱内 USB 连线采",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T057",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 50,
+      "anchor": "2. 支持展台成像画面实时批注，预设多种笔划粗细及颜色供选择，且支持对展台成像画面联同批注内容进行同步缩放、",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T058",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 50,
+      "anchor": "3. 带自动对焦摄像头；支持实时降噪功能，并可开关控制。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T059",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 50,
+      "anchor": "4. 展示托板正上方具备 LED 补光灯，保证展示区域的亮度及展示效果，补光灯开关采用触摸按键设计，同时可通过交",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T060",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 50,
+      "anchor": "5.支持故障自动检测，在软件无法出现展台拍摄画面时，自动出现检测链接，帮助用户检测“无画面”的原因，并给出",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T061",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 50,
+      "anchor": "6.为保证兼容性及稳定性，视频展台需与智慧黑板为同一品牌厂家。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T062",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 50,
+      "anchor": "1.无线麦克风集音频发射处理器、天线、电池、拾音麦克风于一体，配合一体化有源音箱，无需任何外接辅助设备即",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T063",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 50,
+      "anchor": "2.采用红外对码方式连接避免连接到其他教室音箱。可在 2s 内快速完成与教学扩声音箱对码，无需繁琐操作。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T064",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 50,
+      "anchor": "3.充电 10 分钟，可扩音 45 分钟或以上。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T065",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 50,
+      "anchor": "4.麦克风未连接音箱大于等于 15 分钟之后，自动进入关机状态。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T066",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 50,
+      "anchor": "5.无遮挡情况下，有效工作距离≥10 米",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T067",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 51,
+      "anchor": "1.采用功放与有源音箱一体化设计，内置麦克风无线接收模块，帮助教师实现多媒体扩音以及本地扩声功能。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T068",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 51,
+      "anchor": "2.双音箱有线连接，机箱采用塑胶材质，保护设备免受环境影响。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T069",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 51,
+      "anchor": "3.为确保与教室白色墙面一致，音箱采取白色外观设计，更加美观。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T070",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 51,
+      "anchor": "4.双音箱总重量不超过 5KG。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T071",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 51,
+      "anchor": "5.输出额定功率≥2*15W，喇叭单元尺寸≥5 寸。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T072",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 51,
+      "anchor": "6.端口：电源接口≥1 个、Line in≥1 个、USB≥1 个。USB 接口可外接U 盘设备对音箱固件进行升级。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T073",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 51,
+      "anchor": "7.频率响应：110Hz~15KHz。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T074",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 51,
+      "anchor": "8.专门为教室声学环境设计的合适扩声效果，距离音箱 10 米处声压级达到 75dB 或以上。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T075",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 51,
+      "anchor": "9.配置独立音频数字信号处理芯片，支持啸叫抑制功能。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T076",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 51,
+      "anchor": "10.支持扩声和输入音源叠加输出。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T077",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 52,
+      "anchor": "1、▲整机采用一体化设计，外观尺寸长度≥1900mm，高≥1400mm，双侧极窄边框宽度为 4mm。整机包含红外触控显示面",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T078",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 52,
+      "anchor": "2、★主屏采用红外触摸技术，显示屏可视尺寸及可触控尺寸≥90 英寸，显示比例 4：3，最高可支持 20 点触控。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T079",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 52,
+      "anchor": "3、音响置于主屏上方，出音口正前方设计。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T080",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 52,
+      "anchor": "4、▲前置中控面板:采用电容触摸按键设计，前面板具有音量+、音量-、静音、安卓/电脑、系统开/关（含投影机在内的",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T081",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 52,
+      "anchor": "5、▲整机前置接口至少包含Typec、TOUCHUSB，HDMI，≥3 路USB3.0。前置接口前采用铝合金翻转盖板，有效遮挡粉尘、",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T082",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 52,
+      "anchor": "6、后置接口至少包含 RS232 串口通迅*1，AUDIOOUT（接功放输出）*1，HDMIOUT*1，ACIN(110V~220V)*1，ACOUT(110V~220V)*1。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T083",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 52,
+      "anchor": "7、▲板面快捷键：双边、每边都有物理快捷功能键，快捷键不少于 18 个，包括但不限于以下：触摸校准、自定义、打开、",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T084",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 52,
+      "anchor": "8、▲支持多种开机方式，包括NFC 开机、按键开机、遥控开机，NFC 专用卡片支持手机读卡复制功能，实现手机开机。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T085",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 52,
+      "anchor": "9、★内置1300 万像素高清摄像头，摄像头可拍摄角度为120°，分辨率最高可达 3840*2160。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T086",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 52,
+      "anchor": "10、内置8 阵列麦克风，拾音距离≥10 米。四、OPS 电脑",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T087",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 52,
+      "anchor": "1.▲CPU：兆芯 KX-6000G，或处理器核数 8 核，主频 2.3GHz",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T088",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "2.内存：8GB 或以上配置；硬盘： 256GB 固态硬盘； 内置麒麟操作系统。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T089",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "3.PC 模块可抽拉式插入整机，可实现无单独接线的插拔。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T090",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "4.和整机的连接采用万兆级接口，传输速率 10Gbps。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T091",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "5.和整机的连接接口针脚数 40pin，尺寸 28.1mm*5.3mm。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T092",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "6.采用按压式卡扣，无需工具就可快速拆卸电脑模块。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T093",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "7.★具有独立非外扩展的视频输出接口： 1 路 HDMI ，具有独立非外扩展的电脑 USB 接口：3 路 USB，预装正版国产操",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T094",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "8.用户界面：提供桌面操作系统的图形化人机操作 UI 界面，具有良好的用户操作体验，窗 口包括标题栏、菜单栏、状",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T095",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "9.文件系统支持：支持 Ext4、NTFS、Fat 等文件系统。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T096",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "10.备份还原功能：系统默认提供备份还原工具，支持数据备份、数据还原，支持系统全量",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T097",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "11.文件保护箱：提供文件保护箱功能。用户可以创建 10 个不同密码的文件保护箱，实现用户之间数据严格隔离，有效",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T098",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "12.生物识别：系统提供图形化生物识别管理工具，默认支持指纹、指静脉、虹膜等多种生 物特征识别。图形界面可进行",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T099",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "13.安全特性：提供安全中心管控工具，提供图形化应用执行控制工具，具有检查应用程序完整性、来源等功能。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T100",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "14.★系统安全级别管理：系统可提供安全增强组件，支持增加不同用户管 理权限，如系统管理员、安全管理员、审计管",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T101",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 53,
+      "anchor": "1.基于手势操作开发，简单易用，手指单点或使用触控笔就能一键快速调取教学软件及工具；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T102",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 54,
+      "anchor": "2.★备授课功能：具有备课模式及授课模式，且操作界面根据备课和授课使用场景不同而区别设计，包含数学、英语、化",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T103",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 54,
+      "anchor": "3.★支持一键调取PPT 文件，可选择本地导入或网盘登陆两种不同形式获取课件，并支持对调取课件进行再次编辑，保存",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T104",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 54,
+      "anchor": "4.支持备课模式下，对课件添加文本编辑、思维导图等功能，并支持对所添加内容编辑进入和退出方式，可选择百叶窗、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T105",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 54,
+      "anchor": "5.支持备课模式下，对课件页面添加动画效果，可选择新闻快报、缩放、揭开、切出、淡出、推进、覆盖等不同的编辑方",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T106",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 54,
+      "anchor": "6.★支持汉字描红功能，将手写汉字文本快速识别成规则文本，可对汉字进行笔画逐步描红，并可拓展相关汉字读音、偏",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T107",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 54,
+      "anchor": "7.物理实验图形：支持物理力学、电学、电磁学、光学基本学科实验搭建所需元件图形绘制，并可搭建相关实验插入至课",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T108",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 54,
+      "anchor": "8.化学实验图形：支持化学实验常用实验器械、容器图形、化学符号绘制，并支持一键插入课件；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T109",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 54,
+      "anchor": "9.黑板书写支持不少于 10 种风格笔的书写，包含硬笔，智能笔，荧光笔，竹笔，纹理笔，软笔，手势笔，图章笔，激光",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T110",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 54,
+      "anchor": "10.支持手势擦除功能，当识别到 5 指手势，画面自动由手写状态变成板擦状态，符合老师随写随擦的教学习惯，板擦大",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T111",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 54,
+      "anchor": "11.支持清空笔迹和一键清屏功能，支持全屏幕漫游，可一键复位至漫游初始界面，支持撤销和恢复功能，协助老师在误",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T112",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "12.基础图形：支持线段，单箭头线，双箭头线，椭圆，等腰三角形，任意三角形，矩形，菱形，等腰梯形，平行四边形，",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T113",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "13.支持放大镜，聚光灯，幕布，草稿纸，截图，计时器功能；支持放大镜，聚光灯调整区域大小。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T114",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "14.支持课堂活动功能，增强课堂互动性，趣味性，学生积极性。至少有 8 种课堂游戏活动，包含：连线游戏，分类游戏，",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T115",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "15.支持思维导图功能，至少包含逻辑图，组织结构图，鱼骨图；可设置思维导图样式，外框，填充色，边框色，线条，",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T116",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "16.支持在备授课状态下均可插入辅助教学工具，如三角板，直尺，圆规，量角器。支持三角板，直尺自动绘制直线，无",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T117",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "17.支持白板在备课或授课模式下调取本地或U 盘中的文件，图片等资源，便捷授课。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T118",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "18.支持白板与教学云盘互联互通功能，在备授课模式下从云盘中调取课件或保存课件至云盘，支持老师在办公室家庭环",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T119",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "19.支持白板界面设置功能，设置界面下对软件通用、界面、样式、快捷键进行自定义。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T120",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "20.白板软件中，提供大量动态课件，可对动态课件进行编辑与保存，便于教师备授课使用。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T121",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "21.支持编辑数学公式：在备课模式下编辑数学公式，编辑完成并可一键插入至白板软件。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T122",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "1.PPT 助手：把手机变成 PPT 翻页笔，支持 PPT 的播放、退出、翻页功能，且能锁定操作、屏幕常亮、触感震动反馈等，",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T123",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 55,
+      "anchor": "2.个性化：可将手机变为移动展台，将手机中图片、现场拍摄照片一键上传至电脑，变为电脑桌面，通过透明批注工具对",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T123",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "桌面进行批注、擦除。支持一键截图设备桌面并保存至手机端本地。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T124",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "3.移动端、电脑文件双向互传功能：通过管理小程序能随时随地连接一体机电脑硬盘，找到想要的文件，支持从手机上传",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T125",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "4.云书签功能：书签库内包含工作、学习、软件、生活、图片、音乐、视频等常见网站，支持老师远程打开响应网站。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T126",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "5.手机可变成智能笔，含 PPT 助手功能、调节一体机声音大小、上下音频切换、PC 与移动端文件互传功能、云书签功能",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T127",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "6.屏幕同步：支持移动端异地查看设备桌面画面，监控设备使用转台，支持移动端异地查看教室内画面，并支持小窗口浏",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T128",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "1.支持账号、微信扫码、特制 U 盘三种模式登陆教学云盘，教学云盘中提供不少于 5G 的教师个人存储空间，不低于 50G",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T129",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "2.教学云盘中可以按学科，年级查找小学一年级到高中三年级习题，习题不少于10 万道，便于老师备授课使用；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T130",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "3.★支持历史地图功能，可以通过时间，地点，人物，历史事件4 个纬度展示地图信息；支持以时间轴方式查看世界历史",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T131",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "4.支持 3D 太阳系功能，可查看太阳系 8 大行星的星球参数，星球简介，星球结构，可查看行星运行轨迹。支持查看星球",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T132",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "5.支持电子琴功能，可以模拟钢琴发声，包含自由演奏，乐理学习，。自由演奏可以实现实时录音，曲库中有若干乐曲可",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T133",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "6.支持植物生长功能，支持查看植物的叶，茎，花，树干结构，支持查看光合作用过程，支持查看在不同光照情况下树干",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T134",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 56,
+      "anchor": "1.后台控制端采用 B/S 架构设计，可在 Windows、Linux、Android、iOS 等多种不同的操作系统上通过网页浏览器登陆",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T134",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "进行操作，可控制在互联网内的智慧黑板设备。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T135",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "2.使用集中管理控制系统的学校拥有学校账号，该学校设备只需接入互联网，通过学校特定邀请码即可绑定关联，关联后",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T136",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "3.支持按照设备安装的年级、班级，设置教室受控端的名称，可分级设置分组，用户分组管理，方便管理员对应管理 。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T137",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "4.设备总览功能，支持查看系统部署至今使用时长，管控设备总数，当前开机设备数，设备异常数，最近一周管理周报，",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T138",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "5.校园视窗功能，支持设备巡视，在线实时查看至少 24 台设备桌面缩略图或者摄像监控画面，支持创建巡视计划，系统",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T139",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "6.支持数据分析，查看设备使用情况，包含设备活跃度，设备日均开机时长分布，通过时长段筛选查看设备开机时长，支",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T140",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "7.设备管理，支持对设备进行缩略图总览管控，在一个页面至少可以实时展示32 个设备画面，支持远程对设备进行关机，",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T141",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "8.软件安装，支持软件下发功能，对设备定向分组或单个进行软件下发安装，并且支持静默安装功能；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T142",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "9.系统自定义：支持自定义系统logo 和名称，适用于学校。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T143",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "10.详情管理：支持查看单台设备开机时间分布情况、设备已安装软件列表及使用情况、内存/硬盘占用情况、基础参数；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T144",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "11.大文件传输：支持同时上传多个大于100MB 的文件，并可批量发送至多台设备。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T145",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "12.循环指令：支持设置即时、定时、循环模式的关机、重启、打铃、锁屏/解锁指令。其中打铃指令支持上传自定义铃声、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T146",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "13.消息通知：支持发送提醒类通知、全局弹窗类紧急通知、桌面常驻类公告通知。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T147",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 57,
+      "anchor": "14.倒计日：支持支持设置倒计日，用于消息安排的提醒，并可定向远程开启/关闭指定设备的倒计日功能。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T148",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "15.指令管理：支持查看、编辑和撤销待执行指令；支持查看已执行指令情况、指令执行实时状态；支持查看设备操作日",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T149",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "16.审计日志：支持记录并回看当前系统上各用户的核心功能操作日志，包含操作人、操作时间、操作内容，以便于追溯",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T150",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "17.流量管控：支持查看今日设备总流量、外网总流量、内网总流量、流量趋势、网速及使用率、流量使用详情并可设置",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T151",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "18.网址过滤：支持统计近7 天访问网址数量以及访问风险网址设备数量；支持黑白名单管理；支持风险网站访问记录。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T152",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "2.电脑端投屏，可以设置投屏端声音是投放系统声音或者是麦克风的外音；黑板或一体机端接收到移动端的投屏信号，可",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T153",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "3.一体机PC 端支持对投屏环境对检测，快速定位投屏异常问题，检测对参数至少包含分辨率，防火墙，端口等；",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T154",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "4.一体机电脑投屏到手机端，手机可以通过模拟鼠标和触控板方式反向控制电脑；",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T155",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "5.投屏连接成功后，移动端可以开启小画板，功能支持书写，擦除，撤销，还原，分享，保存，画板支持增加多页绘画，",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T156",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "6.移动端支持文档投屏功能，可以将手机端的文档投屏到一体机端显示，格式包含：PPT，WORD，EXCEL，PDF，TXT 等。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T157",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "1.系统资源严格依据《3-6 岁儿童学习与发展指南》与 《幼儿园指导纲要》编制而成，资源内容涵盖健康、语言、社会、",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T158",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "2. ★系统主要分为资源和应用两大特色教学功能：资源包括：儿童普通读物动画和视频列表（300 个以上）和动画视频",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T159",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "3.系统提供相对成体系的课程，不仅仅是课件，老师授课一键调用资源及其方便简单。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T160",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "4. 系统提供的主题课程，可支持电子书、动漫课堂，并具有活动目标、活动建议、快乐课堂和主题拓展。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T161",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 58,
+      "anchor": "5. 系统提供的特色课堂，可支持电子书、动漫课堂，并具有活动目标、活动建议、表演、诵读和拓展。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T162",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "6.系统提供的电子白板支持白板软件教学，可调整笔的粗细和九种以上字体颜色自定义，且可保存、撤销白板教学内容和",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T163",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "7. 系统提供：主题绘本，礼仪与安全，国学经典，幼儿才艺，剑桥主题英语，剑桥互动英语，经典童话故事，行为习惯",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T164",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "8. 系统资源涉及到 flash、swf、jpg、png、mp3、mp4 共计 6 种媒体类型。幼教系统包含 2900 条以上1080P 高清视频和",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T165",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "9.软件具有白板软件功能，可以进行书写、擦除、重点标注等，且在重要知识点配备教参指导功能，方便老师教学。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T166",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "10.软件应为单机安装版本，在无网情况下能正常使用。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T167",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "1、★投影技术：3LCD（0.63 英寸）；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T168",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "2、★亮度：≥3400 流明；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T169",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "3、▲物理分辨率：1024×768；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T170",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "4、对比度：≥500000:1；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T171",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "5、光源技术：纯激光光源技术，激光安全等级为class 1；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T172",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "6、▲光源寿命：≥20000 小时（标准工作状态）（节能模式下寿命≥5 万小时）；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T173",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "7、★电动聚焦镜头，投射比：≤0.32:1（80 英寸画面镜头至屏幕投影距离 52 厘米）；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T174",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "8、标配接口：计算机输入:VGA×2，计算机输出：VGA×1，视频输入：RCA×1， HDMI×2(支持 MHL(Ver1.4)) ，声音输",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T175",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "9、梯形校正：垂直、水平梯形校正，边角校正（校正数据可保持）；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T176",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "10、内置扬声器≥16W；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T177",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "11、整机功率≤360W，能效比达到能耗一级（≥12lm/w）；",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": false
+    },
+    {
+      "requirement_id": "SX-T178",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "anchor": "12、低噪音工作，标准工作模式下，工作噪音＜30dB；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T179",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 60,
+      "anchor": "13、重量：≤7.6 公斤",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T180",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 60,
+      "anchor": "1、含施工辅材、设备安装、调试等；",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T181",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 60,
+      "anchor": "2、设备的固定安装符合施工要求，安装美观，整体走线符合施工工艺要求；",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T182",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 60,
+      "anchor": "3、线材管材、设备间连接线、转接头、电源插座板等均采用经质检合格的产品；",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T183",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 60,
+      "anchor": "4、电源插排、吊架等辅材",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T184",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 60,
+      "anchor": "5、如安装位置是填充材料，须进行加固处理。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T185",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "1.整机采用一体设计，外部无任何可见内部功能模块连接线。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T186",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "2.整机屏幕采用≥86 英寸液晶显示器。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T187",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "3.★玻璃表面硬度≥9H，保护设备安全使用。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T188",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "4.★整机内置 2.2 声道扬声器，位于设备上边框，顶置朝前发声，前朝向10W 高音扬声器2 个，上朝向20W 中低",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T189",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "5.侧置输入接口具备 2 路 HDMI、1 路RS232、1 路 USB 接口。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T190",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "6.整机内置扬声器采用缝隙发声技术，喇叭采用槽式开口设计，不大于 5.8mm",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T191",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "7.整机具备至少 6 个前置按键。支持通过前置按键进行开关机、调出中控菜单、音量+/-、护眼、录屏的操作。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T192",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "8.整机屏幕触摸有效识别高度不超过 3mm，即触摸物体距离玻璃外表面高度不超过3mm 时，触摸屏识别为点击操",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T193",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "9.▲整机背光系统支持 DC 调光方式，多级亮度调节，支持白颜色背景下最暗亮度≤100nit，用于提升显示对比",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T194",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "10.整机屏幕蓝光占比（有害蓝光 415～455nm 能量综合）/（整体蓝光 400～500 能量综合）＜50%",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T195",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "11.设备支持自动感应功能，长时间无人使用可自动关机。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T196",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "12.支持通道记忆功能，开机默认回到最近一次关机时的显示通道。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T197",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 61,
+      "anchor": "13.★整机内置非独立摄像头，摄像头像素数≥1300 万，对角角度≥130°，具备摄像头指示灯。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T198",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "14.触摸屏具有防遮挡功能，触摸接收器在单点或多点遮挡后仍能正常书写。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T199",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "1.▲采用抽拉内置式模块化电脑，可实现无单独接线的插拔，按压式卡扣方式，无需工具即可快速拆卸电脑模块。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T200",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "2.▲CPU 采用国产自主可控芯片；兆芯 KX-U6780A（核显） 8 核 8 线程，主频率2.7Ghz；内存：8 GB DDR4 笔记",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T201",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "3.预装正版国产操作系统，UOS 1050 教育版。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T202",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "1.教学软件提供备课及授课模式，方便老师教学。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T203",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "2.提供拼音卡片、古诗词、汉字卡片、 中文听写、字母卡片、英汉词典、英 文听写、化学实验、化学方程式、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T204",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "3.具备交互表格功能，课件可插入表格，预置不少于5 种表格样式，支持 边框、底纹设置，可合并单元格。表",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T205",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "4.支持对多对象的叠放层级、对齐方式 进行设置，可批量组合、锁定课件对 象。对象移动时自动弹出对齐线及",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": false
+    },
+    {
+      "requirement_id": "SX-T206",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "5.支持给课件内所有的元素对象创建超链接，可链接到对象所在课件的相 关页面、网页。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T207",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "6.★软件支持电子化听评课功能，可在我的学校中查看历史评课记录并进行文档导出，至少支持 word 及 pdf 或",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T208",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "7.支持将互动课件导出为pptx、pdf、 H5 或 web 链接。导出的课件支持在多终端(包含 Macos、iOS、 安卓、麒",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T209",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "anchor": "8.互动课件内容的编辑修改无需人为保存，可自动同步至云空间。本地课 件不会自动同步到云空间。编辑多份 互",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T209",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 63,
+      "anchor": "动课件时，教师可一键将所有处于 编辑状态的课件同步到互动课件云空间。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T210",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 63,
+      "anchor": "9.内置不少于 70 个课件主题模板供教师选用，且教师可自定义课件背景。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T211",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 63,
+      "anchor": "10.支持插入文本框输入文本。支持文本 样式设置：字体、字号、颜色、加粗、 倾斜、下划线、上下角标、项",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T212",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 63,
+      "anchor": "11.★支持学校校本资源建设，方便共享，可支持多种类型资源上传，如 doc,pdf,ppt,xls,mp4,wac,ogg 等，同",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T213",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 63,
+      "anchor": "12.内置图片处理功能，无需借助图片处 理软件，可对课件内的图片进行抠图，图片主体处理后边缘无明显毛边。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T214",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 63,
+      "anchor": "13.可一键为课件文本、图片、形状等对 象添加蒙层将其隐藏，授课模式下可通过橡皮擦工具或手势擦除蒙层展",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T215",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 63,
+      "anchor": "14.★能够为教师提供 100T 的云存储空间， 教师可在个人云空间中上传存储互动课件、云教案。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T216",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 63,
+      "anchor": "15.为使用方全体教师配备个人账号，形 成一体的信息化教学账号体系；根据 教师账号信息将教师个人云空间",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T217",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 63,
+      "anchor": "16.支持 PPT 解析课件、互动云课件和云端资源调用等多种备课方式。教师可 直接在课件中调取试题、微课视",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T218",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 63,
+      "anchor": "17.支持创建互动分类游戏，可自定义不 同类别及相对应的对象，将不同对象 拖拽到对应类别容器中系统自动",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T219",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 63,
+      "anchor": "18.支持创建智能选词填空游戏，填空选 项支持并列选项，并列选项支持答案 互换，教师可编辑填空题、题干",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T219",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 64,
+      "anchor": "且模板样式支持自定义修改。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T220",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 64,
+      "anchor": "19.支持创建配对游戏，教师可将知识点 进行配对。当开始配对游戏时，拖动 知识点进行配对，系统将自动判",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T221",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 64,
+      "anchor": "20.支持创建分组竞争游戏，教师可设置 正确项/干扰项，让两组学生开展竞争 游戏。提供不少于3 种难度、10",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T222",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 64,
+      "anchor": "21.采用备授课一体化框架设计，教师可 根据教学场景切换类 PPT 界面的备课模式和触控交互教学模式。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T223",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 64,
+      "anchor": "22.具备云端静默推送下载功能，无需用户手动下载就可实现应用的在线升 级，升级具有信息验证机制。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T224",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 64,
+      "anchor": "23.提供至少 30 种应用于文本、形状、图片等课件元素的触发动画。可对动 画的设置触发条件、动画声效、动",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T225",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 64,
+      "anchor": "24.支持课件内嵌图片、音视频等多媒体 文件，可插入并播放以下格式：mp3、wav、ogg、aac、mp4、rmvb、wmv、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T226",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 64,
+      "anchor": "25.▲党建微课视频：提供90 节党建微课视频，包含革命篇、建设篇、改革篇、复兴篇 4 个篇章。微课内容可在",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T227",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 64,
+      "anchor": "26.★白板软件支持老师发起集体备课功能，老师可自行选择对应课件、资源等发起线上备课，邀请其他老师共",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T228",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 64,
+      "anchor": "27.具备汉字生字卡不少于 5000 个，可展示该汉字的部首、读音、笔画顺序。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T229",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 64,
+      "anchor": "28.为保证软件稳定性，需与一体机为同一品牌。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T230",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "1、▲校本资源管理：可统一审核发布、移动/删除教师上传至校本库的课件、教案、胶囊及多媒体等资源。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T231",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "2、课件制作数据：支持按本周、本月、自定义时间查看全校教师课件制作的数据排行，教师榜单支持按照课件",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T232",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "3、为学校提供教研全流程管理服务，包含目标计划、教学设计、集体备课、听课评课、班级氛围等流程管理和",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T233",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "4、学校目标与计划：可以在系统中录入学校教学计划，计划可以和教案的课时数相关联，方便管理者掌握学校",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T234",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "5、教研组计划：以不同学科不同年级教研组为单位，可以在系统中录入教研组教学计划，计划可以和教案的课",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T235",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "6、★教案模板管理：支持管理者自定义学校的教案模板，可以设置必填项和选填项，有效规范教师教案的编写。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T236",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "7.信息化数据雷达图：将信息化教学数据分五个维度进行评估，分别为资源建设、校影响力、班级氛围、学情分",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T237",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "8.学校通知：管理员可根据组织架构信息，自由选定教师发送学校通知。发送后，管理员可实时查阅教师已读、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T238",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "9.班级氛围数据情况：支持查看不同时间段班级氛围数据情况，包含全校课堂点评情况、班级总分榜、教师榜单",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T239",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "10.听评课数据统计导出：支持对不同评课维度得分进行统计，计算平均分并找出评分薄弱项，方便管理者针对",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T240",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "11.★教师考勤：具备教师GPS 定位打卡考勤功能。学校管理员可设置考勤时间、考勤范围，还可以查看和导出",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T241",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 65,
+      "anchor": "12.组织架构：管理员可自定义构建部门，亦可将教师导入相应的部门，方便进行分组管理。支持管理者在移动",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T241",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "anchor": "端审核教师入校，方便快速处理教师的申请。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T242",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "anchor": "13.听评课数据查看：教师可以查看个人听评课数据，包括个人平均分，累计听课节数，累计评课节数，同时可",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T243",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "anchor": "14.★校本课件管理：可统一审核发布、删除教师上传至校本库的课件，支持查看更新时间、大小、下载次数等",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T244",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "anchor": "15.校本课件数据详情：支持查看校本课件数据，包括新增数据，各年级和学科的对比，可查看校本课件列表，",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T245",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "anchor": "16.为保证软件稳定性，需与一体机为同一品牌。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T246",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "anchor": "硬件部分：",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T247",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "anchor": "1. 采用≥800 万像素摄像头；采用 USB 五伏电源直接供电，无需额外配置电源适配器，环保无辐射；箱内 USB",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": false
+    },
+    {
+      "requirement_id": "SX-T248",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "anchor": "2. 支持展台成像画面实时批注，预设多种笔划粗细及颜色供选择，且支持对展台成像画面联同批注内容进行同",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T249",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "anchor": "3. 整机采用圆弧式设计，无锐角；同时托板采用磁吸吸附式机构，防止托板打落，方便打开及固定，避免机械",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T250",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "anchor": "4. 展示托板正上方具备 LED 补光灯，保证展示区域的亮度及展示效果，补光灯开关采用触摸按键设计，同时可",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T251",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "anchor": "5. 带自动对焦摄像头；外壳在摄像头部分带保护镜片密封，防止灰尘沾染摄像头，防护等级达到 IP4X 级别。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T252",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "1. 支持对展台画面进行放大、缩小、旋转、自适应、冻结画面等操作。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T253",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "2. 支持展台画面实时批注，预设多种笔划粗细及颜色供选择，且支持对展台画面联同批注内容进行同步缩放、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T254",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "3.支持展台画面拍照截图并进行多图预览，可对任一图片进行全屏显示。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T255",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "4. 具备图像增强功能，可自动裁剪背景并增强文字显示，使文档画面更清晰。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T256",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "5. 可选择图像、文本或动态等多种情景模式，适应不同展示内容。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T257",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "6. 支持故障自动检测，在软件无法出现展台拍摄画面时，自动出现检测链接，帮助用户检测“无画面”的原因，",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T258",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "7. 支持二维码扫码功能：打开扫一扫功能后，将书本上的二维码放入扫描框内即可自动扫描，并进入系统浏览",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T259",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "1.无线麦克风集音频发射处理器、天线、电池、拾音麦克风于一体，配合一体化有源音箱，无需任何外接辅助设",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T260",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "2.采用红外对码方式连接避免连接到其他教室音箱。可在 2s 内快速完成与教学扩声音箱对码，无需繁琐操作。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T261",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "3.充电 10 分钟，可扩音 45 分钟或以上。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T262",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "4.麦克风未连接音箱大于等于 15 分钟之后，自动进入关机状态。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T263",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 67,
+      "anchor": "5.无遮挡情况下，有效工作距离≥10 米",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T264",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "1.采用功放与有源音箱一体化设计，内置麦克风无线接收模块，帮助教师实现多媒体扩音以及本地扩声功",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T265",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "2.双音箱有线连接，机箱采用塑胶材质，保护设备免受环境影响。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T266",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "3.为确保与教室白色墙面一致，音箱采取白色外观设计，更加美观。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T267",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "4.双音箱总重量不超过5KG。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T268",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "5.输出额定功率≥2*15W，喇叭单元尺寸≥5 寸。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T269",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "6.端口：电源接口≥1 个、Line in≥1 个、USB≥1 个。USB 接口可外接 U 盘设备对音箱固件进行升级。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T270",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "7.频率响应：110Hz~15KHz。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T271",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "8.专门为教室声学环境设计的合适扩声效果，距离音箱10 米处声压级达到75dB 或以上。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T272",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "9.配置独立音频数字信号处理芯片，支持啸叫抑制功能。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T273",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "10.支持扩声和输入音源叠加输出。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T274",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "1.整体外观尺寸：宽≥4200mm，高≥1243mm，厚≤149mm。",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T275",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "2.书写板为左右推拉结构，由活动板、固定板、大框（轨道）、滑动系统构成，支持多媒体设备居中安装。书写",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T276",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "3.书写板分内外双层，内层为固定书写板，采用无固定件安装，与多媒体设备正面平齐；外层为滑动书写板，可",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T277",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "4.面板、背板四边折边，流水线作业，保证产品一致性，尺寸误差≤0.2mm，对角线误差≤0.3mm；活动板、固定",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": false,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T278",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 68,
+      "anchor": "5.大框（轨道）：采用银白色高档铝合金，表面经氧化、磨砂涂层处理，模具一次成型；双层铝合金管状结构，",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T278",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "上框规格≤20mm×70mm，壁厚≥1.0mm；下框一体化设计，规格≤84*12mm，壁厚≥1.0mm。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T279",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "6.包角采用 ABS 工程塑料，模具注塑一次成型，银灰色，长≤150mm，不接受拼接，采用内插式设计",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T280",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "7.每块活动板上、下安装四个≥50mm 增强改性尼龙滑块模组；上 T 型正向吊装，厚度≥5mm 滑动设计；下滑块模",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T281",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "8.粘接剂甲醛释放量符合国家规定。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T282",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "9.采用防潮吸音塑料蜂窝板，厚度≤10mm",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T283",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "10.黑板上框内隐形安装 4 块≥50*20*8mm 硅胶缓冲块。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T284",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "11.采用黑色彩涂板，厚度≥0.25mm。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T285",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "12.托架优质钢板一体冲压成型，尺寸≤130*45*80，有加强槽更牢固，整体镀锌防锈，数量≥7 个。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T286",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "13.拉手 ABS 工程塑料注塑成型，尺寸≤100*18 银白色拉手。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T287",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "14.书写板颜色：墨绿色。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T288",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "15.面板采用优质烤漆钢板，基板厚度≥0.30mm，丙烯酸树脂漆，漆面细腻平整，整板无拼接。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T289",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "16.硬度：涂层硬度≥5H。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "SX-T290",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 69,
+      "anchor": "17.光泽度：光泽度在 7 光泽单位以下，没有明显眩光。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T001",
+      "source_id": "henan-software",
+      "pdf_page": 33,
+      "anchor": "1）门诊费用统计：支持对门诊各项费用情况进行统计分析，可按险种类别、统计",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T002",
+      "source_id": "henan-software",
+      "pdf_page": 33,
+      "anchor": "2）住院费用统计：支持对住院的各项费用情况进行统计分析，可按险种类别、统",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T003",
+      "source_id": "henan-software",
+      "pdf_page": 33,
+      "anchor": "3）科室次均费用: 按门诊结算、出院结算等不同的统计口径对科室次均用情况进",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T003",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "统计各科室的人次、人数、总费用、险种占本科室收入比、人次占本科室人次比、人",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T004",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "4）医保拒付统计：能够有效的进行医保拒付信息的查询与统计，并可按科室、医",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T005",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "5）医保总额预付统计：按照门诊、住院、其他分别统计各月的医保结算金额、基",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T006",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "6）重点项目监控：可根据医院管理需求，自行定义监控的药品、收费项目的使用",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T007",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "7）住院周期分析：可按照结算日期和住院日期分别统计住院周期与费用结构情况。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T008",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "8）门诊处方统计：并按险种、科室、医生汇总条件分别统计西药、成药、草药、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T009",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "9）门诊平均处方值统计：按照处方类型分别统计交易月份内总金额、处方数、平",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T010",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "10）医保指标完成查询：支持按年、按月分别统计指标完成率，支持指标预警设",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T011",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "1）为更好的管理医保基金使用情况以及医保考核的质量要求，系统需提供门诊次",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T012",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "2）可按患者性质、业务场景（门诊\\住院）、科室范围等多个层次进行医保调控。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T013",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "3）▲可支持监控指标设置监控预警的上限、目标值、下限等多个等级以及预警提",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T014",
+      "source_id": "henan-software",
+      "pdf_page": 34,
+      "anchor": "4）指标预警功能可统计科室名称、月份、本期值、与目标差值、差异率、目标值、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T014",
+      "source_id": "henan-software",
+      "pdf_page": 35,
+      "anchor": "同期值、与同期差值、同比等指标。可支持查看该科室下各个医师的当前月份的指标",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T015",
+      "source_id": "henan-software",
+      "pdf_page": 35,
+      "anchor": "5）指标监控平台：支持按门诊、住院监控各项指标期值、与目标差值、差异率、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T016",
+      "source_id": "henan-software",
+      "pdf_page": 35,
+      "anchor": "6）支持一键生成科室通知内容。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T017",
+      "source_id": "henan-software",
+      "pdf_page": 35,
+      "anchor": "1）病种分析: 支持病种分析功能，可按照险种类别、统计方式、住院天数、科室",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T018",
+      "source_id": "henan-software",
+      "pdf_page": 35,
+      "anchor": "2）收入分析查询：支持对医疗收入情况进行统计分析，可按险种类别、统计方式、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T019",
+      "source_id": "henan-software",
+      "pdf_page": 35,
+      "anchor": "3）患者分析：支持患者分析功能，可按照险种类别、统计方式、统计口径（门诊",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T020",
+      "source_id": "henan-software",
+      "pdf_page": 35,
+      "anchor": "4）门诊次均费用分析：支持门诊次均费用情况统计分析，可按照险种类别、统计",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T021",
+      "source_id": "henan-software",
+      "pdf_page": 35,
+      "anchor": "5）药品及项目排名分析：按照月份、门诊、分类、环比、性质、全院、科室、排",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T022",
+      "source_id": "henan-software",
+      "pdf_page": 35,
+      "anchor": "6）综合效能分析：按照趋势、同比、环比、基期比等不同的分析方法，按照不同",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T022",
+      "source_id": "henan-software",
+      "pdf_page": 36,
+      "anchor": "医生（支持自定义多选）等多种筛选条件，分别统计分析收入、基金收入、次均费用、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T023",
+      "source_id": "henan-software",
+      "pdf_page": 36,
+      "anchor": "7）短期指标预测模型：支持按照趋势平均法模型算法等短期预测模型，通过对医",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T024",
+      "source_id": "henan-software",
+      "pdf_page": 36,
+      "anchor": "8）▲长期指标预测模型：通过对医院各指标历史数据按照时间顺序排列，运用数",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T025",
+      "source_id": "henan-software",
+      "pdf_page": 36,
+      "anchor": "1）提供慢特病患者信息的登记注册、补全和修改的患者信息，可支持批量导入慢",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T026",
+      "source_id": "henan-software",
+      "pdf_page": 36,
+      "anchor": "2）对于慢特病患者，提供包括但不限于患者的基本信息、病种信息、处方信息、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T027",
+      "source_id": "henan-software",
+      "pdf_page": 36,
+      "anchor": "3）支持建立和维护慢特病的病种信息库，统一管理所有慢特病病种及相关病种字",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T028",
+      "source_id": "henan-software",
+      "pdf_page": 36,
+      "anchor": "4）针对慢特病药品信息的基本维护，具体信息包括药品名称、适应症、慢特病适",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T029",
+      "source_id": "henan-software",
+      "pdf_page": 36,
+      "anchor": "5）针对慢特病诊疗项目信息的基本维护，具体信息包括诊疗项目名称、适应症、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T030",
+      "source_id": "henan-software",
+      "pdf_page": 36,
+      "anchor": "6）支持慢特病患者资格核实，在获取患者医保信息时（如接入医保卡或扫描电子",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T030",
+      "source_id": "henan-software",
+      "pdf_page": 37,
+      "anchor": "医保卡），自动与院内本地挂号信息关联，对其身份进行慢特病患者资格核查自动保",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T031",
+      "source_id": "henan-software",
+      "pdf_page": 37,
+      "anchor": "1）门诊事中审核：与门诊医生工作站进行对接，实时判断每笔处方、检查单信息，",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T032",
+      "source_id": "henan-software",
+      "pdf_page": 37,
+      "anchor": "2）住院医生事中审核：与住院医生工作站进行对接，实时判断每笔处方、检查单",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T033",
+      "source_id": "henan-software",
+      "pdf_page": 37,
+      "anchor": "3）住院护士事中审核：病区护士工作站计费项目实时审核，通过医保政策、临床",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T034",
+      "source_id": "henan-software",
+      "pdf_page": 37,
+      "anchor": "4）在门诊医生工作站、住院医生工作站、住院护士站进行对接，直观的方式让医",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T035",
+      "source_id": "henan-software",
+      "pdf_page": 38,
+      "anchor": "1）自动分析上一日在院患者的医嘱费用信息，自动根据医保政策判断疑似违规信",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T036",
+      "source_id": "henan-software",
+      "pdf_page": 38,
+      "anchor": "2）自动分析上一日出院患者的医嘱费用信息，自动根据医保政策判断疑似违规信",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T037",
+      "source_id": "henan-software",
+      "pdf_page": 38,
+      "anchor": "3）支持按险种类别、时期范围、事中干预（采纳调整、继续使用、强行通过等）、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T038",
+      "source_id": "henan-software",
+      "pdf_page": 38,
+      "anchor": "4）按照医院合规问题的分类进行统计疑似问题、经审核确定是问题的数量进行问",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T039",
+      "source_id": "henan-software",
+      "pdf_page": 38,
+      "anchor": "5）支持合规审核工作量的统计功能，可按审核日期范围、统计口径（门诊/住院、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T040",
+      "source_id": "henan-software",
+      "pdf_page": 38,
+      "anchor": "1）根据飞检规则库，提供医院飞检自查任务的生成，医院可以自由的选择飞检规",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T041",
+      "source_id": "henan-software",
+      "pdf_page": 38,
+      "anchor": "2）飞检规则提供多种类型规则，包括患者类型限制、按科室限制、按金额限制、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T042",
+      "source_id": "henan-software",
+      "pdf_page": 38,
+      "anchor": "3）支持医院门诊、住院飞检自查。根据飞检规则中，药品入出库量、患者异常开",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T043",
+      "source_id": "henan-software",
+      "pdf_page": 38,
+      "anchor": "4）支持查看住院计算费用自查问题统计，支持显示问题的详细信息。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T044",
+      "source_id": "henan-software",
+      "pdf_page": 38,
+      "anchor": "5）支持查看自检的执行日志。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T045",
+      "source_id": "henan-software",
+      "pdf_page": 38,
+      "anchor": "6）支持查看HIS 药品目录、HIS 诊疗目录、费用结构和药品说明书。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T046",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "1）拒付信息导入功能，支持医保局提供的拒付信息导入到系统，并自动匹配到具",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T047",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "2）▲拒付答辩分配, 依据开立医嘱的医师系统自动分配答辩任务单，默认匹配与",
+      "exact_after_whitespace": false,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T048",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "3）完成拒付单的分配后，可以通过医院的企业微信公众号通知医师进行答辩；",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T049",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "4）▲医师收到微信通知后，进行拒付答辩，解释说明拒付原因，可查看患者病历、",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T050",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "5）三级医师审核，医师提交答辩单后，会到医师自己所属三级医师组的三级医师",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T051",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "6）发起人确认。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T052",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "7）三级医师审核完成后提交给医保办进行确认，确认时可以对医师答辩内容进行",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T053",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "8）依据拒付单以及答辩情况，生成拒付实际扣款信息，并支持导出功能。",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T054",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "1）临床规则库",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T055",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "2）医保规则库",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T056",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "3）控费规则库",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T057",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "医院级别限用",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T058",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "限定医院使用",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T059",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "按年龄限制",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T060",
+      "source_id": "henan-software",
+      "pdf_page": 39,
+      "anchor": "按险种限制",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T061",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "适应症提醒",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T062",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "按性别限制",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T063",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "限制科室使用",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T064",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "疗程天数控制",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T065",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "疗程用量控制",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T066",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "给药途径控制",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T067",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "重复用药限制",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T068",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "化验组套重复",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T069",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "中药保健方提示",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T070",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "用药天数限制",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T071",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "提前取药",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T072",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "诊断关键字限制",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T073",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "联合项目",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T074",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "排斥项目",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T075",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "诊断限制",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T076",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "贵重材料提示",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T077",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "出院带药天数",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T078",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "出院带药剂型",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T079",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "首次住院收取项目",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T080",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "医嘱数量限制项目",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T081",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "住院天数与数量关联",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T082",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "医嘱与费用不符",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T083",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "限手术中使用",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T084",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "说明书适应症",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    },
+    {
+      "requirement_id": "HN-T085",
+      "source_id": "henan-software",
+      "pdf_page": 40,
+      "anchor": "自费协议书",
+      "exact_after_whitespace": true,
+      "exact_after_nfkc_whitespace": true,
+      "equivalent_after_math_notation": true
+    }
+  ],
+  "metric_limit": "Frozen short-anchor literal presence, not OCR accuracy, CER, complete requirement recall or correctness of table-cell associations."
+}

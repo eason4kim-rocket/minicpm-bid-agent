@@ -1,0 +1,159 @@
+{
+  "run_tag": "both-tenders-f16-v1",
+  "run_root": "/Users/eason/Documents/ChatGPT/123面壁/research/ocr/runs",
+  "run_dir": "/Users/eason/Documents/ChatGPT/123面壁/research/ocr/runs/both-tenders-f16-v1",
+  "created_at": "2026-11-05T07:33:28+00:00",
+  "mode": "full",
+  "seed": 42,
+  "engine": {
+    "type": "llamacpp",
+    "model_name": "minicpm-ocr",
+    "server_url": "http://127.0.0.1:18848",
+    "server_urls": [],
+    "port": 0,
+    "api_key": "",
+    "api_style": "",
+    "chat_path": "",
+    "health_path": "",
+    "extra_headers": {},
+    "extra_body": {},
+    "startup_timeout_sec": 1800,
+    "request_timeout_sec": 300,
+    "request_ready_timeout_sec": 600,
+    "request_retry_interval_sec": 2,
+    "max_model_len": 8192,
+    "prompt_reserve_tokens": 512,
+    "num_ctx": 8192,
+    "keep_alive": "",
+    "extra_options": {},
+    "backend": "llamacpp"
+  },
+  "layout": {
+    "enabled": true,
+    "provider": "ppdoclayout3_torch",
+    "model_dir": "/Users/eason/Documents/ChatGPT/123面壁/research/models/ppdoclayout-v3-torch",
+    "device": "cpu",
+    "threshold": 0.3,
+    "nms": true,
+    "use_chart_recognition": true,
+    "use_seal_recognition": true,
+    "use_ocr_for_image_block": true,
+    "skip_vlm_labels": null
+  },
+  "pipeline": {
+    "max_workers": 1,
+    "queue_mode": "serial",
+    "page_workers": 1,
+    "page_maxsize": 0,
+    "region_maxsize": 0,
+    "layout_workers": 1,
+    "overlap_layout": false,
+    "save_crops": true,
+    "save_pages": true,
+    "render_workers": 1,
+    "merge_cross_page_tables": false
+  },
+  "mm": {
+    "downsample_mode": "4x",
+    "max_slice_nums": 9,
+    "image_limit": 36
+  },
+  "decode": {
+    "temperature": 0.0,
+    "top_p": 0.001,
+    "top_k": 1,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 100,
+    "max_tokens_map": {}
+  },
+  "prompt": {
+    "override_mode": "legacy",
+    "prompt_map": ""
+  },
+  "input": {
+    "manifest": "",
+    "file_path": "",
+    "image_dir": "",
+    "files_dir": "/Users/eason/Documents/ChatGPT/123面壁/research/sources",
+    "limit": 0
+  },
+  "active_intermediate_dir": "/Users/eason/Documents/ChatGPT/123面壁/research/ocr/runs/both-tenders-f16-v1/runtime/intermediate",
+  "counts": {
+    "planned_pages": 181
+  },
+  "metric_definition": {
+    "pipeline_mode": "full",
+    "page_metric": [
+      "page_total_wall_sec",
+      "layout_stage_sec",
+      "extract_prep_sec",
+      "extract_infer_sec",
+      "post_process_sec",
+      "queue_wait_sec"
+    ],
+    "crop_metric": [
+      "label",
+      "duration_sec",
+      "status",
+      "queue_wait_sec"
+    ],
+    "ae_metric": [
+      "image_encode_time_sec",
+      "prefill_time_sec",
+      "decode_time_sec",
+      "decode_speed_tps",
+      "output_token_count"
+    ],
+    "tts_metric": [
+      "raw_candidate_count",
+      "n_candidates",
+      "best_index",
+      "rm_used",
+      "rm_error",
+      "greedy_sec",
+      "sample_sec",
+      "rm_sec",
+      "rm_wait_sec",
+      "rm_call_sec",
+      "rm_stage_sec",
+      "rm_batch_size",
+      "rm_batch_items"
+    ],
+    "adaptive_metric": [
+      "rounds_used",
+      "stop_reason",
+      "exhausted",
+      "best_score",
+      "rm_calls",
+      "round_log"
+    ]
+  },
+  "parse_layout_summary": {
+    "status": "ok",
+    "provider": "ppdoclayout3_torch",
+    "device": "cpu",
+    "model_dir": "/Users/eason/Documents/ChatGPT/123面壁/research/models/ppdoclayout-v3-torch",
+    "model_ref": "/Users/eason/Documents/ChatGPT/123面壁/research/models/ppdoclayout-v3-torch",
+    "active_intermediate_dir": "/Users/eason/Documents/ChatGPT/123面壁/research/ocr/runs/both-tenders-f16-v1/runtime/intermediate",
+    "num_pages": 181,
+    "ok_pages": 181,
+    "failed_pages": 0,
+    "model_load_sec": 3.317961,
+    "timing_sec": {
+      "stage_sec": 93.978,
+      "loop_sec": 88.836,
+      "page_work_sec": 88.833,
+      "loop_overhead_sec": 0.002,
+      "phase_totals": {
+        "image_load_sec": 0.181,
+        "upright_sec": 0.0,
+        "detect_sec": 76.715,
+        "crop_sec": 0.326,
+        "png_save_sec": 4.094,
+        "page_save_sec": 7.423,
+        "write_sec": 0.093
+      }
+    }
+  },
+  "parse_layout_finished_at": "2026-11-05T07:32:42+00:00"
+}

@@ -1,0 +1,97 @@
+{
+  "image_id": "shaanxi-equipment_page_107",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_107",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 106
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        413,
+        221,
+        777,
+        259
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "九、供应商性质及其概况",
+      "raw_content": "九、供应商性质及其概况",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "paragraph_title",
+      "order": 2,
+      "bbox": [
+        209,
+        360,
+        480,
+        394
+      ],
+      "crop_filename": "002_paragraph_title.png",
+      "status": "ok",
+      "content": "（一）供应商基本信息",
+      "raw_content": "（一）供应商基本信息",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "table",
+      "order": 3,
+      "bbox": [
+        132,
+        396,
+        1058,
+        1510
+      ],
+      "crop_filename": "003_table.png",
+      "status": "ok",
+      "content": "<table><tr><td colspan=\"7\">单位基本情况</td></tr><tr><td>供应商全称</td><td colspan=\"6\"></td></tr><tr><td>注册地址</td><td colspan=\"2\"></td><td>成立时间</td><td colspan=\"3\"></td></tr><tr><td>登记证号</td><td colspan=\"2\"></td><td>单位性质</td><td colspan=\"3\"></td></tr><tr><td>法定代表人</td><td colspan=\"2\"></td><td>所属行业</td><td colspan=\"3\"></td></tr><tr><td>上年度营业收入</td><td colspan=\"2\"></td><td>资产总额</td><td colspan=\"3\"></td></tr><tr><td>所获得资质及等级(国家行政部门颁发)</td><td colspan=\"6\"></td></tr><tr><td>经营范围</td><td colspan=\"6\"></td></tr><tr><td colspan=\"7\">人员情况</td></tr><tr><td rowspan=\"2\">从业人员总数</td><td rowspan=\"2\"></td><td>管理人员数量</td><td></td><td>专业技术人员数量</td><td colspan=\"2\"></td></tr><tr><td>残疾人人数</td><td></td><td>少数民族人数</td><td colspan=\"2\"></td></tr><tr><td colspan=\"7\">存在直接控股、管理关系的相关供应商</td></tr><tr><td>关系</td><td colspan=\"6\">供应商名称</td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td>说明</td><td colspan=\"6\">1、登记证号指营业执照中的登记号。2、供应商应如实填写上述信息。3、供应商为小微企业、监狱企业、残疾人福利企业的按以下证明材料格式提供相应证明。</td></tr></table>",
+      "raw_content": "<otsl><fcel>单位基本情况<lcel><lcel><lcel><lcel><lcel><lcel><nl><fcel>供应商全称<ecel><lcel><lcel><lcel><lcel><lcel><nl><fcel>注册地址<ecel><lcel><fcel>成立时间<ecel><lcel><lcel><nl><fcel>登记证号<ecel><lcel><fcel>单位性质<ecel><lcel><lcel><nl><fcel>法定代表人<ecel><lcel><fcel>所属行业<ecel><lcel><lcel><nl><fcel>上年度营业收入<ecel><lcel><fcel>资产总额<ecel><lcel><lcel><nl><fcel>所获得资质及等级(国家行政部门颁发)<ecel><lcel><lcel><lcel><lcel><lcel><nl><fcel>经营范围<ecel><lcel><lcel><lcel><lcel><lcel><nl><fcel>人员情况<lcel><lcel><lcel><lcel><lcel><lcel><nl><fcel>从业人员总数<ecel><fcel>管理人员数量<ecel><fcel>专业技术人员数量<ecel><lcel><nl><ucel><ucel><fcel>残疾人人数<ecel><fcel>少数民族人数<ecel><lcel><nl><fcel>存在直接控股、管理关系的相关供应商<lcel><lcel><lcel><lcel><lcel><lcel><nl><fcel>关系<fcel>供应商名称<lcel><lcel><lcel><lcel><lcel><nl><ecel><ecel><lcel><lcel><lcel><lcel><lcel><nl><ecel><ecel><lcel><lcel><lcel><lcel><lcel><nl><ecel><ecel><lcel><lcel><lcel><lcel><lcel><nl><fcel>说明<fcel>1、登记证号指营业执照中的登记号。2、供应商应如实填写上述信息。3、供应商为小微企业、监狱企业、残疾人福利企业的按以下证明材料格式提供相应证明。<lcel><lcel><lcel><lcel><lcel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 237
+    },
+    {
+      "label": "number",
+      "order": 4,
+      "bbox": [
+        520,
+        1562,
+        679,
+        1585
+      ],
+      "crop_filename": "004_number.png",
+      "status": "ok",
+      "content": "第105页 共113页",
+      "raw_content": "第105页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    }
+  ],
+  "markdown": "## 九、供应商性质及其概况\n\n## （一）供应商基本信息\n\n<table><tr><td colspan=\"7\">单位基本情况</td></tr><tr><td>供应商全称</td><td colspan=\"6\"></td></tr><tr><td>注册地址</td><td colspan=\"2\"></td><td>成立时间</td><td colspan=\"3\"></td></tr><tr><td>登记证号</td><td colspan=\"2\"></td><td>单位性质</td><td colspan=\"3\"></td></tr><tr><td>法定代表人</td><td colspan=\"2\"></td><td>所属行业</td><td colspan=\"3\"></td></tr><tr><td>上年度营业收入</td><td colspan=\"2\"></td><td>资产总额</td><td colspan=\"3\"></td></tr><tr><td>所获得资质及等级(国家行政部门颁发)</td><td colspan=\"6\"></td></tr><tr><td>经营范围</td><td colspan=\"6\"></td></tr><tr><td colspan=\"7\">人员情况</td></tr><tr><td rowspan=\"2\">从业人员总数</td><td rowspan=\"2\"></td><td>管理人员数量</td><td></td><td>专业技术人员数量</td><td colspan=\"2\"></td></tr><tr><td>残疾人人数</td><td></td><td>少数民族人数</td><td colspan=\"2\"></td></tr><tr><td colspan=\"7\">存在直接控股、管理关系的相关供应商</td></tr><tr><td>关系</td><td colspan=\"6\">供应商名称</td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td>说明</td><td colspan=\"6\">1、登记证号指营业执照中的登记号。2、供应商应如实填写上述信息。3、供应商为小微企业、监狱企业、残疾人福利企业的按以下证明材料格式提供相应证明。</td></tr></table>",
+  "result_stage": "infer_final"
+}

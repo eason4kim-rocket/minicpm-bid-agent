@@ -1,0 +1,161 @@
+{
+  "image_id": "shaanxi-equipment_page_089",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_089",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 88
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        184,
+        149,
+        464,
+        183
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "法定代表人（签字）：",
+      "raw_content": "法定代表人（签字）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        184,
+        190,
+        463,
+        223
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "法定代表人身份证号：",
+      "raw_content": "法定代表人身份证号：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        185,
+        230,
+        320,
+        263
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "承诺日期：",
+      "raw_content": "承诺日期：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "paragraph_title",
+      "order": 4,
+      "bbox": [
+        185,
+        348,
+        263,
+        380
+      ],
+      "crop_filename": "004_paragraph_title.png",
+      "status": "ok",
+      "content": "备注：",
+      "raw_content": "备注：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        198,
+        387,
+        662,
+        420
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "1、承诺有效期限自承诺之日起1年；",
+      "raw_content": "1、承诺有效期限自承诺之日起1年；",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        197,
+        428,
+        463,
+        460
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "2、附网上承诺截图；",
+      "raw_content": "2、附网上承诺截图；",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        197,
+        467,
+        1030,
+        502
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "3、法定代表人或负责人、主体名称发生变更的应当重新做出承诺。",
+      "raw_content": "3、法定代表人或负责人、主体名称发生变更的应当重新做出承诺。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "number",
+      "order": 8,
+      "bbox": [
+        521,
+        1563,
+        669,
+        1585
+      ],
+      "crop_filename": "008_number.png",
+      "status": "ok",
+      "content": "第87页 共113页",
+      "raw_content": "第87页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "法定代表人（签字）：\n\n法定代表人身份证号：\n\n承诺日期：\n\n## 备注：\n\n1、承诺有效期限自承诺之日起1年；\n\n2、附网上承诺截图；\n\n3、法定代表人或负责人、主体名称发生变更的应当重新做出承诺。",
+  "result_stage": "infer_final"
+}

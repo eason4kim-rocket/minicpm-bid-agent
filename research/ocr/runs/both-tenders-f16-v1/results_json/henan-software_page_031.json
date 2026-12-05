@@ -1,0 +1,513 @@
+{
+  "image_id": "henan-software_page_031",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_031",
+    "original_stem": "henan-software",
+    "page_index": 30
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        137,
+        155,
+        1047,
+        222
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "2. 甲方有权监督乙方的售后服务，并对乙方的售后服务不符合投标文件承诺内容时加以指出乃至追究合同责任。",
+      "raw_content": "2. 甲方有权监督乙方的售后服务，并对乙方的售后服务不符合投标文件承诺内容时加以指出乃至追究合同责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        179,
+        235,
+        618,
+        262
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "3. 甲方在合同规定期限内协助履行付款责任。",
+      "raw_content": "3. 甲方在合同规定期限内协助履行付款责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        179,
+        276,
+        596,
+        302
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "4. 甲方对乙方的技术及商业机密予以保密。",
+      "raw_content": "4. 甲方对乙方的技术及商业机密予以保密。",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        179,
+        315,
+        662,
+        342
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "5. 乙方有权按照合同要求及时支付相应合同款项。",
+      "raw_content": "5. 乙方有权按照合同要求及时支付相应合同款项。",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        178,
+        355,
+        771,
+        383
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "6. 乙方有义务按投标文件中的售后服务承诺提供良好的服务。",
+      "raw_content": "6. 乙方有义务按投标文件中的售后服务承诺提供良好的服务。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "paragraph_title",
+      "order": 5,
+      "bbox": [
+        182,
+        395,
+        325,
+        422
+      ],
+      "crop_filename": "005_paragraph_title.png",
+      "status": "ok",
+      "content": "七、违约责任",
+      "raw_content": "七、违约责任",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        435,
+        1049,
+        624
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "甲乙双方均应遵守本合同，如有违约，将赔偿因违约给对方造成的经济损失，并向对方支付本合同总额5%的违约金。若因乙方原因在合同规定期限内无法交货，甲方有权终止合同。甲方将视情况在延迟交货期内每天按合同总额3‰的标准收取违约金，并提请政府采购监管部门将其列入不良行为记录。因不可抗力所导致的交货及付款延迟等按照《中华人民共和国民法典》有关条文及本合同第八条处理。",
+      "raw_content": "甲乙双方均应遵守本合同，如有违约，将赔偿因违约给对方造成的经济损失，并向对方支付本合同总额5%的违约金。若因乙方原因在合同规定期限内无法交货，甲方有权终止合同。甲方将视情况在延迟交货期内每天按合同总额3‰的标准收取违约金，并提请政府采购监管部门将其列入不良行为记录。因不可抗力所导致的交货及付款延迟等按照《中华人民共和国民法典》有关条文及本合同第八条处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 96
+    },
+    {
+      "label": "paragraph_title",
+      "order": 7,
+      "bbox": [
+        180,
+        635,
+        324,
+        662
+      ],
+      "crop_filename": "007_paragraph_title.png",
+      "status": "ok",
+      "content": "八、不可抗力",
+      "raw_content": "八、不可抗力",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        135,
+        675,
+        1049,
+        824
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "甲方由于不可抗力的原因不能履行合同时，应及时向乙方通报不能履行或不能完全履行的理由；乙方由于不可抗力的原因不能履行合同时，应在交货时间到期以前及时向甲方通报不能履行或不能完全履行的理由；在取得有关主管机关证明以后，可以签订延期履行、部分履行补充合同或者不履行合同，并根据情况可部分或全部免予承担违约责任。",
+      "raw_content": "甲方由于不可抗力的原因不能履行合同时，应及时向乙方通报不能履行或不能完全履行的理由；乙方由于不可抗力的原因不能履行合同时，应在交货时间到期以前及时向甲方通报不能履行或不能完全履行的理由；在取得有关主管机关证明以后，可以签订延期履行、部分履行补充合同或者不履行合同，并根据情况可部分或全部免予承担违约责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 79
+    },
+    {
+      "label": "paragraph_title",
+      "order": 9,
+      "bbox": [
+        180,
+        835,
+        280,
+        862
+      ],
+      "crop_filename": "009_paragraph_title.png",
+      "status": "ok",
+      "content": "九、争议",
+      "raw_content": "九、争议",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        136,
+        875,
+        1048,
+        943
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "双方本着友好合作的态度，对合同履行过程中发生的违约行为进行及时的协商解决，如不能协商解决可向甲方所在地人民法院提起诉讼。",
+      "raw_content": "双方本着友好合作的态度，对合同履行过程中发生的违约行为进行及时的协商解决，如不能协商解决可向甲方所在地人民法院提起诉讼。",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "paragraph_title",
+      "order": 11,
+      "bbox": [
+        180,
+        955,
+        280,
+        982
+      ],
+      "crop_filename": "011_paragraph_title.png",
+      "status": "ok",
+      "content": "十、其它",
+      "raw_content": "十、其它",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        180,
+        996,
+        595,
+        1022
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "1. 本合同一式陆份，甲方叁份，乙方叁份。",
+      "raw_content": "1. 本合同一式陆份，甲方叁份，乙方叁份。",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        180,
+        1035,
+        508,
+        1062
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "2. 本合同自双方签订之日起生效。",
+      "raw_content": "2. 本合同自双方签订之日起生效。",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        179,
+        1075,
+        946,
+        1103
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "3. 本项目招标文件、投标文件等是本合同的附件，与合同具有同等的法律效力。",
+      "raw_content": "3. 本项目招标文件、投标文件等是本合同的附件，与合同具有同等的法律效力。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        137,
+        1116,
+        1047,
+        1181
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "4. 其它未尽事宜，由甲乙双方友好协商解决，并参照《中华人民共和国民法典》有关条款执行。",
+      "raw_content": "4. 其它未尽事宜，由甲乙双方友好协商解决，并参照《中华人民共和国民法典》有关条款执行。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        180,
+        1196,
+        353,
+        1222
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "附：乙方报价表。",
+      "raw_content": "附：乙方报价表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        240,
+        1236,
+        387,
+        1262
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "甲方（印章）：",
+      "raw_content": "甲方（印章）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        239,
+        1275,
+        430,
+        1302
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "甲方代表（签字）：",
+      "raw_content": "甲方代表（签字）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 19,
+      "bbox": [
+        239,
+        1315,
+        298,
+        1340
+      ],
+      "crop_filename": "019_text.png",
+      "status": "ok",
+      "content": "地址：",
+      "raw_content": "地址：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 20,
+      "bbox": [
+        240,
+        1355,
+        297,
+        1381
+      ],
+      "crop_filename": "020_text.png",
+      "status": "ok",
+      "content": "电话：",
+      "raw_content": "电话：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 21,
+      "bbox": [
+        238,
+        1395,
+        342,
+        1422
+      ],
+      "crop_filename": "021_text.png",
+      "status": "ok",
+      "content": "开户银行：",
+      "raw_content": "开户银行：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 22,
+      "bbox": [
+        238,
+        1435,
+        342,
+        1462
+      ],
+      "crop_filename": "022_text.png",
+      "status": "ok",
+      "content": "开户账号：",
+      "raw_content": "开户账号：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 23,
+      "bbox": [
+        800,
+        1235,
+        948,
+        1262
+      ],
+      "crop_filename": "023_text.png",
+      "status": "ok",
+      "content": "乙方（印章）：",
+      "raw_content": "乙方（印章）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 24,
+      "bbox": [
+        799,
+        1275,
+        992,
+        1302
+      ],
+      "crop_filename": "024_text.png",
+      "status": "ok",
+      "content": "乙方代表（签字）：",
+      "raw_content": "乙方代表（签字）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 25,
+      "bbox": [
+        800,
+        1315,
+        859,
+        1341
+      ],
+      "crop_filename": "025_text.png",
+      "status": "ok",
+      "content": "地址：",
+      "raw_content": "地址：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 26,
+      "bbox": [
+        801,
+        1355,
+        858,
+        1382
+      ],
+      "crop_filename": "026_text.png",
+      "status": "ok",
+      "content": "电话：",
+      "raw_content": "电话：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 27,
+      "bbox": [
+        799,
+        1395,
+        903,
+        1422
+      ],
+      "crop_filename": "027_text.png",
+      "status": "ok",
+      "content": "开户银行：",
+      "raw_content": "开户银行：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 28,
+      "bbox": [
+        799,
+        1435,
+        903,
+        1462
+      ],
+      "crop_filename": "028_text.png",
+      "status": "ok",
+      "content": "开户账号：",
+      "raw_content": "开户账号：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 29,
+      "bbox": [
+        775,
+        1486,
+        968,
+        1513
+      ],
+      "crop_filename": "029_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 30,
+      "bbox": [
+        602,
+        1566,
+        625,
+        1584
+      ],
+      "crop_filename": "030_number.png",
+      "status": "ok",
+      "content": "31",
+      "raw_content": "31",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "2. 甲方有权监督乙方的售后服务，并对乙方的售后服务不符合投标文件承诺内容时加以指出乃至追究合同责任。\n\n3. 甲方在合同规定期限内协助履行付款责任。\n\n4. 甲方对乙方的技术及商业机密予以保密。\n\n5. 乙方有权按照合同要求及时支付相应合同款项。\n\n6. 乙方有义务按投标文件中的售后服务承诺提供良好的服务。\n\n## 七、违约责任\n\n甲乙双方均应遵守本合同，如有违约，将赔偿因违约给对方造成的经济损失，并向对方支付本合同总额5%的违约金。若因乙方原因在合同规定期限内无法交货，甲方有权终止合同。甲方将视情况在延迟交货期内每天按合同总额3‰的标准收取违约金，并提请政府采购监管部门将其列入不良行为记录。因不可抗力所导致的交货及付款延迟等按照《中华人民共和国民法典》有关条文及本合同第八条处理。\n\n## 八、不可抗力\n\n甲方由于不可抗力的原因不能履行合同时，应及时向乙方通报不能履行或不能完全履行的理由；乙方由于不可抗力的原因不能履行合同时，应在交货时间到期以前及时向甲方通报不能履行或不能完全履行的理由；在取得有关主管机关证明以后，可以签订延期履行、部分履行补充合同或者不履行合同，并根据情况可部分或全部免予承担违约责任。\n\n## 九、争议\n\n双方本着友好合作的态度，对合同履行过程中发生的违约行为进行及时的协商解决，如不能协商解决可向甲方所在地人民法院提起诉讼。\n\n## 十、其它\n\n1. 本合同一式陆份，甲方叁份，乙方叁份。\n\n2. 本合同自双方签订之日起生效。\n\n3. 本项目招标文件、投标文件等是本合同的附件，与合同具有同等的法律效力。\n\n4. 其它未尽事宜，由甲乙双方友好协商解决，并参照《中华人民共和国民法典》有关条款执行。\n\n附：乙方报价表。\n\n甲方（印章）：\n\n甲方代表（签字）：\n\n地址：\n\n电话：\n\n开户银行：\n\n开户账号：\n\n乙方（印章）：\n\n乙方代表（签字）：\n\n地址：\n\n电话：\n\n开户银行：\n\n开户账号：\n\n年 月 日",
+  "result_stage": "infer_final"
+}

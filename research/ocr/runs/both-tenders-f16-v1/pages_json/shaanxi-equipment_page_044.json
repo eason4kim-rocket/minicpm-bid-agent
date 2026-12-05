@@ -1,0 +1,267 @@
+{
+  "metadata": {
+    "page_index": 43
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 第四章 招标内容及采购要求\n\n## 一、项目基本情况\n\n全县中小学幼儿园现有智慧黑板、电子白板、触控一体机为2012年配备，设备陈旧，维修费用昂贵，按照固定资产管理办法，均已达到报废年限。为了改善办学条件，提高教育教学质量，需要对全县中小学幼儿园智慧黑板、电子白板、触控一体机设备进行更换。\n\n本项目共设三个采购包其中：\n\nN1 标段的采购内容为：智慧黑板 127 台\n\nN2 标段的采购内容为：电子白板 31 台\n\nN3 标段的采购内容为：触控一体机 105 台\n\n## 二、采购内容\n\n## (1) 采购清单"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          367,
+          185,
+          800,
+          222
+        ],
+        "regions": [
+          [
+            367,
+            185,
+            800,
+            222
+          ]
+        ],
+        "content": "第四章 招标内容及采购要求",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "paragraph_title",
+        "bbox": [
+          192,
+          270,
+          434,
+          302
+        ],
+        "regions": [
+          [
+            192,
+            270,
+            434,
+            302
+          ]
+        ],
+        "content": "一、项目基本情况",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          135,
+          311,
+          1033,
+          462
+        ],
+        "regions": [
+          [
+            135,
+            311,
+            1033,
+            462
+          ]
+        ],
+        "content": "全县中小学幼儿园现有智慧黑板、电子白板、触控一体机为2012年配备，设备陈旧，维修费用昂贵，按照固定资产管理办法，均已达到报废年限。为了改善办学条件，提高教育教学质量，需要对全县中小学幼儿园智慧黑板、电子白板、触控一体机设备进行更换。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          192,
+          470,
+          558,
+          502
+        ],
+        "regions": [
+          [
+            192,
+            470,
+            558,
+            502
+          ]
+        ],
+        "content": "本项目共设三个采购包其中：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          191,
+          510,
+          699,
+          542
+        ],
+        "regions": [
+          [
+            191,
+            510,
+            699,
+            542
+          ]
+        ],
+        "content": "N1 标段的采购内容为：智慧黑板 127 台",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          191,
+          551,
+          686,
+          582
+        ],
+        "regions": [
+          [
+            191,
+            551,
+            686,
+            582
+          ]
+        ],
+        "content": "N2 标段的采购内容为：电子白板 31 台",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          192,
+          590,
+          726,
+          622
+        ],
+        "regions": [
+          [
+            192,
+            590,
+            726,
+            622
+          ]
+        ],
+        "content": "N3 标段的采购内容为：触控一体机 105 台",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "paragraph_title",
+        "bbox": [
+          196,
+          630,
+          375,
+          661
+        ],
+        "regions": [
+          [
+            196,
+            630,
+            375,
+            661
+          ]
+        ],
+        "content": "二、采购内容",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "paragraph_title",
+        "bbox": [
+          195,
+          670,
+          374,
+          703
+        ],
+        "regions": [
+          [
+            195,
+            670,
+            374,
+            703
+          ]
+        ],
+        "content": "(1) 采购清单",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "number",
+        "bbox": [
+          521,
+          1563,
+          670,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1563,
+            670,
+            1585
+          ]
+        ],
+        "content": "第42页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3101,
+    "completion_tokens": 178,
+    "total_tokens": 3279
+  }
+}

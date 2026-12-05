@@ -1,0 +1,167 @@
+{
+  "source_id": "henan-software",
+  "first_pdf_page": 37,
+  "last_pdf_page": 54,
+  "seconds": 46.6052443330409,
+  "raw_output": "```json\n{\n  \"items\": [\n    {\n      \"category\": \"资格\",\n      \"requirement\": \"需提供法定代表人身份证明及授权委托书\",\n      \"condition\": \"适用于无委托代理人或需委托代理人的情况\",\n      \"materials\": [\"法定代表人身份证复印件\", \"授权委托书\"],\n      \"consequence\": \"无则无法签署投标文件\",\n      \"pdf_pages\": [46, 47],\n      \"quote\": \"法定代表人身份证明及授权委托书\"\n    },\n    {\n      \"category\": \"资格\",\n      \"requirement\": \"需提供资格审查资料\",\n      \"condition\": \"投标人须提供\",\n      \"materials\": [\"基本情况表\", \"信用承诺函\"],\n      \"consequence\": \"无则投标将被否决\",\n      \"pdf_pages\": [54],\n      \"quote\": \"资格审查资料\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"实施工期要求\",\n      \"condition\": \"接口完成后6个月内完成\",\n      \"materials\": [],\n      \"consequence\": \"工期延误\",\n      \"pdf_pages\": [40],\n      \"quote\": \"接口完成后6个月内完成\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"需与现有平台及工作站对接\",\n      \"condition\": \"必须实现\",\n      \"materials\": [\"HIS系统\", \"医护工作站\"],\n      \"consequence\": \"对接失败\",\n      \"pdf_pages\": [40],\n      \"quote\": \"与医院现有平台、HIS系统及医护工作站对接\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"培训不少于5场次\",\n      \"condition\": \"投标人需完成\",\n      \"materials\": [],\n      \"consequence\": \"培训不足\",\n      \"pdf_pages\": [40],\n      \"quote\": \"培训不少5场次\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"提供集成服务及培训\",\n      \"condition\": \"乙方需提供\",\n      \"materials\": [\"软硬件集成\", \"系统联调\"],\n      \"consequence\": \"服务缺失\",\n      \"pdf_pages\": [41],\n      \"quote\": \"提供集成服务及培训\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"维护服务36个月\",\n      \"condition\": \"免费维护期内\",\n      \"materials\": [],\n      \"consequence\": \"维护超期\",\n      \"pdf_pages\": [41],\n      \"quote\": \"免费维护服务36个月\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"需提供分项报价表\",\n      \"condition\": \"投标文件要求\",\n      \"materials\": [\"分项报价一览表\"],\n      \"consequence\": \"无则投标无效\",\n      \"pdf_pages\": [48],\n      \"quote\": \"分项报价一览表\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"需提供技术偏差表\",\n      \"condition\": \"投标文件要求\",\n      \"materials\": [\"技术偏差表\"],\n      \"consequence\": \"无则投标无效\",\n      \"pdf_pages\": [51],\n      \"quote\": \"技术偏差表\"\n    },\n    {\n      \"category\": \"证明材料\",\n      \"requirement\": \"需提供产品明细表\",\n      \"condition\": \"适用中小企业\",\n      \"materials\": [\"小型、微型企业产品明细表\"],\n      \"consequence\": \"无则投标无效\",\n      \"pdf_pages\": [49],\n      \"quote\": \"小型、微型企业产品明细表\"\n    }\n  ],\n  \"more_requirements_possible\": true\n}\n```",
+  "parsed": {
+    "items": [
+      {
+        "category": "资格",
+        "requirement": "需提供法定代表人身份证明及授权委托书",
+        "condition": "适用于无委托代理人或需委托代理人的情况",
+        "materials": [
+          "法定代表人身份证复印件",
+          "授权委托书"
+        ],
+        "consequence": "无则无法签署投标文件",
+        "pdf_pages": [
+          46,
+          47
+        ],
+        "quote": "法定代表人身份证明及授权委托书"
+      },
+      {
+        "category": "资格",
+        "requirement": "需提供资格审查资料",
+        "condition": "投标人须提供",
+        "materials": [
+          "基本情况表",
+          "信用承诺函"
+        ],
+        "consequence": "无则投标将被否决",
+        "pdf_pages": [
+          54
+        ],
+        "quote": "资格审查资料"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "实施工期要求",
+        "condition": "接口完成后6个月内完成",
+        "materials": [],
+        "consequence": "工期延误",
+        "pdf_pages": [
+          40
+        ],
+        "quote": "接口完成后6个月内完成"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "需与现有平台及工作站对接",
+        "condition": "必须实现",
+        "materials": [
+          "HIS系统",
+          "医护工作站"
+        ],
+        "consequence": "对接失败",
+        "pdf_pages": [
+          40
+        ],
+        "quote": "与医院现有平台、HIS系统及医护工作站对接"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "培训不少于5场次",
+        "condition": "投标人需完成",
+        "materials": [],
+        "consequence": "培训不足",
+        "pdf_pages": [
+          40
+        ],
+        "quote": "培训不少5场次"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "提供集成服务及培训",
+        "condition": "乙方需提供",
+        "materials": [
+          "软硬件集成",
+          "系统联调"
+        ],
+        "consequence": "服务缺失",
+        "pdf_pages": [
+          41
+        ],
+        "quote": "提供集成服务及培训"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "维护服务36个月",
+        "condition": "免费维护期内",
+        "materials": [],
+        "consequence": "维护超期",
+        "pdf_pages": [
+          41
+        ],
+        "quote": "免费维护服务36个月"
+      },
+      {
+        "category": "评分",
+        "requirement": "需提供分项报价表",
+        "condition": "投标文件要求",
+        "materials": [
+          "分项报价一览表"
+        ],
+        "consequence": "无则投标无效",
+        "pdf_pages": [
+          48
+        ],
+        "quote": "分项报价一览表"
+      },
+      {
+        "category": "评分",
+        "requirement": "需提供技术偏差表",
+        "condition": "投标文件要求",
+        "materials": [
+          "技术偏差表"
+        ],
+        "consequence": "无则投标无效",
+        "pdf_pages": [
+          51
+        ],
+        "quote": "技术偏差表"
+      },
+      {
+        "category": "证明材料",
+        "requirement": "需提供产品明细表",
+        "condition": "适用中小企业",
+        "materials": [
+          "小型、微型企业产品明细表"
+        ],
+        "consequence": "无则投标无效",
+        "pdf_pages": [
+          49
+        ],
+        "quote": "小型、微型企业产品明细表"
+      }
+    ],
+    "more_requirements_possible": true
+  },
+  "error": null,
+  "output_tokens": 802,
+  "hit_token_limit": false,
+  "ocr_input_hashes": {
+    "henan-software_page_037.json": "727398422a2c84801d8d6090f363821574b90861c960b50ee1b58d16495c32f5",
+    "henan-software_page_038.json": "061e115e50078cdbb990269458c5c9bdeccd062fc771a1a1193e90a39af03f6d",
+    "henan-software_page_039.json": "3e737a6606361ede420e01bec14507700d0107c608c70fb4c458f5f7eff912dd",
+    "henan-software_page_040.json": "e9293ab5a6ef20179fc688bdb67acd73b309e25d01b08283a7cd1409522a6ec4",
+    "henan-software_page_041.json": "dfebe9b2c8bd59f2d5592eb14ca80f50dff35d1e151f21d2215ac51b7a09812a",
+    "henan-software_page_042.json": "3604b8f9fd9ca9e23a279311fdfebb490102784da25c3a7fe9dc613a2745a6a8",
+    "henan-software_page_043.json": "58d3143d89e1d89a6be1689eb3c68ef0952ea2c3f11c149f99ed56f3ebfbe106",
+    "henan-software_page_044.json": "56671b7c6f8aa555b2935c8955ce32aabeace433adef95e716c8fc4b82b3e807",
+    "henan-software_page_045.json": "f418d710c77e2637d56a33658a4c356bb37c6c78c0e1892580d3317fddc8241e",
+    "henan-software_page_046.json": "3f90bf78223b0dfffa1321f929606749826470b8882bb2f8d39f15f7edb7b76a",
+    "henan-software_page_047.json": "214a290e00170e7140dd4bad2ac46478e9b07c845fd9f4b2a81ce6b369a27275",
+    "henan-software_page_048.json": "0daa56f2241af2b636e4811a3b6ffc91a887ca302d3354e3150d97647850425f",
+    "henan-software_page_049.json": "31974d25e8152d08bd1a237ca6ba5b96199df74b11bde992730eeb13e8f99eb5",
+    "henan-software_page_050.json": "27a28dbc6bdd59d9beaa481b030ed397002d1c54f87d5905d41c5d546c8420d7",
+    "henan-software_page_051.json": "0057499714670d6030786b339d1b9e629f30bd871991082fe919470fcc65703a",
+    "henan-software_page_052.json": "b5830e62a94e461b871a104d30e123aefbae9af01edc1668ee5aa1076376ae77",
+    "henan-software_page_053.json": "d4dcee30c4632e7e5f2ca67e5c0ea66397cb3993c62abe944a59831f923732cd",
+    "henan-software_page_054.json": "649245c1f92f5c0b254033105a7a149fd2a308688be9b10421534a6526e1a9e5"
+  },
+  "prompt_sha256": "306ada4b784d76dd831e3814e524f974c3ddee886ddf7b540948deb112c939c1",
+  "status": "unreviewed_model_draft",
+  "scope": "Key business requirements only; detailed product parameters remain in OCR source; no complete-recall claim"
+}

@@ -1,0 +1,210 @@
+{
+  "repo_id": "openbmb/MiniCPM-OCR-Jev-gguf",
+  "revision": "6bd2b4b932bbab92de97cea4cc6a754db96fc848",
+  "files": [
+    {
+      "type": "file",
+      "oid": "8e17979e5c45d8547ef2f7cf6e2d4ab05057d87c",
+      "size": 3525,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "618817cdfd11e693eb572661a26aac8a1df601b8",
+      "size": 3775717760,
+      "lfs": {
+        "oid": "34c8b3216e614a92193898c68bac0cdcf28cf31b44ae470006fc2ae28033b4eb",
+        "size": 3775717760,
+        "pointerSize": 135
+      },
+      "xetHash": "c9f0241391c7c6e94ab80cde5a0e33228f1a659548ec6f0f8ba167097af9b92e",
+      "path": "MiniCPM-OCR-Jev-F16.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "fa4e6f50c5bfd34386f248c8c0afd0255cb30129",
+      "size": 1059454336,
+      "lfs": {
+        "oid": "8699d1c256a7c471fc1281cabd6678d75f5e453ca4c1eb6cf001fc7a5d248977",
+        "size": 1059454336,
+        "pointerSize": 135
+      },
+      "xetHash": "0b9d7379765ee864d47308f9cebcc093ffe26a254ae7bbd80a58d827d5e0149e",
+      "path": "MiniCPM-OCR-Jev-IQ3_M.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "6b2861d733adfe62be1dcd6101262d77b0cb113f",
+      "size": 1027210816,
+      "lfs": {
+        "oid": "19b03f7452d9841a2a36608787ecf5ac4a397cd4495250ca661cbf02c9a6bacb",
+        "size": 1027210816,
+        "pointerSize": 135
+      },
+      "xetHash": "8e4e47a9599962430a377ab885c86127e43c2cdabc018dde652d730de58a487d",
+      "path": "MiniCPM-OCR-Jev-IQ3_XS.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "0ced42c47f7a3626f4835a121703bc9103ff85a0",
+      "size": 1236312448,
+      "lfs": {
+        "oid": "990a58b6497c4c863bbe58f36437438727a6353077e6ce4a2702a1047b291806",
+        "size": 1236312448,
+        "pointerSize": 135
+      },
+      "xetHash": "79561bea81230c58a06a6db671b6dd10a08920b008b5af5eb0c717d3dbb2e414",
+      "path": "MiniCPM-OCR-Jev-IQ4_NL.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "c632328c8babe5cb7a0294abe6ed10a8d1c2c272",
+      "size": 1201869184,
+      "lfs": {
+        "oid": "98def07c7dad4924baae6a579795eb46291bca3af0562a5c38f23b23db6a8b9b",
+        "size": 1201869184,
+        "pointerSize": 135
+      },
+      "xetHash": "d802b4b911b3c423fcd5d05405c922ddece6e32f5c83ac48c0a67334e2ca7216",
+      "path": "MiniCPM-OCR-Jev-IQ4_XS.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "6f664b0497156da94582b471c1e7dcb706521f37",
+      "size": 1202495872,
+      "lfs": {
+        "oid": "5f03a2d10e361b5f688f53fd423181bfbb838a763147f1862047c83097c49a4b",
+        "size": 1202495872,
+        "pointerSize": 135
+      },
+      "xetHash": "8a0608bd467aa3c1eaa8964cf342ec236ed8f8c13b150f369f0965cffd653f5b",
+      "path": "MiniCPM-OCR-Jev-Q4_0.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "0ca285199238ddcaf82083b62358f696478166a3",
+      "size": 1288290688,
+      "lfs": {
+        "oid": "3c0e8c092942afba6a2769e9b5e4519198fb66ae3d438d7a6c3a1c9ab6da5008",
+        "size": 1288290688,
+        "pointerSize": 135
+      },
+      "xetHash": "61f1e88ca340e9e6750b93b36cebb88754e07b232a463a61b8bc2831c91a39a1",
+      "path": "MiniCPM-OCR-Jev-Q4_1.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "b95e0766a3a615ec26f77fc99074a464761db404",
+      "size": 1274405248,
+      "lfs": {
+        "oid": "f4921483b445b32c25c4c77ddca9f86e707b0f505ecc3dfef31e041dff6f4edb",
+        "size": 1274405248,
+        "pointerSize": 135
+      },
+      "xetHash": "0d71b8aa29faf96ffa68188f70aa5bd235e2e18356439a909acb0deeef9b81c4",
+      "path": "MiniCPM-OCR-Jev-Q4_K_M.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "021d1848a62330835fa1f82ffe34b29605db98fa",
+      "size": 1212064128,
+      "lfs": {
+        "oid": "65a9bc481afe1fb95fa1ccce99f6b2f5c69b8f7eb3f3a6ba3cb9883acd9b57ed",
+        "size": 1212064128,
+        "pointerSize": 135
+      },
+      "xetHash": "f846c40b48f648f5cb6324a7d59a9918f6d278997594f948b27b9be908696f77",
+      "path": "MiniCPM-OCR-Jev-Q4_K_S.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "6640b17d91e148000d14a7a3e14d27d9e26ba358",
+      "size": 1374085504,
+      "lfs": {
+        "oid": "791fed0ad3228162918faf92ea00a5fe41ffcc8775aaeed5ec0b96d6a6fcbb36",
+        "size": 1374085504,
+        "pointerSize": 135
+      },
+      "xetHash": "9077040b2fc298eebd27202b0afe6cb76433c1f428bd0c0fc889d600c96fe743",
+      "path": "MiniCPM-OCR-Jev-Q5_0.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "206d452f0e55c37baafee6955e8795fd9ea2bdd8",
+      "size": 1459880320,
+      "lfs": {
+        "oid": "f1dc181297d48b4d7fb94d2be092f9f80b840d561b7d53b25d2e00c6ae9e1cac",
+        "size": 1459880320,
+        "pointerSize": 135
+      },
+      "xetHash": "5c7a1137bfd5b43bc2f13e260fb3b99efa80e1e1f39a3fd55b85a34499fc1292",
+      "path": "MiniCPM-OCR-Jev-Q5_1.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "55c7f49b2f021316c5038b25600f1b7fb066843f",
+      "size": 1411129728,
+      "lfs": {
+        "oid": "cd77ea2abd61272fd049614999e609883fdd37d8399f01023e79b4676fdaf03b",
+        "size": 1411129728,
+        "pointerSize": 135
+      },
+      "xetHash": "71e305a9e579461d43bdb686f6b382dc5d5f13fa97aaf61abe48e5fa568d2ce7",
+      "path": "MiniCPM-OCR-Jev-Q5_K_M.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "66f37808897fa90a269227e2cb38e2bf34332ba5",
+      "size": 1374085504,
+      "lfs": {
+        "oid": "6e471e6de5f788df2d76e3ce0dbb45c636dd5ac4ef1e96361bde3c0917511b60",
+        "size": 1374085504,
+        "pointerSize": 135
+      },
+      "xetHash": "dc7a4f1cbe28c96ac6e330517d7a56d48f25faafd917d239a24be07e6a31a30a",
+      "path": "MiniCPM-OCR-Jev-Q5_K_S.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "9460c3ca0905900bbbbd732a2f4019570ce88a4e",
+      "size": 1556399488,
+      "lfs": {
+        "oid": "8e98ff5a8323b3a8ea704b55b63155bf2ee06a20236dce5a892cbbc997768472",
+        "size": 1556399488,
+        "pointerSize": 135
+      },
+      "xetHash": "3e5e0306cec0936a7a25ccc3967074d779f7889450784ed1830c9246448f1dab",
+      "path": "MiniCPM-OCR-Jev-Q6_K.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "2fe8ef54f4b52405cc81fa0db1bf046052504a0b",
+      "size": 2012021120,
+      "lfs": {
+        "oid": "7e5227dd810ab20c56076750cb8eeb9bbe3ea52d1b84263975ba64566e30a746",
+        "size": 2012021120,
+        "pointerSize": 135
+      },
+      "xetHash": "14a344b4a94e76b8bec43b5466f09951af14201c637bfb48be083ae096e63ae1",
+      "path": "MiniCPM-OCR-Jev-Q8_0.gguf"
+    },
+    {
+      "type": "file",
+      "oid": "90c2b438fa6e8d47d3201bce0d886c64203f4e47",
+      "size": 3368,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "6ae6119322beea7173aa1f72d541a2e6835922c1",
+      "size": 671372416,
+      "lfs": {
+        "oid": "cad9364b900f79a90c12e371aa07a7cb901966c9f673262379c31b051eeb313a",
+        "size": 671372416,
+        "pointerSize": 134
+      },
+      "xetHash": "86d1793c978c9f252e940687f117a79e6698bb47787d183dfefd8ce88699356e",
+      "path": "mmproj-model-f16.gguf"
+    }
+  ]
+}

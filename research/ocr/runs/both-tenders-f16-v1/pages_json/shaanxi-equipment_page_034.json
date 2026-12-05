@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "page_index": 33
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 第三章 评审办法及标准\n\n## 一、评审办法\n\n按照《中华人民共和国政府采购法》和《中华人民共和国政府采购法实施条例》及《政府采购货物和服务招标投标管理办法》（财政部令第87号）等相关法律法规，本次评审采用综合评分法，是指投标文件满足招标文件全部实质性要求，且按照评审因素的量化指标评审得分最高的投标人为中标候选人的评标方法。\n\n## 二、评标程序\n\n开标（签到、解密）后，按照资格性审查、符合性审查、综合评估打分、推荐中标候选人名单的工作程序进行评审。在上一步评审中投标人被按无效投标处理的投标人，不进入下一步的评审。\n\n## （一）资格审查\n\n## 资格审查标准\n\n<table><tr><td>序号</td><td>资格审查项</td><td>通过条件</td><td>评审依据</td><td>备注</td></tr><tr><td>1</td><td>营业执照等主体资格证明文件</td><td>具有独立承担民事责任能力的法人、其他组织或自然人</td><td>企业法人应提供有效的营业执照副本及2023年企业年度报告书;其他组织应提供合法有效的登记证明文件;自然人参与的提供其身份证。(扫描件加盖企业公章)</td><td></td></tr><tr><td>2</td><td>财务状况报告</td><td>财务状况良好</td><td>提供2023年度财务审计报告(包括审计报告、资产负债表、利润表、现金流量表,成立时间至提交投标文件截止时间不足一年的可提供成立后任意时段的资产负债表)或银行出具的开标时间前三个月内资信证明。其他组织和自然人提供银行出具的开标时间前三个月内资信证明。(扫描件加盖企业公章)</td><td></td></tr><tr><td>3</td><td>设备和专业技术能力</td><td>具有履行合同所需的设备和专业技术能力</td><td>提供具有履行合同所必需的设备和专业技术能力的承诺(格式自拟)。</td><td></td></tr></table>"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          116
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            116
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          399,
+          161,
+          768,
+          199
+        ],
+        "regions": [
+          [
+            399,
+            161,
+            768,
+            199
+          ]
+        ],
+        "content": "第三章 评审办法及标准",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "paragraph_title",
+        "bbox": [
+          193,
+          240,
+          375,
+          273
+        ],
+        "regions": [
+          [
+            193,
+            240,
+            375,
+            273
+          ]
+        ],
+        "content": "一、评审办法",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          135,
+          310,
+          1033,
+          545
+        ],
+        "regions": [
+          [
+            135,
+            310,
+            1033,
+            545
+          ]
+        ],
+        "content": "按照《中华人民共和国政府采购法》和《中华人民共和国政府采购法实施条例》及《政府采购货物和服务招标投标管理办法》（财政部令第87号）等相关法律法规，本次评审采用综合评分法，是指投标文件满足招标文件全部实质性要求，且按照评审因素的量化指标评审得分最高的投标人为中标候选人的评标方法。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "paragraph_title",
+        "bbox": [
+          193,
+          559,
+          376,
+          593
+        ],
+        "regions": [
+          [
+            193,
+            559,
+            376,
+            593
+          ]
+        ],
+        "content": "二、评标程序",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          135,
+          609,
+          1032,
+          745
+        ],
+        "regions": [
+          [
+            135,
+            609,
+            1032,
+            745
+          ]
+        ],
+        "content": "开标（签到、解密）后，按照资格性审查、符合性审查、综合评估打分、推荐中标候选人名单的工作程序进行评审。在上一步评审中投标人被按无效投标处理的投标人，不进入下一步的评审。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "paragraph_title",
+        "bbox": [
+          522,
+          757,
+          720,
+          791
+        ],
+        "regions": [
+          [
+            522,
+            757,
+            720,
+            791
+          ]
+        ],
+        "content": "（一）资格审查",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "paragraph_title",
+        "bbox": [
+          138,
+          815,
+          317,
+          851
+        ],
+        "regions": [
+          [
+            138,
+            815,
+            317,
+            851
+          ]
+        ],
+        "content": "资格审查标准",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "table",
+        "bbox": [
+          133,
+          868,
+          1058,
+          1504
+        ],
+        "regions": [
+          [
+            133,
+            868,
+            1058,
+            1504
+          ]
+        ],
+        "content": "<table><tr><td>序号</td><td>资格审查项</td><td>通过条件</td><td>评审依据</td><td>备注</td></tr><tr><td>1</td><td>营业执照等主体资格证明文件</td><td>具有独立承担民事责任能力的法人、其他组织或自然人</td><td>企业法人应提供有效的营业执照副本及2023年企业年度报告书;其他组织应提供合法有效的登记证明文件;自然人参与的提供其身份证。(扫描件加盖企业公章)</td><td></td></tr><tr><td>2</td><td>财务状况报告</td><td>财务状况良好</td><td>提供2023年度财务审计报告(包括审计报告、资产负债表、利润表、现金流量表,成立时间至提交投标文件截止时间不足一年的可提供成立后任意时段的资产负债表)或银行出具的开标时间前三个月内资信证明。其他组织和自然人提供银行出具的开标时间前三个月内资信证明。(扫描件加盖企业公章)</td><td></td></tr><tr><td>3</td><td>设备和专业技术能力</td><td>具有履行合同所需的设备和专业技术能力</td><td>提供具有履行合同所必需的设备和专业技术能力的承诺(格式自拟)。</td><td></td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "number",
+        "bbox": [
+          520,
+          1563,
+          670,
+          1585
+        ],
+        "regions": [
+          [
+            520,
+            1563,
+            670,
+            1585
+          ]
+        ],
+        "content": "第32页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 4029,
+    "completion_tokens": 372,
+    "total_tokens": 4401
+  }
+}

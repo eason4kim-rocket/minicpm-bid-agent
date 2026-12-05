@@ -1,0 +1,305 @@
+{
+  "image_id": "shaanxi-equipment_page_082",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_082",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 81
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        431,
+        237,
+        769,
+        277
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "资格响应文件编制说明",
+      "raw_content": "资格响应文件编制说明",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        134,
+        308,
+        1033,
+        444
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "1、投标人应按照投标文件“第二章4.2.2资格响应文件”编制要求提供全部资格证明文件（逐页电子签章）。缺少其中任何一项，其投标文件将被视为无效文件。",
+      "raw_content": "1、投标人应按照投标文件“第二章4.2.2资格响应文件”编制要求提供全部资格证明文件（逐页电子签章）。缺少其中任何一项，其投标文件将被视为无效文件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 41
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        134,
+        451,
+        1032,
+        567
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "2、其中，《法定代表人授权委托书》、《投标人书面声明函》、《投标人企业关系关联承诺书》、《榆林市政府采购供应商信用承诺书》、须按下文给定附件格式填写，否则按无效处理。",
+      "raw_content": "2、其中，《法定代表人授权委托书》、《投标人书面声明函》、《投标人企业关系关联承诺书》、《榆林市政府采购供应商信用承诺书》、须按下文给定附件格式填写，否则按无效处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 46
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        135,
+        578,
+        1031,
+        666
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "3、特别说明，法定代表人亲自参加开标的，可不提供法定代表人授权委托书，但须提供其本人身份证（正反面）复印件。",
+      "raw_content": "3、特别说明，法定代表人亲自参加开标的，可不提供法定代表人授权委托书，但须提供其本人身份证（正反面）复印件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 29
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        136,
+        679,
+        1029,
+        764
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "4、设备和专业技术能力承诺书为具有履行合同所必需的设备和专业技术能力的承诺，格式由投标人自拟。",
+      "raw_content": "4、设备和专业技术能力承诺书为具有履行合同所必需的设备和专业技术能力的承诺，格式由投标人自拟。",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        189,
+        778,
+        576,
+        814
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "5、资格响应文件装订顺序为：",
+      "raw_content": "5、资格响应文件装订顺序为：",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        204,
+        827,
+        648,
+        866
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "(1) 营业执照等主体资格证明文件",
+      "raw_content": "(1) 营业执照等主体资格证明文件",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        206,
+        877,
+        449,
+        916
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "(2) 财务状况报告",
+      "raw_content": "(2) 财务状况报告",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        206,
+        927,
+        618,
+        966
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "(3) 设备和专业技术能力承诺书",
+      "raw_content": "(3) 设备和专业技术能力承诺书",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        207,
+        977,
+        449,
+        1015
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "(4) 社保缴纳证明",
+      "raw_content": "(4) 社保缴纳证明",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        208,
+        1027,
+        449,
+        1065
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "(5) 税收缴纳证明",
+      "raw_content": "(5) 税收缴纳证明",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        208,
+        1077,
+        706,
+        1116
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "(6) 投标人书面声明函及信用查询记录",
+      "raw_content": "(6) 投标人书面声明函及信用查询记录",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        208,
+        1127,
+        448,
+        1166
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "(7) 身份证明文件",
+      "raw_content": "(7) 身份证明文件",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        208,
+        1177,
+        420,
+        1215
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "(8) 信用承诺书",
+      "raw_content": "(8) 信用承诺书",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        208,
+        1226,
+        619,
+        1266
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "(9) 投标人企业关系关联承诺书",
+      "raw_content": "(9) 投标人企业关系关联承诺书",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        207,
+        1277,
+        635,
+        1316
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "(10) 纸质版响应文件邮寄回执单",
+      "raw_content": "(10) 纸质版响应文件邮寄回执单",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "number",
+      "order": 17,
+      "bbox": [
+        521,
+        1562,
+        670,
+        1585
+      ],
+      "crop_filename": "017_number.png",
+      "status": "ok",
+      "content": "第80页 共113页",
+      "raw_content": "第80页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 资格响应文件编制说明\n\n1、投标人应按照投标文件“第二章4.2.2资格响应文件”编制要求提供全部资格证明文件（逐页电子签章）。缺少其中任何一项，其投标文件将被视为无效文件。\n\n2、其中，《法定代表人授权委托书》、《投标人书面声明函》、《投标人企业关系关联承诺书》、《榆林市政府采购供应商信用承诺书》、须按下文给定附件格式填写，否则按无效处理。\n\n3、特别说明，法定代表人亲自参加开标的，可不提供法定代表人授权委托书，但须提供其本人身份证（正反面）复印件。\n\n4、设备和专业技术能力承诺书为具有履行合同所必需的设备和专业技术能力的承诺，格式由投标人自拟。\n\n5、资格响应文件装订顺序为：\n\n(1) 营业执照等主体资格证明文件\n\n(2) 财务状况报告\n\n(3) 设备和专业技术能力承诺书\n\n(4) 社保缴纳证明\n\n(5) 税收缴纳证明\n\n(6) 投标人书面声明函及信用查询记录\n\n(7) 身份证明文件\n\n(8) 信用承诺书\n\n(9) 投标人企业关系关联承诺书\n\n(10) 纸质版响应文件邮寄回执单",
+  "result_stage": "infer_final"
+}

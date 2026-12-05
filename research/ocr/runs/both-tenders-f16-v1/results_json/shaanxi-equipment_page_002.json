@@ -1,0 +1,49 @@
+{
+  "image_id": "shaanxi-equipment_page_002",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_002",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 1
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        529,
+        154,
+        665,
+        207
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "目录",
+      "raw_content": "目录",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    },
+    {
+      "label": "content",
+      "order": 1,
+      "bbox": [
+        196,
+        291,
+        675,
+        807
+      ],
+      "crop_filename": "001_content.png",
+      "status": "ok",
+      "content": "第一章 招标公告\n\n第二章 投标人须知\n\n第三章 评审办法及标准\n\n第四章 招标内容及采购要求\n\n第五章 商务及合同主要条款\n\n第六章 投标文件构成及格式\n\n第七章 封袋正面标识样式",
+      "raw_content": "第一章 招标公告  \n第二章 投标人须知  \n第三章 评审办法及标准  \n第四章 招标内容及采购要求  \n第五章 商务及合同主要条款  \n第六章 投标文件构成及格式  \n第七章 封袋正面标识样式",
+      "inline_formula_mixed": false,
+      "output_token_count": 47
+    }
+  ],
+  "markdown": "## 目录\n\n第一章 招标公告\n\n第二章 投标人须知\n\n第三章 评审办法及标准\n\n第四章 招标内容及采购要求\n\n第五章 商务及合同主要条款\n\n第六章 投标文件构成及格式\n\n第七章 封袋正面标识样式",
+  "result_stage": "infer_final"
+}

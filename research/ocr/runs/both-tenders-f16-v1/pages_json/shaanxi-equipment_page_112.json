@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "page_index": 111
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 监狱企业证明函\n\n根据财政部、司法部《关于政府采购支持监狱企业发展有关问题的通知》（财库〔2014〕68号）的规定，监狱企业是指由司法部认定的为罪犯、戒毒人员提供生产项目和劳动对象，且全部产权属于司法部监狱管理局、戒毒管理局、直属煤矿管理局，各省、自治区、直辖市监狱管理局、戒毒管理局，各地（设区的市）监狱、强制隔离戒毒所、戒毒康复所，以及新疆生产建设兵团监狱管理局、戒毒管理局的企业。\n\n监狱企业参加政府采购活动时，应当提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          486,
+          163,
+          704,
+          198
+        ],
+        "regions": [
+          [
+            486,
+            163,
+            704,
+            198
+          ]
+        ],
+        "content": "监狱企业证明函",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          134,
+          234,
+          1047,
+          518
+        ],
+        "regions": [
+          [
+            134,
+            234,
+            1047,
+            518
+          ]
+        ],
+        "content": "根据财政部、司法部《关于政府采购支持监狱企业发展有关问题的通知》（财库〔2014〕68号）的规定，监狱企业是指由司法部认定的为罪犯、戒毒人员提供生产项目和劳动对象，且全部产权属于司法部监狱管理局、戒毒管理局、直属煤矿管理局，各省、自治区、直辖市监狱管理局、戒毒管理局，各地（设区的市）监狱、强制隔离戒毒所、戒毒康复所，以及新疆生产建设兵团监狱管理局、戒毒管理局的企业。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          137,
+          533,
+          1042,
+          619
+        ],
+        "regions": [
+          [
+            137,
+            533,
+            1042,
+            619
+          ]
+        ],
+        "content": "监狱企业参加政府采购活动时，应当提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "footnote",
+        "bbox": [
+          173,
+          1436,
+          443,
+          1460
+        ],
+        "regions": [
+          [
+            173,
+            1436,
+            443,
+            1460
+          ]
+        ],
+        "content": "备注：非监狱企业不提供此证明。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          680,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            680,
+            1585
+          ]
+        ],
+        "content": "第110页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2424,
+    "completion_tokens": 178,
+    "total_tokens": 2602
+  }
+}

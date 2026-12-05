@@ -1,0 +1,162 @@
+{
+  "source_id": "shaanxi-equipment",
+  "first_pdf_page": 55,
+  "last_pdf_page": 72,
+  "seconds": 70.25162154191639,
+  "raw_output": "```json\n{\n  \"items\": [\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"质保期内免费质保和服务\",\n      \"condition\": \"适用所有货物\",\n      \"materials\": [],\n      \"consequence\": \"不满足将导致投标无效\",\n      \"pdf_pages\": [71],\n      \"quote\": \"质保期内，供应商对所供所有货物免费进行质保和服务。\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"提供售后服务方案\",\n      \"condition\": \"适用所有货物\",\n      \"materials\": [],\n      \"consequence\": \"不满足将导致投标无效\",\n      \"pdf_pages\": [71],\n      \"quote\": \"提供至少包括售后服务承诺、售后服务体系、服务内容、故障处理等在内的售后服务方案。\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"提供安装调试和培训服务\",\n      \"condition\": \"适用所有货物\",\n      \"materials\": [],\n      \"consequence\": \"不满足将导致投标无效\",\n      \"pdf_pages\": [70, 71],\n      \"quote\": \"供应商应配合采购人的时限要求，负责在现场对产品进行安装、调试和试运行，直至验收合格。供货商免费给使用单位技术管理人员就产品的安装和应用进行培训和辅导。\"\n    },\n    {\n      \"category\": \"技术参数\",\n      \"requirement\": \"★参数须提供佐证材料\",\n      \"condition\": \"所有★标技术参数\",\n      \"materials\": [\"佐证材料\"],\n      \"consequence\": \"不满足将导致不予计分\",\n      \"pdf_pages\": [60],\n      \"quote\": \"★标12项技术参数不接受负偏离\"\n    },\n    {\n      \"category\": \"技术参数\",\n      \"requirement\": \"▲参数有正偏离须提供佐证材料\",\n      \"condition\": \"所有▲标重要技术参数\",\n      \"materials\": [\"佐证材料\"],\n      \"consequence\": \"不满足将导致不予计分\",\n      \"pdf_pages\": [60],\n      \"quote\": \"▲标8项为重要技术参数需在偏离表中逐项响应，正偏离须提供佐证材料方可加分。\"\n    },\n    {\n      \"category\": \"技术参数\",\n      \"requirement\": \"提供合法来源渠道证明文件\",\n      \"condition\": \"所有产品\",\n      \"materials\": [\"销售协议、代理协议、原厂授权等\"],\n      \"consequence\": \"不满足将导致不予计分\",\n      \"pdf_pages\": [70],\n      \"quote\": \"产品的合法来源渠道证明文件（如：销售协议、代理协议、原厂授权等）\"\n    },\n    {\n      \"category\": \"技术参数\",\n      \"requirement\": \"提供节能产品认证证书\",\n      \"condition\": \"涉及电脑、液晶显示器\",\n      \"materials\": [\"认证证书\"],\n      \"consequence\": \"不满足将导致按无效投标处理\",\n      \"pdf_pages\": [70],\n      \"quote\": \"采购清单中的涉及的电脑、液晶显示器为强制节能产品，投标人须提供国家确定的认证机构出具的、处于有效期内的节能产品认证证书\"\n    },\n    {\n      \"category\": \"技术参数\",\n      \"requirement\": \"提供环境标志产品认证证书\",\n      \"condition\": \"产品为环境标志产品政府采购品目清单内\",\n      \"materials\": [\"认证证书\"],\n      \"consequence\": \"不满足将导致不得分\",\n      \"pdf_pages\": [70],\n      \"quote\": \"供应商所投产品为“环境标志产品政府采购品目清单”内的，提供该产品的中国环境标志产品认证证书\"\n    },\n    {\n      \"category\": \"技术参数\",\n      \"requirement\": \"与一体机为同一品牌\",\n      \"condition\": \"白板软件及教学数据分析管理平台\",\n      \"materials\": [],\n      \"consequence\": \"不满足将导致投标无效\",\n      \"pdf_pages\": [64, 66],\n      \"quote\": \"为保证软件稳定性，需与一体机为同一品牌。\"\n    },\n    {\n      \"category\": \"技术参数\",\n      \"requirement\": \"提供技术指标偏离表\",\n      \"condition\": \"所有参数\",\n      \"materials\": [\"第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等\"],\n      \"consequence\": \"不满足将导致不予计分\",\n      \"pdf_pages\": [70],\n      \"quote\": \"佐证材料附于投标文件《技术指标偏离表》后，并按采购清单标明序号\"\n    }\n  ],\n  \"more_requirements_possible\": true\n}\n```",
+  "parsed": {
+    "items": [
+      {
+        "category": "商务履约",
+        "requirement": "质保期内免费质保和服务",
+        "condition": "适用所有货物",
+        "materials": [],
+        "consequence": "不满足将导致投标无效",
+        "pdf_pages": [
+          71
+        ],
+        "quote": "质保期内，供应商对所供所有货物免费进行质保和服务。"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "提供售后服务方案",
+        "condition": "适用所有货物",
+        "materials": [],
+        "consequence": "不满足将导致投标无效",
+        "pdf_pages": [
+          71
+        ],
+        "quote": "提供至少包括售后服务承诺、售后服务体系、服务内容、故障处理等在内的售后服务方案。"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "提供安装调试和培训服务",
+        "condition": "适用所有货物",
+        "materials": [],
+        "consequence": "不满足将导致投标无效",
+        "pdf_pages": [
+          70,
+          71
+        ],
+        "quote": "供应商应配合采购人的时限要求，负责在现场对产品进行安装、调试和试运行，直至验收合格。供货商免费给使用单位技术管理人员就产品的安装和应用进行培训和辅导。"
+      },
+      {
+        "category": "技术参数",
+        "requirement": "★参数须提供佐证材料",
+        "condition": "所有★标技术参数",
+        "materials": [
+          "佐证材料"
+        ],
+        "consequence": "不满足将导致不予计分",
+        "pdf_pages": [
+          60
+        ],
+        "quote": "★标12项技术参数不接受负偏离"
+      },
+      {
+        "category": "技术参数",
+        "requirement": "▲参数有正偏离须提供佐证材料",
+        "condition": "所有▲标重要技术参数",
+        "materials": [
+          "佐证材料"
+        ],
+        "consequence": "不满足将导致不予计分",
+        "pdf_pages": [
+          60
+        ],
+        "quote": "▲标8项为重要技术参数需在偏离表中逐项响应，正偏离须提供佐证材料方可加分。"
+      },
+      {
+        "category": "技术参数",
+        "requirement": "提供合法来源渠道证明文件",
+        "condition": "所有产品",
+        "materials": [
+          "销售协议、代理协议、原厂授权等"
+        ],
+        "consequence": "不满足将导致不予计分",
+        "pdf_pages": [
+          70
+        ],
+        "quote": "产品的合法来源渠道证明文件（如：销售协议、代理协议、原厂授权等）"
+      },
+      {
+        "category": "技术参数",
+        "requirement": "提供节能产品认证证书",
+        "condition": "涉及电脑、液晶显示器",
+        "materials": [
+          "认证证书"
+        ],
+        "consequence": "不满足将导致按无效投标处理",
+        "pdf_pages": [
+          70
+        ],
+        "quote": "采购清单中的涉及的电脑、液晶显示器为强制节能产品，投标人须提供国家确定的认证机构出具的、处于有效期内的节能产品认证证书"
+      },
+      {
+        "category": "技术参数",
+        "requirement": "提供环境标志产品认证证书",
+        "condition": "产品为环境标志产品政府采购品目清单内",
+        "materials": [
+          "认证证书"
+        ],
+        "consequence": "不满足将导致不得分",
+        "pdf_pages": [
+          70
+        ],
+        "quote": "供应商所投产品为“环境标志产品政府采购品目清单”内的，提供该产品的中国环境标志产品认证证书"
+      },
+      {
+        "category": "技术参数",
+        "requirement": "与一体机为同一品牌",
+        "condition": "白板软件及教学数据分析管理平台",
+        "materials": [],
+        "consequence": "不满足将导致投标无效",
+        "pdf_pages": [
+          64,
+          66
+        ],
+        "quote": "为保证软件稳定性，需与一体机为同一品牌。"
+      },
+      {
+        "category": "技术参数",
+        "requirement": "提供技术指标偏离表",
+        "condition": "所有参数",
+        "materials": [
+          "第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等"
+        ],
+        "consequence": "不满足将导致不予计分",
+        "pdf_pages": [
+          70
+        ],
+        "quote": "佐证材料附于投标文件《技术指标偏离表》后，并按采购清单标明序号"
+      }
+    ],
+    "more_requirements_possible": true
+  },
+  "error": null,
+  "output_tokens": 1004,
+  "hit_token_limit": false,
+  "ocr_input_hashes": {
+    "shaanxi-equipment_page_055.json": "e6273d1871004e0a0a13c8ca409b13ec6149b72c87c0a7ffcf230cf469d9eae4",
+    "shaanxi-equipment_page_056.json": "e6a3e92c97f629c1d40b546166ae239acc967a95615d974b688e66c68cb5212a",
+    "shaanxi-equipment_page_057.json": "73af4d33855850a7644989deb325529fb2caf56531b98c0b9dd173a29b0f1117",
+    "shaanxi-equipment_page_058.json": "2b821a2ed40f020db972e76816005f10933f502f87b5acaf3b5e372eac6cdde5",
+    "shaanxi-equipment_page_059.json": "dc163e7501ee64c4c10e32a727034fe776ac8cd88833f80da823f1d310b2acff",
+    "shaanxi-equipment_page_060.json": "43401e313ef6cb4cf6ebe6c77f363857615d04cc039a40b1e3f7fa3b96bbb788",
+    "shaanxi-equipment_page_061.json": "68cf3ce9ac8dad19ef3089206fbdbf86aeacfb47ff811dfbb52d506bc6855123",
+    "shaanxi-equipment_page_062.json": "e8dd60862d4b829ef7488cfed707ef5526ed51c8cacec58768fb6f5558e723f1",
+    "shaanxi-equipment_page_063.json": "d9b5f7db1defac273e9c891e9639861053747a0be9c28c90d7de034d88edb198",
+    "shaanxi-equipment_page_064.json": "c7acc47d8327f824cd2095706f3cefc48ea9c5498dd17d001fdf1e3268a45bcd",
+    "shaanxi-equipment_page_065.json": "39f0c3bfc0adf783b499e62821ebc12343b12a0da79115465bd27a2f3860b222",
+    "shaanxi-equipment_page_066.json": "1acb2f678c866e6f7e478458a0e4e45e1961ca118179136d97d1327693132f14",
+    "shaanxi-equipment_page_067.json": "5e0daed0942126980104b513372f58503771b8ccfac18b5afca07436cada8bd2",
+    "shaanxi-equipment_page_068.json": "0ae04f019b05c9f7e5d51db621aa00e4049bfff858e57fca1a80c30d576e0ebe",
+    "shaanxi-equipment_page_069.json": "5bae302a31adfe404f8aae82bd6946d6196a9addbab203204c7f1f2b8c4d69ca",
+    "shaanxi-equipment_page_070.json": "9a5bca9923fc2f563b88fef38698cc3b4c327231569ac748faeb2a66bffef8e8",
+    "shaanxi-equipment_page_071.json": "b75d82c01b65a5133078157032024dd545aa2417452a75a90025341c846e4ba2",
+    "shaanxi-equipment_page_072.json": "c0eb0c26c862f07a27470b183f6a802809ef8be4ebac348c23a34d6e12f27c33"
+  },
+  "prompt_sha256": "21f3c27f983753fe0f961cc62684dbb9c4f45721aa0ff1487361e00d9085540c",
+  "status": "unreviewed_model_draft",
+  "scope": "Key business requirements only; detailed product parameters remain in OCR source; no complete-recall claim"
+}

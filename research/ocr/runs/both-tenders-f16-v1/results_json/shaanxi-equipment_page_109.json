@@ -1,0 +1,273 @@
+{
+  "image_id": "shaanxi-equipment_page_109",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_109",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 108
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "doc_title",
+      "order": 1,
+      "bbox": [
+        428,
+        193,
+        748,
+        229
+      ],
+      "crop_filename": "001_doc_title.png",
+      "status": "ok",
+      "content": "中小企业声明函（格式）",
+      "raw_content": "中小企业声明函（格式）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        135,
+        246,
+        1053,
+        430
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "本公司郑重声明，根据《政府采购促进中小企业发展管理办法》（财库[2020]46号）的规定，本公司参加____（采购人单位名称）____的____（项目名称）____（项目编号：____）第____标段采购活动，提供的货物全部由符合政策要求的中小企业制造。相关企业的具体情况如下：",
+      "raw_content": "本公司郑重声明，根据《政府采购促进中小企业发展管理办法》（财库[2020]46号）的规定，本公司参加____（采购人单位名称）____的____（项目名称）____（项目编号：____）第____标段采购活动，提供的货物全部由符合政策要求的中小企业制造。相关企业的具体情况如下：",
+      "inline_formula_mixed": false,
+      "output_token_count": 72
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        137,
+        446,
+        1051,
+        580
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "1. ____（标的名称）____，属于____（采购文件中明确的所属行业）____行业；制造商为____（企业名称）____，从业人员____人，营业收入为____万元，资产总额为____万元 $^{1}$ ，属于____（中型企业、小型企业、微型企业）；",
+      "raw_content": "1. ____（标的名称）____，属于____（采购文件中明确的所属行业）____行业；制造商为____（企业名称）____，从业人员____人，营业收入为____万元，资产总额为____万元 \\( ^{1} \\) ，属于____（中型企业、小型企业、微型企业）；",
+      "inline_formula_mixed": false,
+      "output_token_count": 64
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        594,
+        1052,
+        730
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "2.____（标的名称）____，属于____（采购文件中明确的所属行业）____行业；制造商为____（企业名称），从业人员____人，营业收入为____万元，资产总额为____万元 $^{1}$ ，属于____（中型企业、小型企业、微型企业）；",
+      "raw_content": "2.____（标的名称）____，属于____（采购文件中明确的所属行业）____行业；制造商为____（企业名称），从业人员____人，营业收入为____万元，资产总额为____万元 \\( ^{1} \\) ，属于____（中型企业、小型企业、微型企业）；",
+      "inline_formula_mixed": false,
+      "output_token_count": 62
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        138,
+        778,
+        1050,
+        851
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "以上企业，不属于大企业的分支机构，不存在控股股东为大企业情形，也不存在与大企业的负责人为同一人的情形。",
+      "raw_content": "以上企业，不属于大企业的分支机构，不存在控股股东为大企业情形，也不存在与大企业的负责人为同一人的情形。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        866,
+        1051,
+        947
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "本公司对上述声明内容的真实性负责。如有虚假，将依法承担相应责任。",
+      "raw_content": "本公司对上述声明内容的真实性负责。如有虚假，将依法承担相应责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "paragraph_title",
+      "order": 7,
+      "bbox": [
+        137,
+        1016,
+        410,
+        1048
+      ],
+      "crop_filename": "007_paragraph_title.png",
+      "status": "ok",
+      "content": "供应商全称：（公章）",
+      "raw_content": "供应商全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        137,
+        1104,
+        548,
+        1137
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "法定代表人或授权代表（签字）：",
+      "raw_content": "法定代表人或授权代表（签字）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        1198,
+        566,
+        1222
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "备注：1、本函应按照采购清单对所有标的逐条声明。",
+      "raw_content": "备注：1、本函应按照采购清单对所有标的逐条声明。",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "paragraph_title",
+      "order": 10,
+      "bbox": [
+        783,
+        1156,
+        980,
+        1186
+      ],
+      "crop_filename": "010_paragraph_title.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        198,
+        1235,
+        969,
+        1259
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "2、 $^{1}$ 从业人员、营业收入、资产总额填报上一年度数据，无上一年度数据的新成立企业可不填报；",
+      "raw_content": "2、 \\( ^{1} \\) 从业人员、营业收入、资产总额填报上一年度数据，无上一年度数据的新成立企业可不填报；",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        136,
+        1274,
+        1049,
+        1375
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "3、填写前请认真阅读《工业和信息化部、国家统计局、国家发展和改革委员会、财政部关于印发中小企业划型标准规定的通知》（工信部联企业[2011]300号）和《财政部 工业和信息化部关于印发政府采购促进中小企业发展管理办法的通知》(财库[2020]46号)相关规定；",
+      "raw_content": "3、填写前请认真阅读《工业和信息化部、国家统计局、国家发展和改革委员会、财政部关于印发中小企业划型标准规定的通知》（工信部联企业[2011]300号）和《财政部 工业和信息化部关于印发政府采购促进中小企业发展管理办法的通知》(财库[2020]46号)相关规定；",
+      "inline_formula_mixed": false,
+      "output_token_count": 73
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        137,
+        1388,
+        1046,
+        1450
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "4、成交供应商享受中小企业扶持政策的，采购人、采购代理机构将随成交结果公开成交供应商的《中小企业声明函》，接受社会监督；",
+      "raw_content": "4、成交供应商享受中小企业扶持政策的，采购人、采购代理机构将随成交结果公开成交供应商的《中小企业声明函》，接受社会监督；",
+      "inline_formula_mixed": false,
+      "output_token_count": 32
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        198,
+        1464,
+        494,
+        1488
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "5、供应商非中小微企业不提供此函。",
+      "raw_content": "5、供应商非中小微企业不提供此函。",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "number",
+      "order": 15,
+      "bbox": [
+        521,
+        1563,
+        679,
+        1585
+      ],
+      "crop_filename": "015_number.png",
+      "status": "ok",
+      "content": "第107页 共113页",
+      "raw_content": "第107页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    }
+  ],
+  "markdown": "# 中小企业声明函（格式）\n\n本公司郑重声明，根据《政府采购促进中小企业发展管理办法》（财库[2020]46号）的规定，本公司参加____（采购人单位名称）____的____（项目名称）____（项目编号：____）第____标段采购活动，提供的货物全部由符合政策要求的中小企业制造。相关企业的具体情况如下：\n\n1. ____（标的名称）____，属于____（采购文件中明确的所属行业）____行业；制造商为____（企业名称）____，从业人员____人，营业收入为____万元，资产总额为____万元 $^{1}$ ，属于____（中型企业、小型企业、微型企业）；\n\n2.____（标的名称）____，属于____（采购文件中明确的所属行业）____行业；制造商为____（企业名称），从业人员____人，营业收入为____万元，资产总额为____万元 $^{1}$ ，属于____（中型企业、小型企业、微型企业）；\n\n以上企业，不属于大企业的分支机构，不存在控股股东为大企业情形，也不存在与大企业的负责人为同一人的情形。\n\n本公司对上述声明内容的真实性负责。如有虚假，将依法承担相应责任。\n\n## 供应商全称：（公章）\n\n法定代表人或授权代表（签字）：\n\n备注：1、本函应按照采购清单对所有标的逐条声明。\n\n## 年 月 日\n\n2、 $^{1}$ 从业人员、营业收入、资产总额填报上一年度数据，无上一年度数据的新成立企业可不填报；\n\n3、填写前请认真阅读《工业和信息化部、国家统计局、国家发展和改革委员会、财政部关于印发中小企业划型标准规定的通知》（工信部联企业[2011]300号）和《财政部 工业和信息化部关于印发政府采购促进中小企业发展管理办法的通知》(财库[2020]46号)相关规定；\n\n4、成交供应商享受中小企业扶持政策的，采购人、采购代理机构将随成交结果公开成交供应商的《中小企业声明函》，接受社会监督；\n\n5、供应商非中小微企业不提供此函。",
+  "result_stage": "infer_final"
+}

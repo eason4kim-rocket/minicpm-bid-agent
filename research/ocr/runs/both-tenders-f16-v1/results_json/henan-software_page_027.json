@@ -1,0 +1,225 @@
+{
+  "image_id": "henan-software_page_027",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_027",
+    "original_stem": "henan-software",
+    "page_index": 26
+  },
+  "crop_blocks": [
+    {
+      "label": "table",
+      "order": 0,
+      "bbox": [
+        91,
+        138,
+        1094,
+        964
+      ],
+      "crop_filename": "000_table.png",
+      "status": "ok",
+      "content": "<table><tr><td></td><td>培训方案（5分）</td><td>针对操作培训和维护培训及提供其他形式培训的情况，具体至方式、内容、地点、时间、准备资料、承诺达到的效果等因素进行评审：\n优秀（5分），良好（3分），一般（1分），不提供不得分。</td></tr><tr><td rowspan=\"4\">2.2.2（3）综合部分（20分）</td><td>产品自主知识版权（6分）</td><td>具有医保智能管理、出院费用审核、医保统筹支付对账、物价管理、临床决策、飞行检查等相关著作权，每提供一项得1分，总分6分。\n备注：版权所有人必须与申请人公司名称完全相符，著作权中需包含以上名称，否则不得分。</td></tr><tr><td>业绩（6分）</td><td>投标人近三年完成类似医保相关项目业绩的，每具备一项得2分，最高为6分。\n注：以提供的销售合同、验收报告复印件及合同首款发票为准，合同方必须与投标人名称完全一致。所提供的发票复印件除加盖公章外，还应提供国家税务总局全国增值税发票查验平台（https://inv-veri.chinatax.gov.cn/）查询结果打印件，加盖投标人公章，未提供或证明材料不齐全不得分。</td></tr><tr><td>售后服务（5分）</td><td>针对售后服务及应急服务方案：根据服务方式、现场支持、应急预案水平等方面进行评审。\n优秀（5分），良好（3分），一般（1分），不提供不得分。</td></tr><tr><td>免费质保时间（3分）</td><td>根据投标人承诺的免费质保期。\n免费质保时间四年得1分，五年得2分，六年得3分。</td></tr></table>",
+      "raw_content": "<otsl><ecel><fcel>培训方案（5分）<fcel>针对操作培训和维护培训及提供其他形式培训的情况，具体至方式、内容、地点、时间、准备资料、承诺达到的效果等因素进行评审：\n优秀（5分），良好（3分），一般（1分），不提供不得分。<nl><fcel>2.2.2（3）综合部分（20分）<fcel>产品自主知识版权（6分）<fcel>具有医保智能管理、出院费用审核、医保统筹支付对账、物价管理、临床决策、飞行检查等相关著作权，每提供一项得1分，总分6分。\n备注：版权所有人必须与申请人公司名称完全相符，著作权中需包含以上名称，否则不得分。<nl><ucel><fcel>业绩（6分）<fcel>投标人近三年完成类似医保相关项目业绩的，每具备一项得2分，最高为6分。\n注：以提供的销售合同、验收报告复印件及合同首款发票为准，合同方必须与投标人名称完全一致。所提供的发票复印件除加盖公章外，还应提供国家税务总局全国增值税发票查验平台（https://inv-veri.chinatax.gov.cn/）查询结果打印件，加盖投标人公章，未提供或证明材料不齐全不得分。<nl><ucel><fcel>售后服务（5分）<fcel>针对售后服务及应急服务方案：根据服务方式、现场支持、应急预案水平等方面进行评审。\n优秀（5分），良好（3分），一般（1分），不提供不得分。<nl><ucel><fcel>免费质保时间（3分）<fcel>根据投标人承诺的免费质保期。\n免费质保时间四年得1分，五年得2分，六年得3分。<nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 353
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        182,
+        1013,
+        313,
+        1040
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "1、评标方法",
+      "raw_content": "1、评标方法",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        182,
+        1053,
+        480,
+        1080
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "1.1 本次评标采用综合评分法。",
+      "raw_content": "1.1 本次评标采用综合评分法。",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        136,
+        1094,
+        1054,
+        1201
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "本次评标采用综合评估法。评标委员会对满足招标文件实质性要求的投标文件，按照本章第2.2款规定的评分标准进行打分，并按得分由高到低顺序推荐中标候选人。综合评分相同时，按投标报价由低到高排列；投标报价也相等的，由采购人自行确定。",
+      "raw_content": "本次评标采用综合评估法。评标委员会对满足招标文件实质性要求的投标文件，按照本章第2.2款规定的评分标准进行打分，并按得分由高到低顺序推荐中标候选人。综合评分相同时，按投标报价由低到高排列；投标报价也相等的，由采购人自行确定。",
+      "inline_formula_mixed": false,
+      "output_token_count": 64
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        180,
+        1213,
+        897,
+        1241
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "1.2 经评标委员会初步评审后有效投标不足 3 个的，评标委员会应予废标。",
+      "raw_content": "1.2 经评标委员会初步评审后有效投标不足 3 个的，评标委员会应予废标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "paragraph_title",
+      "order": 5,
+      "bbox": [
+        181,
+        1254,
+        313,
+        1280
+      ],
+      "crop_filename": "005_paragraph_title.png",
+      "status": "ok",
+      "content": "2、评审标准",
+      "raw_content": "2、评审标准",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        181,
+        1294,
+        359,
+        1319
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "2.1 初步评审标准",
+      "raw_content": "2.1 初步评审标准",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        180,
+        1334,
+        588,
+        1360
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "2.1.1 资格评审标准：见评标办法前附表；",
+      "raw_content": "2.1.1 资格评审标准：见评标办法前附表；",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        180,
+        1374,
+        610,
+        1400
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "2.1.2 符合性评审标准：见评标办法前附表。",
+      "raw_content": "2.1.2 符合性评审标准：见评标办法前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        181,
+        1414,
+        432,
+        1440
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "2.2 分值构成与评分标准",
+      "raw_content": "2.2 分值构成与评分标准",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "paragraph_title",
+      "order": 10,
+      "bbox": [
+        181,
+        1454,
+        339,
+        1479
+      ],
+      "crop_filename": "010_paragraph_title.png",
+      "status": "ok",
+      "content": "2.2.1 分值构成",
+      "raw_content": "2.2.1 分值构成",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        193,
+        1493,
+        538,
+        1520
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "（1）商务部分：见评标办法前附表；",
+      "raw_content": "（1）商务部分：见评标办法前附表；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "number",
+      "order": 12,
+      "bbox": [
+        602,
+        1565,
+        625,
+        1584
+      ],
+      "crop_filename": "012_number.png",
+      "status": "ok",
+      "content": "27",
+      "raw_content": "27",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "<table><tr><td></td><td>培训方案（5分）</td><td>针对操作培训和维护培训及提供其他形式培训的情况，具体至方式、内容、地点、时间、准备资料、承诺达到的效果等因素进行评审：\n优秀（5分），良好（3分），一般（1分），不提供不得分。</td></tr><tr><td rowspan=\"4\">2.2.2（3）综合部分（20分）</td><td>产品自主知识版权（6分）</td><td>具有医保智能管理、出院费用审核、医保统筹支付对账、物价管理、临床决策、飞行检查等相关著作权，每提供一项得1分，总分6分。\n备注：版权所有人必须与申请人公司名称完全相符，著作权中需包含以上名称，否则不得分。</td></tr><tr><td>业绩（6分）</td><td>投标人近三年完成类似医保相关项目业绩的，每具备一项得2分，最高为6分。\n注：以提供的销售合同、验收报告复印件及合同首款发票为准，合同方必须与投标人名称完全一致。所提供的发票复印件除加盖公章外，还应提供国家税务总局全国增值税发票查验平台（https://inv-veri.chinatax.gov.cn/）查询结果打印件，加盖投标人公章，未提供或证明材料不齐全不得分。</td></tr><tr><td>售后服务（5分）</td><td>针对售后服务及应急服务方案：根据服务方式、现场支持、应急预案水平等方面进行评审。\n优秀（5分），良好（3分），一般（1分），不提供不得分。</td></tr><tr><td>免费质保时间（3分）</td><td>根据投标人承诺的免费质保期。\n免费质保时间四年得1分，五年得2分，六年得3分。</td></tr></table>\n\n## 1、评标方法\n\n1.1 本次评标采用综合评分法。\n\n本次评标采用综合评估法。评标委员会对满足招标文件实质性要求的投标文件，按照本章第2.2款规定的评分标准进行打分，并按得分由高到低顺序推荐中标候选人。综合评分相同时，按投标报价由低到高排列；投标报价也相等的，由采购人自行确定。\n\n1.2 经评标委员会初步评审后有效投标不足 3 个的，评标委员会应予废标。\n\n## 2、评审标准\n\n2.1 初步评审标准\n\n2.1.1 资格评审标准：见评标办法前附表；\n\n2.1.2 符合性评审标准：见评标办法前附表。\n\n2.2 分值构成与评分标准\n\n## 2.2.1 分值构成\n\n（1）商务部分：见评标办法前附表；",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,225 @@
+{
+  "image_id": "shaanxi-equipment_page_099",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_099",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 98
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        460,
+        152,
+        730,
+        190
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "四、投标人承诺书",
+      "raw_content": "四、投标人承诺书",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        191,
+        207,
+        803,
+        241
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "未签署下列承诺书的，其责任由投标人自行承担。",
+      "raw_content": "未签署下列承诺书的，其责任由投标人自行承担。",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        435,
+        276,
+        768,
+        310
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "（一）质量安全责任承诺书",
+      "raw_content": "（一）质量安全责任承诺书",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        193,
+        326,
+        887,
+        360
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "为保证本采购项目顺利进行，作为投标人，现郑重承诺：",
+      "raw_content": "为保证本采购项目顺利进行，作为投标人，现郑重承诺：",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        136,
+        377,
+        1043,
+        461
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "1、我方投标产品的生产（包括设计、制造、安装、改造、维修等）、投入使用的材料等均完全符合国家现行质量、安全、环保标准和要求。",
+      "raw_content": "1、我方投标产品的生产（包括设计、制造、安装、改造、维修等）、投入使用的材料等均完全符合国家现行质量、安全、环保标准和要求。",
+      "inline_formula_mixed": false,
+      "output_token_count": 35
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        477,
+        1053,
+        611
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "2、我方将严格按照国家现行相关储存、运输、安装调试技术标准及规范、服务标准及规范、施工标准及规范，在规定的时限内，保质、保量完成项目全部内容，并向采购人交付合格产品。",
+      "raw_content": "2、我方将严格按照国家现行相关储存、运输、安装调试技术标准及规范、服务标准及规范、施工标准及规范，在规定的时限内，保质、保量完成项目全部内容，并向采购人交付合格产品。",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        135,
+        626,
+        1053,
+        711
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "3、对于因产品生产质量以及储存、运输、安装调试、服务、施工等过程中产生的任何安全事故，我方承担全部责任。",
+      "raw_content": "3、对于因产品生产质量以及储存、运输、安装调试、服务、施工等过程中产生的任何安全事故，我方承担全部责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        135,
+        727,
+        1052,
+        861
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "4、我方提供的货物、工程、服务等符合现行的国家、行业、地区、企业标准及要求，标准不一致的，以更为严格的为准，我方对提供的货物、工程、服务等的质量、安全、环保等承担全部责任。",
+      "raw_content": "4、我方提供的货物、工程、服务等符合现行的国家、行业、地区、企业标准及要求，标准不一致的，以更为严格的为准，我方对提供的货物、工程、服务等的质量、安全、环保等承担全部责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 51
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        135,
+        976,
+        412,
+        1009
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "投标人全称：（公章）",
+      "raw_content": "投标人全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        136,
+        1025,
+        551,
+        1058
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "法定代表人或授权代表（签字）：",
+      "raw_content": "法定代表人或授权代表（签字）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        875,
+        1076,
+        1050,
+        1109
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 12,
+      "bbox": [
+        521,
+        1563,
+        670,
+        1585
+      ],
+      "crop_filename": "012_number.png",
+      "status": "ok",
+      "content": "第97页 共113页",
+      "raw_content": "第97页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 四、投标人承诺书\n\n未签署下列承诺书的，其责任由投标人自行承担。\n\n## （一）质量安全责任承诺书\n\n为保证本采购项目顺利进行，作为投标人，现郑重承诺：\n\n1、我方投标产品的生产（包括设计、制造、安装、改造、维修等）、投入使用的材料等均完全符合国家现行质量、安全、环保标准和要求。\n\n2、我方将严格按照国家现行相关储存、运输、安装调试技术标准及规范、服务标准及规范、施工标准及规范，在规定的时限内，保质、保量完成项目全部内容，并向采购人交付合格产品。\n\n3、对于因产品生产质量以及储存、运输、安装调试、服务、施工等过程中产生的任何安全事故，我方承担全部责任。\n\n4、我方提供的货物、工程、服务等符合现行的国家、行业、地区、企业标准及要求，标准不一致的，以更为严格的为准，我方对提供的货物、工程、服务等的质量、安全、环保等承担全部责任。\n\n投标人全称：（公章）\n\n法定代表人或授权代表（签字）：\n\n年 月 日",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,20 @@
+{
+  "backend": "mlx",
+  "model": "/Users/eason/Models/minicpm5-2b-12a3808a956f869c767195e9266b59c4d21d92e2",
+  "run_name": "minicpm5-2b-bf16",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "input_manifest": {
+    "created_date": "2026-11-05",
+    "files": {
+      "standard_samples.v0.1.json": "e45aa4574c8d3bc5921841ab53da31c46d425dfa06f202cd4bf71770665cb124",
+      "benchmark.v0.1.json": "d4e0f4a42df67250f09e0ac9a745617cc9616dad584a6219f721a7d72bacde49"
+    },
+    "case_count": 44
+  },
+  "max_tokens": 256,
+  "temperature": 0,
+  "scope": "给定相关原页的局部理解、证据条件判断、要求抽取探针和4页视觉读取；非全标书端到端准确率",
+  "mlx_version": "0.30.4",
+  "mlx_lm_version": "0.30.5",
+  "model_config_sha256": "59613157e5357d62bcb121e04cb90f2170b43d789b142380c12c3d4277d95180"
+}

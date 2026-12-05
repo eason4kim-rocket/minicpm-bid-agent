@@ -1,0 +1,129 @@
+{
+  "image_id": "henan-software_page_042",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_042",
+    "original_stem": "henan-software",
+    "page_index": 41
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        408,
+        155,
+        780,
+        198
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "第六章 投标文件格式",
+      "raw_content": "第六章 投标文件格式",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        542,
+        254,
+        672,
+        287
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "(封面格式)",
+      "raw_content": "(封面格式)",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        382,
+        411,
+        856,
+        449
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "____（项目名称）",
+      "raw_content": "____（项目名称）",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        465,
+        587,
+        819,
+        644
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "投标文件",
+      "raw_content": "投标文件",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        378,
+        1239,
+        853,
+        1272
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "投标人：____（单位电子签章）",
+      "raw_content": "投标人：____（单位电子签章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        258,
+        1277,
+        971,
+        1356
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "法定代表人或其委托代理人：____（电子签名或盖章）\n\n____年____月____日",
+      "raw_content": "法定代表人或其委托代理人：____（电子签名或盖章）\n____年____月____日",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "number",
+      "order": 6,
+      "bbox": [
+        600,
+        1565,
+        626,
+        1585
+      ],
+      "crop_filename": "006_number.png",
+      "status": "ok",
+      "content": "42",
+      "raw_content": "42",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 第六章 投标文件格式\n\n(封面格式)\n\n____（项目名称）\n\n## 投标文件\n\n投标人：____（单位电子签章）\n\n法定代表人或其委托代理人：____（电子签名或盖章）\n\n____年____月____日",
+  "result_stage": "infer_final"
+}

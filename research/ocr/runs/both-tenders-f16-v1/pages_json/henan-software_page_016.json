@@ -1,0 +1,687 @@
+{
+  "metadata": {
+    "page_index": 15
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 1. 总则\n\n## 1.1 项目概况\n\n1.1.1 根据《中华人民共和国政府采购法》等有关法律、法规和规章的规定，本招标项目已具备招标条件，现对本项目进行公开招标。\n\n1.1.2 采购人：见投标人须知前附表。\n\n1.1.3 采购代理机构：见投标人须知前附表。\n\n1.1.4 项目名称：见投标人须知前附表。\n\n1.1.5 招标方式：见投标人须知前附表。\n\n1.1.6 预算价（最高限价）：见投标人须知前附表。\n\n## 1.2 资金来源和落实情况\n\n1.2.1 资金来源及落实情况：见投标人须知前附表。\n\n1.2.2 出资比例：见投标人须知前附表。\n\n## 1.3 采购内容、质量要求、合同履行期限\n\n1.3.1 采购内容：见投标人须知前附表。\n\n1.3.2 质量要求：见投标人须知前附表。\n\n1.3.3 合同履行期限：见投标人须知前附表。\n\n## 1.4 投标人资格要求\n\n1.4.1 投标人资格要求：见投标人须知前附表。\n\n1.4.2 合格的投标供应商不应有违法行为，在近三年内无不良经营行为。投标供应商如果在本次招标投标活动中，被有关管理部门认定有违法行为，采购人有权拒绝其投标、取消其中标资格。投标供应商须在投标文件中提供相关承诺，格式自拟，否则投标将被否决。\n\n1.4.3 投标人不得存在下列情形：\n\n（1）为采购人不具有独立法人资格的附属机构（单位）；\n\n(2) 被责令停业的;\n\n（3）被暂停或取消投标资格的；\n\n（4）财产被接管或冻结的；\n\n（5）在最近三年内有骗取中标或严重违约的；\n\n（6）在招标活动中曾出现过违规违纪行为的。\n\n## 1.5 付款方式\n\n见投标人须知前附表。\n\n## 1.6 费用承担\n\n投标人准备和参加投标活动发生的费用自理。\n\n## 1.7 保密"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          185,
+          152,
+          267,
+          183
+        ],
+        "regions": [
+          [
+            185,
+            152,
+            267,
+            183
+          ]
+        ],
+        "content": "1. 总则",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          185,
+          193,
+          334,
+          223
+        ],
+        "regions": [
+          [
+            185,
+            193,
+            334,
+            223
+          ]
+        ],
+        "content": "1.1 项目概况",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          136,
+          233,
+          1052,
+          304
+        ],
+        "regions": [
+          [
+            136,
+            233,
+            1052,
+            304
+          ]
+        ],
+        "content": "1.1.1 根据《中华人民共和国政府采购法》等有关法律、法规和规章的规定，本招标项目已具备招标条件，现对本项目进行公开招标。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          185,
+          313,
+          583,
+          343
+        ],
+        "regions": [
+          [
+            185,
+            313,
+            583,
+            343
+          ]
+        ],
+        "content": "1.1.2 采购人：见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          185,
+          353,
+          654,
+          384
+        ],
+        "regions": [
+          [
+            185,
+            353,
+            654,
+            384
+          ]
+        ],
+        "content": "1.1.3 采购代理机构：见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          185,
+          393,
+          607,
+          423
+        ],
+        "regions": [
+          [
+            185,
+            393,
+            607,
+            423
+          ]
+        ],
+        "content": "1.1.4 项目名称：见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          185,
+          433,
+          607,
+          463
+        ],
+        "regions": [
+          [
+            185,
+            433,
+            607,
+            463
+          ]
+        ],
+        "content": "1.1.5 招标方式：见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          184,
+          473,
+          726,
+          503
+        ],
+        "regions": [
+          [
+            184,
+            473,
+            726,
+            503
+          ]
+        ],
+        "content": "1.1.6 预算价（最高限价）：见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "paragraph_title",
+        "bbox": [
+          185,
+          513,
+          453,
+          543
+        ],
+        "regions": [
+          [
+            185,
+            513,
+            453,
+            543
+          ]
+        ],
+        "content": "1.2 资金来源和落实情况",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          184,
+          553,
+          725,
+          584
+        ],
+        "regions": [
+          [
+            184,
+            553,
+            725,
+            584
+          ]
+        ],
+        "content": "1.2.1 资金来源及落实情况：见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          185,
+          593,
+          607,
+          623
+        ],
+        "regions": [
+          [
+            185,
+            593,
+            607,
+            623
+          ]
+        ],
+        "content": "1.2.2 出资比例：见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "paragraph_title",
+        "bbox": [
+          185,
+          633,
+          622,
+          663
+        ],
+        "regions": [
+          [
+            185,
+            633,
+            622,
+            663
+          ]
+        ],
+        "content": "1.3 采购内容、质量要求、合同履行期限",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          185,
+          673,
+          606,
+          704
+        ],
+        "regions": [
+          [
+            185,
+            673,
+            606,
+            704
+          ]
+        ],
+        "content": "1.3.1 采购内容：见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          186,
+          714,
+          607,
+          744
+        ],
+        "regions": [
+          [
+            186,
+            714,
+            607,
+            744
+          ]
+        ],
+        "content": "1.3.2 质量要求：见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          185,
+          753,
+          654,
+          784
+        ],
+        "regions": [
+          [
+            185,
+            753,
+            654,
+            784
+          ]
+        ],
+        "content": "1.3.3 合同履行期限：见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "paragraph_title",
+        "bbox": [
+          185,
+          793,
+          406,
+          823
+        ],
+        "regions": [
+          [
+            185,
+            793,
+            406,
+            823
+          ]
+        ],
+        "content": "1.4 投标人资格要求",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          185,
+          833,
+          678,
+          863
+        ],
+        "regions": [
+          [
+            185,
+            833,
+            678,
+            863
+          ]
+        ],
+        "content": "1.4.1 投标人资格要求：见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          135,
+          874,
+          1054,
+          1024
+        ],
+        "regions": [
+          [
+            135,
+            874,
+            1054,
+            1024
+          ]
+        ],
+        "content": "1.4.2 合格的投标供应商不应有违法行为，在近三年内无不良经营行为。投标供应商如果在本次招标投标活动中，被有关管理部门认定有违法行为，采购人有权拒绝其投标、取消其中标资格。投标供应商须在投标文件中提供相关承诺，格式自拟，否则投标将被否决。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          185,
+          1034,
+          539,
+          1063
+        ],
+        "regions": [
+          [
+            185,
+            1034,
+            539,
+            1063
+          ]
+        ],
+        "content": "1.4.3 投标人不得存在下列情形：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "text",
+        "bbox": [
+          193,
+          1073,
+          791,
+          1104
+        ],
+        "regions": [
+          [
+            193,
+            1073,
+            791,
+            1104
+          ]
+        ],
+        "content": "（1）为采购人不具有独立法人资格的附属机构（单位）；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 20,
+        "label": "text",
+        "bbox": [
+          197,
+          1113,
+          407,
+          1143
+        ],
+        "regions": [
+          [
+            197,
+            1113,
+            407,
+            1143
+          ]
+        ],
+        "content": "(2) 被责令停业的;",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 21,
+        "label": "text",
+        "bbox": [
+          197,
+          1153,
+          525,
+          1183
+        ],
+        "regions": [
+          [
+            197,
+            1153,
+            525,
+            1183
+          ]
+        ],
+        "content": "（3）被暂停或取消投标资格的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 22,
+        "label": "text",
+        "bbox": [
+          197,
+          1194,
+          478,
+          1223
+        ],
+        "regions": [
+          [
+            197,
+            1194,
+            478,
+            1223
+          ]
+        ],
+        "content": "（4）财产被接管或冻结的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 23,
+        "label": "text",
+        "bbox": [
+          196,
+          1233,
+          670,
+          1263
+        ],
+        "regions": [
+          [
+            196,
+            1233,
+            670,
+            1263
+          ]
+        ],
+        "content": "（5）在最近三年内有骗取中标或严重违约的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 24,
+        "label": "text",
+        "bbox": [
+          196,
+          1274,
+          671,
+          1303
+        ],
+        "regions": [
+          [
+            196,
+            1274,
+            671,
+            1303
+          ]
+        ],
+        "content": "（6）在招标活动中曾出现过违规违纪行为的。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 25,
+        "label": "paragraph_title",
+        "bbox": [
+          186,
+          1313,
+          334,
+          1343
+        ],
+        "regions": [
+          [
+            186,
+            1313,
+            334,
+            1343
+          ]
+        ],
+        "content": "1.5 付款方式",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 26,
+        "label": "text",
+        "bbox": [
+          187,
+          1353,
+          419,
+          1382
+        ],
+        "regions": [
+          [
+            187,
+            1353,
+            419,
+            1382
+          ]
+        ],
+        "content": "见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 27,
+        "label": "paragraph_title",
+        "bbox": [
+          180,
+          1393,
+          327,
+          1423
+        ],
+        "regions": [
+          [
+            180,
+            1393,
+            327,
+            1423
+          ]
+        ],
+        "content": "1.6 费用承担",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 28,
+        "label": "text",
+        "bbox": [
+          182,
+          1433,
+          659,
+          1463
+        ],
+        "regions": [
+          [
+            182,
+            1433,
+            659,
+            1463
+          ]
+        ],
+        "content": "投标人准备和参加投标活动发生的费用自理。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 29,
+        "label": "paragraph_title",
+        "bbox": [
+          180,
+          1473,
+          279,
+          1503
+        ],
+        "regions": [
+          [
+            180,
+            1473,
+            279,
+            1503
+          ]
+        ],
+        "content": "1.7 保密",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 30,
+        "label": "number",
+        "bbox": [
+          602,
+          1565,
+          626,
+          1585
+        ],
+        "regions": [
+          [
+            602,
+            1565,
+            626,
+            1585
+          ]
+        ],
+        "content": "16",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 8422,
+    "completion_tokens": 461,
+    "total_tokens": 8883
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "image_id": "henan-software_page_021",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_021",
+    "original_stem": "henan-software",
+    "page_index": 20
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        134,
+        156,
+        1052,
+        232
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "https://ggzyjy.xinyang.gov.cn/BidOpening，投标人无需寄送和递交非加密的电子投标文件，无需到现场参加开标会议，无需到达现场提交原件资料。",
+      "raw_content": "https://ggzyjy.xinyang.gov.cn/BidOpening，投标人无需寄送和递交非加密的电子投标文件，无需到现场参加开标会议，无需到达现场提交原件资料。",
+      "inline_formula_mixed": false,
+      "output_token_count": 41
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        244,
+        1053,
+        320
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "投标人应当在投标截止时间前，使用投标人 CA 数字证书登录不见面开标大厅，在线签到并准时参加开标活动，并在规定时间内完成投标文件解密、答疑澄清等。",
+      "raw_content": "投标人应当在投标截止时间前，使用投标人 CA 数字证书登录不见面开标大厅，在线签到并准时参加开标活动，并在规定时间内完成投标文件解密、答疑澄清等。",
+      "inline_formula_mixed": false,
+      "output_token_count": 38
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        134,
+        332,
+        1053,
+        451
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "投标人需在解密开始后 10 分钟内完成解密（当投标人过多时，解密时间可以适当延长）。在投标文件解密过程中，因投标人原因（如投标人准备不到位、电脑网络问题等），造成无法及时解密的，将被退回投标文件。",
+      "raw_content": "投标人需在解密开始后 10 分钟内完成解密（当投标人过多时，解密时间可以适当延长）。在投标文件解密过程中，因投标人原因（如投标人准备不到位、电脑网络问题等），造成无法及时解密的，将被退回投标文件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 53
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        136,
+        464,
+        1052,
+        540
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "不见面开标服务的具体事宜，请查阅信阳市公共资源交易中心网站首页—下载中心—信阳市不见面开标大厅系统操作手册。",
+      "raw_content": "不见面开标服务的具体事宜，请查阅信阳市公共资源交易中心网站首页—下载中心—信阳市不见面开标大厅系统操作手册。",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        134,
+        552,
+        1052,
+        627
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "开标过程中，投标人如有异议，须在开标结束前通过系统提出，否则视同认可开标记录。开标结束后，对开标记录的任何异议不再接受。",
+      "raw_content": "开标过程中，投标人如有异议，须在开标结束前通过系统提出，否则视同认可开标记录。开标结束后，对开标记录的任何异议不再接受。",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "paragraph_title",
+      "order": 5,
+      "bbox": [
+        183,
+        637,
+        360,
+        667
+      ],
+      "crop_filename": "005_paragraph_title.png",
+      "status": "ok",
+      "content": "5.2.2 资格审查",
+      "raw_content": "5.2.2 资格审查",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        677,
+        1053,
+        748
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "开标结束后，由采购人代表和采购代理机构成立资格审查小组，按照“投标人须知前附表1.4.1投标人资格要求”对投标人进行资格审查。",
+      "raw_content": "开标结束后，由采购人代表和采购代理机构成立资格审查小组，按照“投标人须知前附表1.4.1投标人资格要求”对投标人进行资格审查。",
+      "inline_formula_mixed": false,
+      "output_token_count": 37
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        182,
+        757,
+        972,
+        788
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "通过资格审查的投标人不足三家的，按废标处理，采购人应依法重新招标。",
+      "raw_content": "通过资格审查的投标人不足三家的，按废标处理，采购人应依法重新招标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "paragraph_title",
+      "order": 8,
+      "bbox": [
+        184,
+        797,
+        281,
+        827
+      ],
+      "crop_filename": "008_paragraph_title.png",
+      "status": "ok",
+      "content": "6. 评标",
+      "raw_content": "6. 评标",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "paragraph_title",
+      "order": 9,
+      "bbox": [
+        182,
+        837,
+        359,
+        868
+      ],
+      "crop_filename": "009_paragraph_title.png",
+      "status": "ok",
+      "content": "6.1 评标委员会",
+      "raw_content": "6.1 评标委员会",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        135,
+        878,
+        1052,
+        988
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "6.1.1 评标由采购人依法组建的评标委员会负责。评标委员会由采购人熟悉相关业务的代表，以及有关技术、经济等方面的专家组成。评标委员会成员人数以及技术、经济等方面专家的确定方式见投标人须知前附表。",
+      "raw_content": "6.1.1 评标由采购人依法组建的评标委员会负责。评标委员会由采购人熟悉相关业务的代表，以及有关技术、经济等方面的专家组成。评标委员会成员人数以及技术、经济等方面专家的确定方式见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 54
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        181,
+        997,
+        755,
+        1027
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "6.1.2 评标委员会成员有下列情形之一的，应当回避：",
+      "raw_content": "6.1.2 评标委员会成员有下列情形之一的，应当回避：",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        188,
+        1038,
+        665,
+        1067
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "（1）投标人或投标人的主要负责人的近亲属；",
+      "raw_content": "（1）投标人或投标人的主要负责人的近亲属；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        188,
+        1077,
+        666,
+        1107
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "（2）项目主管部门或者行政监督部门的人员；",
+      "raw_content": "（2）项目主管部门或者行政监督部门的人员；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        188,
+        1117,
+        833,
+        1147
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "（3）与投标人有经济利益关系，可能影响对投标公正评审的；",
+      "raw_content": "（3）与投标人有经济利益关系，可能影响对投标公正评审的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        179,
+        1157,
+        1053,
+        1227
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "（4）曾因在招标、评标以及其他与招标投标有关活动中从事违法行为而受过行政处罚或刑事处罚的。",
+      "raw_content": "（4）曾因在招标、评标以及其他与招标投标有关活动中从事违法行为而受过行政处罚或刑事处罚的。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "paragraph_title",
+      "order": 16,
+      "bbox": [
+        183,
+        1237,
+        340,
+        1267
+      ],
+      "crop_filename": "016_paragraph_title.png",
+      "status": "ok",
+      "content": "6.2 评标原则",
+      "raw_content": "6.2 评标原则",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        184,
+        1277,
+        684,
+        1307
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "评标活动遵循公平、公正、科学和择优的原则。",
+      "raw_content": "评标活动遵循公平、公正、科学和择优的原则。",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "paragraph_title",
+      "order": 18,
+      "bbox": [
+        184,
+        1317,
+        412,
+        1347
+      ],
+      "crop_filename": "018_paragraph_title.png",
+      "status": "ok",
+      "content": "6.3 评标过程的保密",
+      "raw_content": "6.3 评标过程的保密",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 19,
+      "bbox": [
+        136,
+        1358,
+        1053,
+        1467
+      ],
+      "crop_filename": "019_text.png",
+      "status": "ok",
+      "content": "公开开标后，直到授予中标人合同为止，凡属于对投标文件的审查、澄清、评价和比较的有关资料以及中标候选人的推荐情况、与评标有关的其他任何情况均应严格保密。",
+      "raw_content": "公开开标后，直到授予中标人合同为止，凡属于对投标文件的审查、澄清、评价和比较的有关资料以及中标候选人的推荐情况、与评标有关的其他任何情况均应严格保密。",
+      "inline_formula_mixed": false,
+      "output_token_count": 43
+    },
+    {
+      "label": "paragraph_title",
+      "order": 20,
+      "bbox": [
+        183,
+        1477,
+        291,
+        1507
+      ],
+      "crop_filename": "020_paragraph_title.png",
+      "status": "ok",
+      "content": "6.4 评标",
+      "raw_content": "6.4 评标",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 21,
+      "bbox": [
+        601,
+        1565,
+        625,
+        1584
+      ],
+      "crop_filename": "021_number.png",
+      "status": "ok",
+      "content": "21",
+      "raw_content": "21",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "https://ggzyjy.xinyang.gov.cn/BidOpening，投标人无需寄送和递交非加密的电子投标文件，无需到现场参加开标会议，无需到达现场提交原件资料。\n\n投标人应当在投标截止时间前，使用投标人 CA 数字证书登录不见面开标大厅，在线签到并准时参加开标活动，并在规定时间内完成投标文件解密、答疑澄清等。\n\n投标人需在解密开始后 10 分钟内完成解密（当投标人过多时，解密时间可以适当延长）。在投标文件解密过程中，因投标人原因（如投标人准备不到位、电脑网络问题等），造成无法及时解密的，将被退回投标文件。\n\n不见面开标服务的具体事宜，请查阅信阳市公共资源交易中心网站首页—下载中心—信阳市不见面开标大厅系统操作手册。\n\n开标过程中，投标人如有异议，须在开标结束前通过系统提出，否则视同认可开标记录。开标结束后，对开标记录的任何异议不再接受。\n\n## 5.2.2 资格审查\n\n开标结束后，由采购人代表和采购代理机构成立资格审查小组，按照“投标人须知前附表1.4.1投标人资格要求”对投标人进行资格审查。\n\n通过资格审查的投标人不足三家的，按废标处理，采购人应依法重新招标。\n\n## 6. 评标\n\n## 6.1 评标委员会\n\n6.1.1 评标由采购人依法组建的评标委员会负责。评标委员会由采购人熟悉相关业务的代表，以及有关技术、经济等方面的专家组成。评标委员会成员人数以及技术、经济等方面专家的确定方式见投标人须知前附表。\n\n6.1.2 评标委员会成员有下列情形之一的，应当回避：\n\n（1）投标人或投标人的主要负责人的近亲属；\n\n（2）项目主管部门或者行政监督部门的人员；\n\n（3）与投标人有经济利益关系，可能影响对投标公正评审的；\n\n（4）曾因在招标、评标以及其他与招标投标有关活动中从事违法行为而受过行政处罚或刑事处罚的。\n\n## 6.2 评标原则\n\n评标活动遵循公平、公正、科学和择优的原则。\n\n## 6.3 评标过程的保密\n\n公开开标后，直到授予中标人合同为止，凡属于对投标文件的审查、澄清、评价和比较的有关资料以及中标候选人的推荐情况、与评标有关的其他任何情况均应严格保密。\n\n## 6.4 评标",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,273 @@
+{
+  "image_id": "shaanxi-equipment_page_007",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_007",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 6
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        160,
+        1052,
+        293
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "1、供应商下载招标文件后，按照陕西省财政厅《关于政府采购投标人注册登记有关事项的通知》要求，通过陕西省政府采购网注册登记加入陕西省政府采购供应商库。",
+      "raw_content": "1、供应商下载招标文件后，按照陕西省财政厅《关于政府采购投标人注册登记有关事项的通知》要求，通过陕西省政府采购网注册登记加入陕西省政府采购供应商库。",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        138,
+        310,
+        1051,
+        393
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "2、供应商初次使用交易平台，须先完成诚信入库登记、数字认证证书（CA 锁）认证及企业信息绑定。",
+      "raw_content": "2、供应商初次使用交易平台，须先完成诚信入库登记、数字认证证书（CA 锁）认证及企业信息绑定。",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        133,
+        411,
+        1053,
+        845
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "3、特别提醒：本项目采用电子化不见面开标方式，投标人使用数字认证证书（CA锁）对投标文件进行签章、加密、上传、签到、解密。不见面开标系统的签到和投标文件解密事宜请登录全国公共资源交易平台（陕西省·榆林市）（http://yl.sxggzyjy.cn/），选择“服务指南”，点击“下载专区”，点击榆林不见面开标系统操作手册（投标人）、榆林不见面开标大厅投标人询标操作手册V1.0，请投标人仔细阅读操作手册，了解操作流程，熟练掌握不见面开标、不见面询标操作相关事宜。如遇困难，请拨打系统平台技术支持电话：400-998-0000。若无法正常投标，投标人自行承担责任。",
+      "raw_content": "3、特别提醒：本项目采用电子化不见面开标方式，投标人使用数字认证证书（CA锁）对投标文件进行签章、加密、上传、签到、解密。不见面开标系统的签到和投标文件解密事宜请登录全国公共资源交易平台（陕西省·榆林市）（http://yl.sxggzyjy.cn/），选择“服务指南”，点击“下载专区”，点击榆林不见面开标系统操作手册（投标人）、榆林不见面开标大厅投标人询标操作手册V1.0，请投标人仔细阅读操作手册，了解操作流程，熟练掌握不见面开标、不见面询标操作相关事宜。如遇困难，请拨打系统平台技术支持电话：400-998-0000。若无法正常投标，投标人自行承担责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 158
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        134,
+        860,
+        1052,
+        993
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "4、未办理陕西省公共资源交易中心 CA 锁的供应商可到榆林市市民中心三楼或西安市高新三路信息港大厦一楼办事大厅办理，咨询电话 0912-3515031、029-88661241 或 4006-369-888（陕西 CA 联系电话）。",
+      "raw_content": "4、未办理陕西省公共资源交易中心 CA 锁的供应商可到榆林市市民中心三楼或西安市高新三路信息港大厦一楼办事大厅办理，咨询电话 0912-3515031、029-88661241 或 4006-369-888（陕西 CA 联系电话）。",
+      "inline_formula_mixed": false,
+      "output_token_count": 80
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        134,
+        1010,
+        1052,
+        1142
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "5、为了保证远程不见面开标顺利进行，投标人需使用带有麦克风和摄像头的笔记本电脑提前1小时登录网络开标大厅进行调试，并完成签到等程序等待开标。",
+      "raw_content": "5、为了保证远程不见面开标顺利进行，投标人需使用带有麦克风和摄像头的笔记本电脑提前1小时登录网络开标大厅进行调试，并完成签到等程序等待开标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 36
+    },
+    {
+      "label": "paragraph_title",
+      "order": 6,
+      "bbox": [
+        182,
+        1153,
+        682,
+        1183
+      ],
+      "crop_filename": "006_paragraph_title.png",
+      "status": "ok",
+      "content": "七、对本次采购提出询问，请按以下方式联系",
+      "raw_content": "七、对本次采购提出询问，请按以下方式联系",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        206,
+        1193,
+        399,
+        1223
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "1、采购人信息",
+      "raw_content": "1、采购人信息",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        209,
+        1233,
+        554,
+        1263
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "名称：府谷县教育和体育局",
+      "raw_content": "名称：府谷县教育和体育局",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        208,
+        1273,
+        725,
+        1304
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "地址：府谷县府谷镇张家塔教育综合大楼",
+      "raw_content": "地址：府谷县府谷镇张家塔教育综合大楼",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        208,
+        1313,
+        414,
+        1343
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "联系人：杨主任",
+      "raw_content": "联系人：杨主任",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        208,
+        1353,
+        516,
+        1383
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "联系电话：13629122945",
+      "raw_content": "联系电话：13629122945",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        206,
+        1393,
+        485,
+        1424
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "2、采购代理机构信息",
+      "raw_content": "2、采购代理机构信息",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        208,
+        1440,
+        697,
+        1472
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "名称：府谷县政府投资和采购服务中心",
+      "raw_content": "名称：府谷县政府投资和采购服务中心",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        208,
+        1490,
+        568,
+        1522
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "地址：府谷县财税中心11楼",
+      "raw_content": "地址：府谷县财税中心11楼",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "number",
+      "order": 15,
+      "bbox": [
+        521,
+        1563,
+        660,
+        1584
+      ],
+      "crop_filename": "015_number.png",
+      "status": "ok",
+      "content": "第5页 共113页",
+      "raw_content": "第5页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    }
+  ],
+  "markdown": "1、供应商下载招标文件后，按照陕西省财政厅《关于政府采购投标人注册登记有关事项的通知》要求，通过陕西省政府采购网注册登记加入陕西省政府采购供应商库。\n\n2、供应商初次使用交易平台，须先完成诚信入库登记、数字认证证书（CA 锁）认证及企业信息绑定。\n\n3、特别提醒：本项目采用电子化不见面开标方式，投标人使用数字认证证书（CA锁）对投标文件进行签章、加密、上传、签到、解密。不见面开标系统的签到和投标文件解密事宜请登录全国公共资源交易平台（陕西省·榆林市）（http://yl.sxggzyjy.cn/），选择“服务指南”，点击“下载专区”，点击榆林不见面开标系统操作手册（投标人）、榆林不见面开标大厅投标人询标操作手册V1.0，请投标人仔细阅读操作手册，了解操作流程，熟练掌握不见面开标、不见面询标操作相关事宜。如遇困难，请拨打系统平台技术支持电话：400-998-0000。若无法正常投标，投标人自行承担责任。\n\n4、未办理陕西省公共资源交易中心 CA 锁的供应商可到榆林市市民中心三楼或西安市高新三路信息港大厦一楼办事大厅办理，咨询电话 0912-3515031、029-88661241 或 4006-369-888（陕西 CA 联系电话）。\n\n5、为了保证远程不见面开标顺利进行，投标人需使用带有麦克风和摄像头的笔记本电脑提前1小时登录网络开标大厅进行调试，并完成签到等程序等待开标。\n\n## 七、对本次采购提出询问，请按以下方式联系\n\n1、采购人信息\n\n名称：府谷县教育和体育局\n\n地址：府谷县府谷镇张家塔教育综合大楼\n\n联系人：杨主任\n\n联系电话：13629122945\n\n2、采购代理机构信息\n\n名称：府谷县政府投资和采购服务中心\n\n地址：府谷县财税中心11楼",
+  "result_stage": "infer_final"
+}

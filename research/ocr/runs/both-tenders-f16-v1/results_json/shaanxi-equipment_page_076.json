@@ -1,0 +1,257 @@
+{
+  "image_id": "shaanxi-equipment_page_076",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_076",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 75
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        158,
+        1032,
+        284
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "7.3 所有设施设备必须满足该项目采购招标文件设定性能参数，必须为投标文件所提供的规格、型号，验收不相符的设备，一律不予接收，造成的一切损失由乙方全部负责。",
+      "raw_content": "7.3 所有设施设备必须满足该项目采购招标文件设定性能参数，必须为投标文件所提供的规格、型号，验收不相符的设备，一律不予接收，造成的一切损失由乙方全部负责。",
+      "inline_formula_mixed": false,
+      "output_token_count": 41
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        302,
+        1032,
+        427
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "7.4 所有设备符合国家相关规定，并提供测试报告，系统调试完成后，各项性能指标必须达到招标文件中提出的参数要求的正常范围，确保系统达到最佳运行状态。",
+      "raw_content": "7.4 所有设备符合国家相关规定，并提供测试报告，系统调试完成后，各项性能指标必须达到招标文件中提出的参数要求的正常范围，确保系统达到最佳运行状态。",
+      "inline_formula_mixed": false,
+      "output_token_count": 38
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        135,
+        446,
+        1030,
+        621
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "7.5 设备到位后，乙方应当提供定期免费保修保养服务，产品质保期为 3 年，质保期内，设备发生故障，供货方要在 24 小时内响应，48 小时内免费完成修复；不能修复的设备，经采购单位同意，更换同型号的全新设备。质保期后，设备供应方提供费用不高于市场价格的有偿终身维护保修服务。",
+      "raw_content": "7.5 设备到位后，乙方应当提供定期免费保修保养服务，产品质保期为 3 年，质保期内，设备发生故障，供货方要在 24 小时内响应，48 小时内免费完成修复；不能修复的设备，经采购单位同意，更换同型号的全新设备。质保期后，设备供应方提供费用不高于市场价格的有偿终身维护保修服务。",
+      "inline_formula_mixed": false,
+      "output_token_count": 84
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        638,
+        1030,
+        715
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "7.6 所有设备在使用过程中，如达不到配置标准中的使用功能要求，乙方无条件更换全新设备，否则不予验收，造成的损失乙方全部自负。",
+      "raw_content": "7.6 所有设备在使用过程中，如达不到配置标准中的使用功能要求，乙方无条件更换全新设备，否则不予验收，造成的损失乙方全部自负。",
+      "inline_formula_mixed": false,
+      "output_token_count": 35
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        184,
+        734,
+        963,
+        763
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "7.7 所有设备均要求一次性到货，验收合格后为使用单位提供免费培训。",
+      "raw_content": "7.7 所有设备均要求一次性到货，验收合格后为使用单位提供免费培训。",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        184,
+        782,
+        402,
+        810
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "8. 安装调试及验收：",
+      "raw_content": "8. 安装调试及验收：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        136,
+        830,
+        1031,
+        908
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "8.1 乙方必须根据系统需求，按专业安装工艺规范要求来进行安装，安装结束后，由乙方负责对本项目全部设备进行测试工作。",
+      "raw_content": "8.1 乙方必须根据系统需求，按专业安装工艺规范要求来进行安装，安装结束后，由乙方负责对本项目全部设备进行测试工作。",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        137,
+        925,
+        1031,
+        1004
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "8.2 达到使用条件时由采购单位负责组织验收，或者邀请有关专家、质检机构等部门共同进行验收。",
+      "raw_content": "8.2 达到使用条件时由采购单位负责组织验收，或者邀请有关专家、质检机构等部门共同进行验收。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        1034,
+        1031,
+        1161
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "8.3 由采购人和投标人共同对项目整体进行验收。其内容包括确认设备(产品)的产地、规格、型号和数量，对其设备(产品)技术指标、性能参数以及质量是否达到现行国家有关验收规范“合格”标准进行逐项检查。",
+      "raw_content": "8.3 由采购人和投标人共同对项目整体进行验收。其内容包括确认设备(产品)的产地、规格、型号和数量，对其设备(产品)技术指标、性能参数以及质量是否达到现行国家有关验收规范“合格”标准进行逐项检查。",
+      "inline_formula_mixed": false,
+      "output_token_count": 57
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        136,
+        1190,
+        1032,
+        1316
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "8.4 所验设备(产品)的指标、性能参数通过验收达不到招标文件要求和投标文件承诺的，或在使用中发现采购人不能容忍的缺陷等，将视为设备(产品)验收不合格，投标人应无条件免费更换或退货。",
+      "raw_content": "8.4 所验设备(产品)的指标、性能参数通过验收达不到招标文件要求和投标文件承诺的，或在使用中发现采购人不能容忍的缺陷等，将视为设备(产品)验收不合格，投标人应无条件免费更换或退货。",
+      "inline_formula_mixed": false,
+      "output_token_count": 53
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        137,
+        1345,
+        1031,
+        1424
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "8.5 对测试、验收不合格的产品、系统，由乙方负责调换、调试，否则甲方将拒付合同款，由此造成的一切经济损失均由乙方承担。",
+      "raw_content": "8.5 对测试、验收不合格的产品、系统，由乙方负责调换、调试，否则甲方将拒付合同款，由此造成的一切经济损失均由乙方承担。",
+      "inline_formula_mixed": false,
+      "output_token_count": 37
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        185,
+        1442,
+        328,
+        1471
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "9. 验收依据：",
+      "raw_content": "9. 验收依据：",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        183,
+        1501,
+        717,
+        1531
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "9.1 招标文件、投标文件、澄清文件、合同文件。",
+      "raw_content": "9.1 招标文件、投标文件、澄清文件、合同文件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "number",
+      "order": 14,
+      "bbox": [
+        520,
+        1563,
+        670,
+        1585
+      ],
+      "crop_filename": "014_number.png",
+      "status": "ok",
+      "content": "第74页 共113页",
+      "raw_content": "第74页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "7.3 所有设施设备必须满足该项目采购招标文件设定性能参数，必须为投标文件所提供的规格、型号，验收不相符的设备，一律不予接收，造成的一切损失由乙方全部负责。\n\n7.4 所有设备符合国家相关规定，并提供测试报告，系统调试完成后，各项性能指标必须达到招标文件中提出的参数要求的正常范围，确保系统达到最佳运行状态。\n\n7.5 设备到位后，乙方应当提供定期免费保修保养服务，产品质保期为 3 年，质保期内，设备发生故障，供货方要在 24 小时内响应，48 小时内免费完成修复；不能修复的设备，经采购单位同意，更换同型号的全新设备。质保期后，设备供应方提供费用不高于市场价格的有偿终身维护保修服务。\n\n7.6 所有设备在使用过程中，如达不到配置标准中的使用功能要求，乙方无条件更换全新设备，否则不予验收，造成的损失乙方全部自负。\n\n7.7 所有设备均要求一次性到货，验收合格后为使用单位提供免费培训。\n\n8. 安装调试及验收：\n\n8.1 乙方必须根据系统需求，按专业安装工艺规范要求来进行安装，安装结束后，由乙方负责对本项目全部设备进行测试工作。\n\n8.2 达到使用条件时由采购单位负责组织验收，或者邀请有关专家、质检机构等部门共同进行验收。\n\n8.3 由采购人和投标人共同对项目整体进行验收。其内容包括确认设备(产品)的产地、规格、型号和数量，对其设备(产品)技术指标、性能参数以及质量是否达到现行国家有关验收规范“合格”标准进行逐项检查。\n\n8.4 所验设备(产品)的指标、性能参数通过验收达不到招标文件要求和投标文件承诺的，或在使用中发现采购人不能容忍的缺陷等，将视为设备(产品)验收不合格，投标人应无条件免费更换或退货。\n\n8.5 对测试、验收不合格的产品、系统，由乙方负责调换、调试，否则甲方将拒付合同款，由此造成的一切经济损失均由乙方承担。\n\n9. 验收依据：\n\n9.1 招标文件、投标文件、澄清文件、合同文件。",
+  "result_stage": "infer_final"
+}

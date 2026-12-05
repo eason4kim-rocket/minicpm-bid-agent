@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "page_index": 56
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 九、中小企业声明函（服务）\n\n本公司（联合体）郑重声明，根据《政府采购促进中小企业发展管理办法》（财库〔2020〕46号）的规定，本公司（联合体）参加（单位名称）的（项目名称）采购活动，工程的施工单位全部为符合政策要求的中小企业（或者：服务全部由符合政策要求的中小企业承接）。相关企业（含联合体中的中小企业、签订分包意向协议的中小企业）的具体情况如下：\n\n1、（标的名称），属于（采购文件中明确的所属行业）；承建（承接）企业为（企业名称），从业人员____人，营业收入为____万元，资产总额为万元，属于（中型企业、小型企业、微型企业）；\n\n2、（标的名称），属于（采购文件中明确的所属行业）；承建（承接）企业为（企业名称），从业人员____人，营业收入为____万元，资产总额为万元，属于（中型企业、小型企业、微型企业）；\n\n……\n\n以上企业，不属于大企业的分支机构，不存在控股股东为大企业的情形，也不存在与大企业的负责人为同一人的情形。\n\n本企业对上述声明内容的真实性负责。如有虚假，将依法承担相应责任。\n\n企业名称（单位电子签章）：____\n\n日期：\n\n1 从业人员、营业收入、资产总额填报上一年度数据，无上一年度数据的新成立企业可不填报。\n\n2、属于中小微企业的填写，不属于的无需填写此项内容。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          434,
+          162,
+          797,
+          194
+        ],
+        "regions": [
+          [
+            434,
+            162,
+            797,
+            194
+          ]
+        ],
+        "content": "九、中小企业声明函（服务）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          164,
+          217,
+          1025,
+          432
+        ],
+        "regions": [
+          [
+            164,
+            217,
+            1025,
+            432
+          ]
+        ],
+        "content": "本公司（联合体）郑重声明，根据《政府采购促进中小企业发展管理办法》（财库〔2020〕46号）的规定，本公司（联合体）参加（单位名称）的（项目名称）采购活动，工程的施工单位全部为符合政策要求的中小企业（或者：服务全部由符合政策要求的中小企业承接）。相关企业（含联合体中的中小企业、签订分包意向协议的中小企业）的具体情况如下：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          165,
+          449,
+          1024,
+          573
+        ],
+        "regions": [
+          [
+            165,
+            449,
+            1024,
+            573
+          ]
+        ],
+        "content": "1、（标的名称），属于（采购文件中明确的所属行业）；承建（承接）企业为（企业名称），从业人员____人，营业收入为____万元，资产总额为万元，属于（中型企业、小型企业、微型企业）；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          164,
+          588,
+          1024,
+          713
+        ],
+        "regions": [
+          [
+            164,
+            588,
+            1024,
+            713
+          ]
+        ],
+        "content": "2、（标的名称），属于（采购文件中明确的所属行业）；承建（承接）企业为（企业名称），从业人员____人，营业收入为____万元，资产总额为万元，属于（中型企业、小型企业、微型企业）；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          205,
+          740,
+          285,
+          759
+        ],
+        "regions": [
+          [
+            205,
+            740,
+            285,
+            759
+          ]
+        ],
+        "content": "……",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          164,
+          822,
+          1011,
+          898
+        ],
+        "regions": [
+          [
+            164,
+            822,
+            1011,
+            898
+          ]
+        ],
+        "content": "以上企业，不属于大企业的分支机构，不存在控股股东为大企业的情形，也不存在与大企业的负责人为同一人的情形。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          236,
+          916,
+          1012,
+          945
+        ],
+        "regions": [
+          [
+            236,
+            916,
+            1012,
+            945
+          ]
+        ],
+        "content": "本企业对上述声明内容的真实性负责。如有虚假，将依法承担相应责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          620,
+          1056,
+          1023,
+          1086
+        ],
+        "regions": [
+          [
+            620,
+            1056,
+            1023,
+            1086
+          ]
+        ],
+        "content": "企业名称（单位电子签章）：____",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          718,
+          1103,
+          1005,
+          1132
+        ],
+        "regions": [
+          [
+            718,
+            1103,
+            1005,
+            1132
+          ]
+        ],
+        "content": "日期：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          164,
+          1209,
+          1024,
+          1284
+        ],
+        "regions": [
+          [
+            164,
+            1209,
+            1024,
+            1284
+          ]
+        ],
+        "content": "1 从业人员、营业收入、资产总额填报上一年度数据，无上一年度数据的新成立企业可不填报。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          163,
+          1302,
+          773,
+          1332
+        ],
+        "regions": [
+          [
+            163,
+            1302,
+            773,
+            1332
+          ]
+        ],
+        "content": "2、属于中小微企业的填写，不属于的无需填写此项内容。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "number",
+        "bbox": [
+          601,
+          1579,
+          625,
+          1597
+        ],
+        "regions": [
+          [
+            601,
+            1579,
+            625,
+            1597
+          ]
+        ],
+        "content": "57",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3337,
+    "completion_tokens": 296,
+    "total_tokens": 3633
+  }
+}

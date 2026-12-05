@@ -1,0 +1,401 @@
+{
+  "image_id": "henan-software_page_028",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_028",
+    "original_stem": "henan-software",
+    "page_index": 27
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        192,
+        153,
+        539,
+        184
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "（2）技术部分：见评标办法前附表；",
+      "raw_content": "（2）技术部分：见评标办法前附表；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        191,
+        193,
+        540,
+        224
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "（3）综合部分：见评标办法前附表。",
+      "raw_content": "（3）综合部分：见评标办法前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "paragraph_title",
+      "order": 2,
+      "bbox": [
+        181,
+        234,
+        340,
+        263
+      ],
+      "crop_filename": "002_paragraph_title.png",
+      "status": "ok",
+      "content": "2.2.2 评分标准",
+      "raw_content": "2.2.2 评分标准",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        191,
+        274,
+        540,
+        304
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "（1）商务部分：见评标办法前附表；",
+      "raw_content": "（1）商务部分：见评标办法前附表；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        191,
+        313,
+        540,
+        344
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "（2）技术部分：见评标办法前附表；",
+      "raw_content": "（2）技术部分：见评标办法前附表；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        191,
+        353,
+        541,
+        384
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "（3）综合部分：见评标办法前附表。",
+      "raw_content": "（3）综合部分：见评标办法前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "paragraph_title",
+      "order": 6,
+      "bbox": [
+        181,
+        394,
+        314,
+        423
+      ],
+      "crop_filename": "006_paragraph_title.png",
+      "status": "ok",
+      "content": "3、评标程序",
+      "raw_content": "3、评标程序",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "paragraph_title",
+      "order": 7,
+      "bbox": [
+        181,
+        434,
+        324,
+        463
+      ],
+      "crop_filename": "007_paragraph_title.png",
+      "status": "ok",
+      "content": "3.1 初步评审",
+      "raw_content": "3.1 初步评审",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        135,
+        474,
+        1056,
+        584
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "3.1.1 只有通过资格审查的投标人才能进入符合性评审。评标委员会依据初步评审表规定的内容和标准对投标文件进行符合性审查。有一项不符合评审标准的，其投标做无效投标处理，不得进入详细评审。",
+      "raw_content": "3.1.1 只有通过资格审查的投标人才能进入符合性评审。评标委员会依据初步评审表规定的内容和标准对投标文件进行符合性审查。有一项不符合评审标准的，其投标做无效投标处理，不得进入详细评审。",
+      "inline_formula_mixed": false,
+      "output_token_count": 53
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        137,
+        594,
+        1052,
+        665
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "3.1.2 投标报价有算术错误的，评标委员会按以下原则对投标报价进行修正，修正的价格经投标人书面确认后具有约束力。投标人不接受修正价格的，其投标作废标处理。",
+      "raw_content": "3.1.2 投标报价有算术错误的，评标委员会按以下原则对投标报价进行修正，修正的价格经投标人书面确认后具有约束力。投标人不接受修正价格的，其投标作废标处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 46
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        136,
+        673,
+        1052,
+        744
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "（1）投标文件中的大写金额与小写金额不一致的，以大写金额为准（但大写金额有明显错误的除外）；",
+      "raw_content": "（1）投标文件中的大写金额与小写金额不一致的，以大写金额为准（但大写金额有明显错误的除外）；",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        137,
+        753,
+        1053,
+        824
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "（2）总价金额与依据单价计算出的结果不一致的，以单价金额为准修正总价，但单价金额小数点有明显错误的除外。",
+      "raw_content": "（2）总价金额与依据单价计算出的结果不一致的，以单价金额为准修正总价，但单价金额小数点有明显错误的除外。",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "paragraph_title",
+      "order": 12,
+      "bbox": [
+        180,
+        834,
+        323,
+        863
+      ],
+      "crop_filename": "012_paragraph_title.png",
+      "status": "ok",
+      "content": "3.2 详细评审",
+      "raw_content": "3.2 详细评审",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        137,
+        874,
+        1052,
+        944
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "3.2.1 评标委员会按本章详细评审内容规定的量化因素和分值进行打分，并计算出综合评估得分。",
+      "raw_content": "3.2.1 评标委员会按本章详细评审内容规定的量化因素和分值进行打分，并计算出综合评估得分。",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        179,
+        954,
+        882,
+        984
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "3.2.2 评分分值计算保留小数点后两位，小数点后第三位“四舍五入”。",
+      "raw_content": "3.2.2 评分分值计算保留小数点后两位，小数点后第三位“四舍五入”。",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        179,
+        994,
+        729,
+        1024
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "3.2.3 投标人的最终得分以评委打分的算术平均值为准。",
+      "raw_content": "3.2.3 投标人的最终得分以评委打分的算术平均值为准。",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "paragraph_title",
+      "order": 16,
+      "bbox": [
+        180,
+        1034,
+        457,
+        1064
+      ],
+      "crop_filename": "016_paragraph_title.png",
+      "status": "ok",
+      "content": "3.3 投标文件的澄清和补正",
+      "raw_content": "3.3 投标文件的澄清和补正",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        136,
+        1075,
+        1053,
+        1184
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "3.3.1 在评标过程中，评标委员会可以书面形式要求投标人对所提交投标文件中不明确的内容进行书面澄清或说明，或者对细微偏差进行补正。评标委员会不接受投标人主动提出的澄清、说明或补正。",
+      "raw_content": "3.3.1 在评标过程中，评标委员会可以书面形式要求投标人对所提交投标文件中不明确的内容进行书面澄清或说明，或者对细微偏差进行补正。评标委员会不接受投标人主动提出的澄清、说明或补正。",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        136,
+        1194,
+        1052,
+        1265
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "3.3.2 澄清、说明和补正不得改变投标文件的实质性内容（算术性错误修正的除外）。投标人的书面澄清、说明和补正属于投标文件的组成部分。",
+      "raw_content": "3.3.2 澄清、说明和补正不得改变投标文件的实质性内容（算术性错误修正的除外）。投标人的书面澄清、说明和补正属于投标文件的组成部分。",
+      "inline_formula_mixed": false,
+      "output_token_count": 41
+    },
+    {
+      "label": "text",
+      "order": 19,
+      "bbox": [
+        137,
+        1274,
+        1053,
+        1345
+      ],
+      "crop_filename": "019_text.png",
+      "status": "ok",
+      "content": "3.3.3 评标委员会对投标人提交的澄清、说明或补正有疑问的，可以要求投标人进一步澄清、说明或补正，直至满足评标委员会的要求。",
+      "raw_content": "3.3.3 评标委员会对投标人提交的澄清、说明或补正有疑问的，可以要求投标人进一步澄清、说明或补正，直至满足评标委员会的要求。",
+      "inline_formula_mixed": false,
+      "output_token_count": 39
+    },
+    {
+      "label": "paragraph_title",
+      "order": 20,
+      "bbox": [
+        180,
+        1355,
+        325,
+        1384
+      ],
+      "crop_filename": "020_paragraph_title.png",
+      "status": "ok",
+      "content": "3.4 评标结果",
+      "raw_content": "3.4 评标结果",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 21,
+      "bbox": [
+        179,
+        1394,
+        810,
+        1424
+      ],
+      "crop_filename": "021_text.png",
+      "status": "ok",
+      "content": "3.4.1 评标委员会完成评标后，应当向采购人提交书面评标报告。",
+      "raw_content": "3.4.1 评标委员会完成评标后，应当向采购人提交书面评标报告。",
+      "inline_formula_mixed": false,
+      "output_token_count": 22
+    },
+    {
+      "label": "text",
+      "order": 22,
+      "bbox": [
+        138,
+        1435,
+        1053,
+        1504
+      ],
+      "crop_filename": "022_text.png",
+      "status": "ok",
+      "content": "3.4.2 评标结果同时在《河南省政府采购网》、《中国招标投标公共服务平台》、《全国公共资源交易平台（河南省·信阳市）》公示。",
+      "raw_content": "3.4.2 评标结果同时在《河南省政府采购网》、《中国招标投标公共服务平台》、《全国公共资源交易平台（河南省·信阳市）》公示。",
+      "inline_formula_mixed": false,
+      "output_token_count": 36
+    },
+    {
+      "label": "number",
+      "order": 23,
+      "bbox": [
+        602,
+        1565,
+        626,
+        1584
+      ],
+      "crop_filename": "023_number.png",
+      "status": "ok",
+      "content": "28",
+      "raw_content": "28",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "（2）技术部分：见评标办法前附表；\n\n（3）综合部分：见评标办法前附表。\n\n## 2.2.2 评分标准\n\n（1）商务部分：见评标办法前附表；\n\n（2）技术部分：见评标办法前附表；\n\n（3）综合部分：见评标办法前附表。\n\n## 3、评标程序\n\n## 3.1 初步评审\n\n3.1.1 只有通过资格审查的投标人才能进入符合性评审。评标委员会依据初步评审表规定的内容和标准对投标文件进行符合性审查。有一项不符合评审标准的，其投标做无效投标处理，不得进入详细评审。\n\n3.1.2 投标报价有算术错误的，评标委员会按以下原则对投标报价进行修正，修正的价格经投标人书面确认后具有约束力。投标人不接受修正价格的，其投标作废标处理。\n\n（1）投标文件中的大写金额与小写金额不一致的，以大写金额为准（但大写金额有明显错误的除外）；\n\n（2）总价金额与依据单价计算出的结果不一致的，以单价金额为准修正总价，但单价金额小数点有明显错误的除外。\n\n## 3.2 详细评审\n\n3.2.1 评标委员会按本章详细评审内容规定的量化因素和分值进行打分，并计算出综合评估得分。\n\n3.2.2 评分分值计算保留小数点后两位，小数点后第三位“四舍五入”。\n\n3.2.3 投标人的最终得分以评委打分的算术平均值为准。\n\n## 3.3 投标文件的澄清和补正\n\n3.3.1 在评标过程中，评标委员会可以书面形式要求投标人对所提交投标文件中不明确的内容进行书面澄清或说明，或者对细微偏差进行补正。评标委员会不接受投标人主动提出的澄清、说明或补正。\n\n3.3.2 澄清、说明和补正不得改变投标文件的实质性内容（算术性错误修正的除外）。投标人的书面澄清、说明和补正属于投标文件的组成部分。\n\n3.3.3 评标委员会对投标人提交的澄清、说明或补正有疑问的，可以要求投标人进一步澄清、说明或补正，直至满足评标委员会的要求。\n\n## 3.4 评标结果\n\n3.4.1 评标委员会完成评标后，应当向采购人提交书面评标报告。\n\n3.4.2 评标结果同时在《河南省政府采购网》、《中国招标投标公共服务平台》、《全国公共资源交易平台（河南省·信阳市）》公示。",
+  "result_stage": "infer_final"
+}

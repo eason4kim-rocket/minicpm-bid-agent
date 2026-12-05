@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "page_index": 46
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 三、授权委托书\n\n本人____（姓名）____系（投标人名称）的法定代表人，现委托____（姓名）为我方代理人。代理人根据授权，以我方名义签署、澄清、说明、补正、递交、撤回、修改____（项目名称）投标文件、签订合同和处理有关事宜，其法律后果由我方承担。\n\n代理人无转委托权。\n\n委托期限：本授权书至投标有效期结束前始终有效。\n\n附：法定代表人身份证复印件及委托代理人身份证复印件\n\n注：本授权委托书需由投标人加盖单位公章并由法定代表人和委托代理人签字。\n\n投标人：（单位电子签章）\n\n法定代表人：（电子签名或盖章）\n\n身份证号码：\n\n委托代理人：（电子签名或盖章）\n\n身份证号码：\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          491,
+          165,
+          697,
+          198
+        ],
+        "regions": [
+          [
+            491,
+            165,
+            697,
+            198
+          ]
+        ],
+        "content": "三、授权委托书",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          136,
+          249,
+          1054,
+          399
+        ],
+        "regions": [
+          [
+            136,
+            249,
+            1054,
+            399
+          ]
+        ],
+        "content": "本人____（姓名）____系（投标人名称）的法定代表人，现委托____（姓名）为我方代理人。代理人根据授权，以我方名义签署、澄清、说明、补正、递交、撤回、修改____（项目名称）投标文件、签订合同和处理有关事宜，其法律后果由我方承担。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          185,
+          410,
+          396,
+          437
+        ],
+        "regions": [
+          [
+            185,
+            410,
+            396,
+            437
+          ]
+        ],
+        "content": "代理人无转委托权。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          183,
+          509,
+          734,
+          537
+        ],
+        "regions": [
+          [
+            183,
+            509,
+            734,
+            537
+          ]
+        ],
+        "content": "委托期限：本授权书至投标有效期结束前始终有效。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          184,
+          589,
+          793,
+          617
+        ],
+        "regions": [
+          [
+            184,
+            589,
+            793,
+            617
+          ]
+        ],
+        "content": "附：法定代表人身份证复印件及委托代理人身份证复印件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          184,
+          669,
+          1018,
+          697
+        ],
+        "regions": [
+          [
+            184,
+            669,
+            1018,
+            697
+          ]
+        ],
+        "content": "注：本授权委托书需由投标人加盖单位公章并由法定代表人和委托代理人签字。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          677,
+          749,
+          960,
+          776
+        ],
+        "regions": [
+          [
+            677,
+            749,
+            960,
+            776
+          ]
+        ],
+        "content": "投标人：（单位电子签章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          677,
+          829,
+          1031,
+          856
+        ],
+        "regions": [
+          [
+            677,
+            829,
+            1031,
+            856
+          ]
+        ],
+        "content": "法定代表人：（电子签名或盖章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          679,
+          909,
+          812,
+          937
+        ],
+        "regions": [
+          [
+            679,
+            909,
+            812,
+            937
+          ]
+        ],
+        "content": "身份证号码：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          678,
+          989,
+          1032,
+          1016
+        ],
+        "regions": [
+          [
+            678,
+            989,
+            1032,
+            1016
+          ]
+        ],
+        "content": "委托代理人：（电子签名或盖章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          679,
+          1069,
+          813,
+          1096
+        ],
+        "regions": [
+          [
+            679,
+            1069,
+            813,
+            1096
+          ]
+        ],
+        "content": "身份证号码：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          857,
+          1189,
+          1007,
+          1216
+        ],
+        "regions": [
+          [
+            857,
+            1189,
+            1007,
+            1216
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            625,
+            1584
+          ]
+        ],
+        "content": "47",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3515,
+    "completion_tokens": 165,
+    "total_tokens": 3680
+  }
+}

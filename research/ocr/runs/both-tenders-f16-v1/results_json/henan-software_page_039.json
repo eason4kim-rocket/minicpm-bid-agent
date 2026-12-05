@@ -1,0 +1,305 @@
+{
+  "image_id": "henan-software_page_039",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_039",
+    "original_stem": "henan-software",
+    "page_index": 38
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        183,
+        154,
+        365,
+        184
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "9. 拒付答辩管理",
+      "raw_content": "9. 拒付答辩管理",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        201,
+        1052,
+        281
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "1）拒付信息导入功能，支持医保局提供的拒付信息导入到系统，并自动匹配到具体的开单医生、患者信息以及处方、医嘱信息。",
+      "raw_content": "1）拒付信息导入功能，支持医保局提供的拒付信息导入到系统，并自动匹配到具体的开单医生、患者信息以及处方、医嘱信息。",
+      "inline_formula_mixed": false,
+      "output_token_count": 37
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        137,
+        296,
+        1053,
+        375
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "2）▲拒付答辩分配，依据开立医嘱的医师系统自动分配答辩任务单，默认匹配与实际情况不符的可以手工进行修改答辩医师组、答辩医师。",
+      "raw_content": "2）▲拒付答辩分配，依据开立医嘱的医师系统自动分配答辩任务单，默认匹配与实际情况不符的可以手工进行修改答辩医师组、答辩医师。",
+      "inline_formula_mixed": false,
+      "output_token_count": 38
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        182,
+        391,
+        1008,
+        422
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "3）完成拒付单的分配后，可以通过医院的企业微信公众号通知医师进行答辩；",
+      "raw_content": "3）完成拒付单的分配后，可以通过医院的企业微信公众号通知医师进行答辩；",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        137,
+        439,
+        1054,
+        518
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "4）▲医师收到微信通知后，进行拒付答辩，解释说明拒付原因，可查看患者病历、住院期间药品\\诊疗费用等，截图或上传文件附件来为自己答辩提供有力证据。",
+      "raw_content": "4）▲医师收到微信通知后，进行拒付答辩，解释说明拒付原因，可查看患者病历、住院期间药品\\诊疗费用等，截图或上传文件附件来为自己答辩提供有力证据。",
+      "inline_formula_mixed": false,
+      "output_token_count": 45
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        137,
+        534,
+        1053,
+        611
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "5）三级医师审核，医师提交答辩单后，会到医师自己所属三级医师组的三级医师进行审核。",
+      "raw_content": "5）三级医师审核，医师提交答辩单后，会到医师自己所属三级医师组的三级医师进行审核。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        183,
+        629,
+        361,
+        659
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "6）发起人确认。",
+      "raw_content": "6）发起人确认。",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        137,
+        676,
+        1052,
+        756
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "7）三级医师审核完成后提交给医保办进行确认，确认时可以对医师答辩内容进行评级，如果有具体情况需要了解核实，可以申请医务\\药剂\\护理的协助。",
+      "raw_content": "7）三级医师审核完成后提交给医保办进行确认，确认时可以对医师答辩内容进行评级，如果有具体情况需要了解核实，可以申请医务\\药剂\\护理的协助。",
+      "inline_formula_mixed": false,
+      "output_token_count": 37
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        182,
+        771,
+        960,
+        803
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "8）依据拒付单以及答辩情况，生成拒付实际扣款信息，并支持导出功能。",
+      "raw_content": "8）依据拒付单以及答辩情况，生成拒付实际扣款信息，并支持导出功能。",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "paragraph_title",
+      "order": 9,
+      "bbox": [
+        185,
+        818,
+        352,
+        849
+      ],
+      "crop_filename": "009_paragraph_title.png",
+      "status": "ok",
+      "content": "10. 医保规则库",
+      "raw_content": "10. 医保规则库",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "paragraph_title",
+      "order": 10,
+      "bbox": [
+        185,
+        859,
+        351,
+        889
+      ],
+      "crop_filename": "010_paragraph_title.png",
+      "status": "ok",
+      "content": "1）临床规则库",
+      "raw_content": "1）临床规则库",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        136,
+        898,
+        1053,
+        977
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "提供临床知识库：包括医保适应症、药品说明书、抗菌药使用规范合理性、临床路径、诊疗指南、检验项目知识等知识库。",
+      "raw_content": "提供临床知识库：包括医保适应症、药品说明书、抗菌药使用规范合理性、临床路径、诊疗指南、检验项目知识等知识库。",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "paragraph_title",
+      "order": 12,
+      "bbox": [
+        184,
+        986,
+        352,
+        1016
+      ],
+      "crop_filename": "012_paragraph_title.png",
+      "status": "ok",
+      "content": "2）医保规则库",
+      "raw_content": "2）医保规则库",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        136,
+        1025,
+        1053,
+        1152
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "提供医保规则库：包括重复用药、当日限价、性别限制、用法判断、排斥项目、医保适应症、说明书适应症、频次判断、用法用量判断、疗程限制、抗生素判断、科室限用、特殊人群、费用数量限制等规则。",
+      "raw_content": "提供医保规则库：包括重复用药、当日限价、性别限制、用法判断、排斥项目、医保适应症、说明书适应症、频次判断、用法用量判断、疗程限制、抗生素判断、科室限用、特殊人群、费用数量限制等规则。",
+      "inline_formula_mixed": false,
+      "output_token_count": 54
+    },
+    {
+      "label": "paragraph_title",
+      "order": 14,
+      "bbox": [
+        184,
+        1160,
+        352,
+        1189
+      ],
+      "crop_filename": "014_paragraph_title.png",
+      "status": "ok",
+      "content": "3）控费规则库",
+      "raw_content": "3）控费规则库",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        136,
+        1200,
+        1052,
+        1326
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "根据医保政策以及医疗规范要求，以药品规则知识库、诊疗规则知识库和政策规则知识，对门诊处方、检查单、处置单、住院患者的费用、医嘱信息、检查化验信息等进行自动化审查；包含如下规则：",
+      "raw_content": "根据医保政策以及医疗规范要求，以药品规则知识库、诊疗规则知识库和政策规则知识，对门诊处方、检查单、处置单、住院患者的费用、医嘱信息、检查化验信息等进行自动化审查；包含如下规则：",
+      "inline_formula_mixed": false,
+      "output_token_count": 49
+    },
+    {
+      "label": "table",
+      "order": 16,
+      "bbox": [
+        145,
+        1331,
+        1042,
+        1520
+      ],
+      "crop_filename": "016_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>序号</td><td>规则名称</td><td>规则描述</td></tr><tr><td>1.</td><td>医院级别限用</td><td>对限定医院级别药品、诊疗进行限制</td></tr><tr><td>2.</td><td>限定医院使用</td><td>对限定医院的药品、诊疗的限制</td></tr><tr><td>3.</td><td>按年龄限制</td><td>按年龄、医保类型,对药品、诊疗控制</td></tr><tr><td>4.</td><td>按险种限制</td><td>按险种类型,对药品、诊疗进行控制</td></tr></table>",
+      "raw_content": "<otsl><fcel>序号<fcel>规则名称<fcel>规则描述<nl><fcel>1.<fcel>医院级别限用<fcel>对限定医院级别药品、诊疗进行限制<nl><fcel>2.<fcel>限定医院使用<fcel>对限定医院的药品、诊疗的限制<nl><fcel>3.<fcel>按年龄限制<fcel>按年龄、医保类型,对药品、诊疗控制<nl><fcel>4.<fcel>按险种限制<fcel>按险种类型,对药品、诊疗进行控制<nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 94
+    },
+    {
+      "label": "number",
+      "order": 17,
+      "bbox": [
+        602,
+        1565,
+        625,
+        1584
+      ],
+      "crop_filename": "017_number.png",
+      "status": "ok",
+      "content": "39",
+      "raw_content": "39",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 9. 拒付答辩管理\n\n1）拒付信息导入功能，支持医保局提供的拒付信息导入到系统，并自动匹配到具体的开单医生、患者信息以及处方、医嘱信息。\n\n2）▲拒付答辩分配，依据开立医嘱的医师系统自动分配答辩任务单，默认匹配与实际情况不符的可以手工进行修改答辩医师组、答辩医师。\n\n3）完成拒付单的分配后，可以通过医院的企业微信公众号通知医师进行答辩；\n\n4）▲医师收到微信通知后，进行拒付答辩，解释说明拒付原因，可查看患者病历、住院期间药品\\诊疗费用等，截图或上传文件附件来为自己答辩提供有力证据。\n\n5）三级医师审核，医师提交答辩单后，会到医师自己所属三级医师组的三级医师进行审核。\n\n6）发起人确认。\n\n7）三级医师审核完成后提交给医保办进行确认，确认时可以对医师答辩内容进行评级，如果有具体情况需要了解核实，可以申请医务\\药剂\\护理的协助。\n\n8）依据拒付单以及答辩情况，生成拒付实际扣款信息，并支持导出功能。\n\n## 10. 医保规则库\n\n## 1）临床规则库\n\n提供临床知识库：包括医保适应症、药品说明书、抗菌药使用规范合理性、临床路径、诊疗指南、检验项目知识等知识库。\n\n## 2）医保规则库\n\n提供医保规则库：包括重复用药、当日限价、性别限制、用法判断、排斥项目、医保适应症、说明书适应症、频次判断、用法用量判断、疗程限制、抗生素判断、科室限用、特殊人群、费用数量限制等规则。\n\n## 3）控费规则库\n\n根据医保政策以及医疗规范要求，以药品规则知识库、诊疗规则知识库和政策规则知识，对门诊处方、检查单、处置单、住院患者的费用、医嘱信息、检查化验信息等进行自动化审查；包含如下规则：\n\n<table><tr><td>序号</td><td>规则名称</td><td>规则描述</td></tr><tr><td>1.</td><td>医院级别限用</td><td>对限定医院级别药品、诊疗进行限制</td></tr><tr><td>2.</td><td>限定医院使用</td><td>对限定医院的药品、诊疗的限制</td></tr><tr><td>3.</td><td>按年龄限制</td><td>按年龄、医保类型,对药品、诊疗控制</td></tr><tr><td>4.</td><td>按险种限制</td><td>按险种类型,对药品、诊疗进行控制</td></tr></table>",
+  "result_stage": "infer_final"
+}

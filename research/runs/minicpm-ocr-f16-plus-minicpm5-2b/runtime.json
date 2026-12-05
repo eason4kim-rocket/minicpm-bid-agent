@@ -1,0 +1,19 @@
+{
+  "backend": "mlx",
+  "model": "/Users/eason/Models/minicpm5-2b-12a3808a956f869c767195e9266b59c4d21d92e2",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "input_manifest": {
+    "created_date": "2026-11-05",
+    "files": {
+      "standard_samples.v0.1.json": "e45aa4574c8d3bc5921841ab53da31c46d425dfa06f202cd4bf71770665cb124",
+      "benchmark.v0.1.json": "d4e0f4a42df67250f09e0ac9a745617cc9616dad584a6219f721a7d72bacde49"
+    },
+    "case_count": 44
+  },
+  "ocr_model": "MiniCPM-OCR-1.0 F16",
+  "scope": "Fixed 44 tasks; source context replaced by OCR blocks. Vision tasks now answered from OCR text; no model-independent comparison implied.",
+  "temperature": 0,
+  "max_qa_tokens": 256,
+  "max_extraction_tokens": 1800,
+  "native_pdf_text_used": false
+}

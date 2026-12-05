@@ -1,0 +1,81 @@
+{
+  "image_id": "shaanxi-equipment_page_091",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_091",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 90
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        994,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        524,
+        217,
+        653,
+        261
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "目录",
+      "raw_content": "目录",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    },
+    {
+      "label": "content",
+      "order": 2,
+      "bbox": [
+        282,
+        307,
+        998,
+        796
+      ],
+      "crop_filename": "002_content.png",
+      "status": "ok",
+      "content": "一、投标函——X\n\n二、开标一览表——X\n\n分项报价表——X\n\n三、技术指标偏离表——X\n\n四、投标人承诺书——X\n\n五、商务及合同主要条款响应——X\n\n六、实施方案——X\n\n七、投标人完成的类似项目情况表——X\n\n八、其他资料——X\n\n九、投标人认为有利于中标的其他情况说明——X",
+      "raw_content": "一、投标函——X  \n二、开标一览表——X  \n分项报价表——X  \n三、技术指标偏离表——X  \n四、投标人承诺书——X  \n五、商务及合同主要条款响应——X  \n六、实施方案——X  \n七、投标人完成的类似项目情况表——X  \n八、其他资料——X  \n九、投标人认为有利于中标的其他情况说明——X",
+      "inline_formula_mixed": false,
+      "output_token_count": 81
+    },
+    {
+      "label": "number",
+      "order": 3,
+      "bbox": [
+        522,
+        1563,
+        669,
+        1584
+      ],
+      "crop_filename": "003_number.png",
+      "status": "ok",
+      "content": "第89页 共113页",
+      "raw_content": "第89页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 目录\n\n一、投标函——X\n\n二、开标一览表——X\n\n分项报价表——X\n\n三、技术指标偏离表——X\n\n四、投标人承诺书——X\n\n五、商务及合同主要条款响应——X\n\n六、实施方案——X\n\n七、投标人完成的类似项目情况表——X\n\n八、其他资料——X\n\n九、投标人认为有利于中标的其他情况说明——X",
+  "result_stage": "infer_final"
+}

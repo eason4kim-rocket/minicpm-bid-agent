@@ -1,0 +1,267 @@
+{
+  "metadata": {
+    "page_index": 48
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "# （二）小型、微型（监狱、残疾人福利性单位）企业产品明细表\n\n<table><tr><td rowspan=\"7\">中小企业扶持政策</td><td colspan=\"7\">如属所列情形的,请在括号内打“√”: ( ) 小型、微型企业投标且提供本企业制造的产品。 ( ) 小微企业投标且提供其他小型、微型企业产品的,请填写下表内容:</td></tr><tr><td>名称</td><td>品牌/规格型号</td><td>制造商</td><td>制造商企业类型</td><td>数量</td><td>单价</td><td>金额</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"4\">小型、微型企业产品合计</td><td></td><td></td><td></td></tr></table>\n\n填报要求：\n\n1、本表的产品名称、规格型号和注册商标、金额应与《分项报价一览表》一致。\n\n2、制造商为小型或微型企业时才需要填 “制造商企业类型” 栏，填写内容为 “小型” 或 “微型”。（监狱企业、残疾人福利企业视同小微企业）\n\n3、请投标人正确填写本表，所填内容将作为评审的依据。其内容或数据应与对应的证明资料相符。\n\n4、如产品较多时，投标人可自行增加表格。没有相关产品可不填此表。\n\n法定代表人或授权委托人：（电子签名或盖章）\n\n供应商：（盖单位章）\n\n日期："
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "doc_title",
+        "bbox": [
+          263,
+          167,
+          936,
+          199
+        ],
+        "regions": [
+          [
+            263,
+            167,
+            936,
+            199
+          ]
+        ],
+        "content": "（二）小型、微型（监狱、残疾人福利性单位）企业产品明细表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "table",
+        "bbox": [
+          74,
+          255,
+          1117,
+          813
+        ],
+        "regions": [
+          [
+            74,
+            255,
+            1117,
+            813
+          ]
+        ],
+        "content": "<table><tr><td rowspan=\"7\">中小企业扶持政策</td><td colspan=\"7\">如属所列情形的,请在括号内打“√”: ( ) 小型、微型企业投标且提供本企业制造的产品。 ( ) 小微企业投标且提供其他小型、微型企业产品的,请填写下表内容:</td></tr><tr><td>名称</td><td>品牌/规格型号</td><td>制造商</td><td>制造商企业类型</td><td>数量</td><td>单价</td><td>金额</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"4\">小型、微型企业产品合计</td><td></td><td></td><td></td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "vision_footnote",
+        "bbox": [
+          183,
+          823,
+          299,
+          852
+        ],
+        "regions": [
+          [
+            183,
+            823,
+            299,
+            852
+          ]
+        ],
+        "content": "填报要求：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "vision_footnote",
+        "bbox": [
+          183,
+          862,
+          1033,
+          894
+        ],
+        "regions": [
+          [
+            183,
+            862,
+            1033,
+            894
+          ]
+        ],
+        "content": "1、本表的产品名称、规格型号和注册商标、金额应与《分项报价一览表》一致。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "vision_footnote",
+        "bbox": [
+          136,
+          903,
+          1046,
+          973
+        ],
+        "regions": [
+          [
+            136,
+            903,
+            1046,
+            973
+          ]
+        ],
+        "content": "2、制造商为小型或微型企业时才需要填 “制造商企业类型” 栏，填写内容为 “小型” 或 “微型”。（监狱企业、残疾人福利企业视同小微企业）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "vision_footnote",
+        "bbox": [
+          136,
+          983,
+          1046,
+          1053
+        ],
+        "regions": [
+          [
+            136,
+            983,
+            1046,
+            1053
+          ]
+        ],
+        "content": "3、请投标人正确填写本表，所填内容将作为评审的依据。其内容或数据应与对应的证明资料相符。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "vision_footnote",
+        "bbox": [
+          181,
+          1063,
+          936,
+          1093
+        ],
+        "regions": [
+          [
+            181,
+            1063,
+            936,
+            1093
+          ]
+        ],
+        "content": "4、如产品较多时，投标人可自行增加表格。没有相关产品可不填此表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          182,
+          1198,
+          699,
+          1228
+        ],
+        "regions": [
+          [
+            182,
+            1198,
+            699,
+            1228
+          ]
+        ],
+        "content": "法定代表人或授权委托人：（电子签名或盖章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          183,
+          1246,
+          423,
+          1276
+        ],
+        "regions": [
+          [
+            183,
+            1246,
+            423,
+            1276
+          ]
+        ],
+        "content": "供应商：（盖单位章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          186,
+          1293,
+          287,
+          1322
+        ],
+        "regions": [
+          [
+            186,
+            1293,
+            287,
+            1322
+          ]
+        ],
+        "content": "日期：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            625,
+            1584
+          ]
+        ],
+        "content": "49",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3479,
+    "completion_tokens": 300,
+    "total_tokens": 3779
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "image_id": "henan-software_page_045",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_045",
+    "original_stem": "henan-software",
+    "page_index": 44
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        519,
+        150,
+        740,
+        183
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "（二）投标函附录",
+      "raw_content": "（二）投标函附录",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "table",
+      "order": 1,
+      "bbox": [
+        154,
+        222,
+        1036,
+        1169
+      ],
+      "crop_filename": "001_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>项目名称</td><td></td></tr><tr><td>投标人名称</td><td></td></tr><tr><td>投标报价(元)</td><td></td></tr><tr><td>投标有效期</td><td></td></tr><tr><td>质量要求</td><td></td></tr><tr><td>交货地点</td><td>采购人指定地点</td></tr><tr><td>合同履行期限</td><td></td></tr><tr><td>价格折扣(非专门面向中小企业采购时使用)</td><td>符合小微企业价格折扣(是/否)</td></tr><tr><td>备注</td><td></td></tr></table>",
+      "raw_content": "<otsl><fcel>项目名称<ecel><nl><fcel>投标人名称<ecel><nl><fcel>投标报价(元)<ecel><nl><fcel>投标有效期<ecel><nl><fcel>质量要求<ecel><nl><fcel>交货地点<fcel>采购人指定地点<nl><fcel>合同履行期限<ecel><nl><fcel>价格折扣(非专门面向中小企业采购时使用)<fcel>符合小微企业价格折扣(是/否)<nl><fcel>备注<ecel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 78
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        497,
+        1219,
+        782,
+        1248
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "投标人：（单位电子签章）",
+      "raw_content": "投标人：（单位电子签章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        496,
+        1299,
+        1022,
+        1330
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "法定代表人或其委托代理人：（电子签名或盖章）",
+      "raw_content": "法定代表人或其委托代理人：（电子签名或盖章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        809,
+        1379,
+        972,
+        1408
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 5,
+      "bbox": [
+        601,
+        1565,
+        625,
+        1584
+      ],
+      "crop_filename": "005_number.png",
+      "status": "ok",
+      "content": "45",
+      "raw_content": "45",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## （二）投标函附录\n\n<table><tr><td>项目名称</td><td></td></tr><tr><td>投标人名称</td><td></td></tr><tr><td>投标报价(元)</td><td></td></tr><tr><td>投标有效期</td><td></td></tr><tr><td>质量要求</td><td></td></tr><tr><td>交货地点</td><td>采购人指定地点</td></tr><tr><td>合同履行期限</td><td></td></tr><tr><td>价格折扣(非专门面向中小企业采购时使用)</td><td>符合小微企业价格折扣(是/否)</td></tr><tr><td>备注</td><td></td></tr></table>\n\n投标人：（单位电子签章）\n\n法定代表人或其委托代理人：（电子签名或盖章）\n\n年 月 日",
+  "result_stage": "infer_final"
+}

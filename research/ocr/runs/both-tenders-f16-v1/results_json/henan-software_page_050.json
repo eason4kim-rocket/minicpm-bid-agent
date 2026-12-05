@@ -1,0 +1,81 @@
+{
+  "image_id": "henan-software_page_050",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_050",
+    "original_stem": "henan-software",
+    "page_index": 49
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        451,
+        181,
+        740,
+        214
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "五、商务及技术偏差表",
+      "raw_content": "五、商务及技术偏差表",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "figure_title",
+      "order": 1,
+      "bbox": [
+        507,
+        244,
+        694,
+        272
+      ],
+      "crop_filename": "001_figure_title.png",
+      "status": "ok",
+      "content": "（一）商务偏差表",
+      "raw_content": "（一）商务偏差表",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "table",
+      "order": 2,
+      "bbox": [
+        167,
+        277,
+        1064,
+        769
+      ],
+      "crop_filename": "002_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>序号</td><td>招标文件章节及条款号</td><td>投标文件章节及条款号</td><td>偏差说明</td></tr><tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td></tr><tr><td>6</td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td></tr></table>",
+      "raw_content": "<otsl><fcel>序号<fcel>招标文件章节及条款号<fcel>投标文件章节及条款号<fcel>偏差说明<nl><fcel>1<ecel><ecel><ecel><nl><fcel>2<ecel><ecel><ecel><nl><fcel>3<ecel><ecel><ecel><nl><fcel>4<ecel><ecel><ecel><nl><fcel>5<ecel><ecel><ecel><nl><fcel>6<ecel><ecel><ecel><nl><fcel>...<ecel><ecel><ecel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 70
+    },
+    {
+      "label": "number",
+      "order": 3,
+      "bbox": [
+        602,
+        1565,
+        626,
+        1584
+      ],
+      "crop_filename": "003_number.png",
+      "status": "ok",
+      "content": "50",
+      "raw_content": "50",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 五、商务及技术偏差表\n\n*（一）商务偏差表*\n\n<table><tr><td>序号</td><td>招标文件章节及条款号</td><td>投标文件章节及条款号</td><td>偏差说明</td></tr><tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td></tr><tr><td>6</td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td></tr></table>",
+  "result_stage": "infer_final"
+}

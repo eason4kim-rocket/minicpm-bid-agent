@@ -1,0 +1,414 @@
+{
+  "metadata": {
+    "page_index": 43
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 一、投标函及投标函附录\n\n## （一）投标函\n\n致：（采购人）\n\n1. 我方已仔细研究了____（项目名称）招标文件的全部内容，愿以人民币（大写）（¥____元）的投标总报价，提供招标文件规定的各项技术服务，并按合同约定履行义务。\n\n2. 我方承诺投标有效期为自投标截止之日起 60 日历天。在投标有效期内不修改、撤销投标文件。\n\n3. 如我方中标：\n\n（1）我方承诺在收到中标通知书后，在中标通知书规定的期限内与你方签订合同。\n\n（2）随同本投标函递交的投标函附录属于合同文件的组成部分。\n\n（3）我方承诺按照招标文件规定向你方递交履约担保。\n\n（4）如果我方中标，同意按招标文件规定的收费标准向采购代理机构支付服务费。\n\n4. 我方在此声明，所递交的投标文件及有关资料内容完整、真实和准确，且不存在第二章“投标人须知”第1.4.3项规定的任何一种情形。\n\n5. （其他补充说明）。\n\n投标人：（单位电子签章）\n\n法定代表人或其委托代理人：（电子签名或盖章）\n\n地址：\n\n电话：\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          435,
+          160,
+          754,
+          194
+        ],
+        "regions": [
+          [
+            435,
+            160,
+            754,
+            194
+          ]
+        ],
+        "content": "一、投标函及投标函附录",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          547,
+          223,
+          712,
+          256
+        ],
+        "regions": [
+          [
+            547,
+            223,
+            712,
+            256
+          ]
+        ],
+        "content": "（一）投标函",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          184,
+          281,
+          409,
+          310
+        ],
+        "regions": [
+          [
+            184,
+            281,
+            409,
+            310
+          ]
+        ],
+        "content": "致：（采购人）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          138,
+          329,
+          1057,
+          454
+        ],
+        "regions": [
+          [
+            138,
+            329,
+            1057,
+            454
+          ]
+        ],
+        "content": "1. 我方已仔细研究了____（项目名称）招标文件的全部内容，愿以人民币（大写）（¥____元）的投标总报价，提供招标文件规定的各项技术服务，并按合同约定履行义务。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          136,
+          472,
+          1040,
+          548
+        ],
+        "regions": [
+          [
+            136,
+            472,
+            1040,
+            548
+          ]
+        ],
+        "content": "2. 我方承诺投标有效期为自投标截止之日起 60 日历天。在投标有效期内不修改、撤销投标文件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          182,
+          567,
+          347,
+          595
+        ],
+        "regions": [
+          [
+            182,
+            567,
+            347,
+            595
+          ]
+        ],
+        "content": "3. 如我方中标：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          171,
+          614,
+          1031,
+          643
+        ],
+        "regions": [
+          [
+            171,
+            614,
+            1031,
+            643
+          ]
+        ],
+        "content": "（1）我方承诺在收到中标通知书后，在中标通知书规定的期限内与你方签订合同。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          172,
+          662,
+          840,
+          691
+        ],
+        "regions": [
+          [
+            172,
+            662,
+            840,
+            691
+          ]
+        ],
+        "content": "（2）随同本投标函递交的投标函附录属于合同文件的组成部分。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          172,
+          709,
+          743,
+          737
+        ],
+        "regions": [
+          [
+            172,
+            709,
+            743,
+            737
+          ]
+        ],
+        "content": "（3）我方承诺按照招标文件规定向你方递交履约担保。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          171,
+          757,
+          1030,
+          786
+        ],
+        "regions": [
+          [
+            171,
+            757,
+            1030,
+            786
+          ]
+        ],
+        "content": "（4）如果我方中标，同意按招标文件规定的收费标准向采购代理机构支付服务费。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          137,
+          804,
+          1052,
+          881
+        ],
+        "regions": [
+          [
+            137,
+            804,
+            1052,
+            881
+          ]
+        ],
+        "content": "4. 我方在此声明，所递交的投标文件及有关资料内容完整、真实和准确，且不存在第二章“投标人须知”第1.4.3项规定的任何一种情形。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          184,
+          899,
+          432,
+          928
+        ],
+        "regions": [
+          [
+            184,
+            899,
+            432,
+            928
+          ]
+        ],
+        "content": "5. （其他补充说明）。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          496,
+          995,
+          782,
+          1023
+        ],
+        "regions": [
+          [
+            496,
+            995,
+            782,
+            1023
+          ]
+        ],
+        "content": "投标人：（单位电子签章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          495,
+          1041,
+          1021,
+          1071
+        ],
+        "regions": [
+          [
+            495,
+            1041,
+            1021,
+            1071
+          ]
+        ],
+        "content": "法定代表人或其委托代理人：（电子签名或盖章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          497,
+          1090,
+          561,
+          1118
+        ],
+        "regions": [
+          [
+            497,
+            1090,
+            561,
+            1118
+          ]
+        ],
+        "content": "地址：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          499,
+          1137,
+          561,
+          1165
+        ],
+        "regions": [
+          [
+            499,
+            1137,
+            561,
+            1165
+          ]
+        ],
+        "content": "电话：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          760,
+          1184,
+          901,
+          1213
+        ],
+        "regions": [
+          [
+            760,
+            1184,
+            901,
+            1213
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          625,
+          1583
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            625,
+            1583
+          ]
+        ],
+        "content": "44",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5019,
+    "completion_tokens": 262,
+    "total_tokens": 5281
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"items\": [\n    {\n      \"requirement\": \"完整性\",\n      \"condition\": \"方案必须全面，对评审内容中的各项要求有详细描述\",\n      \"materials\": [\n        \"方案必须全面\",\n        \"对评审内容中的各项要求有详细描述\"\n      ],\n      \"consequence\": \"不满足后果\",\n      \"quote\": \"方案必须全面，对评审内容中的各项要求有详细描述\",\n      \"pdf_page\": 42\n    },\n    {\n      \"requirement\": \"可实施性\",\n      \"condition\": \"方案必须切合本项目实际情况，提出步骤清晰、合理\",\n      \"materials\": [\n        \"方案必须切合本项目实际情况\",\n        \"提出步骤清晰、合理\"\n      ],\n      \"consequence\": \"不满足后果\",\n      \"quote\": \"方案必须切合本项目实际情况，提出步骤清晰、合理\",\n      \"pdf_page\": 40\n    },\n    {\n      \"requirement\": \"针对性\",\n      \"condition\": \"方案能够紧扣项目实际情况，内容科学合理\",\n      \"materials\": [\n        \"方案能够紧扣项目实际情况\",\n        \"内容科学合理\"\n      ],\n      \"consequence\": \"不满足后果\",\n      \"quote\": \"方案能够紧扣项目实际情况，内容科学合理\",\n      \"pdf_page\": 42\n    }\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1793861608,
+  "model": "MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+  "system_fingerprint": "b8500-342d6125b",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 303,
+    "prompt_tokens": 776,
+    "total_tokens": 1079,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    }
+  },
+  "id": "chatcmpl-phDKN5nOUz4QLKQR9yq5EmFyGXNrkBlK",
+  "timings": {
+    "cache_n": 128,
+    "prompt_n": 648,
+    "prompt_ms": 351.623,
+    "prompt_per_token_ms": 0.542628086419753,
+    "prompt_per_second": 1842.8828603362124,
+    "predicted_n": 303,
+    "predicted_ms": 3524.576,
+    "predicted_per_token_ms": 11.632264026402641,
+    "predicted_per_second": 85.96778733101515
+  }
+}

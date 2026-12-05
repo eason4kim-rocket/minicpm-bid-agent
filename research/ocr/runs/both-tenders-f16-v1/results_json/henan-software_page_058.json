@@ -1,0 +1,65 @@
+{
+  "image_id": "henan-software_page_058",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_058",
+    "original_stem": "henan-software",
+    "page_index": 57
+  },
+  "crop_blocks": [
+    {
+      "label": "figure_title",
+      "order": 0,
+      "bbox": [
+        321,
+        226,
+        916,
+        264
+      ],
+      "crop_filename": "000_figure_title.png",
+      "status": "ok",
+      "content": "国家统计局《统计上大中小微型企业划分标准》",
+      "raw_content": "国家统计局《统计上大中小微型企业划分标准》",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "table",
+      "order": 1,
+      "bbox": [
+        141,
+        273,
+        1052,
+        1480
+      ],
+      "crop_filename": "001_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>行业名称</td><td>指标名称</td><td>计量单位</td><td>大型</td><td>中型</td><td>小型</td><td>微型</td></tr><tr><td>农、林、牧、渔业</td><td>营业收入(Y)</td><td>万元</td><td>Y≥20000</td><td>500≤Y&lt;20000</td><td>50≤Y&lt;500</td><td>Y&lt;50</td></tr><tr><td rowspan=\"2\">工业*</td><td>从业人员(X)</td><td>人</td><td>X≥1000</td><td>300≤X&lt;1000</td><td>20≤X&lt;300</td><td>X&lt;20</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥40000</td><td>2000≤Y&lt;40000</td><td>300≤Y&lt;2000</td><td>Y&lt;300</td></tr><tr><td rowspan=\"2\">建筑业</td><td>营业收入(Y)</td><td>万元</td><td>Y≥80000</td><td>6000≤Y&lt;80000</td><td>300≤Y&lt;6000</td><td>Y&lt;300</td></tr><tr><td>资产总额(Z)</td><td>万元</td><td>Z≥80000</td><td>5000≤Z&lt;80000</td><td>300≤Z&lt;5000</td><td>Z&lt;300</td></tr><tr><td rowspan=\"2\">批发业</td><td>从业人员(X)</td><td>人</td><td>X≥200</td><td>20≤X&lt;200</td><td>5≤X&lt;20</td><td>X&lt;5</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥40000</td><td>5000≤Y&lt;40000</td><td>1000≤Y&lt;5000</td><td>Y&lt;1000</td></tr><tr><td rowspan=\"2\">零售业</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>50≤X&lt;300</td><td>10≤X&lt;50</td><td>X&lt;10</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥20000</td><td>500≤Y&lt;20000</td><td>100≤Y&lt;500</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">交通运输业*</td><td>从业人员(X)</td><td>人</td><td>X≥1000</td><td>300≤X&lt;1000</td><td>20≤X&lt;300</td><td>X&lt;20</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥30000</td><td>3000≤Y&lt;30000</td><td>200≤Y&lt;3000</td><td>Y&lt;200</td></tr><tr><td rowspan=\"2\">仓储业*</td><td>从业人员(X)</td><td>人</td><td>X≥200</td><td>100≤X&lt;200</td><td>20≤X&lt;100</td><td>X&lt;20</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥30000</td><td>1000≤Y&lt;30000</td><td>100≤Y&lt;1000</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">邮政业</td><td>从业人员(X)</td><td>人</td><td>X≥1000</td><td>300≤X&lt;1000</td><td>20≤X&lt;300</td><td>X&lt;20</td></tr><tr><td>营业收(Y)</td><td>万元</td><td>Y≥30000</td><td>2000≤Y&lt;30000</td><td>100≤Y&lt;2000</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">住宿业</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>100≤X&lt;300</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥10000</td><td>2000≤Y&lt;10000</td><td>100≤Y&lt;2000</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">餐饮业</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>100≤X&lt;300</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥10000</td><td>2000≤Y&lt;10000</td><td>100≤Y&lt;2000</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">信息传输业*</td><td>从业人员(X)</td><td>人</td><td>X≥2000</td><td>100≤X&lt;2000</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥100000</td><td>1000≤Y&lt;100000</td><td>100≤Y&lt;1000</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">软件和信息技术服务业</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>100≤X&lt;300</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥10000</td><td>1000≤Y&lt;10000</td><td>50≤Y&lt;1000</td><td>Y&lt;50</td></tr><tr><td rowspan=\"2\">房地产开发经营</td><td>营业收入(Y)</td><td>万元</td><td>Y≥200000</td><td>1000≤Y&lt;200000</td><td>100≤Y&lt;1000</td><td>Y&lt;100</td></tr><tr><td>资产总额(Z)</td><td>万元</td><td>Z≥10000</td><td>5000≤Z&lt;10000</td><td>2000≤Z&lt;5000</td><td>Z&lt;2000</td></tr><tr><td rowspan=\"2\">物业管理</td><td>从业人员(X)</td><td>人</td><td>X≥1000</td><td>300≤X&lt;1000</td><td>100≤X&lt;300</td><td>X&lt;100</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥5000</td><td>1000≤Y&lt;5000</td><td>500≤Y&lt;1000</td><td>Y&lt;500</td></tr><tr><td rowspan=\"2\">租赁和商务服务业</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>100≤X&lt;300</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr><tr><td>资产总额(Z)</td><td>万元</td><td>Z≥120000</td><td>8000≤Z&lt;120000</td><td>100≤Z&lt;8000</td><td>Z&lt;100</td></tr><tr><td>其他未列明行业*</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>100≤X&lt;300</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr></table>",
+      "raw_content": "<otsl><fcel>行业名称<fcel>指标名称<fcel>计量单位<fcel>大型<fcel>中型<fcel>小型<fcel>微型<nl><fcel>农、林、牧、渔业<fcel>营业收入(Y)<fcel>万元<fcel>Y≥20000<fcel>500≤Y&lt;20000<fcel>50≤Y&lt;500<fcel>Y&lt;50<nl><fcel>工业*<fcel>从业人员(X)<fcel>人<fcel>X≥1000<fcel>300≤X&lt;1000<fcel>20≤X&lt;300<fcel>X&lt;20<nl><ucel><fcel>营业收入(Y)<fcel>万元<fcel>Y≥40000<fcel>2000≤Y&lt;40000<fcel>300≤Y&lt;2000<fcel>Y&lt;300<nl><fcel>建筑业<fcel>营业收入(Y)<fcel>万元<fcel>Y≥80000<fcel>6000≤Y&lt;80000<fcel>300≤Y&lt;6000<fcel>Y&lt;300<nl><ucel><fcel>资产总额(Z)<fcel>万元<fcel>Z≥80000<fcel>5000≤Z&lt;80000<fcel>300≤Z&lt;5000<fcel>Z&lt;300<nl><fcel>批发业<fcel>从业人员(X)<fcel>人<fcel>X≥200<fcel>20≤X&lt;200<fcel>5≤X&lt;20<fcel>X&lt;5<nl><ucel><fcel>营业收入(Y)<fcel>万元<fcel>Y≥40000<fcel>5000≤Y&lt;40000<fcel>1000≤Y&lt;5000<fcel>Y&lt;1000<nl><fcel>零售业<fcel>从业人员(X)<fcel>人<fcel>X≥300<fcel>50≤X&lt;300<fcel>10≤X&lt;50<fcel>X&lt;10<nl><ucel><fcel>营业收入(Y)<fcel>万元<fcel>Y≥20000<fcel>500≤Y&lt;20000<fcel>100≤Y&lt;500<fcel>Y&lt;100<nl><fcel>交通运输业*<fcel>从业人员(X)<fcel>人<fcel>X≥1000<fcel>300≤X&lt;1000<fcel>20≤X&lt;300<fcel>X&lt;20<nl><ucel><fcel>营业收入(Y)<fcel>万元<fcel>Y≥30000<fcel>3000≤Y&lt;30000<fcel>200≤Y&lt;3000<fcel>Y&lt;200<nl><fcel>仓储业*<fcel>从业人员(X)<fcel>人<fcel>X≥200<fcel>100≤X&lt;200<fcel>20≤X&lt;100<fcel>X&lt;20<nl><ucel><fcel>营业收入(Y)<fcel>万元<fcel>Y≥30000<fcel>1000≤Y&lt;30000<fcel>100≤Y&lt;1000<fcel>Y&lt;100<nl><fcel>邮政业<fcel>从业人员(X)<fcel>人<fcel>X≥1000<fcel>300≤X&lt;1000<fcel>20≤X&lt;300<fcel>X&lt;20<nl><ucel><fcel>营业收(Y)<fcel>万元<fcel>Y≥30000<fcel>2000≤Y&lt;30000<fcel>100≤Y&lt;2000<fcel>Y&lt;100<nl><fcel>住宿业<fcel>从业人员(X)<fcel>人<fcel>X≥300<fcel>100≤X&lt;300<fcel>10≤X&lt;100<fcel>X&lt;10<nl><ucel><fcel>营业收入(Y)<fcel>万元<fcel>Y≥10000<fcel>2000≤Y&lt;10000<fcel>100≤Y&lt;2000<fcel>Y&lt;100<nl><fcel>餐饮业<fcel>从业人员(X)<fcel>人<fcel>X≥300<fcel>100≤X&lt;300<fcel>10≤X&lt;100<fcel>X&lt;10<nl><ucel><fcel>营业收入(Y)<fcel>万元<fcel>Y≥10000<fcel>2000≤Y&lt;10000<fcel>100≤Y&lt;2000<fcel>Y&lt;100<nl><fcel>信息传输业*<fcel>从业人员(X)<fcel>人<fcel>X≥2000<fcel>100≤X&lt;2000<fcel>10≤X&lt;100<fcel>X&lt;10<nl><ucel><fcel>营业收入(Y)<fcel>万元<fcel>Y≥100000<fcel>1000≤Y&lt;100000<fcel>100≤Y&lt;1000<fcel>Y&lt;100<nl><fcel>软件和信息技术服务业<fcel>从业人员(X)<fcel>人<fcel>X≥300<fcel>100≤X&lt;300<fcel>10≤X&lt;100<fcel>X&lt;10<nl><ucel><fcel>营业收入(Y)<fcel>万元<fcel>Y≥10000<fcel>1000≤Y&lt;10000<fcel>50≤Y&lt;1000<fcel>Y&lt;50<nl><fcel>房地产开发经营<fcel>营业收入(Y)<fcel>万元<fcel>Y≥200000<fcel>1000≤Y&lt;200000<fcel>100≤Y&lt;1000<fcel>Y&lt;100<nl><ucel><fcel>资产总额(Z)<fcel>万元<fcel>Z≥10000<fcel>5000≤Z&lt;10000<fcel>2000≤Z&lt;5000<fcel>Z&lt;2000<nl><fcel>物业管理<fcel>从业人员(X)<fcel>人<fcel>X≥1000<fcel>300≤X&lt;1000<fcel>100≤X&lt;300<fcel>X&lt;100<nl><ucel><fcel>营业收入(Y)<fcel>万元<fcel>Y≥5000<fcel>1000≤Y&lt;5000<fcel>500≤Y&lt;1000<fcel>Y&lt;500<nl><fcel>租赁和商务服务业<fcel>从业人员(X)<fcel>人<fcel>X≥300<fcel>100≤X&lt;300<fcel>10≤X&lt;100<fcel>X&lt;10<nl><ucel><fcel>资产总额(Z)<fcel>万元<fcel>Z≥120000<fcel>8000≤Z&lt;120000<fcel>100≤Z&lt;8000<fcel>Z&lt;100<nl><fcel>其他未列明行业*<fcel>从业人员(X)<fcel>人<fcel>X≥300<fcel>100≤X&lt;300<fcel>10≤X&lt;100<fcel>X&lt;10<nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 1448
+    },
+    {
+      "label": "number",
+      "order": 2,
+      "bbox": [
+        601,
+        1565,
+        626,
+        1584
+      ],
+      "crop_filename": "002_number.png",
+      "status": "ok",
+      "content": "58",
+      "raw_content": "58",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "*国家统计局《统计上大中小微型企业划分标准》*\n\n<table><tr><td>行业名称</td><td>指标名称</td><td>计量单位</td><td>大型</td><td>中型</td><td>小型</td><td>微型</td></tr><tr><td>农、林、牧、渔业</td><td>营业收入(Y)</td><td>万元</td><td>Y≥20000</td><td>500≤Y&lt;20000</td><td>50≤Y&lt;500</td><td>Y&lt;50</td></tr><tr><td rowspan=\"2\">工业*</td><td>从业人员(X)</td><td>人</td><td>X≥1000</td><td>300≤X&lt;1000</td><td>20≤X&lt;300</td><td>X&lt;20</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥40000</td><td>2000≤Y&lt;40000</td><td>300≤Y&lt;2000</td><td>Y&lt;300</td></tr><tr><td rowspan=\"2\">建筑业</td><td>营业收入(Y)</td><td>万元</td><td>Y≥80000</td><td>6000≤Y&lt;80000</td><td>300≤Y&lt;6000</td><td>Y&lt;300</td></tr><tr><td>资产总额(Z)</td><td>万元</td><td>Z≥80000</td><td>5000≤Z&lt;80000</td><td>300≤Z&lt;5000</td><td>Z&lt;300</td></tr><tr><td rowspan=\"2\">批发业</td><td>从业人员(X)</td><td>人</td><td>X≥200</td><td>20≤X&lt;200</td><td>5≤X&lt;20</td><td>X&lt;5</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥40000</td><td>5000≤Y&lt;40000</td><td>1000≤Y&lt;5000</td><td>Y&lt;1000</td></tr><tr><td rowspan=\"2\">零售业</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>50≤X&lt;300</td><td>10≤X&lt;50</td><td>X&lt;10</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥20000</td><td>500≤Y&lt;20000</td><td>100≤Y&lt;500</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">交通运输业*</td><td>从业人员(X)</td><td>人</td><td>X≥1000</td><td>300≤X&lt;1000</td><td>20≤X&lt;300</td><td>X&lt;20</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥30000</td><td>3000≤Y&lt;30000</td><td>200≤Y&lt;3000</td><td>Y&lt;200</td></tr><tr><td rowspan=\"2\">仓储业*</td><td>从业人员(X)</td><td>人</td><td>X≥200</td><td>100≤X&lt;200</td><td>20≤X&lt;100</td><td>X&lt;20</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥30000</td><td>1000≤Y&lt;30000</td><td>100≤Y&lt;1000</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">邮政业</td><td>从业人员(X)</td><td>人</td><td>X≥1000</td><td>300≤X&lt;1000</td><td>20≤X&lt;300</td><td>X&lt;20</td></tr><tr><td>营业收(Y)</td><td>万元</td><td>Y≥30000</td><td>2000≤Y&lt;30000</td><td>100≤Y&lt;2000</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">住宿业</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>100≤X&lt;300</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥10000</td><td>2000≤Y&lt;10000</td><td>100≤Y&lt;2000</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">餐饮业</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>100≤X&lt;300</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥10000</td><td>2000≤Y&lt;10000</td><td>100≤Y&lt;2000</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">信息传输业*</td><td>从业人员(X)</td><td>人</td><td>X≥2000</td><td>100≤X&lt;2000</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥100000</td><td>1000≤Y&lt;100000</td><td>100≤Y&lt;1000</td><td>Y&lt;100</td></tr><tr><td rowspan=\"2\">软件和信息技术服务业</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>100≤X&lt;300</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥10000</td><td>1000≤Y&lt;10000</td><td>50≤Y&lt;1000</td><td>Y&lt;50</td></tr><tr><td rowspan=\"2\">房地产开发经营</td><td>营业收入(Y)</td><td>万元</td><td>Y≥200000</td><td>1000≤Y&lt;200000</td><td>100≤Y&lt;1000</td><td>Y&lt;100</td></tr><tr><td>资产总额(Z)</td><td>万元</td><td>Z≥10000</td><td>5000≤Z&lt;10000</td><td>2000≤Z&lt;5000</td><td>Z&lt;2000</td></tr><tr><td rowspan=\"2\">物业管理</td><td>从业人员(X)</td><td>人</td><td>X≥1000</td><td>300≤X&lt;1000</td><td>100≤X&lt;300</td><td>X&lt;100</td></tr><tr><td>营业收入(Y)</td><td>万元</td><td>Y≥5000</td><td>1000≤Y&lt;5000</td><td>500≤Y&lt;1000</td><td>Y&lt;500</td></tr><tr><td rowspan=\"2\">租赁和商务服务业</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>100≤X&lt;300</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr><tr><td>资产总额(Z)</td><td>万元</td><td>Z≥120000</td><td>8000≤Z&lt;120000</td><td>100≤Z&lt;8000</td><td>Z&lt;100</td></tr><tr><td>其他未列明行业*</td><td>从业人员(X)</td><td>人</td><td>X≥300</td><td>100≤X&lt;300</td><td>10≤X&lt;100</td><td>X&lt;10</td></tr></table>",
+  "result_stage": "infer_final"
+}

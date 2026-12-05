@@ -1,0 +1,65 @@
+{
+  "image_id": "henan-software_page_052",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_052",
+    "original_stem": "henan-software",
+    "page_index": 51
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        505,
+        181,
+        684,
+        215
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "六、技术部分",
+      "raw_content": "六、技术部分",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        469,
+        243,
+        768,
+        275
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "(内容及格式由投标人自拟)",
+      "raw_content": "(内容及格式由投标人自拟)",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "number",
+      "order": 2,
+      "bbox": [
+        601,
+        1565,
+        626,
+        1584
+      ],
+      "crop_filename": "002_number.png",
+      "status": "ok",
+      "content": "52",
+      "raw_content": "52",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 六、技术部分\n\n(内容及格式由投标人自拟)",
+  "result_stage": "infer_final"
+}

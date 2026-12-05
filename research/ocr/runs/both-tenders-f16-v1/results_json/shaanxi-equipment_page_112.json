@@ -1,0 +1,113 @@
+{
+  "image_id": "shaanxi-equipment_page_112",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_112",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 111
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        486,
+        163,
+        704,
+        198
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "监狱企业证明函",
+      "raw_content": "监狱企业证明函",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        134,
+        234,
+        1047,
+        518
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "根据财政部、司法部《关于政府采购支持监狱企业发展有关问题的通知》（财库〔2014〕68号）的规定，监狱企业是指由司法部认定的为罪犯、戒毒人员提供生产项目和劳动对象，且全部产权属于司法部监狱管理局、戒毒管理局、直属煤矿管理局，各省、自治区、直辖市监狱管理局、戒毒管理局，各地（设区的市）监狱、强制隔离戒毒所、戒毒康复所，以及新疆生产建设兵团监狱管理局、戒毒管理局的企业。",
+      "raw_content": "根据财政部、司法部《关于政府采购支持监狱企业发展有关问题的通知》（财库〔2014〕68号）的规定，监狱企业是指由司法部认定的为罪犯、戒毒人员提供生产项目和劳动对象，且全部产权属于司法部监狱管理局、戒毒管理局、直属煤矿管理局，各省、自治区、直辖市监狱管理局、戒毒管理局，各地（设区的市）监狱、强制隔离戒毒所、戒毒康复所，以及新疆生产建设兵团监狱管理局、戒毒管理局的企业。",
+      "inline_formula_mixed": false,
+      "output_token_count": 100
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        137,
+        533,
+        1042,
+        619
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "监狱企业参加政府采购活动时，应当提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件。",
+      "raw_content": "监狱企业参加政府采购活动时，应当提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "footnote",
+      "order": 4,
+      "bbox": [
+        173,
+        1436,
+        443,
+        1460
+      ],
+      "crop_filename": "004_footnote.png",
+      "status": "ok",
+      "content": "备注：非监狱企业不提供此证明。",
+      "raw_content": "备注：非监狱企业不提供此证明。",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "number",
+      "order": 5,
+      "bbox": [
+        521,
+        1562,
+        680,
+        1585
+      ],
+      "crop_filename": "005_number.png",
+      "status": "ok",
+      "content": "第110页 共113页",
+      "raw_content": "第110页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    }
+  ],
+  "markdown": "## 监狱企业证明函\n\n根据财政部、司法部《关于政府采购支持监狱企业发展有关问题的通知》（财库〔2014〕68号）的规定，监狱企业是指由司法部认定的为罪犯、戒毒人员提供生产项目和劳动对象，且全部产权属于司法部监狱管理局、戒毒管理局、直属煤矿管理局，各省、自治区、直辖市监狱管理局、戒毒管理局，各地（设区的市）监狱、强制隔离戒毒所、戒毒康复所，以及新疆生产建设兵团监狱管理局、戒毒管理局的企业。\n\n监狱企业参加政府采购活动时，应当提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件。",
+  "result_stage": "infer_final"
+}

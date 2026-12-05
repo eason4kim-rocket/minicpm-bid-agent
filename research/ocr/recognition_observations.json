@@ -1,0 +1,47 @@
+{
+  "reviewer": "current assistant, compared with original PDF text and OCR crops; not independent expert review",
+  "observations": [
+    {
+      "id": "OCR-01",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 59,
+      "requirement_id": "SX-T177",
+      "expected": "≥12lm/w",
+      "ocr": "≥121m/w",
+      "type": "unit character recognition error: lowercase l read as digit 1",
+      "action": "retain raw output; flag unit for verification"
+    },
+    {
+      "id": "OCR-02",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 62,
+      "requirement_id": "SX-T205",
+      "expected": "对齐线及等距线辅助排版",
+      "ocr": "对齐线等距线辅助排版",
+      "type": "one conjunction omitted",
+      "action": "retain raw output; compare source"
+    },
+    {
+      "id": "OCR-03",
+      "source_id": "shaanxi-equipment",
+      "pdf_page": 66,
+      "requirement_id": "SX-T247",
+      "expected": "摄像头；采用",
+      "ocr": "摄像头，采用",
+      "type": "punctuation changed",
+      "action": "retain raw output"
+    },
+    {
+      "id": "OCR-04",
+      "source_id": "shaanxi-equipment",
+      "pdf_pages": [
+        51,
+        52,
+        61,
+        68
+      ],
+      "type": "14 anchor matches differ only by ≥/≤ encoded as LaTeX geq/leq variants and math delimiters",
+      "action": "report diagnostic equivalent-notation coverage separately; never overwrite OCR output or benchmark input"
+    }
+  ]
+}

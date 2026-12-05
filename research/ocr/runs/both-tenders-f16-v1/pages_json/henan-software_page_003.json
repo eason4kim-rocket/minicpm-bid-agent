@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "page_index": 2
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "付比例可提高至不低于合同金额的 70%；加大政府采购合同融资政策宣传，推进政府采购合同融资，为中标企业开辟融资“绿色通道”。三是设置政府采购项目服务专员，提供全流程服务。信阳市财政局在每个部门预算科室设立一名政府采购项目服务专员，全流程为中标供应商服务。在政府采购项目中，遇到任何问题均可以和服务专员联系，如采购人不按照规定签订合同、不按照合同约定对项目履约验收、不按照合同约定付款等问题。\n\n尽管做了一些工作，但我们深知，离贵公司的期望还有差距。恳请贵公司对我们的工作提出宝贵意见，并持续给予关注、支持和监督！\n\n凡涉及信阳市政府采购领域营商环境的任何问题，贵公司均可通过专线电话 0376-6699123、电子邮箱 czyszb228@163.com，与信阳市财政局优化营商环境办公室随时沟通交流，我们将竭诚为各位供应商服务，全力解决贵公司遇到的困难。\n\n再次感谢贵公司对信阳市政府采购工作的关心和支持！让我们携起手来为“美好生活看信阳”做出财政贡献！\n\n信阳市财政局\n\n2025年3月"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          137,
+          155,
+          1052,
+          508
+        ],
+        "regions": [
+          [
+            137,
+            155,
+            1052,
+            508
+          ]
+        ],
+        "content": "付比例可提高至不低于合同金额的 70%；加大政府采购合同融资政策宣传，推进政府采购合同融资，为中标企业开辟融资“绿色通道”。三是设置政府采购项目服务专员，提供全流程服务。信阳市财政局在每个部门预算科室设立一名政府采购项目服务专员，全流程为中标供应商服务。在政府采购项目中，遇到任何问题均可以和服务专员联系，如采购人不按照规定签订合同、不按照合同约定对项目履约验收、不按照合同约定付款等问题。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          137,
+          520,
+          1054,
+          662
+        ],
+        "regions": [
+          [
+            137,
+            520,
+            1054,
+            662
+          ]
+        ],
+        "content": "尽管做了一些工作，但我们深知，离贵公司的期望还有差距。恳请贵公司对我们的工作提出宝贵意见，并持续给予关注、支持和监督！",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          137,
+          677,
+          1051,
+          872
+        ],
+        "regions": [
+          [
+            137,
+            677,
+            1051,
+            872
+          ]
+        ],
+        "content": "凡涉及信阳市政府采购领域营商环境的任何问题，贵公司均可通过专线电话 0376-6699123、电子邮箱 czyszb228@163.com，与信阳市财政局优化营商环境办公室随时沟通交流，我们将竭诚为各位供应商服务，全力解决贵公司遇到的困难。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          137,
+          885,
+          1051,
+          975
+        ],
+        "regions": [
+          [
+            137,
+            885,
+            1051,
+            975
+          ]
+        ],
+        "content": "再次感谢贵公司对信阳市政府采购工作的关心和支持！让我们携起手来为“美好生活看信阳”做出财政贡献！",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          791,
+          1040,
+          986,
+          1077
+        ],
+        "regions": [
+          [
+            791,
+            1040,
+            986,
+            1077
+          ]
+        ],
+        "content": "信阳市财政局",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          807,
+          1094,
+          979,
+          1129
+        ],
+        "regions": [
+          [
+            807,
+            1094,
+            979,
+            1129
+          ]
+        ],
+        "content": "2025年3月",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "number",
+        "bbox": [
+          606,
+          1565,
+          620,
+          1584
+        ],
+        "regions": [
+          [
+            606,
+            1565,
+            620,
+            1584
+          ]
+        ],
+        "content": "3",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2680,
+    "completion_tokens": 236,
+    "total_tokens": 2916
+  }
+}

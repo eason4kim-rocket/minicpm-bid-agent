@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"status\": \"conflict\",\n  \"source_pages\": [\n    \"27\",\n    \"综合部分\",\n    \"产品自主知识版权\"\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1793861581,
+  "model": "MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+  "system_fingerprint": "b8500-342d6125b",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 730,
+    "total_tokens": 773,
+    "prompt_tokens_details": {
+      "cached_tokens": 56
+    }
+  },
+  "id": "chatcmpl-BKwh7je0tZLPf9D13kVCPl1adqCvicwp",
+  "timings": {
+    "cache_n": 56,
+    "prompt_n": 674,
+    "prompt_ms": 349.662,
+    "prompt_per_token_ms": 0.5187863501483679,
+    "prompt_per_second": 1927.5757731752378,
+    "predicted_n": 43,
+    "predicted_ms": 540.702,
+    "predicted_per_token_ms": 12.57446511627907,
+    "predicted_per_second": 79.52624551046603
+  }
+}

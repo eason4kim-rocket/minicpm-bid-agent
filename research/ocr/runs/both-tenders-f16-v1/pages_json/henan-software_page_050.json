@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "page_index": 49
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 五、商务及技术偏差表\n\n*（一）商务偏差表*\n\n<table><tr><td>序号</td><td>招标文件章节及条款号</td><td>投标文件章节及条款号</td><td>偏差说明</td></tr><tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td></tr><tr><td>6</td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td></tr></table>"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          451,
+          181,
+          740,
+          214
+        ],
+        "regions": [
+          [
+            451,
+            181,
+            740,
+            214
+          ]
+        ],
+        "content": "五、商务及技术偏差表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "figure_title",
+        "bbox": [
+          507,
+          244,
+          694,
+          272
+        ],
+        "regions": [
+          [
+            507,
+            244,
+            694,
+            272
+          ]
+        ],
+        "content": "（一）商务偏差表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "table",
+        "bbox": [
+          167,
+          277,
+          1064,
+          769
+        ],
+        "regions": [
+          [
+            167,
+            277,
+            1064,
+            769
+          ]
+        ],
+        "content": "<table><tr><td>序号</td><td>招标文件章节及条款号</td><td>投标文件章节及条款号</td><td>偏差说明</td></tr><tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td></tr><tr><td>6</td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "number",
+        "bbox": [
+          602,
+          1565,
+          626,
+          1584
+        ],
+        "regions": [
+          [
+            602,
+            1565,
+            626,
+            1584
+          ]
+        ],
+        "content": "50",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1591,
+    "completion_tokens": 87,
+    "total_tokens": 1678
+  }
+}

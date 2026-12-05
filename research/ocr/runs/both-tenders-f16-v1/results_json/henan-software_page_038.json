@@ -1,0 +1,257 @@
+{
+  "image_id": "henan-software_page_038",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_038",
+    "original_stem": "henan-software",
+    "page_index": 37
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        135,
+        154,
+        1053,
+        231
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "查核对，并输出结果交由医保办判断并反馈。避免错收漏收、费用不合理、诊疗不合规等情况的出现。",
+      "raw_content": "查核对，并输出结果交由医保办判断并反馈。避免错收漏收、费用不合理、诊疗不合规等情况的出现。",
+      "inline_formula_mixed": false,
+      "output_token_count": 29
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        183,
+        249,
+        414,
+        279
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "7. 事后合规追溯系统",
+      "raw_content": "7. 事后合规追溯系统",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        297,
+        1053,
+        423
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "1）自动分析上一日在院患者的医嘱费用信息，自动根据医保政策判断疑似违规信息，对疑似违规医嘱、费用进行复核，支持对合规审核出的异常信息下钻查看分析具体原因。",
+      "raw_content": "1）自动分析上一日在院患者的医嘱费用信息，自动根据医保政策判断疑似违规信息，对疑似违规医嘱、费用进行复核，支持对合规审核出的异常信息下钻查看分析具体原因。",
+      "inline_formula_mixed": false,
+      "output_token_count": 46
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        136,
+        440,
+        1054,
+        566
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "2）自动分析上一日出院患者的医嘱费用信息，自动根据医保政策判断疑似违规信息，对疑似违规医嘱、费用进行复核，支持对合规审核出的异常信息下钻查看分析具体原因。",
+      "raw_content": "2）自动分析上一日出院患者的医嘱费用信息，自动根据医保政策判断疑似违规信息，对疑似违规医嘱、费用进行复核，支持对合规审核出的异常信息下钻查看分析具体原因。",
+      "inline_formula_mixed": false,
+      "output_token_count": 45
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        134,
+        582,
+        1055,
+        757
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "3）支持按险种类别、时期范围、事中干预（采纳调整、继续使用、强行通过等）、统计口径（门诊、住院、护士出科）、科室、医生、规则类别等条件，进行临床事中问题审核分析（患者刚入院到出院前），支持图形化、列表方式展示分析结果。支持全院、科室、医生、规则等多视角交叉切换分析，同时支持逐层下钻方式分析。",
+      "raw_content": "3）支持按险种类别、时期范围、事中干预（采纳调整、继续使用、强行通过等）、统计口径（门诊、住院、护士出科）、科室、医生、规则类别等条件，进行临床事中问题审核分析（患者刚入院到出院前），支持图形化、列表方式展示分析结果。支持全院、科室、医生、规则等多视角交叉切换分析，同时支持逐层下钻方式分析。",
+      "inline_formula_mixed": false,
+      "output_token_count": 92
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        135,
+        773,
+        1054,
+        899
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "4）按照医院合规问题的分类进行统计疑似问题、经审核确定是问题的数量进行问题占比分析；并提供按照审核问题的多少进行科室排名分析。支持图形化、列表方式展示分析结果。支持全院、科室、医生、规则、险种类别等多视角交叉切换分析。",
+      "raw_content": "4）按照医院合规问题的分类进行统计疑似问题、经审核确定是问题的数量进行问题占比分析；并提供按照审核问题的多少进行科室排名分析。支持图形化、列表方式展示分析结果。支持全院、科室、医生、规则、险种类别等多视角交叉切换分析。",
+      "inline_formula_mixed": false,
+      "output_token_count": 62
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        137,
+        915,
+        1044,
+        994
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "5）支持合规审核工作量的统计功能，可按审核日期范围、统计口径（门诊/住院、出院）科室、规则类别等条件，直观的展示各审核人员的工作量情况。",
+      "raw_content": "5）支持合规审核工作量的统计功能，可按审核日期范围、统计口径（门诊/住院、出院）科室、规则类别等条件，直观的展示各审核人员的工作量情况。",
+      "inline_formula_mixed": false,
+      "output_token_count": 41
+    },
+    {
+      "label": "paragraph_title",
+      "order": 7,
+      "bbox": [
+        182,
+        1009,
+        414,
+        1040
+      ],
+      "crop_filename": "007_paragraph_title.png",
+      "status": "ok",
+      "content": "8. 飞检医保自查管理",
+      "raw_content": "8. 飞检医保自查管理",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        136,
+        1058,
+        1052,
+        1136
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "1）根据飞检规则库，提供医院飞检自查任务的生成，医院可以自由的选择飞检规则和开始时间、结束时间。",
+      "raw_content": "1）根据飞检规则库，提供医院飞检自查任务的生成，医院可以自由的选择飞检规则和开始时间、结束时间。",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        1153,
+        1045,
+        1280
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "2）飞检规则提供多种类型规则，包括患者类型限制、按科室限制、按金额限制、按用量及用法、项目关联限制、出院限制带药、医保适应症规则、用药规则、限病症、中药饮片、限手术类、单病种、提示类、异常收费、住院结算限制、诊断限制等规则。",
+      "raw_content": "2）飞检规则提供多种类型规则，包括患者类型限制、按科室限制、按金额限制、按用量及用法、项目关联限制、出院限制带药、医保适应症规则、用药规则、限病症、中药饮片、限手术类、单病种、提示类、异常收费、住院结算限制、诊断限制等规则。",
+      "inline_formula_mixed": false,
+      "output_token_count": 74
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        137,
+        1294,
+        1053,
+        1374
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "3）支持医院门诊、住院飞检自查。根据飞检规则中，药品入出库量、患者异常开药等飞行检查规则进行自查自纠功能。",
+      "raw_content": "3）支持医院门诊、住院飞检自查。根据飞检规则中，药品入出库量、患者异常开药等飞行检查规则进行自查自纠功能。",
+      "inline_formula_mixed": false,
+      "output_token_count": 37
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        182,
+        1390,
+        912,
+        1421
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "4）支持查看住院计算费用自查问题统计，支持显示问题的详细信息。",
+      "raw_content": "4）支持查看住院计算费用自查问题统计，支持显示问题的详细信息。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        182,
+        1437,
+        506,
+        1467
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "5）支持查看自检的执行日志。",
+      "raw_content": "5）支持查看自检的执行日志。",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        181,
+        1485,
+        906,
+        1515
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "6）支持查看 HIS 药品目录、HIS 诊疗目录、费用结构和药品说明书。",
+      "raw_content": "6）支持查看 HIS 药品目录、HIS 诊疗目录、费用结构和药品说明书。",
+      "inline_formula_mixed": false,
+      "output_token_count": 22
+    },
+    {
+      "label": "number",
+      "order": 14,
+      "bbox": [
+        601,
+        1565,
+        626,
+        1584
+      ],
+      "crop_filename": "014_number.png",
+      "status": "ok",
+      "content": "38",
+      "raw_content": "38",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "查核对，并输出结果交由医保办判断并反馈。避免错收漏收、费用不合理、诊疗不合规等情况的出现。\n\n## 7. 事后合规追溯系统\n\n1）自动分析上一日在院患者的医嘱费用信息，自动根据医保政策判断疑似违规信息，对疑似违规医嘱、费用进行复核，支持对合规审核出的异常信息下钻查看分析具体原因。\n\n2）自动分析上一日出院患者的医嘱费用信息，自动根据医保政策判断疑似违规信息，对疑似违规医嘱、费用进行复核，支持对合规审核出的异常信息下钻查看分析具体原因。\n\n3）支持按险种类别、时期范围、事中干预（采纳调整、继续使用、强行通过等）、统计口径（门诊、住院、护士出科）、科室、医生、规则类别等条件，进行临床事中问题审核分析（患者刚入院到出院前），支持图形化、列表方式展示分析结果。支持全院、科室、医生、规则等多视角交叉切换分析，同时支持逐层下钻方式分析。\n\n4）按照医院合规问题的分类进行统计疑似问题、经审核确定是问题的数量进行问题占比分析；并提供按照审核问题的多少进行科室排名分析。支持图形化、列表方式展示分析结果。支持全院、科室、医生、规则、险种类别等多视角交叉切换分析。\n\n5）支持合规审核工作量的统计功能，可按审核日期范围、统计口径（门诊/住院、出院）科室、规则类别等条件，直观的展示各审核人员的工作量情况。\n\n## 8. 飞检医保自查管理\n\n1）根据飞检规则库，提供医院飞检自查任务的生成，医院可以自由的选择飞检规则和开始时间、结束时间。\n\n2）飞检规则提供多种类型规则，包括患者类型限制、按科室限制、按金额限制、按用量及用法、项目关联限制、出院限制带药、医保适应症规则、用药规则、限病症、中药饮片、限手术类、单病种、提示类、异常收费、住院结算限制、诊断限制等规则。\n\n3）支持医院门诊、住院飞检自查。根据飞检规则中，药品入出库量、患者异常开药等飞行检查规则进行自查自纠功能。\n\n4）支持查看住院计算费用自查问题统计，支持显示问题的详细信息。\n\n5）支持查看自检的执行日志。\n\n6）支持查看 HIS 药品目录、HIS 诊疗目录、费用结构和药品说明书。",
+  "result_stage": "infer_final"
+}

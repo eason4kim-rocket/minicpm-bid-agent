@@ -1,0 +1,305 @@
+{
+  "image_id": "shaanxi-equipment_page_016",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_016",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 15
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        160,
+        1052,
+        294
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "2.8.1 所有涉及知识产权的产品及设计，投标人必须确保采购人拥有其合法的、不受限制的无偿使用权，并免受任何侵权诉讼或索偿，否则，由此产生的一切经济损失和法律责任由投标人承担。",
+      "raw_content": "2.8.1 所有涉及知识产权的产品及设计，投标人必须确保采购人拥有其合法的、不受限制的无偿使用权，并免受任何侵权诉讼或索偿，否则，由此产生的一切经济损失和法律责任由投标人承担。",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        310,
+        1053,
+        544
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "2.8.2 由采购人向投标人提供的用户需求书、图纸、样品、模型、模件和所有资料，投标人获得后，应对其保密。除非采购人同意，投标人不得向第三方透露或将其用于本次投标以外的任何用途。开标后，若采购人有要求，投标人须归还采购人认为需保密的文件和资料，并销毁所有相应的备份文件及资料。",
+      "raw_content": "2.8.2 由采购人向投标人提供的用户需求书、图纸、样品、模型、模件和所有资料，投标人获得后，应对其保密。除非采购人同意，投标人不得向第三方透露或将其用于本次投标以外的任何用途。开标后，若采购人有要求，投标人须归还采购人认为需保密的文件和资料，并销毁所有相应的备份文件及资料。",
+      "inline_formula_mixed": false,
+      "output_token_count": 82
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        192,
+        559,
+        529,
+        592
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "2.9 投标人的投标费用自理",
+      "raw_content": "2.9 投标人的投标费用自理",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "paragraph_title",
+      "order": 4,
+      "bbox": [
+        497,
+        606,
+        691,
+        642
+      ],
+      "crop_filename": "004_paragraph_title.png",
+      "status": "ok",
+      "content": "三、招标文件",
+      "raw_content": "三、招标文件",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "paragraph_title",
+      "order": 5,
+      "bbox": [
+        192,
+        659,
+        535,
+        693
+      ],
+      "crop_filename": "005_paragraph_title.png",
+      "status": "ok",
+      "content": "3.1 招标文件包括下列内容",
+      "raw_content": "3.1 招标文件包括下列内容",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        194,
+        709,
+        430,
+        743
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "第一章 招标公告",
+      "raw_content": "第一章 招标公告",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        195,
+        758,
+        458,
+        793
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "第二章 投标人须知",
+      "raw_content": "第二章 投标人须知",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        195,
+        809,
+        515,
+        843
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "第三章 评审办法及标准",
+      "raw_content": "第三章 评审办法及标准",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        195,
+        859,
+        570,
+        893
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "第四章 招标内容及采购要求",
+      "raw_content": "第四章 招标内容及采购要求",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        194,
+        909,
+        625,
+        944
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "第五章 商务响应及合同主要条款",
+      "raw_content": "第五章 商务响应及合同主要条款",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        195,
+        959,
+        571,
+        994
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "第六章 投标文件构成及格式",
+      "raw_content": "第六章 投标文件构成及格式",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        194,
+        1009,
+        544,
+        1043
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "第七章 封袋正面标识式样",
+      "raw_content": "第七章 封袋正面标识式样",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "paragraph_title",
+      "order": 13,
+      "bbox": [
+        193,
+        1060,
+        529,
+        1093
+      ],
+      "crop_filename": "013_paragraph_title.png",
+      "status": "ok",
+      "content": "3.2 招标文件的检查及阅读",
+      "raw_content": "3.2 招标文件的检查及阅读",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        135,
+        1110,
+        1051,
+        1245
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "3.2.1 投标人获取招标文件后应仔细阅读检查招标文件中的所有内容，按照招标文件中所列事项、条款、规范要求及格式，在投标文件中对招标文件做出全面响应，并按招标文件的要求提交全部资料。",
+      "raw_content": "3.2.1 投标人获取招标文件后应仔细阅读检查招标文件中的所有内容，按照招标文件中所列事项、条款、规范要求及格式，在投标文件中对招标文件做出全面响应，并按招标文件的要求提交全部资料。",
+      "inline_formula_mixed": false,
+      "output_token_count": 47
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        137,
+        1259,
+        1052,
+        1394
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "3.2.2 项目废标后重新组织招标的，府谷县政府投资和采购服务中心将重新编制、发布新版招标文件，投标人应按新版招标文件重新编制投标文件。原招标文件及投标文件失效。",
+      "raw_content": "3.2.2 项目废标后重新组织招标的，府谷县政府投资和采购服务中心将重新编制、发布新版招标文件，投标人应按新版招标文件重新编制投标文件。原招标文件及投标文件失效。",
+      "inline_formula_mixed": false,
+      "output_token_count": 44
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        136,
+        1410,
+        1051,
+        1495
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "3.2.3 投标文件封面、投标函以及法定代表人授权委托书三处的项目名称、项目编号、标段（如有）应当与最新发布的招标文件保持一致，否则",
+      "raw_content": "3.2.3 投标文件封面、投标函以及法定代表人授权委托书三处的项目名称、项目编号、标段（如有）应当与最新发布的招标文件保持一致，否则",
+      "inline_formula_mixed": false,
+      "output_token_count": 38
+    },
+    {
+      "label": "number",
+      "order": 17,
+      "bbox": [
+        520,
+        1562,
+        670,
+        1586
+      ],
+      "crop_filename": "017_number.png",
+      "status": "ok",
+      "content": "第14页 共113页",
+      "raw_content": "第14页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "2.8.1 所有涉及知识产权的产品及设计，投标人必须确保采购人拥有其合法的、不受限制的无偿使用权，并免受任何侵权诉讼或索偿，否则，由此产生的一切经济损失和法律责任由投标人承担。\n\n2.8.2 由采购人向投标人提供的用户需求书、图纸、样品、模型、模件和所有资料，投标人获得后，应对其保密。除非采购人同意，投标人不得向第三方透露或将其用于本次投标以外的任何用途。开标后，若采购人有要求，投标人须归还采购人认为需保密的文件和资料，并销毁所有相应的备份文件及资料。\n\n## 2.9 投标人的投标费用自理\n\n## 三、招标文件\n\n## 3.1 招标文件包括下列内容\n\n第一章 招标公告\n\n第二章 投标人须知\n\n第三章 评审办法及标准\n\n第四章 招标内容及采购要求\n\n第五章 商务响应及合同主要条款\n\n第六章 投标文件构成及格式\n\n第七章 封袋正面标识式样\n\n## 3.2 招标文件的检查及阅读\n\n3.2.1 投标人获取招标文件后应仔细阅读检查招标文件中的所有内容，按照招标文件中所列事项、条款、规范要求及格式，在投标文件中对招标文件做出全面响应，并按招标文件的要求提交全部资料。\n\n3.2.2 项目废标后重新组织招标的，府谷县政府投资和采购服务中心将重新编制、发布新版招标文件，投标人应按新版招标文件重新编制投标文件。原招标文件及投标文件失效。\n\n3.2.3 投标文件封面、投标函以及法定代表人授权委托书三处的项目名称、项目编号、标段（如有）应当与最新发布的招标文件保持一致，否则",
+  "result_stage": "infer_final"
+}

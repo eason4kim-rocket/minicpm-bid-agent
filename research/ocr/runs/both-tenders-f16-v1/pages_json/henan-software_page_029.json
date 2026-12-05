@@ -1,0 +1,330 @@
+{
+  "metadata": {
+    "page_index": 28
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 废标条件\n\n本附件所集中列示的废标条件，是本章“评标办法”的组成部分，是对第二章“投标人须知”和本章正文部分所规定的废标条件的总结和补充，如果出现相互矛盾的情况，以第二章“投标人须知”和本章正文部分的规定为准。\n\n1. 未通过第三章评标办法资格评审、符合性评审的；\n\n2. 不按评标委员会要求澄清、说明或补正的；\n\n3. 投标报价有算术性错误，投标人不接受修正价格的；\n\n4. 以他人的名义投标、以行贿手段谋取中标或者以其他弄虚作假方式投标的；\n\n5. 属于串（围）标行为的；\n\n6. 评标委员会认定投标人以低于成本报价竞标的；\n\n7. 明显不符合技术规格、技术标准的要求；\n\n8. 不具备招标文件中规定的资格要求的；\n\n9. 文件制作机器码、文件创建标识码有相同的；\n\n10. 不符合招标文件规定的其他实质性要求及相关法律、法规或规章规定可以废标的其他情形。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          139,
+          153,
+          313,
+          183
+        ],
+        "regions": [
+          [
+            139,
+            153,
+            313,
+            183
+          ]
+        ],
+        "content": "附件：废标条件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          567,
+          233,
+          672,
+          262
+        ],
+        "regions": [
+          [
+            567,
+            233,
+            672,
+            262
+          ]
+        ],
+        "content": "废标条件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          139,
+          273,
+          1053,
+          384
+        ],
+        "regions": [
+          [
+            139,
+            273,
+            1053,
+            384
+          ]
+        ],
+        "content": "本附件所集中列示的废标条件，是本章“评标办法”的组成部分，是对第二章“投标人须知”和本章正文部分所规定的废标条件的总结和补充，如果出现相互矛盾的情况，以第二章“投标人须知”和本章正文部分的规定为准。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          185,
+          394,
+          733,
+          422
+        ],
+        "regions": [
+          [
+            185,
+            394,
+            733,
+            422
+          ]
+        ],
+        "content": "1. 未通过第三章评标办法资格评审、符合性评审的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          183,
+          434,
+          660,
+          462
+        ],
+        "regions": [
+          [
+            183,
+            434,
+            660,
+            462
+          ]
+        ],
+        "content": "2. 不按评标委员会要求澄清、说明或补正的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          184,
+          473,
+          757,
+          502
+        ],
+        "regions": [
+          [
+            184,
+            473,
+            757,
+            502
+          ]
+        ],
+        "content": "3. 投标报价有算术性错误，投标人不接受修正价格的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          184,
+          513,
+          997,
+          543
+        ],
+        "regions": [
+          [
+            184,
+            513,
+            997,
+            543
+          ]
+        ],
+        "content": "4. 以他人的名义投标、以行贿手段谋取中标或者以其他弄虚作假方式投标的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          185,
+          554,
+          468,
+          582
+        ],
+        "regions": [
+          [
+            185,
+            554,
+            468,
+            582
+          ]
+        ],
+        "content": "5. 属于串（围）标行为的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          184,
+          594,
+          709,
+          622
+        ],
+        "regions": [
+          [
+            184,
+            594,
+            709,
+            622
+          ]
+        ],
+        "content": "6. 评标委员会认定投标人以低于成本报价竞标的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          185,
+          634,
+          636,
+          662
+        ],
+        "regions": [
+          [
+            185,
+            634,
+            636,
+            662
+          ]
+        ],
+        "content": "7. 明显不符合技术规格、技术标准的要求；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          184,
+          674,
+          612,
+          702
+        ],
+        "regions": [
+          [
+            184,
+            674,
+            612,
+            702
+          ]
+        ],
+        "content": "8. 不具备招标文件中规定的资格要求的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          184,
+          714,
+          684,
+          743
+        ],
+        "regions": [
+          [
+            184,
+            714,
+            684,
+            743
+          ]
+        ],
+        "content": "9. 文件制作机器码、文件创建标识码有相同的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          137,
+          754,
+          1052,
+          823
+        ],
+        "regions": [
+          [
+            137,
+            754,
+            1052,
+            823
+          ]
+        ],
+        "content": "10. 不符合招标文件规定的其他实质性要求及相关法律、法规或规章规定可以废标的其他情形。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "number",
+        "bbox": [
+          602,
+          1565,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            602,
+            1565,
+            625,
+            1584
+          ]
+        ],
+        "content": "29",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3944,
+    "completion_tokens": 232,
+    "total_tokens": 4176
+  }
+}

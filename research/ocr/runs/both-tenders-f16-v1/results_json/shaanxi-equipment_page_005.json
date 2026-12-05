@@ -1,0 +1,209 @@
+{
+  "image_id": "shaanxi-equipment_page_005",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_005",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 4
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        86,
+        996,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        139,
+        159,
+        1052,
+        243
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "(3) 提供具有履行合同所必需的设备和专业技术能力的承诺；（格式自拟）",
+      "raw_content": "(3) 提供具有履行合同所必需的设备和专业技术能力的承诺；（格式自拟）",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        134,
+        259,
+        1053,
+        444
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "（4）社保缴纳证明：提供社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明材料扫描件（五险一金其中一项即可，应可查询），依法不需要缴纳社会保障资金的单位应提供相关证明材料扫描件；",
+      "raw_content": "（4）社保缴纳证明：提供社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明材料扫描件（五险一金其中一项即可，应可查询），依法不需要缴纳社会保障资金的单位应提供相关证明材料扫描件；",
+      "inline_formula_mixed": false,
+      "output_token_count": 57
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        136,
+        459,
+        1053,
+        596
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "（5）税收缴纳证明：提供2024年1-6月内至少1个季度纳税证明或完税证明件扫描件，纳税证明或完税证明上应有代收机构或税务机关的公章或业务专用章。依法免税的供应商应提供相关文件证明材料扫描件；",
+      "raw_content": "（5）税收缴纳证明：提供2024年1-6月内至少1个季度纳税证明或完税证明件扫描件，纳税证明或完税证明上应有代收机构或税务机关的公章或业务专用章。依法免税的供应商应提供相关文件证明材料扫描件；",
+      "inline_formula_mixed": false,
+      "output_token_count": 63
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        609,
+        1053,
+        897
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "(6) 信用要求：供应商在参加本次政府采购活动前3年内的经营活动中没有重大违法记录；未被列入【“信用中国”网站(www.creditchina.gov.cn)】失信被执行人、重大税收违法案件当事人名单；不处于【中国政府采购网(www.ccgp.gov.cn)】“政府采购严重违法失信行为信息记录”中的禁止参加政府采购活动期间；投标人、法定代表人在中国裁判文书网(http://wenshu.court.gov.cn/)近三年内没有行贿犯罪行为；",
+      "raw_content": "(6) 信用要求：供应商在参加本次政府采购活动前3年内的经营活动中没有重大违法记录；未被列入【“信用中国”网站(www.creditchina.gov.cn)】失信被执行人、重大税收违法案件当事人名单；不处于【中国政府采购网(www.ccgp.gov.cn)】“政府采购严重违法失信行为信息记录”中的禁止参加政府采购活动期间；投标人、法定代表人在中国裁判文书网(http://wenshu.court.gov.cn/)近三年内没有行贿犯罪行为；",
+      "inline_formula_mixed": false,
+      "output_token_count": 108
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        133,
+        910,
+        1053,
+        1146
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "(7) 身份证明文件: 法定代表人参加投标的, 须提供本人身份证扫描件; 法定代表人授权他人参加投标的, 被授权人必须在供应商提供的社保机构出具的社保缴纳名单中, 并提供法定代表人授权委托书扫描件; 自然人参加投标的, 提供身份证扫描件。投标文件中凡是需要法定代表人盖章之处, 非法人单位的负责人均参照执行;",
+      "raw_content": "(7) 身份证明文件: 法定代表人参加投标的, 须提供本人身份证扫描件; 法定代表人授权他人参加投标的, 被授权人必须在供应商提供的社保机构出具的社保缴纳名单中, 并提供法定代表人授权委托书扫描件; 自然人参加投标的, 提供身份证扫描件。投标文件中凡是需要法定代表人盖章之处, 非法人单位的负责人均参照执行;",
+      "inline_formula_mixed": false,
+      "output_token_count": 78
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        137,
+        1158,
+        1052,
+        1244
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "（8）信用承诺书：信用承诺书已上传至“信用中国（陕西榆林）”平台；",
+      "raw_content": "（8）信用承诺书：信用承诺书已上传至“信用中国（陕西榆林）”平台；",
+      "inline_formula_mixed": false,
+      "output_token_count": 22
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        205,
+        1259,
+        769,
+        1294
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "(9) 本项目不接受联合体投标，不允许分包；",
+      "raw_content": "(9) 本项目不接受联合体投标，不允许分包；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        136,
+        1309,
+        1036,
+        1394
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "（10）单位负责人为同一人或存在直接控股、管理关系的不同单位，不得同时参加本项目投标活动。",
+      "raw_content": "（10）单位负责人为同一人或存在直接控股、管理关系的不同单位，不得同时参加本项目投标活动。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "paragraph_title",
+      "order": 9,
+      "bbox": [
+        193,
+        1410,
+        405,
+        1443
+      ],
+      "crop_filename": "009_paragraph_title.png",
+      "status": "ok",
+      "content": "三、获取招标文件",
+      "raw_content": "三、获取招标文件",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        204,
+        1459,
+        875,
+        1493
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "1、获取时间：2024年6月24日至2024年6月28日。",
+      "raw_content": "1、获取时间：2024年6月24日至2024年6月28日。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "number",
+      "order": 11,
+      "bbox": [
+        520,
+        1562,
+        660,
+        1585
+      ],
+      "crop_filename": "011_number.png",
+      "status": "ok",
+      "content": "第3页 共113页",
+      "raw_content": "第3页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    }
+  ],
+  "markdown": "(3) 提供具有履行合同所必需的设备和专业技术能力的承诺；（格式自拟）\n\n（4）社保缴纳证明：提供社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明材料扫描件（五险一金其中一项即可，应可查询），依法不需要缴纳社会保障资金的单位应提供相关证明材料扫描件；\n\n（5）税收缴纳证明：提供2024年1-6月内至少1个季度纳税证明或完税证明件扫描件，纳税证明或完税证明上应有代收机构或税务机关的公章或业务专用章。依法免税的供应商应提供相关文件证明材料扫描件；\n\n(6) 信用要求：供应商在参加本次政府采购活动前3年内的经营活动中没有重大违法记录；未被列入【“信用中国”网站(www.creditchina.gov.cn)】失信被执行人、重大税收违法案件当事人名单；不处于【中国政府采购网(www.ccgp.gov.cn)】“政府采购严重违法失信行为信息记录”中的禁止参加政府采购活动期间；投标人、法定代表人在中国裁判文书网(http://wenshu.court.gov.cn/)近三年内没有行贿犯罪行为；\n\n(7) 身份证明文件: 法定代表人参加投标的, 须提供本人身份证扫描件; 法定代表人授权他人参加投标的, 被授权人必须在供应商提供的社保机构出具的社保缴纳名单中, 并提供法定代表人授权委托书扫描件; 自然人参加投标的, 提供身份证扫描件。投标文件中凡是需要法定代表人盖章之处, 非法人单位的负责人均参照执行;\n\n（8）信用承诺书：信用承诺书已上传至“信用中国（陕西榆林）”平台；\n\n(9) 本项目不接受联合体投标，不允许分包；\n\n（10）单位负责人为同一人或存在直接控股、管理关系的不同单位，不得同时参加本项目投标活动。\n\n## 三、获取招标文件\n\n1、获取时间：2024年6月24日至2024年6月28日。",
+  "result_stage": "infer_final"
+}

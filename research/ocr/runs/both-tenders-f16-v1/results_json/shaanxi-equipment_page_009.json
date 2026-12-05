@@ -1,0 +1,273 @@
+{
+  "image_id": "shaanxi-equipment_page_009",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_009",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 8
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        451,
+        205,
+        739,
+        242
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "第二章 投标人须知",
+      "raw_content": "第二章 投标人须知",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "paragraph_title",
+      "order": 2,
+      "bbox": [
+        527,
+        257,
+        661,
+        291
+      ],
+      "crop_filename": "002_paragraph_title.png",
+      "status": "ok",
+      "content": "一、定义",
+      "raw_content": "一、定义",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        193,
+        309,
+        600,
+        343
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "采购人：府谷县教育和体育局",
+      "raw_content": "采购人：府谷县教育和体育局",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        194,
+        359,
+        515,
+        393
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "监督机构：府谷县财政局",
+      "raw_content": "监督机构：府谷县财政局",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        192,
+        409,
+        798,
+        444
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "集中采购机构：府谷县政府投资和采购服务中心",
+      "raw_content": "集中采购机构：府谷县政府投资和采购服务中心",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        464,
+        1052,
+        555
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "投标人：拟向采购人提供货物、工程或者服务的符合招标文件规定资格条件的法人、其他组织或者自然人。",
+      "raw_content": "投标人：拟向采购人提供货物、工程或者服务的符合招标文件规定资格条件的法人、其他组织或者自然人。",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "paragraph_title",
+      "order": 7,
+      "bbox": [
+        451,
+        568,
+        737,
+        604
+      ],
+      "crop_filename": "007_paragraph_title.png",
+      "status": "ok",
+      "content": "二、投标人注意事项",
+      "raw_content": "二、投标人注意事项",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "paragraph_title",
+      "order": 8,
+      "bbox": [
+        191,
+        621,
+        301,
+        655
+      ],
+      "crop_filename": "008_paragraph_title.png",
+      "status": "ok",
+      "content": "2.1 询问",
+      "raw_content": "2.1 询问",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        133,
+        672,
+        1053,
+        906
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "投标人对政府采购活动事项有疑问的，可以向采购人或府谷县政府投资和采购服务中心提出询问。采购人或府谷县政府投资和采购服务中心将在3个工作日内对投标人依法提出的询问做出答复。询问内容超出采购人对府谷县政府投资和采购服务中心委托授权范围的，投标人应当向采购人提出。",
+      "raw_content": "投标人对政府采购活动事项有疑问的，可以向采购人或府谷县政府投资和采购服务中心提出询问。采购人或府谷县政府投资和采购服务中心将在3个工作日内对投标人依法提出的询问做出答复。询问内容超出采购人对府谷县政府投资和采购服务中心委托授权范围的，投标人应当向采购人提出。",
+      "inline_formula_mixed": false,
+      "output_token_count": 63
+    },
+    {
+      "label": "paragraph_title",
+      "order": 10,
+      "bbox": [
+        191,
+        921,
+        528,
+        955
+      ],
+      "crop_filename": "010_paragraph_title.png",
+      "status": "ok",
+      "content": "2.2 现场踏勘及标前答疑会",
+      "raw_content": "2.2 现场踏勘及标前答疑会",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        133,
+        972,
+        1052,
+        1257
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "采购项目安排现场踏勘和标前答疑的，潜在投标人的项目主要负责人等应按时出席，出席时需持介绍信及本人身份证件。需要答疑的问题各投标人可以口头或书面形式提出。采购人应尽量在现场予以解答（口头提问可口头答复），现场不能做出解答的，应在三个工作日内书面答复，并交由府谷县政府投资和采购服务中心在财政部门制定的媒体发布。答复内容与招标文件中相关内容不一致的，以书答复内容为准。",
+      "raw_content": "采购项目安排现场踏勘和标前答疑的，潜在投标人的项目主要负责人等应按时出席，出席时需持介绍信及本人身份证件。需要答疑的问题各投标人可以口头或书面形式提出。采购人应尽量在现场予以解答（口头提问可口头答复），现场不能做出解答的，应在三个工作日内书面答复，并交由府谷县政府投资和采购服务中心在财政部门制定的媒体发布。答复内容与招标文件中相关内容不一致的，以书答复内容为准。",
+      "inline_formula_mixed": false,
+      "output_token_count": 96
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        136,
+        1272,
+        1053,
+        1406
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "答复内容可能影响投标文件编制的，将按相关规定顺延开标时间。凡未参加现场踏勘和标前答疑的投标人，由此造成的偏差或评标结果不利于投标人的，由各投标人自行负责。",
+      "raw_content": "答复内容可能影响投标文件编制的，将按相关规定顺延开标时间。凡未参加现场踏勘和标前答疑的投标人，由此造成的偏差或评标结果不利于投标人的，由各投标人自行负责。",
+      "inline_formula_mixed": false,
+      "output_token_count": 46
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        192,
+        1421,
+        585,
+        1455
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "本项目不组织集中踏勘和答疑。",
+      "raw_content": "本项目不组织集中踏勘和答疑。",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "paragraph_title",
+      "order": 14,
+      "bbox": [
+        191,
+        1472,
+        387,
+        1505
+      ],
+      "crop_filename": "014_paragraph_title.png",
+      "status": "ok",
+      "content": "2.3 质疑和投诉",
+      "raw_content": "2.3 质疑和投诉",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "number",
+      "order": 15,
+      "bbox": [
+        520,
+        1562,
+        660,
+        1585
+      ],
+      "crop_filename": "015_number.png",
+      "status": "ok",
+      "content": "第7页 共113页",
+      "raw_content": "第7页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    }
+  ],
+  "markdown": "## 第二章 投标人须知\n\n## 一、定义\n\n采购人：府谷县教育和体育局\n\n监督机构：府谷县财政局\n\n集中采购机构：府谷县政府投资和采购服务中心\n\n投标人：拟向采购人提供货物、工程或者服务的符合招标文件规定资格条件的法人、其他组织或者自然人。\n\n## 二、投标人注意事项\n\n## 2.1 询问\n\n投标人对政府采购活动事项有疑问的，可以向采购人或府谷县政府投资和采购服务中心提出询问。采购人或府谷县政府投资和采购服务中心将在3个工作日内对投标人依法提出的询问做出答复。询问内容超出采购人对府谷县政府投资和采购服务中心委托授权范围的，投标人应当向采购人提出。\n\n## 2.2 现场踏勘及标前答疑会\n\n采购项目安排现场踏勘和标前答疑的，潜在投标人的项目主要负责人等应按时出席，出席时需持介绍信及本人身份证件。需要答疑的问题各投标人可以口头或书面形式提出。采购人应尽量在现场予以解答（口头提问可口头答复），现场不能做出解答的，应在三个工作日内书面答复，并交由府谷县政府投资和采购服务中心在财政部门制定的媒体发布。答复内容与招标文件中相关内容不一致的，以书答复内容为准。\n\n答复内容可能影响投标文件编制的，将按相关规定顺延开标时间。凡未参加现场踏勘和标前答疑的投标人，由此造成的偏差或评标结果不利于投标人的，由各投标人自行负责。\n\n本项目不组织集中踏勘和答疑。\n\n## 2.3 质疑和投诉",
+  "result_stage": "infer_final"
+}

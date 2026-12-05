@@ -1,0 +1,330 @@
+{
+  "metadata": {
+    "page_index": 91
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 一、投标函\n\n府谷县政府投资和采购服务中心：\n\n我方收到贵中心发布的《项目名称》（项目编号：____）第____标段招标文件，经详细研究，我方决定参加该项目第____标段的招标活动。为此，我方郑重声明以下诸点，并负法律责任。\n\n一、我方已详细阅读了招标文件，完全理解并同意招标文件的所有事项及内容。\n\n二、我方已悉知并关注了贵中心发布的关于本项目的有关变更公告。\n\n三、我方同意向贵方提供与本投标有关的任何证明材料，保证所提交的证明材料真实、合法、有效。我方理解最低价不是中标的唯一条件，并尊重评标委员会的评审结果。\n\n四、我方愿意按照招标文件中的一切要求，完成本项目合同责任和义务。\n\n五、按招标文件的规定，完成本项目采购内容并验收合格，投标报价以开标一览表为准。\n\n六、我方提交的投标文件包括电子资格响应文件一份、电子商务及技术响应文件一份。同时在投标截止时间前按招标文件要求邮寄纸质资格响应文件（纸质文件邮寄回执单除外）一式三份；纸质商务及技术响应文件一式三份；电子响应文件（U盘）一式三份。并将纸质文件邮寄回执单附在电子资格响应文件中用于资格审查。\n\n七、若我方在规定的投标有效期内撤回投标的，我们愿接受政府采购的有关处罚决定。\n\n八、我方的投标文件自开标之日起90个日历日内有效，如中标，延长至合同执行完毕时止。\n\n七、所有关于此次招标活动的函电，请按下列地址联系："
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          190,
+          86,
+          995,
+          116
+        ],
+        "regions": [
+          [
+            190,
+            86,
+            995,
+            116
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          496,
+          238,
+          671,
+          276
+        ],
+        "regions": [
+          [
+            496,
+            238,
+            671,
+            276
+          ]
+        ],
+        "content": "一、投标函",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          135,
+          308,
+          560,
+          342
+        ],
+        "regions": [
+          [
+            135,
+            308,
+            560,
+            342
+          ]
+        ],
+        "content": "府谷县政府投资和采购服务中心：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          135,
+          358,
+          1031,
+          496
+        ],
+        "regions": [
+          [
+            135,
+            358,
+            1031,
+            496
+          ]
+        ],
+        "content": "我方收到贵中心发布的《项目名称》（项目编号：____）第____标段招标文件，经详细研究，我方决定参加该项目第____标段的招标活动。为此，我方郑重声明以下诸点，并负法律责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          137,
+          509,
+          1030,
+          594
+        ],
+        "regions": [
+          [
+            137,
+            509,
+            1030,
+            594
+          ]
+        ],
+        "content": "一、我方已详细阅读了招标文件，完全理解并同意招标文件的所有事项及内容。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          192,
+          608,
+          1031,
+          645
+        ],
+        "regions": [
+          [
+            192,
+            608,
+            1031,
+            645
+          ]
+        ],
+        "content": "二、我方已悉知并关注了贵中心发布的关于本项目的有关变更公告。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          136,
+          659,
+          1030,
+          795
+        ],
+        "regions": [
+          [
+            136,
+            659,
+            1030,
+            795
+          ]
+        ],
+        "content": "三、我方同意向贵方提供与本投标有关的任何证明材料，保证所提交的证明材料真实、合法、有效。我方理解最低价不是中标的唯一条件，并尊重评标委员会的评审结果。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          135,
+          808,
+          1031,
+          894
+        ],
+        "regions": [
+          [
+            135,
+            808,
+            1031,
+            894
+          ]
+        ],
+        "content": "四、我方愿意按照招标文件中的一切要求，完成本项目合同责任和义务。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          134,
+          909,
+          1031,
+          995
+        ],
+        "regions": [
+          [
+            134,
+            909,
+            1031,
+            995
+          ]
+        ],
+        "content": "五、按招标文件的规定，完成本项目采购内容并验收合格，投标报价以开标一览表为准。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          133,
+          1009,
+          1032,
+          1245
+        ],
+        "regions": [
+          [
+            133,
+            1009,
+            1032,
+            1245
+          ]
+        ],
+        "content": "六、我方提交的投标文件包括电子资格响应文件一份、电子商务及技术响应文件一份。同时在投标截止时间前按招标文件要求邮寄纸质资格响应文件（纸质文件邮寄回执单除外）一式三份；纸质商务及技术响应文件一式三份；电子响应文件（U盘）一式三份。并将纸质文件邮寄回执单附在电子资格响应文件中用于资格审查。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          137,
+          1259,
+          1031,
+          1345
+        ],
+        "regions": [
+          [
+            137,
+            1259,
+            1031,
+            1345
+          ]
+        ],
+        "content": "七、若我方在规定的投标有效期内撤回投标的，我们愿接受政府采购的有关处罚决定。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          135,
+          1359,
+          1016,
+          1445
+        ],
+        "regions": [
+          [
+            135,
+            1359,
+            1016,
+            1445
+          ]
+        ],
+        "content": "八、我方的投标文件自开标之日起90个日历日内有效，如中标，延长至合同执行完毕时止。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          193,
+          1458,
+          903,
+          1494
+        ],
+        "regions": [
+          [
+            193,
+            1458,
+            903,
+            1494
+          ]
+        ],
+        "content": "七、所有关于此次招标活动的函电，请按下列地址联系：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "number",
+        "bbox": [
+          520,
+          1562,
+          670,
+          1586
+        ],
+        "regions": [
+          [
+            520,
+            1562,
+            670,
+            1586
+          ]
+        ],
+        "content": "第90页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 4518,
+    "completion_tokens": 358,
+    "total_tokens": 4876
+  }
+}

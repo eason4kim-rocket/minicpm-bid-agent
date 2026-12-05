@@ -1,0 +1,225 @@
+{
+  "image_id": "shaanxi-equipment_page_020",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_020",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 19
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        135,
+        151,
+        1052,
+        305
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "同时提供【“信用中国”网站(www.creditchina.gov.cn)】、【“中国政府采购网”(www.ccgp.gov.cn)】查询的相关信用记录的企业信用报告或完整截图加盖公章（查询时段为本项目招标公告发布之日起至提交投标文件截止之日至）。",
+      "raw_content": "同时提供【“信用中国”网站(www.creditchina.gov.cn)】、【“中国政府采购网”(www.ccgp.gov.cn)】查询的相关信用记录的企业信用报告或完整截图加盖公章（查询时段为本项目招标公告发布之日起至提交投标文件截止之日至）。",
+      "inline_formula_mixed": false,
+      "output_token_count": 62
+    },
+    {
+      "label": "paragraph_title",
+      "order": 2,
+      "bbox": [
+        206,
+        312,
+        455,
+        345
+      ],
+      "crop_filename": "002_paragraph_title.png",
+      "status": "ok",
+      "content": "(7) 身份证明文件；",
+      "raw_content": "(7) 身份证明文件；",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        135,
+        360,
+        1052,
+        544
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "法定代表人参加投标的，须提供本人身份证扫描件加盖公章；法定代表人授权他人参加投标的，被授权人必须在投标人提供的社保机构出具的社保缴纳名单中，并提供法定代表人授权委托书（格式见资格响应文件附件一）；自然人参加投标的，提供身份证扫描件。",
+      "raw_content": "法定代表人参加投标的，须提供本人身份证扫描件加盖公章；法定代表人授权他人参加投标的，被授权人必须在投标人提供的社保机构出具的社保缴纳名单中，并提供法定代表人授权委托书（格式见资格响应文件附件一）；自然人参加投标的，提供身份证扫描件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 57
+    },
+    {
+      "label": "paragraph_title",
+      "order": 4,
+      "bbox": [
+        208,
+        552,
+        427,
+        584
+      ],
+      "crop_filename": "004_paragraph_title.png",
+      "status": "ok",
+      "content": "(8) 信用承诺书；",
+      "raw_content": "(8) 信用承诺书；",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        136,
+        592,
+        1051,
+        705
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "投标人应在“信用中国（陕西榆林）”（网址：https://credit.yl.gov.cn/）网站进行注册、登录，自主上报《榆林市政府采购供应商信用承诺书》（格式见附件四），提供信用承诺书及网上上报截图。",
+      "raw_content": "投标人应在“信用中国（陕西榆林）”（网址：https://credit.yl.gov.cn/）网站进行注册、登录，自主上报《榆林市政府采购供应商信用承诺书》（格式见附件四），提供信用承诺书及网上上报截图。",
+      "inline_formula_mixed": false,
+      "output_token_count": 53
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        206,
+        711,
+        1024,
+        745
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "(9) 投标人企业关系关联承诺书；（格式见资格响应文件附件三）",
+      "raw_content": "(9) 投标人企业关系关联承诺书；（格式见资格响应文件附件三）",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        134,
+        752,
+        1052,
+        826
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "（10）邮寄纸质版响应文件回执单（邮件寄出证明材料）扫描件加盖企业公章",
+      "raw_content": "（10）邮寄纸质版响应文件回执单（邮件寄出证明材料）扫描件加盖企业公章",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        134,
+        840,
+        1052,
+        974
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "备注：《法定代表人授权委托书》、《投标人书面声明函》、《投标人企业关系关联承诺书》、《榆林市政府采购供应商信用承诺书》格式见资格响应文件附件。以上资格响应文件需逐页电子签章。",
+      "raw_content": "备注：《法定代表人授权委托书》、《投标人书面声明函》、《投标人企业关系关联承诺书》、《榆林市政府采购供应商信用承诺书》格式见资格响应文件附件。以上资格响应文件需逐页电子签章。",
+      "inline_formula_mixed": false,
+      "output_token_count": 49
+    },
+    {
+      "label": "paragraph_title",
+      "order": 9,
+      "bbox": [
+        191,
+        989,
+        638,
+        1024
+      ],
+      "crop_filename": "009_paragraph_title.png",
+      "status": "ok",
+      "content": "4.2.3 商务及技术响应文件内容包括",
+      "raw_content": "4.2.3 商务及技术响应文件内容包括",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        193,
+        1040,
+        328,
+        1074
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "1、投标函",
+      "raw_content": "1、投标函",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        190,
+        1092,
+        723,
+        1509
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "2、开标一览表\n\n分项报价表\n\n3、技术指标偏离表\n\n4、投标人承诺书\n\n5、商务及合同主要条款响应\n\n6、供货服务方案\n\n7、投标人完成的类似项目情况表\n\n8、投标人认为有利于中标的其他情况说明\n\n9、供应商性质及其概况",
+      "raw_content": "2、开标一览表\n分项报价表\n3、技术指标偏离表\n4、投标人承诺书\n5、商务及合同主要条款响应\n6、供货服务方案\n7、投标人完成的类似项目情况表\n8、投标人认为有利于中标的其他情况说明\n9、供应商性质及其概况",
+      "inline_formula_mixed": false,
+      "output_token_count": 61
+    },
+    {
+      "label": "number",
+      "order": 12,
+      "bbox": [
+        521,
+        1562,
+        669,
+        1585
+      ],
+      "crop_filename": "012_number.png",
+      "status": "ok",
+      "content": "第18页 共113页",
+      "raw_content": "第18页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "同时提供【“信用中国”网站(www.creditchina.gov.cn)】、【“中国政府采购网”(www.ccgp.gov.cn)】查询的相关信用记录的企业信用报告或完整截图加盖公章（查询时段为本项目招标公告发布之日起至提交投标文件截止之日至）。\n\n## (7) 身份证明文件；\n\n法定代表人参加投标的，须提供本人身份证扫描件加盖公章；法定代表人授权他人参加投标的，被授权人必须在投标人提供的社保机构出具的社保缴纳名单中，并提供法定代表人授权委托书（格式见资格响应文件附件一）；自然人参加投标的，提供身份证扫描件。\n\n## (8) 信用承诺书；\n\n投标人应在“信用中国（陕西榆林）”（网址：https://credit.yl.gov.cn/）网站进行注册、登录，自主上报《榆林市政府采购供应商信用承诺书》（格式见附件四），提供信用承诺书及网上上报截图。\n\n(9) 投标人企业关系关联承诺书；（格式见资格响应文件附件三）\n\n（10）邮寄纸质版响应文件回执单（邮件寄出证明材料）扫描件加盖企业公章\n\n备注：《法定代表人授权委托书》、《投标人书面声明函》、《投标人企业关系关联承诺书》、《榆林市政府采购供应商信用承诺书》格式见资格响应文件附件。以上资格响应文件需逐页电子签章。\n\n## 4.2.3 商务及技术响应文件内容包括\n\n1、投标函\n\n2、开标一览表\n\n分项报价表\n\n3、技术指标偏离表\n\n4、投标人承诺书\n\n5、商务及合同主要条款响应\n\n6、供货服务方案\n\n7、投标人完成的类似项目情况表\n\n8、投标人认为有利于中标的其他情况说明\n\n9、供应商性质及其概况",
+  "result_stage": "infer_final"
+}

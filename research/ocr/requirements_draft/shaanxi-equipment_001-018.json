@@ -1,0 +1,161 @@
+{
+  "source_id": "shaanxi-equipment",
+  "first_pdf_page": 1,
+  "last_pdf_page": 18,
+  "seconds": 61.47489087493159,
+  "raw_output": "```json\n{\n  \"items\": [\n    {\n      \"category\": \"资格要求\",\n      \"requirement\": \"满足《中华人民共和国政府采购法》第二十二条规定\",\n      \"condition\": \"潜在投标人\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [3],\n      \"quote\": \"满足《中华人民共和国政府采购法》第二十二条规定\"\n    },\n    {\n      \"category\": \"特定资格要求\",\n      \"requirement\": \"提供营业执照等主体资格证明文件\",\n      \"condition\": \"企业法人或其他组织或自然人\",\n      \"materials\": [\"企业法人提供有效的营业执照副本扫描件（附2023年企业年度报告书扫描件加盖公章）\"],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [4],\n      \"quote\": \"提供营业执照等主体资格证明文件\"\n    },\n    {\n      \"category\": \"特定资格要求\",\n      \"requirement\": \"提供财务状况报告\",\n      \"condition\": \"投标人\",\n      \"materials\": [\"2023年度财务审计报告扫描件\"],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [4],\n      \"quote\": \"提供财务状况报告\"\n    },\n    {\n      \"category\": \"特定资格要求\",\n      \"requirement\": \"提供社保缴纳证明\",\n      \"condition\": \"投标人\",\n      \"materials\": [\"社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明材料扫描件\"],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [5],\n      \"quote\": \"提供社保缴纳证明\"\n    },\n    {\n      \"category\": \"特定资格要求\",\n      \"requirement\": \"提供税收缴纳证明\",\n      \"condition\": \"投标人\",\n      \"materials\": [\"2024年1-6月内至少1个季度纳税证明或完税证明件扫描件\"],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [5],\n      \"quote\": \"提供税收缴纳证明\"\n    },\n    {\n      \"category\": \"特定资格要求\",\n      \"requirement\": \"信用要求：无重大违法记录\",\n      \"condition\": \"参加本次政府采购活动前3年内\",\n      \"materials\": [\"信用中国网站失信被执行人、重大税收违法案件当事人名单查询\"],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [5],\n      \"quote\": \"信用要求：供应商在参加本次政府采购活动前3年内的经营活动中没有重大违法记录\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"获取招标文件\",\n      \"condition\": \"2024年6月24日至2024年6月28日\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [5, 6],\n      \"quote\": \"获取时间：2024年6月24日至2024年6月28日\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"投标文件递交截止时间\",\n      \"condition\": \"2024年7月17日上午9时30分\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [6],\n      \"quote\": \"投标文件递交截止时间：2024年7月17日上午9时30分\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"采用电子化不见面开标方式\",\n      \"condition\": \"投标人需使用数字认证证书（CA锁）\",\n      \"materials\": [\"带有麦克风和摄像头的笔记本电脑\"],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [7],\n      \"quote\": \"投标人需使用带有麦克风和摄像头的笔记本电脑提前1小时登录网络开标大厅进行调试\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"合同履行期限\",\n      \"condition\": \"自合同签订之日起\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [3],\n      \"quote\": \"合同履行期限：自合同签订之日起30日内完成供货、安装及调试\"\n    }\n  ],\n  \"more_requirements_possible\": true\n}\n```",
+  "parsed": {
+    "items": [
+      {
+        "category": "资格要求",
+        "requirement": "满足《中华人民共和国政府采购法》第二十二条规定",
+        "condition": "潜在投标人",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          3
+        ],
+        "quote": "满足《中华人民共和国政府采购法》第二十二条规定"
+      },
+      {
+        "category": "特定资格要求",
+        "requirement": "提供营业执照等主体资格证明文件",
+        "condition": "企业法人或其他组织或自然人",
+        "materials": [
+          "企业法人提供有效的营业执照副本扫描件（附2023年企业年度报告书扫描件加盖公章）"
+        ],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          4
+        ],
+        "quote": "提供营业执照等主体资格证明文件"
+      },
+      {
+        "category": "特定资格要求",
+        "requirement": "提供财务状况报告",
+        "condition": "投标人",
+        "materials": [
+          "2023年度财务审计报告扫描件"
+        ],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          4
+        ],
+        "quote": "提供财务状况报告"
+      },
+      {
+        "category": "特定资格要求",
+        "requirement": "提供社保缴纳证明",
+        "condition": "投标人",
+        "materials": [
+          "社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明材料扫描件"
+        ],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          5
+        ],
+        "quote": "提供社保缴纳证明"
+      },
+      {
+        "category": "特定资格要求",
+        "requirement": "提供税收缴纳证明",
+        "condition": "投标人",
+        "materials": [
+          "2024年1-6月内至少1个季度纳税证明或完税证明件扫描件"
+        ],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          5
+        ],
+        "quote": "提供税收缴纳证明"
+      },
+      {
+        "category": "特定资格要求",
+        "requirement": "信用要求：无重大违法记录",
+        "condition": "参加本次政府采购活动前3年内",
+        "materials": [
+          "信用中国网站失信被执行人、重大税收违法案件当事人名单查询"
+        ],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          5
+        ],
+        "quote": "信用要求：供应商在参加本次政府采购活动前3年内的经营活动中没有重大违法记录"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "获取招标文件",
+        "condition": "2024年6月24日至2024年6月28日",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          5,
+          6
+        ],
+        "quote": "获取时间：2024年6月24日至2024年6月28日"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "投标文件递交截止时间",
+        "condition": "2024年7月17日上午9时30分",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          6
+        ],
+        "quote": "投标文件递交截止时间：2024年7月17日上午9时30分"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "采用电子化不见面开标方式",
+        "condition": "投标人需使用数字认证证书（CA锁）",
+        "materials": [
+          "带有麦克风和摄像头的笔记本电脑"
+        ],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          7
+        ],
+        "quote": "投标人需使用带有麦克风和摄像头的笔记本电脑提前1小时登录网络开标大厅进行调试"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "合同履行期限",
+        "condition": "自合同签订之日起",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          3
+        ],
+        "quote": "合同履行期限：自合同签订之日起30日内完成供货、安装及调试"
+      }
+    ],
+    "more_requirements_possible": true
+  },
+  "error": null,
+  "output_tokens": 963,
+  "hit_token_limit": false,
+  "ocr_input_hashes": {
+    "shaanxi-equipment_page_001.json": "188f6fd62564141cd9f005d6dffb686037eaf4071341e66e798a54a20582524b",
+    "shaanxi-equipment_page_002.json": "cadf13d753a0063f64d037ab96e63ddd9536c19f141c51073effd3f1787b6785",
+    "shaanxi-equipment_page_003.json": "72320338eeef2b1fe3efb12717b7d327b5f1b7b9c89b530e926bdc7dea7895bc",
+    "shaanxi-equipment_page_004.json": "28e1aec3b2374ff48d3c3a457e0685666004c2fb40b113e14315e58f3bdd1855",
+    "shaanxi-equipment_page_005.json": "fe0a78c87c77dbd46cd6445e4d038380db6f3cd964ea5ab28b24ac00bc388421",
+    "shaanxi-equipment_page_006.json": "773edd15849070d0082961dc1840644140e400fa6a6e394f05799ed22543de2f",
+    "shaanxi-equipment_page_007.json": "b88ab864f948543591b0649a0ef0cc16f3e966332dc397b1200ea1ea773c7c5c",
+    "shaanxi-equipment_page_008.json": "a3ff041994eb143ef5dc487847cddfd4cb6bb993695c5728a795d8229e24cab3",
+    "shaanxi-equipment_page_009.json": "17187334c263e35088f7a1746abcdc1ccab1c327cb42c1f2c4d7a464f36c8aed",
+    "shaanxi-equipment_page_010.json": "fbf3befa92f118df8581bd12c92174a786be9e2da4b9b5dd03b796090141010e",
+    "shaanxi-equipment_page_011.json": "f94915dac37ad13c671f81b5e7d9c9513865f7309af4203e6a014037d069f008",
+    "shaanxi-equipment_page_012.json": "88ff13d5a558e450a32194db20f6097167040bf8fc7ac03f56441d2a66e018c4",
+    "shaanxi-equipment_page_013.json": "6fb8fed3b788877882828e37eaa025c648fea35a248e2bcc1e33f786d0188298",
+    "shaanxi-equipment_page_014.json": "dec893ff907f12c8ec91e6f36e9f753334d34267abd09ce31204e3aafe338ace",
+    "shaanxi-equipment_page_015.json": "703efa0cd56094efe277e970011d42a5109058e003d5cb7f2b228587e0274b12",
+    "shaanxi-equipment_page_016.json": "0643bcc63a5de8d22acc7aff444897ad1edf1bec497cd861a1688eeb66c9ba7d",
+    "shaanxi-equipment_page_017.json": "c8853540e74bd63e5c2f18d781cea00e9a0049a2b15305551e6d93507b234592",
+    "shaanxi-equipment_page_018.json": "08b7428b0051e63310be1c19793aaff0a1f7e46239cd271c87e2709bf7bad4e0"
+  },
+  "prompt_sha256": "fe60334c7f32a558fcb4d98c482dd2fa0cb5befcd00efad58e9cf2669bb9d9ad",
+  "status": "unreviewed_model_draft",
+  "scope": "Key business requirements only; detailed product parameters remain in OCR source; no complete-recall claim"
+}

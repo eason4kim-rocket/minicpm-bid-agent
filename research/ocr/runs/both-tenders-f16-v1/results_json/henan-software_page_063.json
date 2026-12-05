@@ -1,0 +1,353 @@
+{
+  "image_id": "henan-software_page_063",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_063",
+    "original_stem": "henan-software",
+    "page_index": 62
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        517,
+        178,
+        727,
+        217
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "十三、其他材料",
+      "raw_content": "十三、其他材料",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        534,
+        227,
+        706,
+        259
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "1、投标承诺函",
+      "raw_content": "1、投标承诺函",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        181,
+        274,
+        518,
+        308
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "致（采购人及采购代理机构）：",
+      "raw_content": "致（采购人及采购代理机构）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        183,
+        322,
+        979,
+        357
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "我公司作为本次采购项目的供应商，根据招标文件要求，现郑重承诺如下：",
+      "raw_content": "我公司作为本次采购项目的供应商，根据招标文件要求，现郑重承诺如下：",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        183,
+        368,
+        1044,
+        403
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "一、具备《中华人民共和国政府采购法》第二十二条第一款和本项目规定的条件：",
+      "raw_content": "一、具备《中华人民共和国政府采购法》第二十二条第一款和本项目规定的条件：",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        192,
+        417,
+        590,
+        451
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "（一）具有独立承担民事责任的能力；",
+      "raw_content": "（一）具有独立承担民事责任的能力；",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        192,
+        463,
+        734,
+        499
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "（二）具有良好的商业信誉和健全的财务会计制度；",
+      "raw_content": "（二）具有良好的商业信誉和健全的财务会计制度；",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        192,
+        511,
+        735,
+        547
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "（三）具有履行合同所必需的设备和专业技术能力；",
+      "raw_content": "（三）具有履行合同所必需的设备和专业技术能力；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        193,
+        558,
+        736,
+        594
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "（四）有依法缴纳税收和社会保障资金的良好记录；",
+      "raw_content": "（四）有依法缴纳税收和社会保障资金的良好记录；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        192,
+        606,
+        926,
+        642
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "（五）参加政府采购活动前三年内，在经营活动中没有重大违法记录；",
+      "raw_content": "（五）参加政府采购活动前三年内，在经营活动中没有重大违法记录；",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        192,
+        653,
+        615,
+        689
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "（六）法律、行政法规规定的其他条件；",
+      "raw_content": "（六）法律、行政法规规定的其他条件；",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        192,
+        701,
+        591,
+        736
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "（七）根据采购项目提出的特殊条件。",
+      "raw_content": "（七）根据采购项目提出的特殊条件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        133,
+        751,
+        1053,
+        880
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "二、完全接受和满足本项目招标文件中规定的实质性要求，如对招标文件有异议，已经在投标截止时间届满前依法进行维权救济，不存在对招标文件有异议的同时又参加投标以求侥幸中标或者为实现其他非法目的的行为。",
+      "raw_content": "二、完全接受和满足本项目招标文件中规定的实质性要求，如对招标文件有异议，已经在投标截止时间届满前依法进行维权救济，不存在对招标文件有异议的同时又参加投标以求侥幸中标或者为实现其他非法目的的行为。",
+      "inline_formula_mixed": false,
+      "output_token_count": 48
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        134,
+        893,
+        1045,
+        975
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "三、参加本次招标采购活动，不存在与单位负责人为同一人或者存在直接控股、管理关系的其他供应商参与同一合同项下的政府采购活动的行为。",
+      "raw_content": "三、参加本次招标采购活动，不存在与单位负责人为同一人或者存在直接控股、管理关系的其他供应商参与同一合同项下的政府采购活动的行为。",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        137,
+        988,
+        1053,
+        1070
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "四、参加本次招标采购活动，不存在为采购项目提供整体设计、规范编制或者项目管理、监理、检测等服务的行为。",
+      "raw_content": "四、参加本次招标采购活动，不存在为采购项目提供整体设计、规范编制或者项目管理、监理、检测等服务的行为。",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        135,
+        1083,
+        1045,
+        1166
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "五、参加本次招标采购活动，不存在和其他供应商在同一合同项下的采购项目中，同时委托同一个自然人、同一家庭的人员、同一单位的人员作为代理人的行为。",
+      "raw_content": "五、参加本次招标采购活动，不存在和其他供应商在同一合同项下的采购项目中，同时委托同一个自然人、同一家庭的人员、同一单位的人员作为代理人的行为。",
+      "inline_formula_mixed": false,
+      "output_token_count": 36
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        134,
+        1179,
+        1052,
+        1260
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "六、供应商参加本次政府采购活动要求在近三年内供应商和其法定代表人没有行贿犯罪行为。",
+      "raw_content": "六、供应商参加本次政府采购活动要求在近三年内供应商和其法定代表人没有行贿犯罪行为。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        180,
+        1273,
+        711,
+        1308
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "七、参加本次招标采购活动，不存在联合体投标。",
+      "raw_content": "七、参加本次招标采购活动，不存在联合体投标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        135,
+        1321,
+        1043,
+        1403
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "八、投标文件中提供的能够给予我公司带来优惠、好处的任何材料资料和技术、服务、商务等相应承诺情况都是真实的、有效的、合法的。",
+      "raw_content": "八、投标文件中提供的能够给予我公司带来优惠、好处的任何材料资料和技术、服务、商务等相应承诺情况都是真实的、有效的、合法的。",
+      "inline_formula_mixed": false,
+      "output_token_count": 32
+    },
+    {
+      "label": "text",
+      "order": 19,
+      "bbox": [
+        136,
+        1416,
+        1055,
+        1498
+      ],
+      "crop_filename": "019_text.png",
+      "status": "ok",
+      "content": "九、如本项目评标过程中需要提供样品，则我公司提供的样品即为中标后将要提供的中标产品，我公司对提供样品的性能和质量负责，因样品存在缺陷或者不符合招",
+      "raw_content": "九、如本项目评标过程中需要提供样品，则我公司提供的样品即为中标后将要提供的中标产品，我公司对提供样品的性能和质量负责，因样品存在缺陷或者不符合招",
+      "inline_formula_mixed": false,
+      "output_token_count": 38
+    },
+    {
+      "label": "number",
+      "order": 20,
+      "bbox": [
+        600,
+        1564,
+        625,
+        1585
+      ],
+      "crop_filename": "020_number.png",
+      "status": "ok",
+      "content": "63",
+      "raw_content": "63",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 十三、其他材料\n\n## 1、投标承诺函\n\n致（采购人及采购代理机构）：\n\n我公司作为本次采购项目的供应商，根据招标文件要求，现郑重承诺如下：\n\n一、具备《中华人民共和国政府采购法》第二十二条第一款和本项目规定的条件：\n\n（一）具有独立承担民事责任的能力；\n\n（二）具有良好的商业信誉和健全的财务会计制度；\n\n（三）具有履行合同所必需的设备和专业技术能力；\n\n（四）有依法缴纳税收和社会保障资金的良好记录；\n\n（五）参加政府采购活动前三年内，在经营活动中没有重大违法记录；\n\n（六）法律、行政法规规定的其他条件；\n\n（七）根据采购项目提出的特殊条件。\n\n二、完全接受和满足本项目招标文件中规定的实质性要求，如对招标文件有异议，已经在投标截止时间届满前依法进行维权救济，不存在对招标文件有异议的同时又参加投标以求侥幸中标或者为实现其他非法目的的行为。\n\n三、参加本次招标采购活动，不存在与单位负责人为同一人或者存在直接控股、管理关系的其他供应商参与同一合同项下的政府采购活动的行为。\n\n四、参加本次招标采购活动，不存在为采购项目提供整体设计、规范编制或者项目管理、监理、检测等服务的行为。\n\n五、参加本次招标采购活动，不存在和其他供应商在同一合同项下的采购项目中，同时委托同一个自然人、同一家庭的人员、同一单位的人员作为代理人的行为。\n\n六、供应商参加本次政府采购活动要求在近三年内供应商和其法定代表人没有行贿犯罪行为。\n\n七、参加本次招标采购活动，不存在联合体投标。\n\n八、投标文件中提供的能够给予我公司带来优惠、好处的任何材料资料和技术、服务、商务等相应承诺情况都是真实的、有效的、合法的。\n\n九、如本项目评标过程中需要提供样品，则我公司提供的样品即为中标后将要提供的中标产品，我公司对提供样品的性能和质量负责，因样品存在缺陷或者不符合招",
+  "result_stage": "infer_final"
+}

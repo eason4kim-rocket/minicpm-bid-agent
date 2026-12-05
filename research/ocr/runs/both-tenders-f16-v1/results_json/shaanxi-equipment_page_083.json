@@ -1,0 +1,257 @@
+{
+  "image_id": "shaanxi-equipment_page_083",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_083",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 82
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        138,
+        238,
+        257,
+        276
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "附件一：",
+      "raw_content": "附件一：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "doc_title",
+      "order": 2,
+      "bbox": [
+        427,
+        307,
+        741,
+        343
+      ],
+      "crop_filename": "002_doc_title.png",
+      "status": "ok",
+      "content": "法定代表人授权委托书",
+      "raw_content": "法定代表人授权委托书",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        137,
+        378,
+        559,
+        412
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "府谷县政府投资和采购服务中心：",
+      "raw_content": "府谷县政府投资和采购服务中心：",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        135,
+        440,
+        1032,
+        675
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "本人____（法定代表人姓名）系____（投标人全称）____的法定代表人，现委派（授权代表姓名）为本公司的授权代表，参加贵中心组织的《项目名称》（项目编号：____）第____标段政府采购活动。代理人在该项目的投标及合同的执行和完成过程中，以本公司的名义处理的一切与之有关的事宜，我方均予以承认，其法律后果由我方承担。",
+      "raw_content": "本人____（法定代表人姓名）系____（投标人全称）____的法定代表人，现委派（授权代表姓名）为本公司的授权代表，参加贵中心组织的《项目名称》（项目编号：____）第____标段政府采购活动。代理人在该项目的投标及合同的执行和完成过程中，以本公司的名义处理的一切与之有关的事宜，我方均予以承认，其法律后果由我方承担。",
+      "inline_formula_mixed": false,
+      "output_token_count": 84
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        192,
+        690,
+        933,
+        725
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "本授权自开标之日起生效，有效期与响应文件有效期一致。",
+      "raw_content": "本授权自开标之日起生效，有效期与响应文件有效期一致。",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        192,
+        740,
+        946,
+        775
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "授权代表姓名：____ 性别：____",
+      "raw_content": "授权代表姓名：____ 性别：____",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        192,
+        790,
+        947,
+        825
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "职务：____ 电话：____",
+      "raw_content": "职务：____ 电话：____",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        195,
+        840,
+        960,
+        874
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "通讯地址：____ 邮政编码：____",
+      "raw_content": "通讯地址：____ 邮政编码：____",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "table",
+      "order": 9,
+      "bbox": [
+        185,
+        876,
+        1005,
+        1315
+      ],
+      "crop_filename": "009_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>法定代表人身份证复印件(有人像面粘贴处)</td><td>授权代表身份证复印件(有人像面粘贴处)</td></tr><tr><td>法定代表人身份证复印件(有国徽面粘贴处)</td><td>授权代表身份证复印件(有国徽面粘贴处)</td></tr></table>",
+      "raw_content": "<otsl><fcel>法定代表人身份证复印件(有人像面粘贴处)<fcel>授权代表身份证复印件(有人像面粘贴处)<nl><fcel>法定代表人身份证复印件(有国徽面粘贴处)<fcel>授权代表身份证复印件(有国徽面粘贴处)<nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 59
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        195,
+        1321,
+        473,
+        1354
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "投标人全称：（公章）",
+      "raw_content": "投标人全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        195,
+        1361,
+        473,
+        1395
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "法定代表人：（签字）",
+      "raw_content": "法定代表人：（签字）",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        792,
+        1406,
+        1024,
+        1437
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        136,
+        1449,
+        1031,
+        1517
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "备注：1、法定代表人亲自参加投标的，无需提供该委托授权书，但须提供法定代表人本人身份证（正反面）扫描件。",
+      "raw_content": "备注：1、法定代表人亲自参加投标的，无需提供该委托授权书，但须提供法定代表人本人身份证（正反面）扫描件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 29
+    },
+    {
+      "label": "number",
+      "order": 14,
+      "bbox": [
+        521,
+        1562,
+        669,
+        1585
+      ],
+      "crop_filename": "014_number.png",
+      "status": "ok",
+      "content": "第81页 共113页",
+      "raw_content": "第81页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 附件一：\n\n# 法定代表人授权委托书\n\n府谷县政府投资和采购服务中心：\n\n本人____（法定代表人姓名）系____（投标人全称）____的法定代表人，现委派（授权代表姓名）为本公司的授权代表，参加贵中心组织的《项目名称》（项目编号：____）第____标段政府采购活动。代理人在该项目的投标及合同的执行和完成过程中，以本公司的名义处理的一切与之有关的事宜，我方均予以承认，其法律后果由我方承担。\n\n本授权自开标之日起生效，有效期与响应文件有效期一致。\n\n授权代表姓名：____ 性别：____\n\n职务：____ 电话：____\n\n通讯地址：____ 邮政编码：____\n\n<table><tr><td>法定代表人身份证复印件(有人像面粘贴处)</td><td>授权代表身份证复印件(有人像面粘贴处)</td></tr><tr><td>法定代表人身份证复印件(有国徽面粘贴处)</td><td>授权代表身份证复印件(有国徽面粘贴处)</td></tr></table>\n\n投标人全称：（公章）\n\n法定代表人：（签字）\n\n年 月 日\n\n备注：1、法定代表人亲自参加投标的，无需提供该委托授权书，但须提供法定代表人本人身份证（正反面）扫描件。",
+  "result_stage": "infer_final"
+}

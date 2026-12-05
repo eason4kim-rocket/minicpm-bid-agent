@@ -1,0 +1,477 @@
+{
+  "metadata": {
+    "page_index": 6
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "# 第一章 招标公告\n信阳市中心医院医保智能审核监管系统项目\n招标公告\n\n## 项目概况\n\n信阳市中心医院医保智能审核监管系统项目潜在投标人登录“全国公共资源交易平台（河南省·信阳市）（https://ggzy.jy.xinyang.gov.cn/）”网站，凭办理的企业身份认证锁（CA数字证书）登录会员系统进行网上投标”，获取招标文件，并于2025年6月26日09时30分（北京时间）前提交投标文件。\n\n## 一、项目基本情况\n\n1、项目编号：信财公开招标-2025-43；\n\n2、项目名称：信阳市中心医院医保智能审核监管系统项目；\n\n3、采购方式：公开招标；\n\n4、预算金额：918000.00元；\n\n最高限价：918000.00元；\n\n<table><tr><td>序号</td><td>包号</td><td>包名称</td><td>包预算(元)</td><td>包最高限价(元)</td></tr><tr><td>1</td><td>信财公开招标-2025-43-1</td><td>信阳市中心医院医保智能审核监管系统项目</td><td>918000.00</td><td>918000.00</td></tr></table>\n\n5、采购需求：信阳市中心医院采购医保智能审核系统（包括但不限于标的的名称、数量、简要技术需求或服务要求等）：\n\n5.1 本次采购共分为一个包，包括相关设备的运输、安装、调试、培训、售后等相关服务（具体内容详见招标文件“第五章”）；\n\n5.2 质量要求：达到国家及相关行业合格标准，并通过采购人验收；\n\n5.3 资金来源：自筹资金，已落实；\n\n6、合同履行期限：接口完成后6个月内完成软件开发、安装、调试、功能完善，培训工作，并通过最终验收；\n\n7、本项目是否接受联合体投标：否；\n\n8、是否接受进口产品：否；\n\n9、是否专门面向中小企业：否。\n\n## 二、申请人资格要求\n\n1、满足《中华人民共和国政府采购法》第二十二条规定。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "doc_title",
+        "bbox": [
+          286,
+          160,
+          898,
+          291
+        ],
+        "regions": [
+          [
+            286,
+            160,
+            898,
+            291
+          ]
+        ],
+        "content": "第一章 招标公告\n信阳市中心医院医保智能审核监管系统项目\n招标公告",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          137,
+          304,
+          243,
+          333
+        ],
+        "regions": [
+          [
+            137,
+            304,
+            243,
+            333
+          ]
+        ],
+        "content": "项目概况",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          136,
+          349,
+          1054,
+          512
+        ],
+        "regions": [
+          [
+            136,
+            349,
+            1054,
+            512
+          ]
+        ],
+        "content": "信阳市中心医院医保智能审核监管系统项目潜在投标人登录“全国公共资源交易平台（河南省·信阳市）（https://ggzy.jy.xinyang.gov.cn/）”网站，凭办理的企业身份认证锁（CA数字证书）登录会员系统进行网上投标”，获取招标文件，并于2025年6月26日09时30分（北京时间）前提交投标文件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          524,
+          388,
+          553
+        ],
+        "regions": [
+          [
+            184,
+            524,
+            388,
+            553
+          ]
+        ],
+        "content": "一、项目基本情况",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          184,
+          568,
+          599,
+          598
+        ],
+        "regions": [
+          [
+            184,
+            568,
+            599,
+            598
+          ]
+        ],
+        "content": "1、项目编号：信财公开招标-2025-43；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          182,
+          612,
+          814,
+          642
+        ],
+        "regions": [
+          [
+            182,
+            612,
+            814,
+            642
+          ]
+        ],
+        "content": "2、项目名称：信阳市中心医院医保智能审核监管系统项目；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          183,
+          656,
+          455,
+          685
+        ],
+        "regions": [
+          [
+            183,
+            656,
+            455,
+            685
+          ]
+        ],
+        "content": "3、采购方式：公开招标；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          184,
+          701,
+          497,
+          729
+        ],
+        "regions": [
+          [
+            184,
+            701,
+            497,
+            729
+          ]
+        ],
+        "content": "4、预算金额：918000.00元；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          185,
+          744,
+          460,
+          773
+        ],
+        "regions": [
+          [
+            185,
+            744,
+            460,
+            773
+          ]
+        ],
+        "content": "最高限价：918000.00元；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "table",
+        "bbox": [
+          89,
+          776,
+          1100,
+          917
+        ],
+        "regions": [
+          [
+            89,
+            776,
+            1100,
+            917
+          ]
+        ],
+        "content": "<table><tr><td>序号</td><td>包号</td><td>包名称</td><td>包预算(元)</td><td>包最高限价(元)</td></tr><tr><td>1</td><td>信财公开招标-2025-43-1</td><td>信阳市中心医院医保智能审核监管系统项目</td><td>918000.00</td><td>918000.00</td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          135,
+          931,
+          1054,
+          1008
+        ],
+        "regions": [
+          [
+            135,
+            931,
+            1054,
+            1008
+          ]
+        ],
+        "content": "5、采购需求：信阳市中心医院采购医保智能审核系统（包括但不限于标的的名称、数量、简要技术需求或服务要求等）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          136,
+          1026,
+          1053,
+          1102
+        ],
+        "regions": [
+          [
+            136,
+            1026,
+            1053,
+            1102
+          ]
+        ],
+        "content": "5.1 本次采购共分为一个包，包括相关设备的运输、安装、调试、培训、售后等相关服务（具体内容详见招标文件“第五章”）；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          182,
+          1119,
+          892,
+          1149
+        ],
+        "regions": [
+          [
+            182,
+            1119,
+            892,
+            1149
+          ]
+        ],
+        "content": "5.2 质量要求：达到国家及相关行业合格标准，并通过采购人验收；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          184,
+          1167,
+          557,
+          1196
+        ],
+        "regions": [
+          [
+            184,
+            1167,
+            557,
+            1196
+          ]
+        ],
+        "content": "5.3 资金来源：自筹资金，已落实；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          136,
+          1213,
+          1037,
+          1290
+        ],
+        "regions": [
+          [
+            136,
+            1213,
+            1037,
+            1290
+          ]
+        ],
+        "content": "6、合同履行期限：接口完成后6个月内完成软件开发、安装、调试、功能完善，培训工作，并通过最终验收；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          183,
+          1308,
+          574,
+          1336
+        ],
+        "regions": [
+          [
+            183,
+            1308,
+            574,
+            1336
+          ]
+        ],
+        "content": "7、本项目是否接受联合体投标：否；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          183,
+          1354,
+          478,
+          1383
+        ],
+        "regions": [
+          [
+            183,
+            1354,
+            478,
+            1383
+          ]
+        ],
+        "content": "8、是否接受进口产品：否；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          183,
+          1401,
+          528,
+          1430
+        ],
+        "regions": [
+          [
+            183,
+            1401,
+            528,
+            1430
+          ]
+        ],
+        "content": "9、是否专门面向中小企业：否。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "paragraph_title",
+        "bbox": [
+          185,
+          1447,
+          412,
+          1477
+        ],
+        "regions": [
+          [
+            185,
+            1447,
+            412,
+            1477
+          ]
+        ],
+        "content": "二、申请人资格要求",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "text",
+        "bbox": [
+          184,
+          1495,
+          791,
+          1525
+        ],
+        "regions": [
+          [
+            184,
+            1495,
+            791,
+            1525
+          ]
+        ],
+        "content": "1、满足《中华人民共和国政府采购法》第二十二条规定。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 20,
+        "label": "number",
+        "bbox": [
+          606,
+          1565,
+          621,
+          1584
+        ],
+        "regions": [
+          [
+            606,
+            1565,
+            621,
+            1584
+          ]
+        ],
+        "content": "7",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5751,
+    "completion_tokens": 444,
+    "total_tokens": 6195
+  }
+}

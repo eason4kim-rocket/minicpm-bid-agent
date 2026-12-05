@@ -1,0 +1,225 @@
+{
+  "image_id": "shaanxi-equipment_page_070",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_070",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 69
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        207,
+        86,
+        1012,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        244,
+        171,
+        436,
+        205
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "(2) 采购要求:",
+      "raw_content": "(2) 采购要求:",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "paragraph_title",
+      "order": 2,
+      "bbox": [
+        231,
+        221,
+        412,
+        255
+      ],
+      "crop_filename": "002_paragraph_title.png",
+      "status": "ok",
+      "content": "一、质量保证",
+      "raw_content": "一、质量保证",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        172,
+        272,
+        1049,
+        456
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "供应商应保证所提供的产品是最近生产的国产原装合格产品，并完全符合规定的质量、规格和性能的要求。确保所投所有硬件产品出厂检测合格、全新、未启封过、未曾使用，无假货、水货、翻新货且无产权纠纷。",
+      "raw_content": "供应商应保证所提供的产品是最近生产的国产原装合格产品，并完全符合规定的质量、规格和性能的要求。确保所投所有硬件产品出厂检测合格、全新、未启封过、未曾使用，无假货、水货、翻新货且无产权纠纷。",
+      "inline_formula_mixed": false,
+      "output_token_count": 58
+    },
+    {
+      "label": "paragraph_title",
+      "order": 4,
+      "bbox": [
+        231,
+        470,
+        411,
+        506
+      ],
+      "crop_filename": "004_paragraph_title.png",
+      "status": "ok",
+      "content": "二、技术要求",
+      "raw_content": "二、技术要求",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        173,
+        521,
+        1048,
+        657
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "1、采购清单中的涉及的电脑、液晶显示器为强制节能产品，投标人须提供国家确定的认证机构出具的、处于有效期内的节能产品认证证书，且认证证书需包含本次所投产品的具体型号，否则按无效投标处理。",
+      "raw_content": "1、采购清单中的涉及的电脑、液晶显示器为强制节能产品，投标人须提供国家确定的认证机构出具的、处于有效期内的节能产品认证证书，且认证证书需包含本次所投产品的具体型号，否则按无效投标处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        174,
+        672,
+        1045,
+        808
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "2、供应商所投产品为“环境标志产品政府采购品目清单”内的，提供该产品的中国环境标志产品认证证书。中国环境标志产品认证证书需由国家确定的认证机构出具且处于有效期内。不提供不得分。",
+      "raw_content": "2、供应商所投产品为“环境标志产品政府采购品目清单”内的，提供该产品的中国环境标志产品认证证书。中国环境标志产品认证证书需由国家确定的认证机构出具且处于有效期内。不提供不得分。",
+      "inline_formula_mixed": false,
+      "output_token_count": 49
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        173,
+        821,
+        1048,
+        1057
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "3、★参数须提供佐证材料，▲参数有正偏离须提供佐证材料，佐证材料（如：第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等）附于投标文件《技术指标偏离表》后，并按采购清单标明序号，便于评审，如有序号未标明导致评标委员会无法确认其属于哪项参数的佐证材料的，不予计分，其后果由投标人自负。",
+      "raw_content": "3、★参数须提供佐证材料，▲参数有正偏离须提供佐证材料，佐证材料（如：第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等）附于投标文件《技术指标偏离表》后，并按采购清单标明序号，便于评审，如有序号未标明导致评标委员会无法确认其属于哪项参数的佐证材料的，不予计分，其后果由投标人自负。",
+      "inline_formula_mixed": false,
+      "output_token_count": 86
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        173,
+        1071,
+        1048,
+        1257
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "4、产品的合法来源渠道证明文件（如：销售协议、代理协议、原厂授权等）、附于投标文件《供货服务方案》中，并按采购清单标明序号，便于计分，如有序号未标明导致评标委员会无法确认其属于哪项参数的佐证材料的，不予计分，其后果由投标人自负。",
+      "raw_content": "4、产品的合法来源渠道证明文件（如：销售协议、代理协议、原厂授权等）、附于投标文件《供货服务方案》中，并按采购清单标明序号，便于计分，如有序号未标明导致评标委员会无法确认其属于哪项参数的佐证材料的，不予计分，其后果由投标人自负。",
+      "inline_formula_mixed": false,
+      "output_token_count": 67
+    },
+    {
+      "label": "paragraph_title",
+      "order": 9,
+      "bbox": [
+        232,
+        1271,
+        437,
+        1305
+      ],
+      "crop_filename": "009_paragraph_title.png",
+      "status": "ok",
+      "content": "三、供货及售后",
+      "raw_content": "三、供货及售后",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        174,
+        1322,
+        1047,
+        1507
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "1、安装调试：供应商应配合采购人的时限要求，负责在现场对产品进行安装、调试和试运行，直至验收合格。供应商应免费提供全部安装、调试过程中所需的材料、设施备案、人工等。试运行应在使用单位技术管理人员或采购人的监督下进行。",
+      "raw_content": "1、安装调试：供应商应配合采购人的时限要求，负责在现场对产品进行安装、调试和试运行，直至验收合格。供应商应免费提供全部安装、调试过程中所需的材料、设施备案、人工等。试运行应在使用单位技术管理人员或采购人的监督下进行。",
+      "inline_formula_mixed": false,
+      "output_token_count": 57
+    },
+    {
+      "label": "paragraph_title",
+      "order": 11,
+      "bbox": [
+        230,
+        1521,
+        396,
+        1554
+      ],
+      "crop_filename": "011_paragraph_title.png",
+      "status": "ok",
+      "content": "2、售后服务",
+      "raw_content": "2、售后服务",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "number",
+      "order": 12,
+      "bbox": [
+        558,
+        1563,
+        707,
+        1585
+      ],
+      "crop_filename": "012_number.png",
+      "status": "ok",
+      "content": "第68页 共113页",
+      "raw_content": "第68页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## (2) 采购要求:\n\n## 一、质量保证\n\n供应商应保证所提供的产品是最近生产的国产原装合格产品，并完全符合规定的质量、规格和性能的要求。确保所投所有硬件产品出厂检测合格、全新、未启封过、未曾使用，无假货、水货、翻新货且无产权纠纷。\n\n## 二、技术要求\n\n1、采购清单中的涉及的电脑、液晶显示器为强制节能产品，投标人须提供国家确定的认证机构出具的、处于有效期内的节能产品认证证书，且认证证书需包含本次所投产品的具体型号，否则按无效投标处理。\n\n2、供应商所投产品为“环境标志产品政府采购品目清单”内的，提供该产品的中国环境标志产品认证证书。中国环境标志产品认证证书需由国家确定的认证机构出具且处于有效期内。不提供不得分。\n\n3、★参数须提供佐证材料，▲参数有正偏离须提供佐证材料，佐证材料（如：第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等）附于投标文件《技术指标偏离表》后，并按采购清单标明序号，便于评审，如有序号未标明导致评标委员会无法确认其属于哪项参数的佐证材料的，不予计分，其后果由投标人自负。\n\n4、产品的合法来源渠道证明文件（如：销售协议、代理协议、原厂授权等）、附于投标文件《供货服务方案》中，并按采购清单标明序号，便于计分，如有序号未标明导致评标委员会无法确认其属于哪项参数的佐证材料的，不予计分，其后果由投标人自负。\n\n## 三、供货及售后\n\n1、安装调试：供应商应配合采购人的时限要求，负责在现场对产品进行安装、调试和试运行，直至验收合格。供应商应免费提供全部安装、调试过程中所需的材料、设施备案、人工等。试运行应在使用单位技术管理人员或采购人的监督下进行。\n\n## 2、售后服务",
+  "result_stage": "infer_final"
+}

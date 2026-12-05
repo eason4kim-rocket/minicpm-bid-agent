@@ -1,0 +1,181 @@
+{
+  "source_id": "shaanxi-equipment",
+  "first_pdf_page": 37,
+  "last_pdf_page": 54,
+  "seconds": 75.70384733297396,
+  "raw_output": "```json\n{\n  \"items\": [\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"投标文件签署、盖章\",\n      \"condition\": \"符合第二章4.5要求\",\n      \"materials\": [],\n      \"consequence\": \"按无效投标处理\",\n      \"pdf_pages\": [2],\n      \"quote\": \"符合第二章4.5投标文件的签署及盖章要求。\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"投标文件语言及有效期\",\n      \"condition\": \"符合第二章4.1要求\",\n      \"materials\": [],\n      \"consequence\": \"按无效投标处理\",\n      \"pdf_pages\": [2],\n      \"quote\": \"符合第二章4.1 投标文件语言及有效期要求。\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"投标文件格式\",\n      \"condition\": \"符合第五章要求\",\n      \"materials\": [],\n      \"consequence\": \"按无效投标处理\",\n      \"pdf_pages\": [2],\n      \"quote\": \"封面、投标函、法定代表人授权书均符合第五章《投标文件构成及格式》的要求。\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"投标报价\",\n      \"condition\": \"符合招标文件要求\",\n      \"materials\": [],\n      \"consequence\": \"按无效投标处理\",\n      \"pdf_pages\": [2],\n      \"quote\": \"投标报价唯一且未超出采购预算或最高限价。\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"投标人承诺书\",\n      \"condition\": \"完全理解并接受\",\n      \"materials\": [],\n      \"consequence\": \"按无效投标处理\",\n      \"pdf_pages\": [2],\n      \"quote\": \"未作出承诺的按无效投标处理。\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"技术指标响应\",\n      \"condition\": \"根据《技术指标偏离表》逐项响应\",\n      \"materials\": [],\n      \"consequence\": \"按无效投标处理\",\n      \"pdf_pages\": [2],\n      \"quote\": \"★参数不接受负偏离。未全部响应或技术参数响应出现负偏离或响应参数与所附佐证材料不一致的均按无效投标处理。\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"技术响应\",\n      \"condition\": \"智慧黑板、触控一体机▲参数5项；电子白板▲参数8项\",\n      \"materials\": [],\n      \"consequence\": \"不满足招标文件要求每有一项负偏离扣5分\",\n      \"pdf_pages\": [3],\n      \"quote\": \"全部满足招标文件要求得15分（智慧黑板），14分（电子白板）。\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"来源渠道\",\n      \"condition\": \"提供合法来源证明文件\",\n      \"materials\": [],\n      \"consequence\": \"提供50%以下不得分\",\n      \"pdf_pages\": [3],\n      \"quote\": \"所有产品全部提供的得3分，提供50%（含）以下的不得分。\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"质量保证方案\",\n      \"condition\": \"提供质量保证方案\",\n      \"materials\": [],\n      \"consequence\": \"不满足评审标准不得分\",\n      \"pdf_pages\": [4],\n      \"quote\": \"方案包括①产品性能、备品备件清单和计划②使用寿命、使用效果。\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"供货实施方案\",\n      \"condition\": \"提供完整、合理、详细的实施方案\",\n      \"materials\": [],\n      \"consequence\": \"不满足评审标准不得分\",\n      \"pdf_pages\": [4],\n      \"quote\": \"方案包含①供货及物流运输、安装及调试②应急措施。\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"售后服务方案\",\n      \"condition\": \"提供售后服务方案\",\n      \"materials\": [],\n      \"consequence\": \"不满足评审标准不得分\",\n      \"pdf_pages\": [5],\n      \"quote\": \"方案包括①故障维修及应对措施②质量保证范围③拟投入售后服务人员配置情况④日常维护⑤响应时间。\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"质保期\",\n      \"condition\": \"承诺质保期满足招标文件要求\",\n      \"materials\": [],\n      \"consequence\": \"不承诺不得分\",\n      \"pdf_pages\": [5],\n      \"quote\": \"承诺质保期满足招标文件要求（3年）的得1分，每增加一年原厂质保得1分，最高得4分。\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"业绩\",\n      \"condition\": \"提供2021年1月1日以来类似项目业绩\",\n      \"materials\": [],\n      \"consequence\": \"不提供不得分\",\n      \"pdf_pages\": [5],\n      \"quote\": \"提供2021年1月1日以来类似项目业绩（以合同签订时间为准）完整合同及对应销售货款发票复印件。\"\n    }\n  ],\n  \"more_requirements_possible\": true\n}\n```",
+  "parsed": {
+    "items": [
+      {
+        "category": "投标程序",
+        "requirement": "投标文件签署、盖章",
+        "condition": "符合第二章4.5要求",
+        "materials": [],
+        "consequence": "按无效投标处理",
+        "pdf_pages": [
+          2
+        ],
+        "quote": "符合第二章4.5投标文件的签署及盖章要求。"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "投标文件语言及有效期",
+        "condition": "符合第二章4.1要求",
+        "materials": [],
+        "consequence": "按无效投标处理",
+        "pdf_pages": [
+          2
+        ],
+        "quote": "符合第二章4.1 投标文件语言及有效期要求。"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "投标文件格式",
+        "condition": "符合第五章要求",
+        "materials": [],
+        "consequence": "按无效投标处理",
+        "pdf_pages": [
+          2
+        ],
+        "quote": "封面、投标函、法定代表人授权书均符合第五章《投标文件构成及格式》的要求。"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "投标报价",
+        "condition": "符合招标文件要求",
+        "materials": [],
+        "consequence": "按无效投标处理",
+        "pdf_pages": [
+          2
+        ],
+        "quote": "投标报价唯一且未超出采购预算或最高限价。"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "投标人承诺书",
+        "condition": "完全理解并接受",
+        "materials": [],
+        "consequence": "按无效投标处理",
+        "pdf_pages": [
+          2
+        ],
+        "quote": "未作出承诺的按无效投标处理。"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "技术指标响应",
+        "condition": "根据《技术指标偏离表》逐项响应",
+        "materials": [],
+        "consequence": "按无效投标处理",
+        "pdf_pages": [
+          2
+        ],
+        "quote": "★参数不接受负偏离。未全部响应或技术参数响应出现负偏离或响应参数与所附佐证材料不一致的均按无效投标处理。"
+      },
+      {
+        "category": "评分",
+        "requirement": "技术响应",
+        "condition": "智慧黑板、触控一体机▲参数5项；电子白板▲参数8项",
+        "materials": [],
+        "consequence": "不满足招标文件要求每有一项负偏离扣5分",
+        "pdf_pages": [
+          3
+        ],
+        "quote": "全部满足招标文件要求得15分（智慧黑板），14分（电子白板）。"
+      },
+      {
+        "category": "评分",
+        "requirement": "来源渠道",
+        "condition": "提供合法来源证明文件",
+        "materials": [],
+        "consequence": "提供50%以下不得分",
+        "pdf_pages": [
+          3
+        ],
+        "quote": "所有产品全部提供的得3分，提供50%（含）以下的不得分。"
+      },
+      {
+        "category": "评分",
+        "requirement": "质量保证方案",
+        "condition": "提供质量保证方案",
+        "materials": [],
+        "consequence": "不满足评审标准不得分",
+        "pdf_pages": [
+          4
+        ],
+        "quote": "方案包括①产品性能、备品备件清单和计划②使用寿命、使用效果。"
+      },
+      {
+        "category": "评分",
+        "requirement": "供货实施方案",
+        "condition": "提供完整、合理、详细的实施方案",
+        "materials": [],
+        "consequence": "不满足评审标准不得分",
+        "pdf_pages": [
+          4
+        ],
+        "quote": "方案包含①供货及物流运输、安装及调试②应急措施。"
+      },
+      {
+        "category": "评分",
+        "requirement": "售后服务方案",
+        "condition": "提供售后服务方案",
+        "materials": [],
+        "consequence": "不满足评审标准不得分",
+        "pdf_pages": [
+          5
+        ],
+        "quote": "方案包括①故障维修及应对措施②质量保证范围③拟投入售后服务人员配置情况④日常维护⑤响应时间。"
+      },
+      {
+        "category": "评分",
+        "requirement": "质保期",
+        "condition": "承诺质保期满足招标文件要求",
+        "materials": [],
+        "consequence": "不承诺不得分",
+        "pdf_pages": [
+          5
+        ],
+        "quote": "承诺质保期满足招标文件要求（3年）的得1分，每增加一年原厂质保得1分，最高得4分。"
+      },
+      {
+        "category": "评分",
+        "requirement": "业绩",
+        "condition": "提供2021年1月1日以来类似项目业绩",
+        "materials": [],
+        "consequence": "不提供不得分",
+        "pdf_pages": [
+          5
+        ],
+        "quote": "提供2021年1月1日以来类似项目业绩（以合同签订时间为准）完整合同及对应销售货款发票复印件。"
+      }
+    ],
+    "more_requirements_possible": true
+  },
+  "error": null,
+  "output_tokens": 1158,
+  "hit_token_limit": false,
+  "ocr_input_hashes": {
+    "shaanxi-equipment_page_037.json": "a9334e71513e076abc85ce38ef268fc84ba57b97f1c5b01a3c6457318dfdcf7e",
+    "shaanxi-equipment_page_038.json": "fa759459699bf9abf618bc514a32f70ac54d92a2ac3ee5e2fa68b2d610a4a5ae",
+    "shaanxi-equipment_page_039.json": "dd2b2530532f82ac241550b006388c169a1bfe2caa95ebca545dc6e099d716b5",
+    "shaanxi-equipment_page_040.json": "5dfb60d97948e02a7931eb6f192f933f8264f49341ff6a5705643a83f17319fe",
+    "shaanxi-equipment_page_041.json": "07f0ae64afb07c76010ee7754b1cd7aa8da96cd233114db1234c9ae2c3b1acb8",
+    "shaanxi-equipment_page_042.json": "c3053434114790a7470327dc2b667766c3c807ec57387b6382e1c433be0e4815",
+    "shaanxi-equipment_page_043.json": "55c93da56386c91379e41e4cf8645c061d3e2f304f5763f741a32c1f7953f14f",
+    "shaanxi-equipment_page_044.json": "6206eba72ac7de233c015fb4ab9e5a7badcf64606333891af8f04e74106fd1ef",
+    "shaanxi-equipment_page_045.json": "df12ca9d5d1fb26f7db16fc544c201aaacbe9ff819b0c06fb922fbfed4beb9e5",
+    "shaanxi-equipment_page_046.json": "831d89e1835ce90ab3512ae0afa019ae7a3f02bab45dccaad97ede21b3f8366b",
+    "shaanxi-equipment_page_047.json": "973d06b3b210b14f6f57ce5f355355190dd6a4a5d2ebd55c618bc3885616eafc",
+    "shaanxi-equipment_page_048.json": "725282b87d26a965098040fecae785d1d58de9c23dc281ee6854f98ea9e51c8a",
+    "shaanxi-equipment_page_049.json": "5171cb4b3b6be8e97247db147668c566ca349bd58e0b814a4c6cef455269f46f",
+    "shaanxi-equipment_page_050.json": "b7a453fd5ed1a547d2a050e96e7af51b0db6f4fb4cf049e6798edfc22acbbe0c",
+    "shaanxi-equipment_page_051.json": "d952d77ccf801c277cbd52a3410ec10cc03ebf87e34d8c6405251235bafeab67",
+    "shaanxi-equipment_page_052.json": "9afb462a21cab9e161aaeddbb1cf1b34f73fbad67e9ac8cf686445d98b5f0ed2",
+    "shaanxi-equipment_page_053.json": "35815b62867302430bb69c208c8a792892bf9fa3a83c54081d457426e0452361",
+    "shaanxi-equipment_page_054.json": "4fde47fc87319a9bf3c0ea86c7e836f7c14b9ddd2866cfaf344bb3aed2b36944"
+  },
+  "prompt_sha256": "cfba61fb14272b403ab0d7357d0dac294e5b79650bb08fca869aaa3e5ef242e6",
+  "status": "unreviewed_model_draft",
+  "scope": "Key business requirements only; detailed product parameters remain in OCR source; no complete-recall claim"
+}

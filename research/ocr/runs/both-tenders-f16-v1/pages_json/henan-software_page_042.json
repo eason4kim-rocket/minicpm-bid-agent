@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "page_index": 41
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 第六章 投标文件格式\n\n(封面格式)\n\n____（项目名称）\n\n## 投标文件\n\n投标人：____（单位电子签章）\n\n法定代表人或其委托代理人：____（电子签名或盖章）\n\n____年____月____日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          408,
+          155,
+          780,
+          198
+        ],
+        "regions": [
+          [
+            408,
+            155,
+            780,
+            198
+          ]
+        ],
+        "content": "第六章 投标文件格式",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          542,
+          254,
+          672,
+          287
+        ],
+        "regions": [
+          [
+            542,
+            254,
+            672,
+            287
+          ]
+        ],
+        "content": "(封面格式)",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          382,
+          411,
+          856,
+          449
+        ],
+        "regions": [
+          [
+            382,
+            411,
+            856,
+            449
+          ]
+        ],
+        "content": "____（项目名称）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "paragraph_title",
+        "bbox": [
+          465,
+          587,
+          819,
+          644
+        ],
+        "regions": [
+          [
+            465,
+            587,
+            819,
+            644
+          ]
+        ],
+        "content": "投标文件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          378,
+          1239,
+          853,
+          1272
+        ],
+        "regions": [
+          [
+            378,
+            1239,
+            853,
+            1272
+          ]
+        ],
+        "content": "投标人：____（单位电子签章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          258,
+          1277,
+          971,
+          1356
+        ],
+        "regions": [
+          [
+            258,
+            1277,
+            971,
+            1356
+          ]
+        ],
+        "content": "法定代表人或其委托代理人：____（电子签名或盖章）\n\n____年____月____日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "number",
+        "bbox": [
+          600,
+          1565,
+          626,
+          1585
+        ],
+        "regions": [
+          [
+            600,
+            1565,
+            626,
+            1585
+          ]
+        ],
+        "content": "42",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1831,
+    "completion_tokens": 52,
+    "total_tokens": 1883
+  }
+}

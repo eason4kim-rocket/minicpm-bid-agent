@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "page_index": 35
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "<table><tr><td></td><td>书</td><td>传至“信用中国（陕西榆林）”平台</td><td>址：https://credit.yl.gov.cn/)网站进行注册、登录，自主上报《榆林市政府采购供应商信用承诺书》，标书内提供信用承诺书及网上上报截图，截图中承诺内容应清晰可辨明。提供《榆林市政府采购供应商信用承诺书》（格式见附件四）及网上上报截图扫描件加盖公章。</td><td></td></tr><tr><td>9</td><td>投标人关联情况</td><td>单位负责人为同一人或存在直接控股、管理关系的不同单位，不得同时参加本项目投标活动</td><td>《投标人企业关系关联承诺书》（格式见资格响应文件附件三）。</td><td></td></tr><tr><td>10</td><td>纸质文件要求</td><td>纸质响应文件于响应文件递交截止时间前已寄出</td><td>提供邮寄纸质版响应文件回执单（邮件寄出证明材料）。（扫描件加盖公章）</td><td></td></tr><tr><td>11</td><td>资格响应文件形式</td><td>资格响应文件格式符合招标文件要求</td><td>核查资格响应文件格式、签字盖章是否符合招标文件要求。文件封面和授权委托书的项目名称和项目编号一致。</td><td></td></tr><tr><td colspan=\"5\">资审小组成员签字：</td></tr></table>"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "table",
+        "bbox": [
+          133,
+          140,
+          1057,
+          982
+        ],
+        "regions": [
+          [
+            133,
+            140,
+            1057,
+            982
+          ]
+        ],
+        "content": "<table><tr><td></td><td>书</td><td>传至“信用中国（陕西榆林）”平台</td><td>址：https://credit.yl.gov.cn/)网站进行注册、登录，自主上报《榆林市政府采购供应商信用承诺书》，标书内提供信用承诺书及网上上报截图，截图中承诺内容应清晰可辨明。提供《榆林市政府采购供应商信用承诺书》（格式见附件四）及网上上报截图扫描件加盖公章。</td><td></td></tr><tr><td>9</td><td>投标人关联情况</td><td>单位负责人为同一人或存在直接控股、管理关系的不同单位，不得同时参加本项目投标活动</td><td>《投标人企业关系关联承诺书》（格式见资格响应文件附件三）。</td><td></td></tr><tr><td>10</td><td>纸质文件要求</td><td>纸质响应文件于响应文件递交截止时间前已寄出</td><td>提供邮寄纸质版响应文件回执单（邮件寄出证明材料）。（扫描件加盖公章）</td><td></td></tr><tr><td>11</td><td>资格响应文件形式</td><td>资格响应文件格式符合招标文件要求</td><td>核查资格响应文件格式、签字盖章是否符合招标文件要求。文件封面和授权委托书的项目名称和项目编号一致。</td><td></td></tr><tr><td colspan=\"5\">资审小组成员签字：</td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          670,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            670,
+            1585
+          ]
+        ],
+        "content": "第34页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1845,
+    "completion_tokens": 273,
+    "total_tokens": 2118
+  }
+}

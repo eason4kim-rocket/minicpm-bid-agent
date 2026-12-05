@@ -1,0 +1,305 @@
+{
+  "image_id": "shaanxi-equipment_page_085",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_085",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 84
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        138,
+        184,
+        250,
+        219
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "附件二：",
+      "raw_content": "附件二：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "doc_title",
+      "order": 2,
+      "bbox": [
+        450,
+        240,
+        717,
+        277
+      ],
+      "crop_filename": "002_doc_title.png",
+      "status": "ok",
+      "content": "投标人书面声明函",
+      "raw_content": "投标人书面声明函",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        137,
+        312,
+        559,
+        344
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "府谷县政府投资和采购服务中心：",
+      "raw_content": "府谷县政府投资和采购服务中心：",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        362,
+        1030,
+        445
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "我方作为《项目名称标段》（项目编号：____）第____标段的投标人，在此郑重声明：",
+      "raw_content": "我方作为《项目名称标段》（项目编号：____）第____标段的投标人，在此郑重声明：",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        138,
+        460,
+        1031,
+        544
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "1、在参加本次政府采购活动前3年内的经营活动中____（填“没有”或“有”）重大违法记录。",
+      "raw_content": "1、在参加本次政府采购活动前3年内的经营活动中____（填“没有”或“有”）重大违法记录。",
+      "inline_formula_mixed": false,
+      "output_token_count": 29
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        191,
+        561,
+        1030,
+        596
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "2、我方____（填“未被列入”或“被列入”）失信被执行人名单。",
+      "raw_content": "2、我方____（填“未被列入”或“被列入”）失信被执行人名单。",
+      "inline_formula_mixed": false,
+      "output_token_count": 22
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        140,
+        611,
+        1030,
+        694
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "3、我方____（填“未被列入”或“被列入”）重大税收违法案件当事人名单。",
+      "raw_content": "3、我方____（填“未被列入”或“被列入”）重大税收违法案件当事人名单。",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        138,
+        711,
+        1029,
+        795
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "4、我方____（填“未被列入”或“被列入”）政府采购严重违法失信行为记录名单。",
+      "raw_content": "4、我方____（填“未被列入”或“被列入”）政府采购严重违法失信行为记录名单。",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        137,
+        812,
+        1031,
+        895
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "如有不实，我方将无条件地退出本项目的采购活动，并遵照《政府采购法》有关“提供虚假材料的规定”接受处罚。",
+      "raw_content": "如有不实，我方将无条件地退出本项目的采购活动，并遵照《政府采购法》有关“提供虚假材料的规定”接受处罚。",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        193,
+        912,
+        331,
+        944
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "特此声明。",
+      "raw_content": "特此声明。",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        137,
+        1151,
+        558,
+        1183
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "法定代表人或授权代表（签字）：",
+      "raw_content": "法定代表人或授权代表（签字）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        136,
+        1074,
+        415,
+        1107
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "投标人全称：（公章）",
+      "raw_content": "投标人全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        782,
+        1220,
+        956,
+        1252
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        137,
+        1275,
+        197,
+        1301
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "备注：",
+      "raw_content": "备注：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        135,
+        1318,
+        1027,
+        1423
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "1、附【“信用中国”网站(www.creditchina.gov.cn)】、【“中国政府采购网” (www.ccgp.gov.cn)】查询的以上承诺相关信用记录的企业信用报告或完整截图；查询时段为本项目招标公告发布之日起至提交投标文件截止之日至。",
+      "raw_content": "1、附【“信用中国”网站(www.creditchina.gov.cn)】、【“中国政府采购网” (www.ccgp.gov.cn)】查询的以上承诺相关信用记录的企业信用报告或完整截图；查询时段为本项目招标公告发布之日起至提交投标文件截止之日至。",
+      "inline_formula_mixed": false,
+      "output_token_count": 64
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        136,
+        1433,
+        1031,
+        1496
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "2、投标人在参加政府采购活动前3年内因违法经营被禁止在一定期限内参加政府采购活动，期限届满的，可以参加政府采购活动，但应提供期限届满的证明材料。",
+      "raw_content": "2、投标人在参加政府采购活动前3年内因违法经营被禁止在一定期限内参加政府采购活动，期限届满的，可以参加政府采购活动，但应提供期限届满的证明材料。",
+      "inline_formula_mixed": false,
+      "output_token_count": 39
+    },
+    {
+      "label": "number",
+      "order": 17,
+      "bbox": [
+        521,
+        1563,
+        669,
+        1584
+      ],
+      "crop_filename": "017_number.png",
+      "status": "ok",
+      "content": "第83页 共113页",
+      "raw_content": "第83页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "附件二：\n\n# 投标人书面声明函\n\n府谷县政府投资和采购服务中心：\n\n我方作为《项目名称标段》（项目编号：____）第____标段的投标人，在此郑重声明：\n\n1、在参加本次政府采购活动前3年内的经营活动中____（填“没有”或“有”）重大违法记录。\n\n2、我方____（填“未被列入”或“被列入”）失信被执行人名单。\n\n3、我方____（填“未被列入”或“被列入”）重大税收违法案件当事人名单。\n\n4、我方____（填“未被列入”或“被列入”）政府采购严重违法失信行为记录名单。\n\n如有不实，我方将无条件地退出本项目的采购活动，并遵照《政府采购法》有关“提供虚假材料的规定”接受处罚。\n\n特此声明。\n\n法定代表人或授权代表（签字）：\n\n投标人全称：（公章）\n\n年 月 日\n\n备注：\n\n1、附【“信用中国”网站(www.creditchina.gov.cn)】、【“中国政府采购网” (www.ccgp.gov.cn)】查询的以上承诺相关信用记录的企业信用报告或完整截图；查询时段为本项目招标公告发布之日起至提交投标文件截止之日至。\n\n2、投标人在参加政府采购活动前3年内因违法经营被禁止在一定期限内参加政府采购活动，期限届满的，可以参加政府采购活动，但应提供期限届满的证明材料。",
+  "result_stage": "infer_final"
+}

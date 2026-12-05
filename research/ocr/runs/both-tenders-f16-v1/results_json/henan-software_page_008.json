@@ -1,0 +1,225 @@
+{
+  "image_id": "henan-software_page_008",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_008",
+    "original_stem": "henan-software",
+    "page_index": 7
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        183,
+        159,
+        599,
+        188
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "2、落实政府采购政策满足的资格要求：",
+      "raw_content": "2、落实政府采购政策满足的资格要求：",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        207,
+        1054,
+        425
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "本项目非专门面向中小企业采购【该项目符合《政府采购促进中小企业发展管理办法》（财库【2020】46号）第六条第3款之规定：按照本办法规定预留采购份额无法确保充分供应、充分竞争，或者存在可能影响政府采购目标实现的情形】。本项目落实节约能源、保护环境、扶持不发达地区和少数民族地区、促进中小微企业、监狱企业及残疾人福利性单位发展等政府采购政策。",
+      "raw_content": "本项目非专门面向中小企业采购【该项目符合《政府采购促进中小企业发展管理办法》（财库【2020】46号）第六条第3款之规定：按照本办法规定预留采购份额无法确保充分供应、充分竞争，或者存在可能影响政府采购目标实现的情形】。本项目落实节约能源、保护环境、扶持不发达地区和少数民族地区、促进中小微企业、监狱企业及残疾人福利性单位发展等政府采购政策。",
+      "inline_formula_mixed": false,
+      "output_token_count": 91
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        183,
+        442,
+        528,
+        470
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "3、本项目的特定资格要求：无。",
+      "raw_content": "3、本项目的特定资格要求：无。",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        183,
+        489,
+        336,
+        518
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "4、其他说明：",
+      "raw_content": "4、其他说明：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        137,
+        536,
+        1052,
+        613
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "4.1 单位负责人为同一人或者存在直接控股、管理关系的不同单位，不得同时参加同一合同项下的政府采购活动。",
+      "raw_content": "4.1 单位负责人为同一人或者存在直接控股、管理关系的不同单位，不得同时参加同一合同项下的政府采购活动。",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        136,
+        630,
+        1056,
+        942
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "4.2 根据《关于在政府采购活动中查询及使用信用记录有关问题的通知》财库[2016]125号文件和豫财购【2016】15号文件的规定，供应商应提供“信用中国”网站（www.creditchina.gov.cn）查询“失信被执行人（跳转至中国执行信息公开网）”、“重大税收违法失信主体”和“政府采购严重违法失信行为记录名单”；中国政府采购网（www.ccgp.gov.cn）查询“政府采购严重违法失信行为记录名单”渠道查询自身信用记录，提供查询网页截图，查询截止时点为：从公告发布之日起至投标截止之日止。",
+      "raw_content": "4.2 根据《关于在政府采购活动中查询及使用信用记录有关问题的通知》财库[2016]125号文件和豫财购【2016】15号文件的规定，供应商应提供“信用中国”网站（www.creditchina.gov.cn）查询“失信被执行人（跳转至中国执行信息公开网）”、“重大税收违法失信主体”和“政府采购严重违法失信行为记录名单”；中国政府采购网（www.ccgp.gov.cn）查询“政府采购严重违法失信行为记录名单”渠道查询自身信用记录，提供查询网页截图，查询截止时点为：从公告发布之日起至投标截止之日止。",
+      "inline_formula_mixed": false,
+      "output_token_count": 141
+    },
+    {
+      "label": "paragraph_title",
+      "order": 6,
+      "bbox": [
+        183,
+        958,
+        675,
+        988
+      ],
+      "crop_filename": "006_paragraph_title.png",
+      "status": "ok",
+      "content": "5、本项目适用信用承诺（详见下述要求）。",
+      "raw_content": "5、本项目适用信用承诺（详见下述要求）。",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        136,
+        1006,
+        1063,
+        1178
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "（一）在本项目政府采购活动中，供应商在投标（响应）时，可对照资格要求进行自主核对，确定符合资格要求的，可按照规定提供相关承诺函（详见投标文件“八、资格审查资料”附件），供应商只需在资格审查环节提供满足相应条件的书面承诺书，不再需要提供以下证明材料：",
+      "raw_content": "（一）在本项目政府采购活动中，供应商在投标（响应）时，可对照资格要求进行自主核对，确定符合资格要求的，可按照规定提供相关承诺函（详见投标文件“八、资格审查资料”附件），供应商只需在资格审查环节提供满足相应条件的书面承诺书，不再需要提供以下证明材料：",
+      "inline_formula_mixed": false,
+      "output_token_count": 66
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        137,
+        1194,
+        1035,
+        1271
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "①符合国家相关规定的财务状况报告（提供2023年度或2024年度财务审计报告或提供其基本开户银行出具的资信证明）；",
+      "raw_content": "①符合国家相关规定的财务状况报告（提供2023年度或2024年度财务审计报告或提供其基本开户银行出具的资信证明）；",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        137,
+        1287,
+        1053,
+        1365
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "②依法缴纳税收的证明材料（提供默认开标前 12 个月内任意 3 个月纳税证明，依法免税的供应商，应提供相应证明文件）；",
+      "raw_content": "②依法缴纳税收的证明材料（提供默认开标前 12 个月内任意 3 个月纳税证明，依法免税的供应商，应提供相应证明文件）；",
+      "inline_formula_mixed": false,
+      "output_token_count": 39
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        137,
+        1382,
+        1052,
+        1459
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "③依法缴纳社会保障资金的证明材料（提供默认开标前 12 个月内任意 3 个月缴纳社会保障证明, 依法免税的供应商，应提供相应证明文件）；",
+      "raw_content": "③依法缴纳社会保障资金的证明材料（提供默认开标前 12 个月内任意 3 个月缴纳社会保障证明, 依法免税的供应商，应提供相应证明文件）；",
+      "inline_formula_mixed": false,
+      "output_token_count": 39
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        184,
+        1475,
+        1052,
+        1505
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "④具备履行政府采购合同所必需的设备和专业技术能力的证明材料（默认履行合",
+      "raw_content": "④具备履行政府采购合同所必需的设备和专业技术能力的证明材料（默认履行合",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "number",
+      "order": 12,
+      "bbox": [
+        605,
+        1565,
+        621,
+        1584
+      ],
+      "crop_filename": "012_number.png",
+      "status": "ok",
+      "content": "8",
+      "raw_content": "8",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    }
+  ],
+  "markdown": "2、落实政府采购政策满足的资格要求：\n\n本项目非专门面向中小企业采购【该项目符合《政府采购促进中小企业发展管理办法》（财库【2020】46号）第六条第3款之规定：按照本办法规定预留采购份额无法确保充分供应、充分竞争，或者存在可能影响政府采购目标实现的情形】。本项目落实节约能源、保护环境、扶持不发达地区和少数民族地区、促进中小微企业、监狱企业及残疾人福利性单位发展等政府采购政策。\n\n3、本项目的特定资格要求：无。\n\n## 4、其他说明：\n\n4.1 单位负责人为同一人或者存在直接控股、管理关系的不同单位，不得同时参加同一合同项下的政府采购活动。\n\n4.2 根据《关于在政府采购活动中查询及使用信用记录有关问题的通知》财库[2016]125号文件和豫财购【2016】15号文件的规定，供应商应提供“信用中国”网站（www.creditchina.gov.cn）查询“失信被执行人（跳转至中国执行信息公开网）”、“重大税收违法失信主体”和“政府采购严重违法失信行为记录名单”；中国政府采购网（www.ccgp.gov.cn）查询“政府采购严重违法失信行为记录名单”渠道查询自身信用记录，提供查询网页截图，查询截止时点为：从公告发布之日起至投标截止之日止。\n\n## 5、本项目适用信用承诺（详见下述要求）。\n\n（一）在本项目政府采购活动中，供应商在投标（响应）时，可对照资格要求进行自主核对，确定符合资格要求的，可按照规定提供相关承诺函（详见投标文件“八、资格审查资料”附件），供应商只需在资格审查环节提供满足相应条件的书面承诺书，不再需要提供以下证明材料：\n\n①符合国家相关规定的财务状况报告（提供2023年度或2024年度财务审计报告或提供其基本开户银行出具的资信证明）；\n\n②依法缴纳税收的证明材料（提供默认开标前 12 个月内任意 3 个月纳税证明，依法免税的供应商，应提供相应证明文件）；\n\n③依法缴纳社会保障资金的证明材料（提供默认开标前 12 个月内任意 3 个月缴纳社会保障证明, 依法免税的供应商，应提供相应证明文件）；\n\n④具备履行政府采购合同所必需的设备和专业技术能力的证明材料（默认履行合",
+  "result_stage": "infer_final"
+}

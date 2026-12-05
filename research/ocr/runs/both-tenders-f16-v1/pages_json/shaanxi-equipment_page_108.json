@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "page_index": 107
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## （二）供应商性质\n\n中小微企业、残疾人福利性单位参与投标时，应提供声明函（按下文给定格式）。未提供或未按给定格式提供声明函的，将不能享受招标文件规定的价格扣除，但不影响投标文件的有效性。\n\n监狱企业谈判时，应当提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件（格式不做要求）复印件加盖公章。未提供证明文件的不能享受招标文件规定的价格扣除，但不影响投标文件的有效性。\n\n特别提醒：供应商性质（声明函或证明文件）将随成交公告一同公布，接受社会监督。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          206,
+          194,
+          428,
+          230
+        ],
+        "regions": [
+          [
+            206,
+            194,
+            428,
+            230
+          ]
+        ],
+        "content": "（二）供应商性质",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          135,
+          246,
+          1054,
+          381
+        ],
+        "regions": [
+          [
+            135,
+            246,
+            1054,
+            381
+          ]
+        ],
+        "content": "中小微企业、残疾人福利性单位参与投标时，应提供声明函（按下文给定格式）。未提供或未按给定格式提供声明函的，将不能享受招标文件规定的价格扣除，但不影响投标文件的有效性。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          135,
+          396,
+          1053,
+          580
+        ],
+        "regions": [
+          [
+            135,
+            396,
+            1053,
+            580
+          ]
+        ],
+        "content": "监狱企业谈判时，应当提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件（格式不做要求）复印件加盖公章。未提供证明文件的不能享受招标文件规定的价格扣除，但不影响投标文件的有效性。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          136,
+          595,
+          1052,
+          681
+        ],
+        "regions": [
+          [
+            136,
+            595,
+            1052,
+            681
+          ]
+        ],
+        "content": "特别提醒：供应商性质（声明函或证明文件）将随成交公告一同公布，接受社会监督。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "number",
+        "bbox": [
+          521,
+          1563,
+          679,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1563,
+            679,
+            1585
+          ]
+        ],
+        "content": "第106页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1637,
+    "completion_tokens": 165,
+    "total_tokens": 1802
+  }
+}

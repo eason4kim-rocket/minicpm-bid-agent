@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"printed_page\": \"第 95 页\",\n    \"model_column\": \"boolean\",\n    \"evidence_column\": \"boolean\"\n}"
+      }
+    }
+  ],
+  "created": 1793862395,
+  "model": "research/models/minicpm-v4.7-1b-q4/MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+  "system_fingerprint": "b12123-8415bd7bb",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 621,
+    "total_tokens": 658,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-7YKQgytvT5mlx4WH6lkfLnklYokoqMgA",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 621,
+    "prompt_ms": 1703.894,
+    "prompt_per_token_ms": 2.743790660225443,
+    "prompt_per_second": 364.45929148174713,
+    "predicted_n": 37,
+    "predicted_ms": 337.412,
+    "predicted_per_token_ms": 9.372555555555556,
+    "predicted_per_second": 106.69448626604864
+  }
+}

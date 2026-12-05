@@ -1,0 +1,193 @@
+{
+  "image_id": "henan-software_page_046",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_046",
+    "original_stem": "henan-software",
+    "page_index": 45
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        336,
+        150,
+        850,
+        183
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "二、法定代表人（单位负责人）身份证明",
+      "raw_content": "二、法定代表人（单位负责人）身份证明",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        185,
+        235,
+        321,
+        262
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "投标人名称：",
+      "raw_content": "投标人名称：",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        187,
+        275,
+        249,
+        301
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "姓名：",
+      "raw_content": "姓名：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        187,
+        315,
+        247,
+        341
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "性别：",
+      "raw_content": "性别：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        186,
+        355,
+        673,
+        382
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "年龄：____职务：____",
+      "raw_content": "年龄：____职务：____",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        187,
+        395,
+        838,
+        422
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "系____（投标人名称）的法定代表人。",
+      "raw_content": "系____（投标人名称）的法定代表人。",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        234,
+        475,
+        346,
+        501
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "特此证明。",
+      "raw_content": "特此证明。",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        186,
+        554,
+        514,
+        583
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "附：法定代表人身份证复印件。",
+      "raw_content": "附：法定代表人身份证复印件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        617,
+        674,
+        900,
+        702
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "投标人：（单位电子签章）",
+      "raw_content": "投标人：（单位电子签章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        654,
+        754,
+        790,
+        781
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 10,
+      "bbox": [
+        602,
+        1565,
+        626,
+        1584
+      ],
+      "crop_filename": "010_number.png",
+      "status": "ok",
+      "content": "46",
+      "raw_content": "46",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 二、法定代表人（单位负责人）身份证明\n\n投标人名称：\n\n姓名：\n\n性别：\n\n年龄：____职务：____\n\n系____（投标人名称）的法定代表人。\n\n特此证明。\n\n附：法定代表人身份证复印件。\n\n投标人：（单位电子签章）\n\n年 月 日",
+  "result_stage": "infer_final"
+}

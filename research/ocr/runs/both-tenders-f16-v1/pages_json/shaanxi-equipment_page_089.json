@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "page_index": 88
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "法定代表人（签字）：\n\n法定代表人身份证号：\n\n承诺日期：\n\n## 备注：\n\n1、承诺有效期限自承诺之日起1年；\n\n2、附网上承诺截图；\n\n3、法定代表人或负责人、主体名称发生变更的应当重新做出承诺。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          184,
+          149,
+          464,
+          183
+        ],
+        "regions": [
+          [
+            184,
+            149,
+            464,
+            183
+          ]
+        ],
+        "content": "法定代表人（签字）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          184,
+          190,
+          463,
+          223
+        ],
+        "regions": [
+          [
+            184,
+            190,
+            463,
+            223
+          ]
+        ],
+        "content": "法定代表人身份证号：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          185,
+          230,
+          320,
+          263
+        ],
+        "regions": [
+          [
+            185,
+            230,
+            320,
+            263
+          ]
+        ],
+        "content": "承诺日期：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "paragraph_title",
+        "bbox": [
+          185,
+          348,
+          263,
+          380
+        ],
+        "regions": [
+          [
+            185,
+            348,
+            263,
+            380
+          ]
+        ],
+        "content": "备注：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          198,
+          387,
+          662,
+          420
+        ],
+        "regions": [
+          [
+            198,
+            387,
+            662,
+            420
+          ]
+        ],
+        "content": "1、承诺有效期限自承诺之日起1年；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          197,
+          428,
+          463,
+          460
+        ],
+        "regions": [
+          [
+            197,
+            428,
+            463,
+            460
+          ]
+        ],
+        "content": "2、附网上承诺截图；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          197,
+          467,
+          1030,
+          502
+        ],
+        "regions": [
+          [
+            197,
+            467,
+            1030,
+            502
+          ]
+        ],
+        "content": "3、法定代表人或负责人、主体名称发生变更的应当重新做出承诺。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "number",
+        "bbox": [
+          521,
+          1563,
+          669,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1563,
+            669,
+            1585
+          ]
+        ],
+        "content": "第87页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2486,
+    "completion_tokens": 88,
+    "total_tokens": 2574
+  }
+}

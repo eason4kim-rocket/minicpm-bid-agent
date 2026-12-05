@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"all_three_required_for_every_bidder\": false\n}"
+      }
+    }
+  ],
+  "created": 1793861567,
+  "model": "MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+  "system_fingerprint": "b8500-342d6125b",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 16,
+    "prompt_tokens": 753,
+    "total_tokens": 769,
+    "prompt_tokens_details": {
+      "cached_tokens": 56
+    }
+  },
+  "id": "chatcmpl-9tmXMUmDv41NFDcOfm1vpGPq0lVbQO1U",
+  "timings": {
+    "cache_n": 56,
+    "prompt_n": 697,
+    "prompt_ms": 364.562,
+    "prompt_per_token_ms": 0.5230444763271163,
+    "prompt_per_second": 1911.8833010571589,
+    "predicted_n": 16,
+    "predicted_ms": 179.779,
+    "predicted_per_token_ms": 11.2361875,
+    "predicted_per_second": 88.99815885058878
+  }
+}

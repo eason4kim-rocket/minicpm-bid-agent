@@ -1,0 +1,241 @@
+{
+  "image_id": "shaanxi-equipment_page_092",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_092",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 91
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        496,
+        238,
+        671,
+        276
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "一、投标函",
+      "raw_content": "一、投标函",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        135,
+        308,
+        560,
+        342
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "府谷县政府投资和采购服务中心：",
+      "raw_content": "府谷县政府投资和采购服务中心：",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        135,
+        358,
+        1031,
+        496
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "我方收到贵中心发布的《项目名称》（项目编号：____）第____标段招标文件，经详细研究，我方决定参加该项目第____标段的招标活动。为此，我方郑重声明以下诸点，并负法律责任。",
+      "raw_content": "我方收到贵中心发布的《项目名称》（项目编号：____）第____标段招标文件，经详细研究，我方决定参加该项目第____标段的招标活动。为此，我方郑重声明以下诸点，并负法律责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 48
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        137,
+        509,
+        1030,
+        594
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "一、我方已详细阅读了招标文件，完全理解并同意招标文件的所有事项及内容。",
+      "raw_content": "一、我方已详细阅读了招标文件，完全理解并同意招标文件的所有事项及内容。",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        192,
+        608,
+        1031,
+        645
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "二、我方已悉知并关注了贵中心发布的关于本项目的有关变更公告。",
+      "raw_content": "二、我方已悉知并关注了贵中心发布的关于本项目的有关变更公告。",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        659,
+        1030,
+        795
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "三、我方同意向贵方提供与本投标有关的任何证明材料，保证所提交的证明材料真实、合法、有效。我方理解最低价不是中标的唯一条件，并尊重评标委员会的评审结果。",
+      "raw_content": "三、我方同意向贵方提供与本投标有关的任何证明材料，保证所提交的证明材料真实、合法、有效。我方理解最低价不是中标的唯一条件，并尊重评标委员会的评审结果。",
+      "inline_formula_mixed": false,
+      "output_token_count": 41
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        135,
+        808,
+        1031,
+        894
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "四、我方愿意按照招标文件中的一切要求，完成本项目合同责任和义务。",
+      "raw_content": "四、我方愿意按照招标文件中的一切要求，完成本项目合同责任和义务。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        134,
+        909,
+        1031,
+        995
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "五、按招标文件的规定，完成本项目采购内容并验收合格，投标报价以开标一览表为准。",
+      "raw_content": "五、按招标文件的规定，完成本项目采购内容并验收合格，投标报价以开标一览表为准。",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        133,
+        1009,
+        1032,
+        1245
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "六、我方提交的投标文件包括电子资格响应文件一份、电子商务及技术响应文件一份。同时在投标截止时间前按招标文件要求邮寄纸质资格响应文件（纸质文件邮寄回执单除外）一式三份；纸质商务及技术响应文件一式三份；电子响应文件（U盘）一式三份。并将纸质文件邮寄回执单附在电子资格响应文件中用于资格审查。",
+      "raw_content": "六、我方提交的投标文件包括电子资格响应文件一份、电子商务及技术响应文件一份。同时在投标截止时间前按招标文件要求邮寄纸质资格响应文件（纸质文件邮寄回执单除外）一式三份；纸质商务及技术响应文件一式三份；电子响应文件（U盘）一式三份。并将纸质文件邮寄回执单附在电子资格响应文件中用于资格审查。",
+      "inline_formula_mixed": false,
+      "output_token_count": 78
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        137,
+        1259,
+        1031,
+        1345
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "七、若我方在规定的投标有效期内撤回投标的，我们愿接受政府采购的有关处罚决定。",
+      "raw_content": "七、若我方在规定的投标有效期内撤回投标的，我们愿接受政府采购的有关处罚决定。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        135,
+        1359,
+        1016,
+        1445
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "八、我方的投标文件自开标之日起90个日历日内有效，如中标，延长至合同执行完毕时止。",
+      "raw_content": "八、我方的投标文件自开标之日起90个日历日内有效，如中标，延长至合同执行完毕时止。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        193,
+        1458,
+        903,
+        1494
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "七、所有关于此次招标活动的函电，请按下列地址联系：",
+      "raw_content": "七、所有关于此次招标活动的函电，请按下列地址联系：",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "number",
+      "order": 13,
+      "bbox": [
+        520,
+        1562,
+        670,
+        1586
+      ],
+      "crop_filename": "013_number.png",
+      "status": "ok",
+      "content": "第90页 共113页",
+      "raw_content": "第90页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 一、投标函\n\n府谷县政府投资和采购服务中心：\n\n我方收到贵中心发布的《项目名称》（项目编号：____）第____标段招标文件，经详细研究，我方决定参加该项目第____标段的招标活动。为此，我方郑重声明以下诸点，并负法律责任。\n\n一、我方已详细阅读了招标文件，完全理解并同意招标文件的所有事项及内容。\n\n二、我方已悉知并关注了贵中心发布的关于本项目的有关变更公告。\n\n三、我方同意向贵方提供与本投标有关的任何证明材料，保证所提交的证明材料真实、合法、有效。我方理解最低价不是中标的唯一条件，并尊重评标委员会的评审结果。\n\n四、我方愿意按照招标文件中的一切要求，完成本项目合同责任和义务。\n\n五、按招标文件的规定，完成本项目采购内容并验收合格，投标报价以开标一览表为准。\n\n六、我方提交的投标文件包括电子资格响应文件一份、电子商务及技术响应文件一份。同时在投标截止时间前按招标文件要求邮寄纸质资格响应文件（纸质文件邮寄回执单除外）一式三份；纸质商务及技术响应文件一式三份；电子响应文件（U盘）一式三份。并将纸质文件邮寄回执单附在电子资格响应文件中用于资格审查。\n\n七、若我方在规定的投标有效期内撤回投标的，我们愿接受政府采购的有关处罚决定。\n\n八、我方的投标文件自开标之日起90个日历日内有效，如中标，延长至合同执行完毕时止。\n\n七、所有关于此次招标活动的函电，请按下列地址联系：",
+  "result_stage": "infer_final"
+}

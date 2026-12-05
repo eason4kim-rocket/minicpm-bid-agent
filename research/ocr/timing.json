@@ -1,0 +1,7 @@
+{
+  "ocr_config_written_at": "2026-11-05T07:35:43.954483+00:00",
+  "infer_finished_at": "2026-11-05T08:09:29+00:00",
+  "ocr_wall_seconds": 2025.045517,
+  "layout_wall_seconds": 93.978,
+  "timing_note": "OCR wall clock estimated from config write immediately before infer_run to SDK infer_finished_at; downloads and environment installation excluded."
+}

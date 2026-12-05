@@ -1,0 +1,48 @@
+{
+  "repo_id": "PaddlePaddle/PP-DocLayoutV3_safetensors",
+  "revision": "e4f489dc536556fc1be02b973ba06756e0d4a2ac",
+  "files": [
+    {
+      "type": "file",
+      "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "d03604ce4c6a7fbe75c0a8184f3364225d17d4b3",
+      "size": 13166,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "5a22928c191950850cbc0e56e43f722073e7c8da",
+      "size": 2460,
+      "path": "config.json"
+    },
+    {
+      "type": "file",
+      "oid": "ed7472400b398e0e0e032893f7986b32692980e7",
+      "size": 1482,
+      "path": "inference.yml"
+    },
+    {
+      "type": "file",
+      "oid": "faf6f6b2830286045b9f0e145e64233c2fa69684",
+      "size": 133270468,
+      "lfs": {
+        "oid": "5ea422c6cc5fe759a47e1357c35639b58173508e025a3131cbe4b6ac59e2b85e",
+        "size": 133270468,
+        "pointerSize": 134
+      },
+      "xetHash": "ad14c9dd7c1801694d8db3b2a60048dc75e37d9461cc550bf5037dbc5ab91ff8",
+      "path": "model.safetensors"
+    },
+    {
+      "type": "file",
+      "oid": "ab66797648e5a3247eca2988e9fcd8af07a6a038",
+      "size": 575,
+      "path": "preprocessor_config.json"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"result\": [\n    {\n      \"requirement\": \"技术指标偏离表\",\n      \"condition\": \"必须填写偏离情况、证明材料、分值或不满足后果\",\n      \"materials\": [\n        \"招标文件技术参数需求\",\n        \"投标文件技术参数响应情况\",\n        \"偏离说明\",\n        \"佐证资料说明\"\n      ],\n      \"consequence\": \"正偏离需提供佐证材料，否则不予计分；负偏离按无效投标处理\",\n      \"quote\": \"本项目技术参数不接受‘负偏离’，出现负偏离的按无效投标处理。\",\n      \"pdf_page\": 95\n    }\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1793861610,
+  "model": "MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+  "system_fingerprint": "b8500-342d6125b",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 142,
+    "prompt_tokens": 564,
+    "total_tokens": 706,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    }
+  },
+  "id": "chatcmpl-BmsGRzb9l3ihPDGe21ogEHMQoVnXPch0",
+  "timings": {
+    "cache_n": 128,
+    "prompt_n": 436,
+    "prompt_ms": 227.813,
+    "prompt_per_token_ms": 0.5225068807339449,
+    "prompt_per_second": 1913.8503948413831,
+    "predicted_n": 142,
+    "predicted_ms": 1609.806,
+    "predicted_per_token_ms": 11.336661971830987,
+    "predicted_per_second": 88.20938672113286
+  }
+}

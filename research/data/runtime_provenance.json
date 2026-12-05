@@ -1,0 +1,73 @@
+{
+  "hardware": "Apple M4",
+  "memory_bytes": 25769803776,
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "baseline_model_path": "/Users/eason/Models/minicpm5-2b-12a3808a956f869c767195e9266b59c4d21d92e2",
+  "baseline_model_files": {
+    "config.json": {
+      "bytes": 704,
+      "sha256": "59613157e5357d62bcb121e04cb90f2170b43d789b142380c12c3d4277d95180"
+    },
+    "model-00000-of-00001.safetensors": {
+      "bytes": 5033557096,
+      "sha256": "14fb8e7f0a18d53d1f239773758bf581cee7e456a4523a54622c3a245b64402c"
+    },
+    "tokenizer.json": {
+      "bytes": 9894271,
+      "sha256": "3e065a558a034185fe299917b398685c1facd0169a9eea1e629eb30c171fed81"
+    },
+    "tokenizer_config.json": {
+      "bytes": 94391,
+      "sha256": "e9b1064649e771d7a8e15637c68b2d2749724877ba3648bd74a4ece31c26303b"
+    },
+    "chat_template.jinja": {
+      "bytes": 9060,
+      "sha256": "cc945752db555d60949b16989df4ccfeb52a313d6b4b5c5229dd786e2e9fcf1c"
+    }
+  },
+  "llama_version": "",
+  "dataset_scope": "Preselected source pages; image tests use original rendered page only",
+  "source_pdf_hashes": [
+    {
+      "name": "henan-software",
+      "url": "https://gongyi.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/xinyang/rootfiles/2025/06/26/69ce1f60d736464cac9cee070c129f70.pdf",
+      "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+      "retrieved_date": "2026-11-05",
+      "sha256": "c3d0aa8d09d8b6ab4ef7daeea5cb78902e255888e0133c6795bd006480adba06"
+    },
+    {
+      "name": "shaanxi-equipment",
+      "url": "https://www.ccgp-shaanxi.gov.cn/gpx-bid-file/610822/gpx-tender/2024/6/23/8a69c8d68fde63b4019045692ea25527.pdf?accessCode=71f77bb17b07906a4354d317c6718615",
+      "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+      "retrieved_date": "2026-11-05",
+      "sha256": "0aaad4c08525002037ef6e4913badcf79ee85ce4cf9472dc9811579d87083194"
+    }
+  ],
+  "target_model": {
+    "repo_id": "openbmb/MiniCPM-V-4.7-1B-gguf",
+    "revision": "345adbfa02c4a4671e61b7c75502dc9bf24fa93d",
+    "quantization": "Q4_K_M",
+    "retrieved_date": "2026-11-05",
+    "files": [
+      {
+        "name": "MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+        "bytes": 672003680,
+        "sha256": "f18f594747e5317ab490cff9c06339c9cfb89acbe2f02ebc48a4e167bc23576d",
+        "official_lfs_oid": "f18f594747e5317ab490cff9c06339c9cfb89acbe2f02ebc48a4e167bc23576d"
+      },
+      {
+        "name": "mmproj-model-f16.gguf",
+        "bytes": 1110117984,
+        "sha256": "fb9cc047a3cdad5317fd8433a4aeda2d22f00f02ca4bd93b34ad84165b25a900",
+        "official_lfs_oid": "fb9cc047a3cdad5317fd8433a4aeda2d22f00f02ca4bd93b34ad84165b25a900"
+      }
+    ]
+  },
+  "target_runtime": {
+    "release_tag": "b12123",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12123/llama-b12123-bin-macos-arm64.tar.gz",
+    "sha256": "4273bf18f29f51ca7849d0993bcf01245bbaeef5caeced1050e634475ba8cbca",
+    "official_digest": "sha256:4273bf18f29f51ca7849d0993bcf01245bbaeef5caeced1050e634475ba8cbca",
+    "published_at": "2026-11-05T06:43:57Z"
+  }
+}

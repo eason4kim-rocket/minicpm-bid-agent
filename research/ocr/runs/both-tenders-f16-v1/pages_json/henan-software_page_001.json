@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "page_index": 0
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "# 信阳市中心医院医保智能审核监管系统项目\n招标文件\n\n采购编号：信财公开招标-2025-43\n\n![image](imgs/henan-software_page_001/002_img_in_image_box_483_660_773_847.png)\n\nZ\n\n中弘天合\n\nZHONGHONGTIANHE\n\n采购人：信阳市中心医院\n\n代理机构：中弘天合工程咨询有限公司\n\n中弘未合工程咨询有限公司\n4101045240679\n\n日期：二〇二五年六月"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "doc_title",
+        "bbox": [
+          209,
+          272,
+          973,
+          409
+        ],
+        "regions": [
+          [
+            209,
+            272,
+            973,
+            409
+          ]
+        ],
+        "content": "信阳市中心医院医保智能审核监管系统项目\n招标文件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          389,
+          497,
+          819,
+          531
+        ],
+        "regions": [
+          [
+            389,
+            497,
+            819,
+            531
+          ]
+        ],
+        "content": "采购编号：信财公开招标-2025-43",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "image",
+        "bbox": [
+          483,
+          660,
+          773,
+          847
+        ],
+        "regions": [
+          [
+            483,
+            660,
+            773,
+            847
+          ]
+        ],
+        "content": "Z",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          373,
+          888,
+          861,
+          1034
+        ],
+        "regions": [
+          [
+            373,
+            888,
+            861,
+            1034
+          ]
+        ],
+        "content": "中弘天合\n\nZHONGHONGTIANHE",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          338,
+          1198,
+          730,
+          1235
+        ],
+        "regions": [
+          [
+            338,
+            1198,
+            730,
+            1235
+          ]
+        ],
+        "content": "采购人：信阳市中心医院",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          339,
+          1261,
+          890,
+          1297
+        ],
+        "regions": [
+          [
+            339,
+            1261,
+            890,
+            1297
+          ]
+        ],
+        "content": "代理机构：中弘天合工程咨询有限公司",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "seal",
+        "bbox": [
+          735,
+          1179,
+          965,
+          1403
+        ],
+        "regions": [
+          [
+            735,
+            1179,
+            965,
+            1403
+          ]
+        ],
+        "content": "中弘未合工程咨询有限公司\n4101045240679",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          343,
+          1325,
+          728,
+          1362
+        ],
+        "regions": [
+          [
+            343,
+            1325,
+            728,
+            1362
+          ]
+        ],
+        "content": "日期：二〇二五年六月",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "number",
+        "bbox": [
+          607,
+          1565,
+          620,
+          1584
+        ],
+        "regions": [
+          [
+            607,
+            1565,
+            620,
+            1584
+          ]
+        ],
+        "content": "1",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2458,
+    "completion_tokens": 91,
+    "total_tokens": 2549
+  }
+}

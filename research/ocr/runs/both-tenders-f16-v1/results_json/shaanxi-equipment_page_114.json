@@ -1,0 +1,129 @@
+{
+  "image_id": "shaanxi-equipment_page_114",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_114",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 113
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        401,
+        199,
+        792,
+        316
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "第七章 封袋正面标识式样\n（仅用于纸质投标文件密封）",
+      "raw_content": "第七章 封袋正面标识式样\n（仅用于纸质投标文件密封）",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "paragraph_title",
+      "order": 2,
+      "bbox": [
+        201,
+        351,
+        779,
+        391
+      ],
+      "crop_filename": "002_paragraph_title.png",
+      "status": "ok",
+      "content": "格式 A：资格证明文件封袋正面标识式样",
+      "raw_content": "格式 A：资格证明文件封袋正面标识式样",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "algorithm",
+      "order": 3,
+      "bbox": [
+        143,
+        402,
+        1063,
+        885
+      ],
+      "crop_filename": "003_algorithm.png",
+      "status": "ok",
+      "content": "致：府谷县政府投资和采购服务中心\n\n项目编号：\n\n项目名称：\n\n资格证明文件\n\n（开标前不得启封）\n\n投标人全称：（公章）",
+      "raw_content": "致：府谷县政府投资和采购服务中心\n项目编号：\n项目名称：\n资格证明文件\n（开标前不得启封）\n投标人全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "paragraph_title",
+      "order": 4,
+      "bbox": [
+        199,
+        961,
+        874,
+        1001
+      ],
+      "crop_filename": "004_paragraph_title.png",
+      "status": "ok",
+      "content": "格式 B：商务及技术响应文件封袋正面标识式样",
+      "raw_content": "格式 B：商务及技术响应文件封袋正面标识式样",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "table",
+      "order": 5,
+      "bbox": [
+        139,
+        1013,
+        1066,
+        1497
+      ],
+      "crop_filename": "005_table.png",
+      "status": "ok",
+      "content": "<table><tr><td colspan=\"2\">致：府谷县政府投资和采购服务中心</td></tr><tr><td colspan=\"2\">项目编号：</td></tr><tr><td>项目名称：</td><td>商务及技术响应文件（开标前不得启封）</td></tr><tr><td>投标人全称：</td><td>（公章）</td></tr></table>",
+      "raw_content": "<otsl><fcel>致：府谷县政府投资和采购服务中心<lcel><nl><fcel>项目编号：<lcel><nl><fcel>项目名称：<fcel>商务及技术响应文件（开标前不得启封）<nl><fcel>投标人全称：<fcel>（公章）<nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 51
+    },
+    {
+      "label": "number",
+      "order": 6,
+      "bbox": [
+        521,
+        1562,
+        679,
+        1585
+      ],
+      "crop_filename": "006_number.png",
+      "status": "ok",
+      "content": "第112页 共113页",
+      "raw_content": "第112页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    }
+  ],
+  "markdown": "## 第七章 封袋正面标识式样\n（仅用于纸质投标文件密封）\n\n## 格式 A：资格证明文件封袋正面标识式样\n\n致：府谷县政府投资和采购服务中心\n\n项目编号：\n\n项目名称：\n\n资格证明文件\n\n（开标前不得启封）\n\n投标人全称：（公章）\n\n## 格式 B：商务及技术响应文件封袋正面标识式样\n\n<table><tr><td colspan=\"2\">致：府谷县政府投资和采购服务中心</td></tr><tr><td colspan=\"2\">项目编号：</td></tr><tr><td>项目名称：</td><td>商务及技术响应文件（开标前不得启封）</td></tr><tr><td>投标人全称：</td><td>（公章）</td></tr></table>",
+  "result_stage": "infer_final"
+}

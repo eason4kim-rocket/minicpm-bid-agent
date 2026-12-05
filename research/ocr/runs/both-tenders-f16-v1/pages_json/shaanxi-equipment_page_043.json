@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "page_index": 42
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "<table><tr><td>4、对小型和微型企业提供的本项服务的货物价格给予20%的价格扣除,用扣除后的价格参与评审,除此之外的其他情形均不适用本款规定;未提供小微企业声明函的不享受价格折扣。</td><td></td></tr><tr><td>评标委员会签字:</td><td></td></tr></table>"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "table",
+        "bbox": [
+          132,
+          143,
+          1059,
+          294
+        ],
+        "regions": [
+          [
+            132,
+            143,
+            1059,
+            294
+          ]
+        ],
+        "content": "<table><tr><td>4、对小型和微型企业提供的本项服务的货物价格给予20%的价格扣除,用扣除后的价格参与评审,除此之外的其他情形均不适用本款规定;未提供小微企业声明函的不享受价格折扣。</td><td></td></tr><tr><td>评标委员会签字:</td><td></td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "number",
+        "bbox": [
+          520,
+          1562,
+          670,
+          1586
+        ],
+        "regions": [
+          [
+            520,
+            1562,
+            670,
+            1586
+          ]
+        ],
+        "content": "第41页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 789,
+    "completion_tokens": 100,
+    "total_tokens": 889
+  }
+}

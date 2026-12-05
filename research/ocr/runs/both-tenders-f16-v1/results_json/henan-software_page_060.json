@@ -1,0 +1,129 @@
+{
+  "image_id": "henan-software_page_060",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_060",
+    "original_stem": "henan-software",
+    "page_index": 59
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        351,
+        175,
+        825,
+        207
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "十、残疾人福利性单位声明函（如有）",
+      "raw_content": "十、残疾人福利性单位声明函（如有）",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        301,
+        233,
+        934,
+        261
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "（属于残疾人福利企业的填写，不属于的无需填写此项内容）",
+      "raw_content": "（属于残疾人福利企业的填写，不属于的无需填写此项内容）",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        137,
+        320,
+        1054,
+        541
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "本单位郑重声明，根据《财政部民政部中国残疾人联合会关于促进残疾人就业政府采购政策的通知》财库（2017〔141〕号）的规定，本单位为符合该文件之规定条件的残疾人福利性单位，参加本次政府采购活动提供本单位制造的货物，或者提供（其他残疾人福利性单位名称）制造的货物（不包括使用非残疾人福利性单位注册商标的货物）。货物的名称品牌型号是____。",
+      "raw_content": "本单位郑重声明，根据《财政部民政部中国残疾人联合会关于促进残疾人就业政府采购政策的通知》财库（2017〔141〕号）的规定，本单位为符合该文件之规定条件的残疾人福利性单位，参加本次政府采购活动提供本单位制造的货物，或者提供（其他残疾人福利性单位名称）制造的货物（不包括使用非残疾人福利性单位注册商标的货物）。货物的名称品牌型号是____。",
+      "inline_formula_mixed": false,
+      "output_token_count": 89
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        185,
+        558,
+        923,
+        586
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "本单位对上述声明的真实性负责。如有虚假，将承担相应的法律责任。",
+      "raw_content": "本单位对上述声明的真实性负责。如有虚假，将承担相应的法律责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        185,
+        701,
+        513,
+        729
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "供应商名称（单位电子签章）：",
+      "raw_content": "供应商名称（单位电子签章）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        188,
+        750,
+        248,
+        776
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "日期：",
+      "raw_content": "日期：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "number",
+      "order": 6,
+      "bbox": [
+        602,
+        1566,
+        625,
+        1583
+      ],
+      "crop_filename": "006_number.png",
+      "status": "ok",
+      "content": "60",
+      "raw_content": "60",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 十、残疾人福利性单位声明函（如有）\n\n（属于残疾人福利企业的填写，不属于的无需填写此项内容）\n\n本单位郑重声明，根据《财政部民政部中国残疾人联合会关于促进残疾人就业政府采购政策的通知》财库（2017〔141〕号）的规定，本单位为符合该文件之规定条件的残疾人福利性单位，参加本次政府采购活动提供本单位制造的货物，或者提供（其他残疾人福利性单位名称）制造的货物（不包括使用非残疾人福利性单位注册商标的货物）。货物的名称品牌型号是____。\n\n本单位对上述声明的真实性负责。如有虚假，将承担相应的法律责任。\n\n供应商名称（单位电子签章）：\n\n日期：",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,209 @@
+{
+  "image_id": "henan-software_page_057",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_057",
+    "original_stem": "henan-software",
+    "page_index": 56
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        434,
+        162,
+        797,
+        194
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "九、中小企业声明函（服务）",
+      "raw_content": "九、中小企业声明函（服务）",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        164,
+        217,
+        1025,
+        432
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "本公司（联合体）郑重声明，根据《政府采购促进中小企业发展管理办法》（财库〔2020〕46号）的规定，本公司（联合体）参加（单位名称）的（项目名称）采购活动，工程的施工单位全部为符合政策要求的中小企业（或者：服务全部由符合政策要求的中小企业承接）。相关企业（含联合体中的中小企业、签订分包意向协议的中小企业）的具体情况如下：",
+      "raw_content": "本公司（联合体）郑重声明，根据《政府采购促进中小企业发展管理办法》（财库〔2020〕46号）的规定，本公司（联合体）参加（单位名称）的（项目名称）采购活动，工程的施工单位全部为符合政策要求的中小企业（或者：服务全部由符合政策要求的中小企业承接）。相关企业（含联合体中的中小企业、签订分包意向协议的中小企业）的具体情况如下：",
+      "inline_formula_mixed": false,
+      "output_token_count": 83
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        165,
+        449,
+        1024,
+        573
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "1、（标的名称），属于（采购文件中明确的所属行业）；承建（承接）企业为（企业名称），从业人员____人，营业收入为____万元，资产总额为万元，属于（中型企业、小型企业、微型企业）；",
+      "raw_content": "1、（标的名称），属于（采购文件中明确的所属行业）；承建（承接）企业为（企业名称），从业人员____人，营业收入为____万元，资产总额为万元，属于（中型企业、小型企业、微型企业）；",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        164,
+        588,
+        1024,
+        713
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "2、（标的名称），属于（采购文件中明确的所属行业）；承建（承接）企业为（企业名称），从业人员____人，营业收入为____万元，资产总额为万元，属于（中型企业、小型企业、微型企业）；",
+      "raw_content": "2、（标的名称），属于（采购文件中明确的所属行业）；承建（承接）企业为（企业名称），从业人员____人，营业收入为____万元，资产总额为万元，属于（中型企业、小型企业、微型企业）；",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        205,
+        740,
+        285,
+        759
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "……",
+      "raw_content": "……",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        164,
+        822,
+        1011,
+        898
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "以上企业，不属于大企业的分支机构，不存在控股股东为大企业的情形，也不存在与大企业的负责人为同一人的情形。",
+      "raw_content": "以上企业，不属于大企业的分支机构，不存在控股股东为大企业的情形，也不存在与大企业的负责人为同一人的情形。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        236,
+        916,
+        1012,
+        945
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "本企业对上述声明内容的真实性负责。如有虚假，将依法承担相应责任。",
+      "raw_content": "本企业对上述声明内容的真实性负责。如有虚假，将依法承担相应责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        620,
+        1056,
+        1023,
+        1086
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "企业名称（单位电子签章）：____",
+      "raw_content": "企业名称（单位电子签章）：____",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        718,
+        1103,
+        1005,
+        1132
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "日期：",
+      "raw_content": "日期：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        164,
+        1209,
+        1024,
+        1284
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "1 从业人员、营业收入、资产总额填报上一年度数据，无上一年度数据的新成立企业可不填报。",
+      "raw_content": "1 从业人员、营业收入、资产总额填报上一年度数据，无上一年度数据的新成立企业可不填报。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        163,
+        1302,
+        773,
+        1332
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "2、属于中小微企业的填写，不属于的无需填写此项内容。",
+      "raw_content": "2、属于中小微企业的填写，不属于的无需填写此项内容。",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "number",
+      "order": 11,
+      "bbox": [
+        601,
+        1579,
+        625,
+        1597
+      ],
+      "crop_filename": "011_number.png",
+      "status": "ok",
+      "content": "57",
+      "raw_content": "57",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 九、中小企业声明函（服务）\n\n本公司（联合体）郑重声明，根据《政府采购促进中小企业发展管理办法》（财库〔2020〕46号）的规定，本公司（联合体）参加（单位名称）的（项目名称）采购活动，工程的施工单位全部为符合政策要求的中小企业（或者：服务全部由符合政策要求的中小企业承接）。相关企业（含联合体中的中小企业、签订分包意向协议的中小企业）的具体情况如下：\n\n1、（标的名称），属于（采购文件中明确的所属行业）；承建（承接）企业为（企业名称），从业人员____人，营业收入为____万元，资产总额为万元，属于（中型企业、小型企业、微型企业）；\n\n2、（标的名称），属于（采购文件中明确的所属行业）；承建（承接）企业为（企业名称），从业人员____人，营业收入为____万元，资产总额为万元，属于（中型企业、小型企业、微型企业）；\n\n……\n\n以上企业，不属于大企业的分支机构，不存在控股股东为大企业的情形，也不存在与大企业的负责人为同一人的情形。\n\n本企业对上述声明内容的真实性负责。如有虚假，将依法承担相应责任。\n\n企业名称（单位电子签章）：____\n\n日期：\n\n1 从业人员、营业收入、资产总额填报上一年度数据，无上一年度数据的新成立企业可不填报。\n\n2、属于中小微企业的填写，不属于的无需填写此项内容。",
+  "result_stage": "infer_final"
+}

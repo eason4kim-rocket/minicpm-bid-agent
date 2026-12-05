@@ -1,0 +1,225 @@
+{
+  "image_id": "shaanxi-equipment_page_029",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_029",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 28
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        134,
+        159,
+        1052,
+        295
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "义参照第二章投标人须知 2.5 落实的政府采购政策）提供的投标报价给予 $20\\%$ 的价格扣除（各种计算数字“四舍五入”保留小数点后两位）。用扣除后的价格参与评审排序，除此之外的其他情形均不适用本款规定。",
+      "raw_content": "义参照第二章投标人须知 2.5 落实的政府采购政策）提供的投标报价给予 \\(20\\%\\) 的价格扣除（各种计算数字“四舍五入”保留小数点后两位）。用扣除后的价格参与评审排序，除此之外的其他情形均不适用本款规定。",
+      "inline_formula_mixed": false,
+      "output_token_count": 62
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        309,
+        1053,
+        443
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "中小企业划分标准参照《中小企业划型标准规定》（工信部联企业[2011]300号）执行，投标供应商应充分、准确地了解所投产品制造企业信息。",
+      "raw_content": "中小企业划分标准参照《中小企业划型标准规定》（工信部联企业[2011]300号）执行，投标供应商应充分、准确地了解所投产品制造企业信息。",
+      "inline_formula_mixed": false,
+      "output_token_count": 43
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        192,
+        459,
+        784,
+        494
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "未提供《中小企业声明函》的不享受价格扣除。",
+      "raw_content": "未提供《中小企业声明函》的不享受价格扣除。",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        510,
+        1052,
+        594
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "残疾人福利性单位和监狱企业视同小型、微型企业。投标人价格扣除规则只记一次，不因投标人多重身份而累计。",
+      "raw_content": "残疾人福利性单位和监狱企业视同小型、微型企业。投标人价格扣除规则只记一次，不因投标人多重身份而累计。",
+      "inline_formula_mixed": false,
+      "output_token_count": 29
+    },
+    {
+      "label": "paragraph_title",
+      "order": 5,
+      "bbox": [
+        191,
+        609,
+        701,
+        644
+      ],
+      "crop_filename": "005_paragraph_title.png",
+      "status": "ok",
+      "content": "7.6.7 出现下列情形的，投标人投标无效：",
+      "raw_content": "7.6.7 出现下列情形的，投标人投标无效：",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        659,
+        1052,
+        745
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "（1）投标报价出现本章 “4.3 投标报价” 所列需要修正情形，但投标人对修正后的报价不予确认的；",
+      "raw_content": "（1）投标报价出现本章 “4.3 投标报价” 所列需要修正情形，但投标人对修正后的报价不予确认的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 32
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        133,
+        759,
+        1053,
+        944
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "(2)评标委员会认为投标人的报价明显低于其他通过符合性审查投标人的报价，有可能影响产品质量或者不能诚信履约的，要求投标人以书面形式作出说明（必要时提供相关证明材料），投标人不能证明其报价合理性的。",
+      "raw_content": "(2)评标委员会认为投标人的报价明显低于其他通过符合性审查投标人的报价，有可能影响产品质量或者不能诚信履约的，要求投标人以书面形式作出说明（必要时提供相关证明材料），投标人不能证明其报价合理性的。",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "paragraph_title",
+      "order": 8,
+      "bbox": [
+        193,
+        959,
+        466,
+        994
+      ],
+      "crop_filename": "008_paragraph_title.png",
+      "status": "ok",
+      "content": "7.6.8 推荐中标候选人",
+      "raw_content": "7.6.8 推荐中标候选人",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        135,
+        1009,
+        1052,
+        1195
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "采用综合评分法的，评标结果按评审后得分由高到低的顺序推荐3名中标候选人。得分相同的，按投标报价由低到高顺序排列。得分且投标报价相同的并列。投标文件满足招标文件全部实质性要求，且按照评审因素的量化指标评审得分最高的投标人为排名第一的中标候选人。",
+      "raw_content": "采用综合评分法的，评标结果按评审后得分由高到低的顺序推荐3名中标候选人。得分相同的，按投标报价由低到高顺序排列。得分且投标报价相同的并列。投标文件满足招标文件全部实质性要求，且按照评审因素的量化指标评审得分最高的投标人为排名第一的中标候选人。",
+      "inline_formula_mixed": false,
+      "output_token_count": 64
+    },
+    {
+      "label": "paragraph_title",
+      "order": 10,
+      "bbox": [
+        193,
+        1209,
+        438,
+        1244
+      ],
+      "crop_filename": "010_paragraph_title.png",
+      "status": "ok",
+      "content": "7.6.9 编写评标报告",
+      "raw_content": "7.6.9 编写评标报告",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        135,
+        1259,
+        1052,
+        1496
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "评标委员会根据评标情况编制评标报告，评标委员会成员对需要共同认定的事项存在争议的，应当按照少数服从多数的原则做出结论。持不同意见的评标委员会成员应当在评标报告上签署不同意见及理由，否则视为同意评标报告。对拒绝说明理由的，须报政府采购监管部门处理，并将其评审情况如实记入考核表。",
+      "raw_content": "评标委员会根据评标情况编制评标报告，评标委员会成员对需要共同认定的事项存在争议的，应当按照少数服从多数的原则做出结论。持不同意见的评标委员会成员应当在评标报告上签署不同意见及理由，否则视为同意评标报告。对拒绝说明理由的，须报政府采购监管部门处理，并将其评审情况如实记入考核表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 74
+    },
+    {
+      "label": "number",
+      "order": 12,
+      "bbox": [
+        521,
+        1562,
+        670,
+        1585
+      ],
+      "crop_filename": "012_number.png",
+      "status": "ok",
+      "content": "第27页 共113页",
+      "raw_content": "第27页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "义参照第二章投标人须知 2.5 落实的政府采购政策）提供的投标报价给予 $20\\%$ 的价格扣除（各种计算数字“四舍五入”保留小数点后两位）。用扣除后的价格参与评审排序，除此之外的其他情形均不适用本款规定。\n\n中小企业划分标准参照《中小企业划型标准规定》（工信部联企业[2011]300号）执行，投标供应商应充分、准确地了解所投产品制造企业信息。\n\n未提供《中小企业声明函》的不享受价格扣除。\n\n残疾人福利性单位和监狱企业视同小型、微型企业。投标人价格扣除规则只记一次，不因投标人多重身份而累计。\n\n## 7.6.7 出现下列情形的，投标人投标无效：\n\n（1）投标报价出现本章 “4.3 投标报价” 所列需要修正情形，但投标人对修正后的报价不予确认的；\n\n(2)评标委员会认为投标人的报价明显低于其他通过符合性审查投标人的报价，有可能影响产品质量或者不能诚信履约的，要求投标人以书面形式作出说明（必要时提供相关证明材料），投标人不能证明其报价合理性的。\n\n## 7.6.8 推荐中标候选人\n\n采用综合评分法的，评标结果按评审后得分由高到低的顺序推荐3名中标候选人。得分相同的，按投标报价由低到高顺序排列。得分且投标报价相同的并列。投标文件满足招标文件全部实质性要求，且按照评审因素的量化指标评审得分最高的投标人为排名第一的中标候选人。\n\n## 7.6.9 编写评标报告\n\n评标委员会根据评标情况编制评标报告，评标委员会成员对需要共同认定的事项存在争议的，应当按照少数服从多数的原则做出结论。持不同意见的评标委员会成员应当在评标报告上签署不同意见及理由，否则视为同意评标报告。对拒绝说明理由的，须报政府采购监管部门处理，并将其评审情况如实记入考核表。",
+  "result_stage": "infer_final"
+}

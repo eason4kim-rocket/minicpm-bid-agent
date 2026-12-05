@@ -1,0 +1,161 @@
+{
+  "image_id": "henan-software_page_048",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_048",
+    "original_stem": "henan-software",
+    "page_index": 47
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        493,
+        165,
+        699,
+        198
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "四、分项报价表",
+      "raw_content": "四、分项报价表",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        482,
+        251,
+        720,
+        281
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "（一）分项报价一览表",
+      "raw_content": "（一）分项报价一览表",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "vision_footnote",
+      "order": 2,
+      "bbox": [
+        950,
+        319,
+        1052,
+        348
+      ],
+      "crop_filename": "002_vision_footnote.png",
+      "status": "ok",
+      "content": "单位：元",
+      "raw_content": "单位：元",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "table",
+      "order": 3,
+      "bbox": [
+        66,
+        350,
+        1125,
+        1117
+      ],
+      "crop_filename": "003_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>序号</td><td>名称</td><td>规格/型号</td><td>制造商</td><td>品牌</td><td>单位</td><td>数量</td><td>单价</td><td>合计</td><td>备注</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"8\">合计</td><td></td><td></td></tr></table>",
+      "raw_content": "<otsl><fcel>序号<fcel>名称<fcel>规格/型号<fcel>制造商<fcel>品牌<fcel>单位<fcel>数量<fcel>单价<fcel>合计<fcel>备注<nl><fcel>1<ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><fcel>2<ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><fcel>3<ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><fcel>4<ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><fcel>5<ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><fcel>...<ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><fcel>合计<lcel><lcel><lcel><lcel><lcel><lcel><lcel><ecel><ecel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 116
+    },
+    {
+      "label": "vision_footnote",
+      "order": 4,
+      "bbox": [
+        183,
+        1126,
+        732,
+        1157
+      ],
+      "crop_filename": "004_vision_footnote.png",
+      "status": "ok",
+      "content": "注：该表格仅供参考，投标人可根据需要自行扩展。",
+      "raw_content": "注：该表格仅供参考，投标人可根据需要自行扩展。",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        730,
+        1213,
+        1040,
+        1243
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "投标单位（单位电子签章）：",
+      "raw_content": "投标单位（单位电子签章）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        514,
+        1259,
+        1041,
+        1291
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "法定代表人或其委托代理人（电子签名或盖章）：",
+      "raw_content": "法定代表人或其委托代理人（电子签名或盖章）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        708,
+        1304,
+        1051,
+        1336
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "日期： 年 月 日",
+      "raw_content": "日期： 年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "number",
+      "order": 8,
+      "bbox": [
+        601,
+        1565,
+        626,
+        1584
+      ],
+      "crop_filename": "008_number.png",
+      "status": "ok",
+      "content": "48",
+      "raw_content": "48",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 四、分项报价表\n\n## （一）分项报价一览表\n\n单位：元\n\n<table><tr><td>序号</td><td>名称</td><td>规格/型号</td><td>制造商</td><td>品牌</td><td>单位</td><td>数量</td><td>单价</td><td>合计</td><td>备注</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"8\">合计</td><td></td><td></td></tr></table>\n\n注：该表格仅供参考，投标人可根据需要自行扩展。\n\n投标单位（单位电子签章）：\n\n法定代表人或其委托代理人（电子签名或盖章）：\n\n日期： 年 月 日",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,209 @@
+{
+  "image_id": "shaanxi-equipment_page_102",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_102",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 101
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        472,
+        191,
+        714,
+        221
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "（三）技术参数承诺书",
+      "raw_content": "（三）技术参数承诺书",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        137,
+        288,
+        551,
+        321
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "府谷县政府投资和采购服务中心：",
+      "raw_content": "府谷县政府投资和采购服务中心：",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        136,
+        338,
+        1053,
+        473
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "我方作为《项目名称标段》（项目编号：____）第____标段的投标人，我方已仔细阅读了采购文件第四章采购内容及技术要求中的全部内容，完全明白了采购需求中的各项技术参数，在此郑重声明：",
+      "raw_content": "我方作为《项目名称标段》（项目编号：____）第____标段的投标人，我方已仔细阅读了采购文件第四章采购内容及技术要求中的全部内容，完全明白了采购需求中的各项技术参数，在此郑重声明：",
+      "inline_formula_mixed": false,
+      "output_token_count": 45
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        198,
+        532,
+        415,
+        563
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "我方所供货物的：",
+      "raw_content": "我方所供货物的：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        136,
+        572,
+        1052,
+        646
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "1、★参数 XXX（智慧黑板 10 项、电子白板 12 项、触控一体机 10 项）项无负偏离；",
+      "raw_content": "1、★参数 XXX（智慧黑板 10 项、电子白板 12 项、触控一体机 10 项）项无负偏离；",
+      "inline_formula_mixed": false,
+      "output_token_count": 36
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        666,
+        1045,
+        777
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "2、除★参数▲参数外，其他技术参数 XXX（智慧黑板 60 项、电子白板 87 项、触控一体机 90 项）项出现负偏离情况 ≤ ____ 项；",
+      "raw_content": "2、除★参数▲参数外，其他技术参数 XXX（智慧黑板 60 项、电子白板 87 项、触控一体机 90 项）项出现负偏离情况 ≤ ____ 项；",
+      "inline_formula_mixed": false,
+      "output_token_count": 49
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        191,
+        819,
+        803,
+        852
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "如因以上承诺不实，导致的一切后果由我方承担。",
+      "raw_content": "如因以上承诺不实，导致的一切后果由我方承担。",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        137,
+        940,
+        374,
+        969
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "供应商全称：（公章）",
+      "raw_content": "供应商全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        1030,
+        491,
+        1060
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "法定代表人或被授权人（签字）：",
+      "raw_content": "法定代表人或被授权人（签字）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        764,
+        1129,
+        916,
+        1158
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 11,
+      "bbox": [
+        521,
+        1563,
+        679,
+        1585
+      ],
+      "crop_filename": "011_number.png",
+      "status": "ok",
+      "content": "第100页 共113页",
+      "raw_content": "第100页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    }
+  ],
+  "markdown": "## （三）技术参数承诺书\n\n府谷县政府投资和采购服务中心：\n\n我方作为《项目名称标段》（项目编号：____）第____标段的投标人，我方已仔细阅读了采购文件第四章采购内容及技术要求中的全部内容，完全明白了采购需求中的各项技术参数，在此郑重声明：\n\n我方所供货物的：\n\n1、★参数 XXX（智慧黑板 10 项、电子白板 12 项、触控一体机 10 项）项无负偏离；\n\n2、除★参数▲参数外，其他技术参数 XXX（智慧黑板 60 项、电子白板 87 项、触控一体机 90 项）项出现负偏离情况 ≤ ____ 项；\n\n如因以上承诺不实，导致的一切后果由我方承担。\n\n供应商全称：（公章）\n\n法定代表人或被授权人（签字）：\n\n年 月 日",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,273 @@
+{
+  "image_id": "shaanxi-equipment_page_026",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_026",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 25
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        206,
+        159,
+        639,
+        193
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "(10) 处理与评标有关的其他事项。",
+      "raw_content": "(10) 处理与评标有关的其他事项。",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        137,
+        209,
+        1042,
+        294
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "7.2 采购人可以在评审前说明项目背景和采购需求，说明内容不得含有歧视性、倾向性意见，不得超出招标文件所述范围。",
+      "raw_content": "7.2 采购人可以在评审前说明项目背景和采购需求，说明内容不得含有歧视性、倾向性意见，不得超出招标文件所述范围。",
+      "inline_formula_mixed": false,
+      "output_token_count": 32
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        191,
+        309,
+        915,
+        344
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "7.3 评标委员会负责具体评审事务，并独立履行下列职责：",
+      "raw_content": "7.3 评标委员会负责具体评审事务，并独立履行下列职责：",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        137,
+        360,
+        1052,
+        445
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "7.3.1 严格遵守评审工作纪律,按照客观、公正、审慎的原则,根据招标文件规定的评审程序、评审方法和评审标准进行独立评审;",
+      "raw_content": "7.3.1 严格遵守评审工作纪律,按照客观、公正、审慎的原则,根据招标文件规定的评审程序、评审方法和评审标准进行独立评审;",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        136,
+        459,
+        1051,
+        594
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "7.3.2 现招标文件内容违反国家有关强制性规定或者招标文件存在歧义、重大缺陷导致评审工作无法进行时,应当停止评审并向采购人或者采购代理机构书面说明情况;",
+      "raw_content": "7.3.2 现招标文件内容违反国家有关强制性规定或者招标文件存在歧义、重大缺陷导致评审工作无法进行时,应当停止评审并向采购人或者采购代理机构书面说明情况;",
+      "inline_formula_mixed": false,
+      "output_token_count": 41
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        137,
+        609,
+        1051,
+        695
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "7.3.3 审查、评价投标文件是否符合招标文件的商务、技术等实质性要求，要求投标人对投标文件有关事项作出澄清或者说明；",
+      "raw_content": "7.3.3 审查、评价投标文件是否符合招标文件的商务、技术等实质性要求，要求投标人对投标文件有关事项作出澄清或者说明；",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        192,
+        709,
+        615,
+        743
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "7.3.4 对投标文件进行比较和评价；",
+      "raw_content": "7.3.4 对投标文件进行比较和评价；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        138,
+        760,
+        1052,
+        844
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "7.3.5 确定中标候选人名单，以及根据采购人委托直接确定中标人，编写评审报告；",
+      "raw_content": "7.3.5 确定中标候选人名单，以及根据采购人委托直接确定中标人，编写评审报告；",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        860,
+        1046,
+        944
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "7.3.6 配合答复投标人的询问、质疑和投诉等事项,不得泄露评审文件、评审情况和在评审过程中获悉的商业秘密；",
+      "raw_content": "7.3.6 配合答复投标人的询问、质疑和投诉等事项,不得泄露评审文件、评审情况和在评审过程中获悉的商业秘密；",
+      "inline_formula_mixed": false,
+      "output_token_count": 32
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        137,
+        960,
+        1051,
+        1043
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "7.3.7 向采购人、采购代理机构或者有关部门报告评审中发现的违法行为。",
+      "raw_content": "7.3.7 向采购人、采购代理机构或者有关部门报告评审中发现的违法行为。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "paragraph_title",
+      "order": 11,
+      "bbox": [
+        192,
+        1060,
+        441,
+        1093
+      ],
+      "crop_filename": "011_paragraph_title.png",
+      "status": "ok",
+      "content": "7.4 组建评标委员会",
+      "raw_content": "7.4 组建评标委员会",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        134,
+        1110,
+        1052,
+        1294
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "7.4.1 为了确保评标工作的公平、公正，依据政府采购法和政府采购相关法规、规章，成立评标委员会。评标委员会由采购人代表和评审专家组成，成员人数为 5 人以上单数。其中，评审专家不得少于成员总数的三分之二。",
+      "raw_content": "7.4.1 为了确保评标工作的公平、公正，依据政府采购法和政府采购相关法规、规章，成立评标委员会。评标委员会由采购人代表和评审专家组成，成员人数为 5 人以上单数。其中，评审专家不得少于成员总数的三分之二。",
+      "inline_formula_mixed": false,
+      "output_token_count": 57
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        136,
+        1309,
+        1052,
+        1394
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "评审专家对本单位的采购项目只能作为采购人代表参与评标。采购代理机构工作人员不得参加由本机构代理的政府采购项目的评标。",
+      "raw_content": "评审专家对本单位的采购项目只能作为采购人代表参与评标。采购代理机构工作人员不得参加由本机构代理的政府采购项目的评标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        191,
+        1409,
+        812,
+        1444
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "评标委员会成员名单在评标结果公告前应当保密。",
+      "raw_content": "评标委员会成员名单在评标结果公告前应当保密。",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "number",
+      "order": 15,
+      "bbox": [
+        521,
+        1562,
+        669,
+        1585
+      ],
+      "crop_filename": "015_number.png",
+      "status": "ok",
+      "content": "第24页 共113页",
+      "raw_content": "第24页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "(10) 处理与评标有关的其他事项。\n\n7.2 采购人可以在评审前说明项目背景和采购需求，说明内容不得含有歧视性、倾向性意见，不得超出招标文件所述范围。\n\n## 7.3 评标委员会负责具体评审事务，并独立履行下列职责：\n\n7.3.1 严格遵守评审工作纪律,按照客观、公正、审慎的原则,根据招标文件规定的评审程序、评审方法和评审标准进行独立评审;\n\n7.3.2 现招标文件内容违反国家有关强制性规定或者招标文件存在歧义、重大缺陷导致评审工作无法进行时,应当停止评审并向采购人或者采购代理机构书面说明情况;\n\n7.3.3 审查、评价投标文件是否符合招标文件的商务、技术等实质性要求，要求投标人对投标文件有关事项作出澄清或者说明；\n\n7.3.4 对投标文件进行比较和评价；\n\n7.3.5 确定中标候选人名单，以及根据采购人委托直接确定中标人，编写评审报告；\n\n7.3.6 配合答复投标人的询问、质疑和投诉等事项,不得泄露评审文件、评审情况和在评审过程中获悉的商业秘密；\n\n7.3.7 向采购人、采购代理机构或者有关部门报告评审中发现的违法行为。\n\n## 7.4 组建评标委员会\n\n7.4.1 为了确保评标工作的公平、公正，依据政府采购法和政府采购相关法规、规章，成立评标委员会。评标委员会由采购人代表和评审专家组成，成员人数为 5 人以上单数。其中，评审专家不得少于成员总数的三分之二。\n\n评审专家对本单位的采购项目只能作为采购人代表参与评标。采购代理机构工作人员不得参加由本机构代理的政府采购项目的评标。\n\n评标委员会成员名单在评标结果公告前应当保密。",
+  "result_stage": "infer_final"
+}

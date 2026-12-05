@@ -1,0 +1,337 @@
+{
+  "image_id": "shaanxi-equipment_page_077",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_077",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 76
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        994,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        184,
+        158,
+        642,
+        187
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "9.2 国家和行业制定的相应的标准和规范。",
+      "raw_content": "9.2 国家和行业制定的相应的标准和规范。",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        134,
+        217,
+        1031,
+        295
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "9.3 设备(产品)验收清单(注明各部件的品名、数量、规格型号和原产地或生产厂家)。",
+      "raw_content": "9.3 设备(产品)验收清单(注明各部件的品名、数量、规格型号和原产地或生产厂家)。",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        186,
+        325,
+        340,
+        355
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "10. 售后服务：",
+      "raw_content": "10. 售后服务：",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        184,
+        386,
+        1031,
+        416
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "10.1 售后服务按合同要求和国家有关规定及《招标文件》的售后服务条款执行。",
+      "raw_content": "10.1 售后服务按合同要求和国家有关规定及《招标文件》的售后服务条款执行。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        136,
+        434,
+        1031,
+        511
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "10.2 人员培训：乙方负责免费为项目学校的系统管理人员进行系统操作和一般性维护现场培训。",
+      "raw_content": "10.2 人员培训：乙方负责免费为项目学校的系统管理人员进行系统操作和一般性维护现场培训。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        137,
+        530,
+        1034,
+        656
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "10.3 在保质期内，乙方每六个月派专业技术人员对甲方系统设备进行全面保养与检修一次。其中质保期内的所有保养、检修费用均由乙方承担，以后每年乙方酌情向甲方收取适当的费用，具体金额由双方当事人协商确定。",
+      "raw_content": "10.3 在保质期内，乙方每六个月派专业技术人员对甲方系统设备进行全面保养与检修一次。其中质保期内的所有保养、检修费用均由乙方承担，以后每年乙方酌情向甲方收取适当的费用，具体金额由双方当事人协商确定。",
+      "inline_formula_mixed": false,
+      "output_token_count": 55
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        184,
+        673,
+        827,
+        703
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "10.4 乙方承诺为甲方提供完整的系统技术资料，一式三份。",
+      "raw_content": "10.4 乙方承诺为甲方提供完整的系统技术资料，一式三份。",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        185,
+        722,
+        803,
+        751
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "10.5 乙方负责为甲方提供所使用软件终身免费升级服务。",
+      "raw_content": "10.5 乙方负责为甲方提供所使用软件终身免费升级服务。",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        186,
+        770,
+        340,
+        799
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "11. 违约责任：",
+      "raw_content": "11. 违约责任：",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        137,
+        818,
+        1030,
+        895
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "乙方不能按时完成到货、安装、调试、对接、培训等工作，每推迟一天罚合同总金额 $1\\%$ 的违约金。",
+      "raw_content": "乙方不能按时完成到货、安装、调试、对接、培训等工作，每推迟一天罚合同总金额 \\(1\\%\\) 的违约金。",
+      "inline_formula_mixed": false,
+      "output_token_count": 32
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        187,
+        915,
+        365,
+        943
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "12. 争端的解决：",
+      "raw_content": "12. 争端的解决：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        137,
+        962,
+        1028,
+        1041
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "12.1 合同执行过程中发生的争议，由甲、乙双方协商解决，如不能协商解决，向府谷县人民法院提起诉讼。",
+      "raw_content": "12.1 合同执行过程中发生的争议，由甲、乙双方协商解决，如不能协商解决，向府谷县人民法院提起诉讼。",
+      "inline_formula_mixed": false,
+      "output_token_count": 32
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        137,
+        1058,
+        1031,
+        1135
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "12.2 在法院审理期间，除提交法院审理的事项外，合同其它事项和条款仍应继续履行。",
+      "raw_content": "12.2 在法院审理期间，除提交法院审理的事项外，合同其它事项和条款仍应继续履行。",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        138,
+        1154,
+        1031,
+        1232
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "12.3 本合同按照《中华人民共和国政府采购法》、《中华人民共和国民法典》及相关法规进行解释。",
+      "raw_content": "12.3 本合同按照《中华人民共和国政府采购法》、《中华人民共和国民法典》及相关法规进行解释。",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        137,
+        1250,
+        1031,
+        1328
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "13. 合同生效：本合同一式六份，甲方五份，乙方一份，经双方法人或法人授权代表签字盖章后生效。",
+      "raw_content": "13. 合同生效：本合同一式六份，甲方五份，乙方一份，经双方法人或法人授权代表签字盖章后生效。",
+      "inline_formula_mixed": false,
+      "output_token_count": 32
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        186,
+        1393,
+        317,
+        1423
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "附件：清单",
+      "raw_content": "附件：清单",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        185,
+        1505,
+        273,
+        1534
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "甲方：",
+      "raw_content": "甲方：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        591,
+        1507,
+        680,
+        1533
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "乙方：",
+      "raw_content": "乙方：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "number",
+      "order": 19,
+      "bbox": [
+        521,
+        1563,
+        670,
+        1585
+      ],
+      "crop_filename": "019_number.png",
+      "status": "ok",
+      "content": "第75页 共113页",
+      "raw_content": "第75页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "9.2 国家和行业制定的相应的标准和规范。\n\n9.3 设备(产品)验收清单(注明各部件的品名、数量、规格型号和原产地或生产厂家)。\n\n10. 售后服务：\n\n10.1 售后服务按合同要求和国家有关规定及《招标文件》的售后服务条款执行。\n\n10.2 人员培训：乙方负责免费为项目学校的系统管理人员进行系统操作和一般性维护现场培训。\n\n10.3 在保质期内，乙方每六个月派专业技术人员对甲方系统设备进行全面保养与检修一次。其中质保期内的所有保养、检修费用均由乙方承担，以后每年乙方酌情向甲方收取适当的费用，具体金额由双方当事人协商确定。\n\n10.4 乙方承诺为甲方提供完整的系统技术资料，一式三份。\n\n10.5 乙方负责为甲方提供所使用软件终身免费升级服务。\n\n11. 违约责任：\n\n乙方不能按时完成到货、安装、调试、对接、培训等工作，每推迟一天罚合同总金额 $1\\%$ 的违约金。\n\n12. 争端的解决：\n\n12.1 合同执行过程中发生的争议，由甲、乙双方协商解决，如不能协商解决，向府谷县人民法院提起诉讼。\n\n12.2 在法院审理期间，除提交法院审理的事项外，合同其它事项和条款仍应继续履行。\n\n12.3 本合同按照《中华人民共和国政府采购法》、《中华人民共和国民法典》及相关法规进行解释。\n\n13. 合同生效：本合同一式六份，甲方五份，乙方一份，经双方法人或法人授权代表签字盖章后生效。\n\n附件：清单\n\n甲方：\n\n乙方：",
+  "result_stage": "infer_final"
+}

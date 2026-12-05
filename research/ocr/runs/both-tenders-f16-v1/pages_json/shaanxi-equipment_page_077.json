@@ -1,0 +1,456 @@
+{
+  "metadata": {
+    "page_index": 76
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "9.2 国家和行业制定的相应的标准和规范。\n\n9.3 设备(产品)验收清单(注明各部件的品名、数量、规格型号和原产地或生产厂家)。\n\n10. 售后服务：\n\n10.1 售后服务按合同要求和国家有关规定及《招标文件》的售后服务条款执行。\n\n10.2 人员培训：乙方负责免费为项目学校的系统管理人员进行系统操作和一般性维护现场培训。\n\n10.3 在保质期内，乙方每六个月派专业技术人员对甲方系统设备进行全面保养与检修一次。其中质保期内的所有保养、检修费用均由乙方承担，以后每年乙方酌情向甲方收取适当的费用，具体金额由双方当事人协商确定。\n\n10.4 乙方承诺为甲方提供完整的系统技术资料，一式三份。\n\n10.5 乙方负责为甲方提供所使用软件终身免费升级服务。\n\n11. 违约责任：\n\n乙方不能按时完成到货、安装、调试、对接、培训等工作，每推迟一天罚合同总金额 $1\\%$ 的违约金。\n\n12. 争端的解决：\n\n12.1 合同执行过程中发生的争议，由甲、乙双方协商解决，如不能协商解决，向府谷县人民法院提起诉讼。\n\n12.2 在法院审理期间，除提交法院审理的事项外，合同其它事项和条款仍应继续履行。\n\n12.3 本合同按照《中华人民共和国政府采购法》、《中华人民共和国民法典》及相关法规进行解释。\n\n13. 合同生效：本合同一式六份，甲方五份，乙方一份，经双方法人或法人授权代表签字盖章后生效。\n\n附件：清单\n\n甲方：\n\n乙方："
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          994,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            994,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          184,
+          158,
+          642,
+          187
+        ],
+        "regions": [
+          [
+            184,
+            158,
+            642,
+            187
+          ]
+        ],
+        "content": "9.2 国家和行业制定的相应的标准和规范。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          134,
+          217,
+          1031,
+          295
+        ],
+        "regions": [
+          [
+            134,
+            217,
+            1031,
+            295
+          ]
+        ],
+        "content": "9.3 设备(产品)验收清单(注明各部件的品名、数量、规格型号和原产地或生产厂家)。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          186,
+          325,
+          340,
+          355
+        ],
+        "regions": [
+          [
+            186,
+            325,
+            340,
+            355
+          ]
+        ],
+        "content": "10. 售后服务：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          184,
+          386,
+          1031,
+          416
+        ],
+        "regions": [
+          [
+            184,
+            386,
+            1031,
+            416
+          ]
+        ],
+        "content": "10.1 售后服务按合同要求和国家有关规定及《招标文件》的售后服务条款执行。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          136,
+          434,
+          1031,
+          511
+        ],
+        "regions": [
+          [
+            136,
+            434,
+            1031,
+            511
+          ]
+        ],
+        "content": "10.2 人员培训：乙方负责免费为项目学校的系统管理人员进行系统操作和一般性维护现场培训。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          137,
+          530,
+          1034,
+          656
+        ],
+        "regions": [
+          [
+            137,
+            530,
+            1034,
+            656
+          ]
+        ],
+        "content": "10.3 在保质期内，乙方每六个月派专业技术人员对甲方系统设备进行全面保养与检修一次。其中质保期内的所有保养、检修费用均由乙方承担，以后每年乙方酌情向甲方收取适当的费用，具体金额由双方当事人协商确定。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          184,
+          673,
+          827,
+          703
+        ],
+        "regions": [
+          [
+            184,
+            673,
+            827,
+            703
+          ]
+        ],
+        "content": "10.4 乙方承诺为甲方提供完整的系统技术资料，一式三份。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          185,
+          722,
+          803,
+          751
+        ],
+        "regions": [
+          [
+            185,
+            722,
+            803,
+            751
+          ]
+        ],
+        "content": "10.5 乙方负责为甲方提供所使用软件终身免费升级服务。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          186,
+          770,
+          340,
+          799
+        ],
+        "regions": [
+          [
+            186,
+            770,
+            340,
+            799
+          ]
+        ],
+        "content": "11. 违约责任：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          137,
+          818,
+          1030,
+          895
+        ],
+        "regions": [
+          [
+            137,
+            818,
+            1030,
+            895
+          ]
+        ],
+        "content": "乙方不能按时完成到货、安装、调试、对接、培训等工作，每推迟一天罚合同总金额 $1\\%$ 的违约金。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          187,
+          915,
+          365,
+          943
+        ],
+        "regions": [
+          [
+            187,
+            915,
+            365,
+            943
+          ]
+        ],
+        "content": "12. 争端的解决：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          137,
+          962,
+          1028,
+          1041
+        ],
+        "regions": [
+          [
+            137,
+            962,
+            1028,
+            1041
+          ]
+        ],
+        "content": "12.1 合同执行过程中发生的争议，由甲、乙双方协商解决，如不能协商解决，向府谷县人民法院提起诉讼。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          137,
+          1058,
+          1031,
+          1135
+        ],
+        "regions": [
+          [
+            137,
+            1058,
+            1031,
+            1135
+          ]
+        ],
+        "content": "12.2 在法院审理期间，除提交法院审理的事项外，合同其它事项和条款仍应继续履行。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          138,
+          1154,
+          1031,
+          1232
+        ],
+        "regions": [
+          [
+            138,
+            1154,
+            1031,
+            1232
+          ]
+        ],
+        "content": "12.3 本合同按照《中华人民共和国政府采购法》、《中华人民共和国民法典》及相关法规进行解释。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          137,
+          1250,
+          1031,
+          1328
+        ],
+        "regions": [
+          [
+            137,
+            1250,
+            1031,
+            1328
+          ]
+        ],
+        "content": "13. 合同生效：本合同一式六份，甲方五份，乙方一份，经双方法人或法人授权代表签字盖章后生效。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          186,
+          1393,
+          317,
+          1423
+        ],
+        "regions": [
+          [
+            186,
+            1393,
+            317,
+            1423
+          ]
+        ],
+        "content": "附件：清单",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          185,
+          1505,
+          273,
+          1534
+        ],
+        "regions": [
+          [
+            185,
+            1505,
+            273,
+            1534
+          ]
+        ],
+        "content": "甲方：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          591,
+          1507,
+          680,
+          1533
+        ],
+        "regions": [
+          [
+            591,
+            1507,
+            680,
+            1533
+          ]
+        ],
+        "content": "乙方：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "number",
+        "bbox": [
+          521,
+          1563,
+          670,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1563,
+            670,
+            1585
+          ]
+        ],
+        "content": "第75页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5534,
+    "completion_tokens": 396,
+    "total_tokens": 5930
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "image_id": "henan-software_page_018",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_018",
+    "original_stem": "henan-software",
+    "page_index": 17
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        136,
+        154,
+        1053,
+        223
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "内容可能影响投标文件编制且发出的时间距投标截止时间不足 15 天，相应延长投标截止时间。",
+      "raw_content": "内容可能影响投标文件编制且发出的时间距投标截止时间不足 15 天，相应延长投标截止时间。",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        137,
+        234,
+        1052,
+        304
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "2.3.2 当招标文件的澄清、修改、补充等在同一内容的表述上不一致时，以最后在信阳市公共资源交易系统发出的文件为准。",
+      "raw_content": "2.3.2 当招标文件的澄清、修改、补充等在同一内容的表述上不一致时，以最后在信阳市公共资源交易系统发出的文件为准。",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        314,
+        1053,
+        384
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "2.3.3 投标人应在投标文件递交截止时间前及时查看修改内容，因投标人未及时查看而造成的后果自负。",
+      "raw_content": "2.3.3 投标人应在投标文件递交截止时间前及时查看修改内容，因投标人未及时查看而造成的后果自负。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        184,
+        394,
+        328,
+        422
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "3. 投标文件",
+      "raw_content": "3. 投标文件",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "paragraph_title",
+      "order": 4,
+      "bbox": [
+        184,
+        434,
+        406,
+        462
+      ],
+      "crop_filename": "004_paragraph_title.png",
+      "status": "ok",
+      "content": "3.1 投标文件的组成",
+      "raw_content": "3.1 投标文件的组成",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        184,
+        473,
+        507,
+        502
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "详见“第六章 投标文件格式”",
+      "raw_content": "详见“第六章 投标文件格式”",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "paragraph_title",
+      "order": 6,
+      "bbox": [
+        184,
+        513,
+        340,
+        542
+      ],
+      "crop_filename": "006_paragraph_title.png",
+      "status": "ok",
+      "content": "3.2 投标报价",
+      "raw_content": "3.2 投标报价",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        137,
+        554,
+        1052,
+        623
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "3.2.1 投标人应按招标文件、招标文件澄清（答疑）纪要、招标文件修改补充通知及相关技术要求进行报价。",
+      "raw_content": "3.2.1 投标人应按招标文件、招标文件澄清（答疑）纪要、招标文件修改补充通知及相关技术要求进行报价。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        137,
+        634,
+        1053,
+        704
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "3.2.2 本项目设预算价（最高限价）（见投标人须知前附表），投标人的报价不得超过采购人发布的预算价（最高限价），否则其投标做无效投标处理。",
+      "raw_content": "3.2.2 本项目设预算价（最高限价）（见投标人须知前附表），投标人的报价不得超过采购人发布的预算价（最高限价），否则其投标做无效投标处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 43
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        714,
+        1053,
+        822
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "3.2.3 本项目的投标总报价以 3.2.1 条为依据由投标人自主报价，即投标人根据招标项目的具体内容、现场情况、技术要求等自主报价，投标人的报价不得低于企业成本。",
+      "raw_content": "3.2.3 本项目的投标总报价以 3.2.1 条为依据由投标人自主报价，即投标人根据招标项目的具体内容、现场情况、技术要求等自主报价，投标人的报价不得低于企业成本。",
+      "inline_formula_mixed": false,
+      "output_token_count": 49
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        136,
+        834,
+        1054,
+        984
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "3.2.4 投标人的投标总报价应包括本次购置产品所有的品种、数量、运杂费、保险费、税费、安装费、特种工具费、调试费、保管费、水电费、技术服务费（含售后服务费）、培训费、检验费、手续费相关部门验收费、计量检定费及货物验收合格正式交付使用前所发生的一切费用。",
+      "raw_content": "3.2.4 投标人的投标总报价应包括本次购置产品所有的品种、数量、运杂费、保险费、税费、安装费、特种工具费、调试费、保管费、水电费、技术服务费（含售后服务费）、培训费、检验费、手续费相关部门验收费、计量检定费及货物验收合格正式交付使用前所发生的一切费用。",
+      "inline_formula_mixed": false,
+      "output_token_count": 78
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        136,
+        994,
+        1052,
+        1103
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "3.2.5 投标人的投标总报价具有唯一性，采购人不接受任何可变价，投标人的投标报价理解为所有费用（3.2.4 条所列各项等一切费用），投标人的投标报价如有漏项，视为已经包含在投标报价内。",
+      "raw_content": "3.2.5 投标人的投标总报价具有唯一性，采购人不接受任何可变价，投标人的投标报价理解为所有费用（3.2.4 条所列各项等一切费用），投标人的投标报价如有漏项，视为已经包含在投标报价内。",
+      "inline_formula_mixed": false,
+      "output_token_count": 61
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        137,
+        1114,
+        1051,
+        1183
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "3.2.6 供应商对所提供的全部资料的合法性、真实性做出响应承诺，格式自拟，否则投标将被否决。",
+      "raw_content": "3.2.6 供应商对所提供的全部资料的合法性、真实性做出响应承诺，格式自拟，否则投标将被否决。",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        136,
+        1194,
+        1052,
+        1264
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "3.2.7 投标人负责国外生产的货物的进口手续办理（如有的话）。用外汇购入某些投标货物，需折合人民币计入总报价中；",
+      "raw_content": "3.2.7 投标人负责国外生产的货物的进口手续办理（如有的话）。用外汇购入某些投标货物，需折合人民币计入总报价中；",
+      "inline_formula_mixed": false,
+      "output_token_count": 35
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        137,
+        1275,
+        1052,
+        1343
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "3.2.8 投标总报价是评标的重要依据，但不是唯一依据，最低报价不是中标的决定因素；",
+      "raw_content": "3.2.8 投标总报价是评标的重要依据，但不是唯一依据，最低报价不是中标的决定因素；",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        184,
+        1354,
+        871,
+        1383
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "3.2.9 全部报价均应以人民币为计量币种，并以人民币进行结算。",
+      "raw_content": "3.2.9 全部报价均应以人民币为计量币种，并以人民币进行结算。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        185,
+        1393,
+        899,
+        1421
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "3.3 小型微型企业认定及评标价格评审（非专门面向中小企业适用）",
+      "raw_content": "3.3 小型微型企业认定及评标价格评审（非专门面向中小企业适用）",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "table",
+      "order": 17,
+      "bbox": [
+        142,
+        1424,
+        1045,
+        1525
+      ],
+      "crop_filename": "017_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>内容</td><td>大型企业</td><td>中型企业</td><td>小型企业</td><td>微型企业</td></tr><tr><td>价格=</td><td>报价</td><td>报价</td><td>报价×(1-20%)</td><td>报价×(1-20%)</td></tr></table>",
+      "raw_content": "<otsl><fcel>内容<fcel>大型企业<fcel>中型企业<fcel>小型企业<fcel>微型企业<nl><fcel>价格=<fcel>报价<fcel>报价<fcel>报价×(1-20%)<fcel>报价×(1-20%)<nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 49
+    },
+    {
+      "label": "number",
+      "order": 18,
+      "bbox": [
+        602,
+        1565,
+        626,
+        1584
+      ],
+      "crop_filename": "018_number.png",
+      "status": "ok",
+      "content": "18",
+      "raw_content": "18",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "内容可能影响投标文件编制且发出的时间距投标截止时间不足 15 天，相应延长投标截止时间。\n\n2.3.2 当招标文件的澄清、修改、补充等在同一内容的表述上不一致时，以最后在信阳市公共资源交易系统发出的文件为准。\n\n2.3.3 投标人应在投标文件递交截止时间前及时查看修改内容，因投标人未及时查看而造成的后果自负。\n\n## 3. 投标文件\n\n## 3.1 投标文件的组成\n\n详见“第六章 投标文件格式”\n\n## 3.2 投标报价\n\n3.2.1 投标人应按招标文件、招标文件澄清（答疑）纪要、招标文件修改补充通知及相关技术要求进行报价。\n\n3.2.2 本项目设预算价（最高限价）（见投标人须知前附表），投标人的报价不得超过采购人发布的预算价（最高限价），否则其投标做无效投标处理。\n\n3.2.3 本项目的投标总报价以 3.2.1 条为依据由投标人自主报价，即投标人根据招标项目的具体内容、现场情况、技术要求等自主报价，投标人的报价不得低于企业成本。\n\n3.2.4 投标人的投标总报价应包括本次购置产品所有的品种、数量、运杂费、保险费、税费、安装费、特种工具费、调试费、保管费、水电费、技术服务费（含售后服务费）、培训费、检验费、手续费相关部门验收费、计量检定费及货物验收合格正式交付使用前所发生的一切费用。\n\n3.2.5 投标人的投标总报价具有唯一性，采购人不接受任何可变价，投标人的投标报价理解为所有费用（3.2.4 条所列各项等一切费用），投标人的投标报价如有漏项，视为已经包含在投标报价内。\n\n3.2.6 供应商对所提供的全部资料的合法性、真实性做出响应承诺，格式自拟，否则投标将被否决。\n\n3.2.7 投标人负责国外生产的货物的进口手续办理（如有的话）。用外汇购入某些投标货物，需折合人民币计入总报价中；\n\n3.2.8 投标总报价是评标的重要依据，但不是唯一依据，最低报价不是中标的决定因素；\n\n3.2.9 全部报价均应以人民币为计量币种，并以人民币进行结算。\n\n3.3 小型微型企业认定及评标价格评审（非专门面向中小企业适用）\n\n<table><tr><td>内容</td><td>大型企业</td><td>中型企业</td><td>小型企业</td><td>微型企业</td></tr><tr><td>价格=</td><td>报价</td><td>报价</td><td>报价×(1-20%)</td><td>报价×(1-20%)</td></tr></table>",
+  "result_stage": "infer_final"
+}

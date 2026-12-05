@@ -1,0 +1,4502 @@
+{
+  "scope": "All181 pages supplied in 18-page chunks. Prompt requests at most10 priority key-business requirements per chunk; all actual items are retained and excesses flagged. Detailed product parameters retained by source reference. Not exhaustive obligation extraction.",
+  "review_status": "Unreviewed MiniCPM5-2B model draft; independent from frozen source-grounded standard",
+  "chunks": [
+    {
+      "file": "henan-software_001-018.json",
+      "source_id": "henan-software",
+      "first_page": 1,
+      "last_page": 18,
+      "parsed_items": 10,
+      "hit_token_limit": false,
+      "error": null,
+      "exceeds_requested_items": false,
+      "more_requirements_possible": true
+    },
+    {
+      "file": "henan-software_019-036.json",
+      "source_id": "henan-software",
+      "first_page": 19,
+      "last_page": 36,
+      "parsed_items": 10,
+      "hit_token_limit": false,
+      "error": null,
+      "exceeds_requested_items": false,
+      "more_requirements_possible": true
+    },
+    {
+      "file": "henan-software_037-054.json",
+      "source_id": "henan-software",
+      "first_page": 37,
+      "last_page": 54,
+      "parsed_items": 10,
+      "hit_token_limit": false,
+      "error": null,
+      "exceeds_requested_items": false,
+      "more_requirements_possible": true
+    },
+    {
+      "file": "henan-software_055-066.json",
+      "source_id": "henan-software",
+      "first_page": 55,
+      "last_page": 66,
+      "parsed_items": 10,
+      "hit_token_limit": false,
+      "error": null,
+      "exceeds_requested_items": false,
+      "more_requirements_possible": true
+    },
+    {
+      "file": "shaanxi-equipment_001-018.json",
+      "source_id": "shaanxi-equipment",
+      "first_page": 1,
+      "last_page": 18,
+      "parsed_items": 10,
+      "hit_token_limit": false,
+      "error": null,
+      "exceeds_requested_items": false,
+      "more_requirements_possible": true
+    },
+    {
+      "file": "shaanxi-equipment_019-036.json",
+      "source_id": "shaanxi-equipment",
+      "first_page": 19,
+      "last_page": 36,
+      "parsed_items": 24,
+      "hit_token_limit": false,
+      "error": null,
+      "exceeds_requested_items": true,
+      "more_requirements_possible": true
+    },
+    {
+      "file": "shaanxi-equipment_037-054.json",
+      "source_id": "shaanxi-equipment",
+      "first_page": 37,
+      "last_page": 54,
+      "parsed_items": 13,
+      "hit_token_limit": false,
+      "error": null,
+      "exceeds_requested_items": true,
+      "more_requirements_possible": true
+    },
+    {
+      "file": "shaanxi-equipment_055-072.json",
+      "source_id": "shaanxi-equipment",
+      "first_page": 55,
+      "last_page": 72,
+      "parsed_items": 10,
+      "hit_token_limit": false,
+      "error": null,
+      "exceeds_requested_items": false,
+      "more_requirements_possible": true
+    },
+    {
+      "file": "shaanxi-equipment_073-090.json",
+      "source_id": "shaanxi-equipment",
+      "first_page": 73,
+      "last_page": 90,
+      "parsed_items": 10,
+      "hit_token_limit": false,
+      "error": null,
+      "exceeds_requested_items": false,
+      "more_requirements_possible": true
+    },
+    {
+      "file": "shaanxi-equipment_091-108.json",
+      "source_id": "shaanxi-equipment",
+      "first_page": 91,
+      "last_page": 108,
+      "parsed_items": 10,
+      "hit_token_limit": false,
+      "error": null,
+      "exceeds_requested_items": false,
+      "more_requirements_possible": true
+    },
+    {
+      "file": "shaanxi-equipment_109-115.json",
+      "source_id": "shaanxi-equipment",
+      "first_page": 109,
+      "last_page": 115,
+      "parsed_items": 4,
+      "hit_token_limit": false,
+      "error": null,
+      "exceeds_requested_items": false,
+      "more_requirements_possible": true
+    }
+  ],
+  "requirements": [
+    {
+      "category": "资格",
+      "requirement": "满足《政府采购法》第二十二条规定",
+      "condition": "适用所有投标人",
+      "materials": [],
+      "consequence": "不满足将被否决投标",
+      "pdf_pages": [
+        7,
+        12,
+        16
+      ],
+      "quote": "满足《中华人民共和国政府采购法》第二十二条规定",
+      "id": "AUTO-001",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        7,
+        12,
+        16
+      ],
+      "quote_candidate_pdf_pages": [
+        7,
+        12
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格",
+      "requirement": "无特定资格要求",
+      "condition": "本项目特定资格要求无",
+      "materials": [],
+      "consequence": "适用",
+      "pdf_pages": [
+        7,
+        12,
+        16
+      ],
+      "quote": "本项目的特定资格要求：无。",
+      "id": "AUTO-002",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        7,
+        12,
+        16
+      ],
+      "quote_candidate_pdf_pages": [
+        8,
+        13
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格",
+      "requirement": "信用承诺替代部分证明材料",
+      "condition": "投标人可提供书面承诺书",
+      "materials": [
+        "信用承诺书"
+      ],
+      "consequence": "不提供将被否决",
+      "pdf_pages": [
+        8,
+        13,
+        14
+      ],
+      "quote": "供应商只需在资格审查环节提供满足相应条件的书面承诺书",
+      "id": "AUTO-003",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        8,
+        13,
+        14
+      ],
+      "quote_candidate_pdf_pages": [
+        8,
+        13
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "通过指定平台获取招标文件",
+      "condition": "需CA数字证书",
+      "materials": [
+        "CA数字证书"
+      ],
+      "consequence": "无证书无法投标",
+      "pdf_pages": [
+        5,
+        9
+      ],
+      "quote": "必须办理 CA 数字证书方可在网上办理招投标相关业务",
+      "id": "AUTO-004",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        5,
+        9
+      ],
+      "quote_candidate_pdf_pages": [
+        5,
+        9
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "投标文件格式及份数要求",
+      "condition": "加密的电子投标文件",
+      "materials": [
+        "*.XYTF格式"
+      ],
+      "consequence": "格式不符将被拒收",
+      "pdf_pages": [
+        5,
+        14
+      ],
+      "quote": "加密的电子投标文件壹份（*.XYTF格式，在会员系统指定位置上传）",
+      "id": "AUTO-005",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        5,
+        14
+      ],
+      "quote_candidate_pdf_pages": [
+        14
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "投标文件递交截止时间",
+      "condition": "2025年6月26日09时30分",
+      "materials": [],
+      "consequence": "逾期不予受理",
+      "pdf_pages": [
+        10,
+        14
+      ],
+      "quote": "投标文件递交截止时间：2025年6月26日09时30分",
+      "id": "AUTO-006",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        10,
+        14
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "付款方式为合同总金额分阶段支付",
+      "condition": "合同签订后",
+      "materials": [],
+      "consequence": "不满足将影响付款",
+      "pdf_pages": [
+        14
+      ],
+      "quote": "合同签订之日后甲方付合同总金额的50%作为预付款",
+      "id": "AUTO-007",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        14
+      ],
+      "quote_candidate_pdf_pages": [
+        14
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "评标委员会由5人组成",
+      "condition": "业主评委1人，专家4人",
+      "materials": [],
+      "consequence": "不满足将影响评标",
+      "pdf_pages": [
+        15
+      ],
+      "quote": "评标委员会构成：5人，其中业主评委1人，技术、经济类专家4人",
+      "id": "AUTO-008",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        15
+      ],
+      "quote_candidate_pdf_pages": [
+        15
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "证明材料",
+      "requirement": "提供信用中国及中国政府采购网查询截图",
+      "condition": "查询截止至投标截止之日止",
+      "materials": [
+        "查询网页截图"
+      ],
+      "consequence": "不提供将被否决",
+      "pdf_pages": [
+        8
+      ],
+      "quote": "提供查询网页截图，查询截止时点为：从公告发布之日起至投标截止之日止",
+      "id": "AUTO-009",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        8
+      ],
+      "quote_candidate_pdf_pages": [
+        8,
+        13
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "响应格式",
+      "requirement": "投标文件需使用专用工具软件编制",
+      "condition": "格式为*.XYTF",
+      "materials": [
+        "*.XYTF格式"
+      ],
+      "consequence": "格式不符将被拒收",
+      "pdf_pages": [
+        5,
+        14
+      ],
+      "quote": "投标（响应）文件格式为 “*.XYTF”。",
+      "id": "AUTO-010",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        5,
+        14
+      ],
+      "quote_candidate_pdf_pages": [
+        5
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格评审",
+      "requirement": "符合政府采购法及投标人须知资格要求",
+      "condition": "未通过资格审查视为未通过",
+      "materials": [
+        "相关证件影印件"
+      ],
+      "consequence": "视为未通过资格审查",
+      "pdf_pages": [
+        25
+      ],
+      "quote": "附相关证件影印件，资料不全或不合格者视为未通过资格审查。",
+      "id": "AUTO-011",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        25
+      ],
+      "quote_candidate_pdf_pages": [
+        25
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "中小企业政策",
+      "requirement": "小型微型企业及监狱企业享受价格扣除",
+      "condition": "需提供相关证明文件",
+      "materials": [
+        "中小企业声明函",
+        "企业产品明细表",
+        "省级以上监狱管理局证明"
+      ],
+      "consequence": "未提供证明文件不予价格扣除优惠",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "符合要求的投标人应当提供《中小企业声明函》和《企业产品明细表》。",
+      "id": "AUTO-012",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标文件制作",
+      "requirement": "使用指定软件制作加密电子投标文件",
+      "condition": "必须使用指定工具软件",
+      "materials": [
+        "信阳市投标文件制作工具软件"
+      ],
+      "consequence": "格式不符存在被拒绝风险",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "通过下载中心下载指定软件制作生成加密版和非未加密的电子投标文件。",
+      "id": "AUTO-013",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标文件格式",
+      "requirement": "严格按照招标文件格式如实填写",
+      "condition": "存在漏项或缺项",
+      "materials": [],
+      "consequence": "存在投标文件被拒绝的风险",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "严格按照本项目招标文件所有格式如实填写（不涉及的内容除外），不应存在漏项或缺项。",
+      "id": "AUTO-014",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标文件签字盖章",
+      "requirement": "由法定代表人或委托代理人签字并盖章",
+      "condition": "委托代理人需附授权委托书",
+      "materials": [
+        "法定代表人签字",
+        "单位公章",
+        "授权委托书"
+      ],
+      "consequence": "不符合签字盖章要求",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "应由投标人的法定代表人或其委托代理人签字且盖单位公章。",
+      "id": "AUTO-015",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        20
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标有效期",
+      "requirement": "在投标有效期内不得撤销或修改投标文件",
+      "condition": "需在有效期内",
+      "materials": [],
+      "consequence": "投标文件被拒绝",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "在投标人须知前附表规定的投标有效期内，投标人不得要求撤销或修改其投标文件。",
+      "id": "AUTO-016",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        19
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标递交",
+      "requirement": "使用CA数字证书上传加密电子投标文件",
+      "condition": "必须使用投标人CA数字证书",
+      "materials": [
+        "投标人CA数字证书"
+      ],
+      "consequence": "上传不成功",
+      "pdf_pages": [
+        20
+      ],
+      "quote": "应使用投标人数字证书认证并加密上传。",
+      "id": "AUTO-017",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        20
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "开标程序",
+      "requirement": "采用不见面开标方式",
+      "condition": "无需到现场参加开标会议",
+      "materials": [
+        "不见面开标大厅网址"
+      ],
+      "consequence": "无法按时解密将被退回投标文件",
+      "pdf_pages": [
+        20
+      ],
+      "quote": "本项目采用“不见面开标”交易方式，投标人无需到现场参加开标会议。",
+      "id": "AUTO-018",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        20
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评标方法",
+      "requirement": "采用综合评分法",
+      "condition": "满足实质性要求的投标文件",
+      "materials": [],
+      "consequence": "不符合评分标准",
+      "pdf_pages": [
+        27
+      ],
+      "quote": "本次评标采用综合评分法。",
+      "id": "AUTO-019",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        27
+      ],
+      "quote_candidate_pdf_pages": [
+        27
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "废标条件",
+      "requirement": "存在特定情形将导致废标",
+      "condition": "出现废标条件",
+      "materials": [],
+      "consequence": "投标被否决或重新招标",
+      "pdf_pages": [
+        29
+      ],
+      "quote": "未通过资格评审、符合性评审、报价算术错误等情形将导致废标。",
+      "id": "AUTO-020",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        29
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格",
+      "requirement": "需提供法定代表人身份证明及授权委托书",
+      "condition": "适用于无委托代理人或需委托代理人的情况",
+      "materials": [
+        "法定代表人身份证复印件",
+        "授权委托书"
+      ],
+      "consequence": "无则无法签署投标文件",
+      "pdf_pages": [
+        46,
+        47
+      ],
+      "quote": "法定代表人身份证明及授权委托书",
+      "id": "AUTO-021",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        46,
+        47
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格",
+      "requirement": "需提供资格审查资料",
+      "condition": "投标人须提供",
+      "materials": [
+        "基本情况表",
+        "信用承诺函"
+      ],
+      "consequence": "无则投标将被否决",
+      "pdf_pages": [
+        54
+      ],
+      "quote": "资格审查资料",
+      "id": "AUTO-022",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        54
+      ],
+      "quote_candidate_pdf_pages": [
+        43,
+        54
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "实施工期要求",
+      "condition": "接口完成后6个月内完成",
+      "materials": [],
+      "consequence": "工期延误",
+      "pdf_pages": [
+        40
+      ],
+      "quote": "接口完成后6个月内完成",
+      "id": "AUTO-023",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        40
+      ],
+      "quote_candidate_pdf_pages": [
+        40
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "需与现有平台及工作站对接",
+      "condition": "必须实现",
+      "materials": [
+        "HIS系统",
+        "医护工作站"
+      ],
+      "consequence": "对接失败",
+      "pdf_pages": [
+        40
+      ],
+      "quote": "与医院现有平台、HIS系统及医护工作站对接",
+      "id": "AUTO-024",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        40
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "培训不少于5场次",
+      "condition": "投标人需完成",
+      "materials": [],
+      "consequence": "培训不足",
+      "pdf_pages": [
+        40
+      ],
+      "quote": "培训不少5场次",
+      "id": "AUTO-025",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        40
+      ],
+      "quote_candidate_pdf_pages": [
+        41
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "提供集成服务及培训",
+      "condition": "乙方需提供",
+      "materials": [
+        "软硬件集成",
+        "系统联调"
+      ],
+      "consequence": "服务缺失",
+      "pdf_pages": [
+        41
+      ],
+      "quote": "提供集成服务及培训",
+      "id": "AUTO-026",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        41
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "维护服务36个月",
+      "condition": "免费维护期内",
+      "materials": [],
+      "consequence": "维护超期",
+      "pdf_pages": [
+        41
+      ],
+      "quote": "免费维护服务36个月",
+      "id": "AUTO-027",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        41
+      ],
+      "quote_candidate_pdf_pages": [
+        41
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "需提供分项报价表",
+      "condition": "投标文件要求",
+      "materials": [
+        "分项报价一览表"
+      ],
+      "consequence": "无则投标无效",
+      "pdf_pages": [
+        48
+      ],
+      "quote": "分项报价一览表",
+      "id": "AUTO-028",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        48
+      ],
+      "quote_candidate_pdf_pages": [
+        43,
+        48,
+        49
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "需提供技术偏差表",
+      "condition": "投标文件要求",
+      "materials": [
+        "技术偏差表"
+      ],
+      "consequence": "无则投标无效",
+      "pdf_pages": [
+        51
+      ],
+      "quote": "技术偏差表",
+      "id": "AUTO-029",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        51
+      ],
+      "quote_candidate_pdf_pages": [
+        43,
+        50,
+        51
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "证明材料",
+      "requirement": "需提供产品明细表",
+      "condition": "适用中小企业",
+      "materials": [
+        "小型、微型企业产品明细表"
+      ],
+      "consequence": "无则投标无效",
+      "pdf_pages": [
+        49
+      ],
+      "quote": "小型、微型企业产品明细表",
+      "id": "AUTO-030",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        49
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格条件",
+      "requirement": "具有独立承担民事责任的能力",
+      "condition": "适用条件",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        55
+      ],
+      "quote": "具有独立承担民事责任的能力",
+      "id": "AUTO-031",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        55
+      ],
+      "quote_candidate_pdf_pages": [
+        55,
+        63
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格条件",
+      "requirement": "良好的商业信誉和健全的财务会计制度",
+      "condition": "适用条件",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        55
+      ],
+      "quote": "具有良好的商业信誉和健全的财务会计制度",
+      "id": "AUTO-032",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        55
+      ],
+      "quote_candidate_pdf_pages": [
+        55,
+        63
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格条件",
+      "requirement": "履行合同所必需的设备和专业技术能力",
+      "condition": "适用条件",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        55
+      ],
+      "quote": "具有履行合同所必需的设备和专业技术能力",
+      "id": "AUTO-033",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        55
+      ],
+      "quote_candidate_pdf_pages": [
+        55,
+        63
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格条件",
+      "requirement": "依法缴纳税收和社会保障资金的良好记录",
+      "condition": "适用条件",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        55
+      ],
+      "quote": "有依法缴纳税收和社会保障资金的良好记录",
+      "id": "AUTO-034",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        55
+      ],
+      "quote_candidate_pdf_pages": [
+        55,
+        63
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格条件",
+      "requirement": "参加政府采购活动前三年内无重大违法记录",
+      "condition": "适用条件",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        55
+      ],
+      "quote": "参加政府采购活动前三年内，在经营活动中没有重大违法记录",
+      "id": "AUTO-035",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        55
+      ],
+      "quote_candidate_pdf_pages": [
+        55,
+        63
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格条件",
+      "requirement": "未被列入经营异常名录或严重违法失信名单",
+      "condition": "适用条件",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        55
+      ],
+      "quote": "未被列入经营异常名录或者严重违法失信名单",
+      "id": "AUTO-036",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        55
+      ],
+      "quote_candidate_pdf_pages": [
+        55
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格条件",
+      "requirement": "未被相关监管部门作出行政处罚且尚在处罚有效期内",
+      "condition": "适用条件",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        55
+      ],
+      "quote": "未被相关监管部门作出行政处罚且尚在处罚有效期内",
+      "id": "AUTO-037",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        55
+      ],
+      "quote_candidate_pdf_pages": [
+        55
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格条件",
+      "requirement": "未曾做出虚假采购承诺",
+      "condition": "适用条件",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        55
+      ],
+      "quote": "未曾做出虚假采购承诺",
+      "id": "AUTO-038",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        55
+      ],
+      "quote_candidate_pdf_pages": [
+        55
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "程序要求",
+      "requirement": "投标人须按模板提供承诺函",
+      "condition": "适用条件",
+      "materials": [],
+      "consequence": "未提供视为未实质性响应，按无效投标处理",
+      "pdf_pages": [
+        56
+      ],
+      "quote": "投标人须在投标文件中按此模板提供承诺函",
+      "id": "AUTO-039",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        56
+      ],
+      "quote_candidate_pdf_pages": [
+        56
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "程序要求",
+      "requirement": "法定代表人或授权代表签字或盖章应真实有效",
+      "condition": "适用条件",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        56
+      ],
+      "quote": "投标人的法定代表人或者授权代表的签字或盖章应真实、有效",
+      "id": "AUTO-040",
+      "source_id": "henan-software",
+      "model_pdf_pages": [
+        56
+      ],
+      "quote_candidate_pdf_pages": [
+        56
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格要求",
+      "requirement": "满足《中华人民共和国政府采购法》第二十二条规定",
+      "condition": "潜在投标人",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        3
+      ],
+      "quote": "满足《中华人民共和国政府采购法》第二十二条规定",
+      "id": "AUTO-041",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        3
+      ],
+      "quote_candidate_pdf_pages": [
+        3
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "特定资格要求",
+      "requirement": "提供营业执照等主体资格证明文件",
+      "condition": "企业法人或其他组织或自然人",
+      "materials": [
+        "企业法人提供有效的营业执照副本扫描件（附2023年企业年度报告书扫描件加盖公章）"
+      ],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        4
+      ],
+      "quote": "提供营业执照等主体资格证明文件",
+      "id": "AUTO-042",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        4
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "特定资格要求",
+      "requirement": "提供财务状况报告",
+      "condition": "投标人",
+      "materials": [
+        "2023年度财务审计报告扫描件"
+      ],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        4
+      ],
+      "quote": "提供财务状况报告",
+      "id": "AUTO-043",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        4
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "特定资格要求",
+      "requirement": "提供社保缴纳证明",
+      "condition": "投标人",
+      "materials": [
+        "社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明材料扫描件"
+      ],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        5
+      ],
+      "quote": "提供社保缴纳证明",
+      "id": "AUTO-044",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        5
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "特定资格要求",
+      "requirement": "提供税收缴纳证明",
+      "condition": "投标人",
+      "materials": [
+        "2024年1-6月内至少1个季度纳税证明或完税证明件扫描件"
+      ],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        5
+      ],
+      "quote": "提供税收缴纳证明",
+      "id": "AUTO-045",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        5
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "特定资格要求",
+      "requirement": "信用要求：无重大违法记录",
+      "condition": "参加本次政府采购活动前3年内",
+      "materials": [
+        "信用中国网站失信被执行人、重大税收违法案件当事人名单查询"
+      ],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        5
+      ],
+      "quote": "信用要求：供应商在参加本次政府采购活动前3年内的经营活动中没有重大违法记录",
+      "id": "AUTO-046",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        5
+      ],
+      "quote_candidate_pdf_pages": [
+        5
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "获取招标文件",
+      "condition": "2024年6月24日至2024年6月28日",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "quote": "获取时间：2024年6月24日至2024年6月28日",
+      "id": "AUTO-047",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        5,
+        6
+      ],
+      "quote_candidate_pdf_pages": [
+        5
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "投标文件递交截止时间",
+      "condition": "2024年7月17日上午9时30分",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        6
+      ],
+      "quote": "投标文件递交截止时间：2024年7月17日上午9时30分",
+      "id": "AUTO-048",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        6
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "采用电子化不见面开标方式",
+      "condition": "投标人需使用数字认证证书（CA锁）",
+      "materials": [
+        "带有麦克风和摄像头的笔记本电脑"
+      ],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        7
+      ],
+      "quote": "投标人需使用带有麦克风和摄像头的笔记本电脑提前1小时登录网络开标大厅进行调试",
+      "id": "AUTO-049",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        7
+      ],
+      "quote_candidate_pdf_pages": [
+        7
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "合同履行期限",
+      "condition": "自合同签订之日起",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        3
+      ],
+      "quote": "合同履行期限：自合同签订之日起30日内完成供货、安装及调试",
+      "id": "AUTO-050",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        3
+      ],
+      "quote_candidate_pdf_pages": [
+        3
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件内容",
+      "requirement": "提供营业执照等主体资格证明文件",
+      "condition": "企业法人需提供2023年企业年度报告书",
+      "materials": [
+        "营业执照副本及2023年企业年度报告书"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "提供营业执照等主体资格证明文件扫描件加盖企业公章",
+      "id": "AUTO-051",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件内容",
+      "requirement": "提供财务状况报告",
+      "condition": "需提供2023年度财务审计报告或银行资信证明",
+      "materials": [
+        "2023年度财务审计报告或银行出具的开标时间前三个月内资信证明"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "提供2023年度财务审计报告或银行出具的开标时间前三个月内资信证明",
+      "id": "AUTO-052",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件内容",
+      "requirement": "提供设备和专业技术能力承诺书",
+      "condition": "格式自拟",
+      "materials": [
+        "具有履行合同所必需的设备和专业技术能力的承诺书"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "提供具有履行合同所必需的设备和专业技术能力的承诺书",
+      "id": "AUTO-053",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        19
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件内容",
+      "requirement": "提供社保缴纳证明",
+      "condition": "需提供2024年5、6、7月内至少1个月社保缴费证明",
+      "materials": [
+        "社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "提供社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明",
+      "id": "AUTO-054",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        19,
+        35
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件内容",
+      "requirement": "提供税收缴纳证明",
+      "condition": "需提供2024年1-6月内至少1个季度的纳税证明或完税证明",
+      "materials": [
+        "2024年1-6月内至少1个季度的纳税证明或完税证明"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "提供2024年1-6月内至少1个季度的纳税证明或完税证明",
+      "id": "AUTO-055",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        19,
+        35
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件内容",
+      "requirement": "提供投标人书面声明函及信用查询记录",
+      "condition": "近三年内无重大违纪及失信记录",
+      "materials": [
+        "投标人书面声明函及信用查询记录扫描件加盖企业公章"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        19,
+        20
+      ],
+      "quote": "提供投标人书面声明函及信用查询记录扫描件加盖企业公章",
+      "id": "AUTO-056",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        19,
+        20
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件内容",
+      "requirement": "提供身份证明文件",
+      "condition": "法定代表人或被授权人需提供身份证及授权委托书",
+      "materials": [
+        "法定代表人身份证扫描件或被授权人身份证及法定代表人授权委托书"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "提供法定代表人身份证扫描件加盖公章或法定代表人授权委托书",
+      "id": "AUTO-057",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件内容",
+      "requirement": "提供信用承诺书",
+      "condition": "需在信用中国（陕西榆林）网站注册登录并自主上报",
+      "materials": [
+        "榆林市政府采购供应商信用承诺书及网上上报截图扫描件加盖公章"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        20
+      ],
+      "quote": "提供信用承诺书及网上上报截图扫描件加盖公章",
+      "id": "AUTO-058",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        20
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件内容",
+      "requirement": "提供投标人企业关系关联承诺书",
+      "condition": "单位负责人为同一人或存在直接控股、管理关系的不同单位不得同时投标",
+      "materials": [
+        "投标人企业关系关联承诺书"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        20
+      ],
+      "quote": "提供投标人企业关系关联承诺书",
+      "id": "AUTO-059",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        20
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "制作电子响应文件",
+      "condition": "需使用指定软件编制",
+      "materials": [
+        "电子响应文件"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "电子响应文件同样需要使用上述软件进行编制",
+      "id": "AUTO-060",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        19
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "CA锁购买",
+      "condition": "需在规定时间内购买",
+      "materials": [
+        "CA锁"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        19
+      ],
+      "quote": "CA锁购买：榆林市市民大厦三楼购买或下载手机 APP",
+      "id": "AUTO-061",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "投标文件递交",
+      "condition": "需在截止时间前递交",
+      "materials": [
+        "电子响应文件及纸质响应文件"
+      ],
+      "consequence": "逾期提交将被拒绝接收",
+      "pdf_pages": [
+        21,
+        22
+      ],
+      "quote": "投标人必须在招标文件规定的递交截止时间之前递交投标文件",
+      "id": "AUTO-062",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        21,
+        22
+      ],
+      "quote_candidate_pdf_pages": [
+        22
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "投标文件补充修改",
+      "condition": "在截止时间前可进行",
+      "materials": [
+        "补充修改后的响应文件"
+      ],
+      "consequence": "逾期不得修改",
+      "pdf_pages": [
+        21
+      ],
+      "quote": "投标人在递交响应文件后，且在提交响应文件截止时间前，可以对所提交的响应文件进行补充、修改或撤回",
+      "id": "AUTO-063",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        21
+      ],
+      "quote_candidate_pdf_pages": [
+        23
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "投标报价",
+      "condition": "需按要求填写",
+      "materials": [
+        "分项报价表"
+      ],
+      "consequence": "报价不一致将按规则修正",
+      "pdf_pages": [
+        21
+      ],
+      "quote": "投标报价货币：人民币；单位：元，保留小数点后两位",
+      "id": "AUTO-064",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        21
+      ],
+      "quote_candidate_pdf_pages": [
+        21
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "投标保证金",
+      "condition": "本项目信用承诺书代替",
+      "materials": [
+        "信用承诺书"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        21
+      ],
+      "quote": "信用承诺书代替投标保证金",
+      "id": "AUTO-065",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        21
+      ],
+      "quote_candidate_pdf_pages": [
+        21
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "投标文件签署",
+      "condition": "需加盖公章或签字",
+      "materials": [
+        "加盖公章或签字"
+      ],
+      "consequence": "未签字视为无效",
+      "pdf_pages": [
+        21
+      ],
+      "quote": "投标人在投标文件中指定的页面落款处，按招标文件要求加盖公章或签字",
+      "id": "AUTO-066",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        21
+      ],
+      "quote_candidate_pdf_pages": [
+        21
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "投标文件密封及标记",
+      "condition": "需按要求封装",
+      "materials": [
+        "纸质投标文件及电子响应文件"
+      ],
+      "consequence": "未按要求投递将导致资格审查不通过",
+      "pdf_pages": [
+        22
+      ],
+      "quote": "投标文件应按以下要求封装：本次招标需邮寄的纸质投标文件包括3部分",
+      "id": "AUTO-067",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        22
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "开标",
+      "condition": "需在规定时间地点开标",
+      "materials": [
+        "电子响应文件"
+      ],
+      "consequence": "未解密视为投标无效",
+      "pdf_pages": [
+        23,
+        24
+      ],
+      "quote": "投标人在投标文件解密后未参加开标会的，视同认可开标结果",
+      "id": "AUTO-068",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        23,
+        24
+      ],
+      "quote_candidate_pdf_pages": [
+        24
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "资格审查",
+      "condition": "资审小组进行审查",
+      "materials": [
+        "资格证明文件"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        24
+      ],
+      "quote": "投标人的资格由采购人组建的资审小组进行审查",
+      "id": "AUTO-069",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        24
+      ],
+      "quote_candidate_pdf_pages": [
+        24
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "评标",
+      "condition": "采用综合评分法",
+      "materials": [
+        "评标报告"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        25,
+        26
+      ],
+      "quote": "本次评审采用综合评分法",
+      "id": "AUTO-070",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        25,
+        26
+      ],
+      "quote_candidate_pdf_pages": [
+        27,
+        34
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "中标及合同签订",
+      "condition": "评标结束后",
+      "materials": [
+        "中标通知书及政府采购合同"
+      ],
+      "consequence": "不得违法改变中标结果",
+      "pdf_pages": [
+        28,
+        29
+      ],
+      "quote": "中标通知书发出后，采购人不得违法改变中标结果",
+      "id": "AUTO-071",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        28,
+        29
+      ],
+      "quote_candidate_pdf_pages": [
+        31
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "综合评分法",
+      "condition": "满足全部实质性要求",
+      "materials": [
+        "评审报告"
+      ],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        27
+      ],
+      "quote": "采用综合评分法的，评标委员会按评审要素及分值一览表规定的评标标准进行商务和技术评估",
+      "id": "AUTO-072",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        27
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "价格扣除",
+      "condition": "符合中小企业划分标准",
+      "materials": [
+        "中小企业声明函"
+      ],
+      "consequence": "不提供声明函不享受价格扣除",
+      "pdf_pages": [
+        26
+      ],
+      "quote": "未提供《中小企业声明函》的不享受价格扣除",
+      "id": "AUTO-073",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        26
+      ],
+      "quote_candidate_pdf_pages": [
+        29
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "废标情形",
+      "condition": "出现特定情形",
+      "materials": [
+        "废标公告"
+      ],
+      "consequence": "投标无效",
+      "pdf_pages": [
+        30
+      ],
+      "quote": "出现影响采购公正的违法、违规行为的；投标人的报价均超过了采购预算",
+      "id": "AUTO-074",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        30
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "投标文件签署、盖章",
+      "condition": "符合第二章4.5要求",
+      "materials": [],
+      "consequence": "按无效投标处理",
+      "pdf_pages": [
+        2
+      ],
+      "quote": "符合第二章4.5投标文件的签署及盖章要求。",
+      "id": "AUTO-075",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        2
+      ],
+      "quote_candidate_pdf_pages": [
+        37
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "投标文件语言及有效期",
+      "condition": "符合第二章4.1要求",
+      "materials": [],
+      "consequence": "按无效投标处理",
+      "pdf_pages": [
+        2
+      ],
+      "quote": "符合第二章4.1 投标文件语言及有效期要求。",
+      "id": "AUTO-076",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        2
+      ],
+      "quote_candidate_pdf_pages": [
+        37
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "投标文件格式",
+      "condition": "符合第五章要求",
+      "materials": [],
+      "consequence": "按无效投标处理",
+      "pdf_pages": [
+        2
+      ],
+      "quote": "封面、投标函、法定代表人授权书均符合第五章《投标文件构成及格式》的要求。",
+      "id": "AUTO-077",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        2
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "投标报价",
+      "condition": "符合招标文件要求",
+      "materials": [],
+      "consequence": "按无效投标处理",
+      "pdf_pages": [
+        2
+      ],
+      "quote": "投标报价唯一且未超出采购预算或最高限价。",
+      "id": "AUTO-078",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        2
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "投标人承诺书",
+      "condition": "完全理解并接受",
+      "materials": [],
+      "consequence": "按无效投标处理",
+      "pdf_pages": [
+        2
+      ],
+      "quote": "未作出承诺的按无效投标处理。",
+      "id": "AUTO-079",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        2
+      ],
+      "quote_candidate_pdf_pages": [
+        37
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "技术指标响应",
+      "condition": "根据《技术指标偏离表》逐项响应",
+      "materials": [],
+      "consequence": "按无效投标处理",
+      "pdf_pages": [
+        2
+      ],
+      "quote": "★参数不接受负偏离。未全部响应或技术参数响应出现负偏离或响应参数与所附佐证材料不一致的均按无效投标处理。",
+      "id": "AUTO-080",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        2
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "技术响应",
+      "condition": "智慧黑板、触控一体机▲参数5项；电子白板▲参数8项",
+      "materials": [],
+      "consequence": "不满足招标文件要求每有一项负偏离扣5分",
+      "pdf_pages": [
+        3
+      ],
+      "quote": "全部满足招标文件要求得15分（智慧黑板），14分（电子白板）。",
+      "id": "AUTO-081",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        3
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "来源渠道",
+      "condition": "提供合法来源证明文件",
+      "materials": [],
+      "consequence": "提供50%以下不得分",
+      "pdf_pages": [
+        3
+      ],
+      "quote": "所有产品全部提供的得3分，提供50%（含）以下的不得分。",
+      "id": "AUTO-082",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        3
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "质量保证方案",
+      "condition": "提供质量保证方案",
+      "materials": [],
+      "consequence": "不满足评审标准不得分",
+      "pdf_pages": [
+        4
+      ],
+      "quote": "方案包括①产品性能、备品备件清单和计划②使用寿命、使用效果。",
+      "id": "AUTO-083",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        4
+      ],
+      "quote_candidate_pdf_pages": [
+        40
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "供货实施方案",
+      "condition": "提供完整、合理、详细的实施方案",
+      "materials": [],
+      "consequence": "不满足评审标准不得分",
+      "pdf_pages": [
+        4
+      ],
+      "quote": "方案包含①供货及物流运输、安装及调试②应急措施。",
+      "id": "AUTO-084",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        4
+      ],
+      "quote_candidate_pdf_pages": [
+        40
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "售后服务方案",
+      "condition": "提供售后服务方案",
+      "materials": [],
+      "consequence": "不满足评审标准不得分",
+      "pdf_pages": [
+        5
+      ],
+      "quote": "方案包括①故障维修及应对措施②质量保证范围③拟投入售后服务人员配置情况④日常维护⑤响应时间。",
+      "id": "AUTO-085",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        5
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "质保期",
+      "condition": "承诺质保期满足招标文件要求",
+      "materials": [],
+      "consequence": "不承诺不得分",
+      "pdf_pages": [
+        5
+      ],
+      "quote": "承诺质保期满足招标文件要求（3年）的得1分，每增加一年原厂质保得1分，最高得4分。",
+      "id": "AUTO-086",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        5
+      ],
+      "quote_candidate_pdf_pages": [
+        42
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "业绩",
+      "condition": "提供2021年1月1日以来类似项目业绩",
+      "materials": [],
+      "consequence": "不提供不得分",
+      "pdf_pages": [
+        5
+      ],
+      "quote": "提供2021年1月1日以来类似项目业绩（以合同签订时间为准）完整合同及对应销售货款发票复印件。",
+      "id": "AUTO-087",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        5
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "pdf_pages缺少、类型错误或超出输入范围"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "质保期内免费质保和服务",
+      "condition": "适用所有货物",
+      "materials": [],
+      "consequence": "不满足将导致投标无效",
+      "pdf_pages": [
+        71
+      ],
+      "quote": "质保期内，供应商对所供所有货物免费进行质保和服务。",
+      "id": "AUTO-088",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        71
+      ],
+      "quote_candidate_pdf_pages": [
+        71
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "提供售后服务方案",
+      "condition": "适用所有货物",
+      "materials": [],
+      "consequence": "不满足将导致投标无效",
+      "pdf_pages": [
+        71
+      ],
+      "quote": "提供至少包括售后服务承诺、售后服务体系、服务内容、故障处理等在内的售后服务方案。",
+      "id": "AUTO-089",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        71
+      ],
+      "quote_candidate_pdf_pages": [
+        71
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "提供安装调试和培训服务",
+      "condition": "适用所有货物",
+      "materials": [],
+      "consequence": "不满足将导致投标无效",
+      "pdf_pages": [
+        70,
+        71
+      ],
+      "quote": "供应商应配合采购人的时限要求，负责在现场对产品进行安装、调试和试运行，直至验收合格。供货商免费给使用单位技术管理人员就产品的安装和应用进行培训和辅导。",
+      "id": "AUTO-090",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        70,
+        71
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "quote超出提示60字限制"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "技术参数",
+      "requirement": "★参数须提供佐证材料",
+      "condition": "所有★标技术参数",
+      "materials": [
+        "佐证材料"
+      ],
+      "consequence": "不满足将导致不予计分",
+      "pdf_pages": [
+        60
+      ],
+      "quote": "★标12项技术参数不接受负偏离",
+      "id": "AUTO-091",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        60
+      ],
+      "quote_candidate_pdf_pages": [
+        60
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "技术参数",
+      "requirement": "▲参数有正偏离须提供佐证材料",
+      "condition": "所有▲标重要技术参数",
+      "materials": [
+        "佐证材料"
+      ],
+      "consequence": "不满足将导致不予计分",
+      "pdf_pages": [
+        60
+      ],
+      "quote": "▲标8项为重要技术参数需在偏离表中逐项响应，正偏离须提供佐证材料方可加分。",
+      "id": "AUTO-092",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        60
+      ],
+      "quote_candidate_pdf_pages": [
+        60
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "技术参数",
+      "requirement": "提供合法来源渠道证明文件",
+      "condition": "所有产品",
+      "materials": [
+        "销售协议、代理协议、原厂授权等"
+      ],
+      "consequence": "不满足将导致不予计分",
+      "pdf_pages": [
+        70
+      ],
+      "quote": "产品的合法来源渠道证明文件（如：销售协议、代理协议、原厂授权等）",
+      "id": "AUTO-093",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        70
+      ],
+      "quote_candidate_pdf_pages": [
+        70
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "技术参数",
+      "requirement": "提供节能产品认证证书",
+      "condition": "涉及电脑、液晶显示器",
+      "materials": [
+        "认证证书"
+      ],
+      "consequence": "不满足将导致按无效投标处理",
+      "pdf_pages": [
+        70
+      ],
+      "quote": "采购清单中的涉及的电脑、液晶显示器为强制节能产品，投标人须提供国家确定的认证机构出具的、处于有效期内的节能产品认证证书",
+      "id": "AUTO-094",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        70
+      ],
+      "quote_candidate_pdf_pages": [
+        70
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "技术参数",
+      "requirement": "提供环境标志产品认证证书",
+      "condition": "产品为环境标志产品政府采购品目清单内",
+      "materials": [
+        "认证证书"
+      ],
+      "consequence": "不满足将导致不得分",
+      "pdf_pages": [
+        70
+      ],
+      "quote": "供应商所投产品为“环境标志产品政府采购品目清单”内的，提供该产品的中国环境标志产品认证证书",
+      "id": "AUTO-095",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        70
+      ],
+      "quote_candidate_pdf_pages": [
+        70
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "技术参数",
+      "requirement": "与一体机为同一品牌",
+      "condition": "白板软件及教学数据分析管理平台",
+      "materials": [],
+      "consequence": "不满足将导致投标无效",
+      "pdf_pages": [
+        64,
+        66
+      ],
+      "quote": "为保证软件稳定性，需与一体机为同一品牌。",
+      "id": "AUTO-096",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        64,
+        66
+      ],
+      "quote_candidate_pdf_pages": [
+        64,
+        66
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "技术参数",
+      "requirement": "提供技术指标偏离表",
+      "condition": "所有参数",
+      "materials": [
+        "第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等"
+      ],
+      "consequence": "不满足将导致不予计分",
+      "pdf_pages": [
+        70
+      ],
+      "quote": "佐证材料附于投标文件《技术指标偏离表》后，并按采购清单标明序号",
+      "id": "AUTO-097",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        70
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件",
+      "requirement": "提供营业执照等主体资格证明文件",
+      "condition": "投标人须提供",
+      "materials": [
+        "营业执照等主体资格证明文件"
+      ],
+      "consequence": "缺少视为无效文件",
+      "pdf_pages": [
+        80
+      ],
+      "quote": "营业执照等主体资格证明文件",
+      "id": "AUTO-098",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件",
+      "requirement": "提供财务状况报告",
+      "condition": "投标人须提供",
+      "materials": [
+        "财务状况报告"
+      ],
+      "consequence": "缺少视为无效文件",
+      "pdf_pages": [
+        80
+      ],
+      "quote": "财务状况报告",
+      "id": "AUTO-099",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件",
+      "requirement": "提供设备和专业技术能力承诺书",
+      "condition": "投标人须提供",
+      "materials": [
+        "设备和专业技术能力承诺书"
+      ],
+      "consequence": "缺少视为无效文件",
+      "pdf_pages": [
+        80
+      ],
+      "quote": "设备和专业技术能力承诺书",
+      "id": "AUTO-100",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        82
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件",
+      "requirement": "提供社保缴纳证明",
+      "condition": "投标人须提供",
+      "materials": [
+        "社保缴纳证明"
+      ],
+      "consequence": "缺少视为无效文件",
+      "pdf_pages": [
+        80
+      ],
+      "quote": "社保缴纳证明",
+      "id": "AUTO-101",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件",
+      "requirement": "提供税收缴纳证明",
+      "condition": "投标人须提供",
+      "materials": [
+        "税收缴纳证明"
+      ],
+      "consequence": "缺少视为无效文件",
+      "pdf_pages": [
+        80
+      ],
+      "quote": "税收缴纳证明",
+      "id": "AUTO-102",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件",
+      "requirement": "提供投标人书面声明函及信用查询记录",
+      "condition": "投标人须提供",
+      "materials": [
+        "投标人书面声明函及信用查询记录"
+      ],
+      "consequence": "缺少视为无效文件",
+      "pdf_pages": [
+        80
+      ],
+      "quote": "投标人书面声明函及信用查询记录",
+      "id": "AUTO-103",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件",
+      "requirement": "提供法定代表人授权委托书",
+      "condition": "法定代表人未亲自参加开标时须提供",
+      "materials": [
+        "法定代表人授权委托书"
+      ],
+      "consequence": "按无效处理",
+      "pdf_pages": [
+        83
+      ],
+      "quote": "法定代表人授权委托书",
+      "id": "AUTO-104",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        83
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82,
+        83
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格响应文件",
+      "requirement": "提供投标人企业关系关联承诺书",
+      "condition": "投标人须提供",
+      "materials": [
+        "投标人企业关系关联承诺书"
+      ],
+      "consequence": "按无效处理",
+      "pdf_pages": [
+        86
+      ],
+      "quote": "投标人企业关系关联承诺书",
+      "id": "AUTO-105",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        86
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82,
+        86
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "提供榆林市政府采购供应商信用承诺书",
+      "condition": "投标人须提供",
+      "materials": [
+        "榆林市政府采购供应商信用承诺书"
+      ],
+      "consequence": "按无效处理",
+      "pdf_pages": [
+        88
+      ],
+      "quote": "榆林市政府采购供应商信用承诺书",
+      "id": "AUTO-106",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        88
+      ],
+      "quote_candidate_pdf_pages": [
+        82
+      ],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "投标程序",
+      "requirement": "投标文件须按指定格式编制并逐页电子签章",
+      "condition": "投标人须按要求编制",
+      "materials": [
+        "资格响应文件"
+      ],
+      "consequence": "缺少视为无效文件",
+      "pdf_pages": [
+        82
+      ],
+      "quote": "资格响应文件编制说明",
+      "id": "AUTO-107",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        82
+      ],
+      "quote_candidate_pdf_pages": [
+        82
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格",
+      "requirement": "投标函声明已阅读并同意招标文件",
+      "condition": "适用所有投标人",
+      "materials": [],
+      "consequence": "不满足视为无效投标",
+      "pdf_pages": [
+        92
+      ],
+      "quote": "我方已详细阅读了招标文件，完全理解并同意招标文件的所有事项及内容。",
+      "id": "AUTO-108",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        92
+      ],
+      "quote_candidate_pdf_pages": [
+        92
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格",
+      "requirement": "按要求邮寄纸质及电子响应文件",
+      "condition": "投标截止时间前",
+      "materials": [
+        "纸质资格响应文件一式三份",
+        "纸质商务及技术响应文件一式三份",
+        "电子响应文件（U盘）一式三份"
+      ],
+      "consequence": "未按要求邮寄视为无效响应",
+      "pdf_pages": [
+        92
+      ],
+      "quote": "在投标截止时间前按招标文件要求邮寄纸质资格响应文件一式三份；纸质商务及技术响应文件一式三份；电子响应文件（U盘）一式三份。",
+      "id": "AUTO-109",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        92
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [
+        "quote超出提示60字限制"
+      ],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "质量安全责任承诺",
+      "condition": "投标人需签署",
+      "materials": [],
+      "consequence": "未签署责任由投标人自行承担",
+      "pdf_pages": [
+        99
+      ],
+      "quote": "我方投标产品的生产...均完全符合国家现行质量、安全、环保标准和要求。",
+      "id": "AUTO-110",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        99
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "拒绝商业贿赂承诺",
+      "condition": "投标人需签署",
+      "materials": [],
+      "consequence": "未签署责任由投标人自行承担",
+      "pdf_pages": [
+        100
+      ],
+      "quote": "我方在此庄严承诺：不向政府采购人...进行任何形式的商业贿赂。",
+      "id": "AUTO-111",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        100
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "电子与纸质文件一致承诺",
+      "condition": "投标人需签署",
+      "materials": [],
+      "consequence": "不一致导致的一切后果由我方承担",
+      "pdf_pages": [
+        101
+      ],
+      "quote": "我方在...所递交的电子投标文件与邮寄的纸质投标文件完全一致。",
+      "id": "AUTO-112",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        101
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "商务履约",
+      "requirement": "技术参数承诺",
+      "condition": "投标人需签署",
+      "materials": [],
+      "consequence": "承诺不实导致的一切后果由我方承担",
+      "pdf_pages": [
+        102
+      ],
+      "quote": "我方所供货物的★参数...项无负偏离；...项出现负偏离情况 ≤ ____ 项。",
+      "id": "AUTO-113",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        102
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "技术指标偏离表要求",
+      "condition": "按第四章采购清单逐条响应",
+      "materials": [
+        "★参数和▲标逐条响应"
+      ],
+      "consequence": "未逐条响应或缺项按无效投标处理",
+      "pdf_pages": [
+        97
+      ],
+      "quote": "技术指标偏离表应按照招标文件第四章“采购清单”要求，内容及顺序★参数和▲标逐条响应。",
+      "id": "AUTO-114",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        97
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "正偏离需提供佐证材料",
+      "condition": "出现正偏离",
+      "materials": [
+        "第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等"
+      ],
+      "consequence": "正偏离的需提供佐证材料予以证明，否则不予计分",
+      "pdf_pages": [
+        97
+      ],
+      "quote": "正偏离的需提供佐证材料予以证明，否则不予计分。",
+      "id": "AUTO-115",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        97
+      ],
+      "quote_candidate_pdf_pages": [
+        97
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "评分",
+      "requirement": "不接受负偏离",
+      "condition": "出现负偏离",
+      "materials": [],
+      "consequence": "按无效投标处理",
+      "pdf_pages": [
+        97
+      ],
+      "quote": "本项目技术参数不接受“负偏离”，出现负偏离的按无效投标处理。",
+      "id": "AUTO-116",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        97
+      ],
+      "quote_candidate_pdf_pages": [
+        97
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "证明材料",
+      "requirement": "附节能认证证书",
+      "condition": "投所投电脑、液晶显示器",
+      "materials": [
+        "节能认证证书"
+      ],
+      "consequence": "未附的按无效投标处理",
+      "pdf_pages": [
+        97
+      ],
+      "quote": "附所投电脑、液晶显示器的节能认证证书，未附的按无效投标处理。",
+      "id": "AUTO-117",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        97
+      ],
+      "quote_candidate_pdf_pages": [],
+      "quote_found_on_model_page": false,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格",
+      "requirement": "中小企业声明函",
+      "condition": "中小企业制造",
+      "materials": [
+        "中小企业声明函"
+      ],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        109
+      ],
+      "quote": "中小企业声明函（格式）",
+      "id": "AUTO-118",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        109
+      ],
+      "quote_candidate_pdf_pages": [
+        109
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格",
+      "requirement": "残疾人福利性单位声明函",
+      "condition": "残疾人福利性单位",
+      "materials": [
+        "残疾人福利性单位声明函"
+      ],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        111
+      ],
+      "quote": "残疾人福利性单位声明函（格式）",
+      "id": "AUTO-119",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        111
+      ],
+      "quote_candidate_pdf_pages": [
+        111
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "资格",
+      "requirement": "监狱企业证明函",
+      "condition": "监狱企业",
+      "materials": [
+        "监狱企业证明函"
+      ],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        112
+      ],
+      "quote": "监狱企业证明函",
+      "id": "AUTO-120",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        112
+      ],
+      "quote_candidate_pdf_pages": [
+        112
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    },
+    {
+      "category": "响应格式",
+      "requirement": "封袋正面标识式样",
+      "condition": "投标文件密封",
+      "materials": [],
+      "consequence": "不满足后果或评分",
+      "pdf_pages": [
+        114
+      ],
+      "quote": "第七章 封袋正面标识式样",
+      "id": "AUTO-121",
+      "source_id": "shaanxi-equipment",
+      "model_pdf_pages": [
+        114
+      ],
+      "quote_candidate_pdf_pages": [
+        114
+      ],
+      "quote_found_on_model_page": true,
+      "schema_warnings": [],
+      "review_status": "待复核模型草稿",
+      "supplier_response": "",
+      "supplier_evidence": "",
+      "compliance_status": "尚未核验"
+    }
+  ],
+  "materials": [
+    {
+      "id": "MAT-AUTO-001",
+      "name": "信用承诺书",
+      "requirement_id": "AUTO-003",
+      "source_id": "henan-software",
+      "condition": "投标人可提供书面承诺书",
+      "model_pdf_pages": [
+        8,
+        13,
+        14
+      ],
+      "quote_candidate_pdf_pages": [
+        8,
+        13
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-002",
+      "name": "CA数字证书",
+      "requirement_id": "AUTO-004",
+      "source_id": "henan-software",
+      "condition": "需CA数字证书",
+      "model_pdf_pages": [
+        5,
+        9
+      ],
+      "quote_candidate_pdf_pages": [
+        5,
+        9
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-003",
+      "name": "*.XYTF格式",
+      "requirement_id": "AUTO-005",
+      "source_id": "henan-software",
+      "condition": "加密的电子投标文件",
+      "model_pdf_pages": [
+        5,
+        14
+      ],
+      "quote_candidate_pdf_pages": [
+        14
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-004",
+      "name": "查询网页截图",
+      "requirement_id": "AUTO-009",
+      "source_id": "henan-software",
+      "condition": "查询截止至投标截止之日止",
+      "model_pdf_pages": [
+        8
+      ],
+      "quote_candidate_pdf_pages": [
+        8,
+        13
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-005",
+      "name": "*.XYTF格式",
+      "requirement_id": "AUTO-010",
+      "source_id": "henan-software",
+      "condition": "格式为*.XYTF",
+      "model_pdf_pages": [
+        5,
+        14
+      ],
+      "quote_candidate_pdf_pages": [
+        5
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-006",
+      "name": "相关证件影印件",
+      "requirement_id": "AUTO-011",
+      "source_id": "henan-software",
+      "condition": "未通过资格审查视为未通过",
+      "model_pdf_pages": [
+        25
+      ],
+      "quote_candidate_pdf_pages": [
+        25
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-007",
+      "name": "中小企业声明函",
+      "requirement_id": "AUTO-012",
+      "source_id": "henan-software",
+      "condition": "需提供相关证明文件",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-008",
+      "name": "企业产品明细表",
+      "requirement_id": "AUTO-012",
+      "source_id": "henan-software",
+      "condition": "需提供相关证明文件",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-009",
+      "name": "省级以上监狱管理局证明",
+      "requirement_id": "AUTO-012",
+      "source_id": "henan-software",
+      "condition": "需提供相关证明文件",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-010",
+      "name": "信阳市投标文件制作工具软件",
+      "requirement_id": "AUTO-013",
+      "source_id": "henan-software",
+      "condition": "必须使用指定工具软件",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-011",
+      "name": "法定代表人签字",
+      "requirement_id": "AUTO-015",
+      "source_id": "henan-software",
+      "condition": "委托代理人需附授权委托书",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        20
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-012",
+      "name": "单位公章",
+      "requirement_id": "AUTO-015",
+      "source_id": "henan-software",
+      "condition": "委托代理人需附授权委托书",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        20
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-013",
+      "name": "授权委托书",
+      "requirement_id": "AUTO-015",
+      "source_id": "henan-software",
+      "condition": "委托代理人需附授权委托书",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        20
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-014",
+      "name": "投标人CA数字证书",
+      "requirement_id": "AUTO-017",
+      "source_id": "henan-software",
+      "condition": "必须使用投标人CA数字证书",
+      "model_pdf_pages": [
+        20
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-015",
+      "name": "不见面开标大厅网址",
+      "requirement_id": "AUTO-018",
+      "source_id": "henan-software",
+      "condition": "无需到现场参加开标会议",
+      "model_pdf_pages": [
+        20
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-016",
+      "name": "法定代表人身份证复印件",
+      "requirement_id": "AUTO-021",
+      "source_id": "henan-software",
+      "condition": "适用于无委托代理人或需委托代理人的情况",
+      "model_pdf_pages": [
+        46,
+        47
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-017",
+      "name": "授权委托书",
+      "requirement_id": "AUTO-021",
+      "source_id": "henan-software",
+      "condition": "适用于无委托代理人或需委托代理人的情况",
+      "model_pdf_pages": [
+        46,
+        47
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-018",
+      "name": "基本情况表",
+      "requirement_id": "AUTO-022",
+      "source_id": "henan-software",
+      "condition": "投标人须提供",
+      "model_pdf_pages": [
+        54
+      ],
+      "quote_candidate_pdf_pages": [
+        43,
+        54
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-019",
+      "name": "信用承诺函",
+      "requirement_id": "AUTO-022",
+      "source_id": "henan-software",
+      "condition": "投标人须提供",
+      "model_pdf_pages": [
+        54
+      ],
+      "quote_candidate_pdf_pages": [
+        43,
+        54
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-020",
+      "name": "HIS系统",
+      "requirement_id": "AUTO-024",
+      "source_id": "henan-software",
+      "condition": "必须实现",
+      "model_pdf_pages": [
+        40
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-021",
+      "name": "医护工作站",
+      "requirement_id": "AUTO-024",
+      "source_id": "henan-software",
+      "condition": "必须实现",
+      "model_pdf_pages": [
+        40
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-022",
+      "name": "软硬件集成",
+      "requirement_id": "AUTO-026",
+      "source_id": "henan-software",
+      "condition": "乙方需提供",
+      "model_pdf_pages": [
+        41
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-023",
+      "name": "系统联调",
+      "requirement_id": "AUTO-026",
+      "source_id": "henan-software",
+      "condition": "乙方需提供",
+      "model_pdf_pages": [
+        41
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-024",
+      "name": "分项报价一览表",
+      "requirement_id": "AUTO-028",
+      "source_id": "henan-software",
+      "condition": "投标文件要求",
+      "model_pdf_pages": [
+        48
+      ],
+      "quote_candidate_pdf_pages": [
+        43,
+        48,
+        49
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-025",
+      "name": "技术偏差表",
+      "requirement_id": "AUTO-029",
+      "source_id": "henan-software",
+      "condition": "投标文件要求",
+      "model_pdf_pages": [
+        51
+      ],
+      "quote_candidate_pdf_pages": [
+        43,
+        50,
+        51
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-026",
+      "name": "小型、微型企业产品明细表",
+      "requirement_id": "AUTO-030",
+      "source_id": "henan-software",
+      "condition": "适用中小企业",
+      "model_pdf_pages": [
+        49
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-027",
+      "name": "企业法人提供有效的营业执照副本扫描件（附2023年企业年度报告书扫描件加盖公章）",
+      "requirement_id": "AUTO-042",
+      "source_id": "shaanxi-equipment",
+      "condition": "企业法人或其他组织或自然人",
+      "model_pdf_pages": [
+        4
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-028",
+      "name": "2023年度财务审计报告扫描件",
+      "requirement_id": "AUTO-043",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人",
+      "model_pdf_pages": [
+        4
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-029",
+      "name": "社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明材料扫描件",
+      "requirement_id": "AUTO-044",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人",
+      "model_pdf_pages": [
+        5
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-030",
+      "name": "2024年1-6月内至少1个季度纳税证明或完税证明件扫描件",
+      "requirement_id": "AUTO-045",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人",
+      "model_pdf_pages": [
+        5
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-031",
+      "name": "信用中国网站失信被执行人、重大税收违法案件当事人名单查询",
+      "requirement_id": "AUTO-046",
+      "source_id": "shaanxi-equipment",
+      "condition": "参加本次政府采购活动前3年内",
+      "model_pdf_pages": [
+        5
+      ],
+      "quote_candidate_pdf_pages": [
+        5
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-032",
+      "name": "带有麦克风和摄像头的笔记本电脑",
+      "requirement_id": "AUTO-049",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人需使用数字认证证书（CA锁）",
+      "model_pdf_pages": [
+        7
+      ],
+      "quote_candidate_pdf_pages": [
+        7
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-033",
+      "name": "营业执照副本及2023年企业年度报告书",
+      "requirement_id": "AUTO-051",
+      "source_id": "shaanxi-equipment",
+      "condition": "企业法人需提供2023年企业年度报告书",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-034",
+      "name": "2023年度财务审计报告或银行出具的开标时间前三个月内资信证明",
+      "requirement_id": "AUTO-052",
+      "source_id": "shaanxi-equipment",
+      "condition": "需提供2023年度财务审计报告或银行资信证明",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-035",
+      "name": "具有履行合同所必需的设备和专业技术能力的承诺书",
+      "requirement_id": "AUTO-053",
+      "source_id": "shaanxi-equipment",
+      "condition": "格式自拟",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        19
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-036",
+      "name": "社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明",
+      "requirement_id": "AUTO-054",
+      "source_id": "shaanxi-equipment",
+      "condition": "需提供2024年5、6、7月内至少1个月社保缴费证明",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        19,
+        35
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-037",
+      "name": "2024年1-6月内至少1个季度的纳税证明或完税证明",
+      "requirement_id": "AUTO-055",
+      "source_id": "shaanxi-equipment",
+      "condition": "需提供2024年1-6月内至少1个季度的纳税证明或完税证明",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        19,
+        35
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-038",
+      "name": "投标人书面声明函及信用查询记录扫描件加盖企业公章",
+      "requirement_id": "AUTO-056",
+      "source_id": "shaanxi-equipment",
+      "condition": "近三年内无重大违纪及失信记录",
+      "model_pdf_pages": [
+        19,
+        20
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-039",
+      "name": "法定代表人身份证扫描件或被授权人身份证及法定代表人授权委托书",
+      "requirement_id": "AUTO-057",
+      "source_id": "shaanxi-equipment",
+      "condition": "法定代表人或被授权人需提供身份证及授权委托书",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-040",
+      "name": "榆林市政府采购供应商信用承诺书及网上上报截图扫描件加盖公章",
+      "requirement_id": "AUTO-058",
+      "source_id": "shaanxi-equipment",
+      "condition": "需在信用中国（陕西榆林）网站注册登录并自主上报",
+      "model_pdf_pages": [
+        20
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-041",
+      "name": "投标人企业关系关联承诺书",
+      "requirement_id": "AUTO-059",
+      "source_id": "shaanxi-equipment",
+      "condition": "单位负责人为同一人或存在直接控股、管理关系的不同单位不得同时投标",
+      "model_pdf_pages": [
+        20
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-042",
+      "name": "电子响应文件",
+      "requirement_id": "AUTO-060",
+      "source_id": "shaanxi-equipment",
+      "condition": "需使用指定软件编制",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [
+        19
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-043",
+      "name": "CA锁",
+      "requirement_id": "AUTO-061",
+      "source_id": "shaanxi-equipment",
+      "condition": "需在规定时间内购买",
+      "model_pdf_pages": [
+        19
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-044",
+      "name": "电子响应文件及纸质响应文件",
+      "requirement_id": "AUTO-062",
+      "source_id": "shaanxi-equipment",
+      "condition": "需在截止时间前递交",
+      "model_pdf_pages": [
+        21,
+        22
+      ],
+      "quote_candidate_pdf_pages": [
+        22
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-045",
+      "name": "补充修改后的响应文件",
+      "requirement_id": "AUTO-063",
+      "source_id": "shaanxi-equipment",
+      "condition": "在截止时间前可进行",
+      "model_pdf_pages": [
+        21
+      ],
+      "quote_candidate_pdf_pages": [
+        23
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-046",
+      "name": "分项报价表",
+      "requirement_id": "AUTO-064",
+      "source_id": "shaanxi-equipment",
+      "condition": "需按要求填写",
+      "model_pdf_pages": [
+        21
+      ],
+      "quote_candidate_pdf_pages": [
+        21
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-047",
+      "name": "信用承诺书",
+      "requirement_id": "AUTO-065",
+      "source_id": "shaanxi-equipment",
+      "condition": "本项目信用承诺书代替",
+      "model_pdf_pages": [
+        21
+      ],
+      "quote_candidate_pdf_pages": [
+        21
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-048",
+      "name": "加盖公章或签字",
+      "requirement_id": "AUTO-066",
+      "source_id": "shaanxi-equipment",
+      "condition": "需加盖公章或签字",
+      "model_pdf_pages": [
+        21
+      ],
+      "quote_candidate_pdf_pages": [
+        21
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-049",
+      "name": "纸质投标文件及电子响应文件",
+      "requirement_id": "AUTO-067",
+      "source_id": "shaanxi-equipment",
+      "condition": "需按要求封装",
+      "model_pdf_pages": [
+        22
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-050",
+      "name": "电子响应文件",
+      "requirement_id": "AUTO-068",
+      "source_id": "shaanxi-equipment",
+      "condition": "需在规定时间地点开标",
+      "model_pdf_pages": [
+        23,
+        24
+      ],
+      "quote_candidate_pdf_pages": [
+        24
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-051",
+      "name": "资格证明文件",
+      "requirement_id": "AUTO-069",
+      "source_id": "shaanxi-equipment",
+      "condition": "资审小组进行审查",
+      "model_pdf_pages": [
+        24
+      ],
+      "quote_candidate_pdf_pages": [
+        24
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-052",
+      "name": "评标报告",
+      "requirement_id": "AUTO-070",
+      "source_id": "shaanxi-equipment",
+      "condition": "采用综合评分法",
+      "model_pdf_pages": [
+        25,
+        26
+      ],
+      "quote_candidate_pdf_pages": [
+        27,
+        34
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-053",
+      "name": "中标通知书及政府采购合同",
+      "requirement_id": "AUTO-071",
+      "source_id": "shaanxi-equipment",
+      "condition": "评标结束后",
+      "model_pdf_pages": [
+        28,
+        29
+      ],
+      "quote_candidate_pdf_pages": [
+        31
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-054",
+      "name": "评审报告",
+      "requirement_id": "AUTO-072",
+      "source_id": "shaanxi-equipment",
+      "condition": "满足全部实质性要求",
+      "model_pdf_pages": [
+        27
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-055",
+      "name": "中小企业声明函",
+      "requirement_id": "AUTO-073",
+      "source_id": "shaanxi-equipment",
+      "condition": "符合中小企业划分标准",
+      "model_pdf_pages": [
+        26
+      ],
+      "quote_candidate_pdf_pages": [
+        29
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-056",
+      "name": "废标公告",
+      "requirement_id": "AUTO-074",
+      "source_id": "shaanxi-equipment",
+      "condition": "出现特定情形",
+      "model_pdf_pages": [
+        30
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-057",
+      "name": "佐证材料",
+      "requirement_id": "AUTO-091",
+      "source_id": "shaanxi-equipment",
+      "condition": "所有★标技术参数",
+      "model_pdf_pages": [
+        60
+      ],
+      "quote_candidate_pdf_pages": [
+        60
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-058",
+      "name": "佐证材料",
+      "requirement_id": "AUTO-092",
+      "source_id": "shaanxi-equipment",
+      "condition": "所有▲标重要技术参数",
+      "model_pdf_pages": [
+        60
+      ],
+      "quote_candidate_pdf_pages": [
+        60
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-059",
+      "name": "销售协议、代理协议、原厂授权等",
+      "requirement_id": "AUTO-093",
+      "source_id": "shaanxi-equipment",
+      "condition": "所有产品",
+      "model_pdf_pages": [
+        70
+      ],
+      "quote_candidate_pdf_pages": [
+        70
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-060",
+      "name": "认证证书",
+      "requirement_id": "AUTO-094",
+      "source_id": "shaanxi-equipment",
+      "condition": "涉及电脑、液晶显示器",
+      "model_pdf_pages": [
+        70
+      ],
+      "quote_candidate_pdf_pages": [
+        70
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-061",
+      "name": "认证证书",
+      "requirement_id": "AUTO-095",
+      "source_id": "shaanxi-equipment",
+      "condition": "产品为环境标志产品政府采购品目清单内",
+      "model_pdf_pages": [
+        70
+      ],
+      "quote_candidate_pdf_pages": [
+        70
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-062",
+      "name": "第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等",
+      "requirement_id": "AUTO-097",
+      "source_id": "shaanxi-equipment",
+      "condition": "所有参数",
+      "model_pdf_pages": [
+        70
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-063",
+      "name": "营业执照等主体资格证明文件",
+      "requirement_id": "AUTO-098",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人须提供",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-064",
+      "name": "财务状况报告",
+      "requirement_id": "AUTO-099",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人须提供",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-065",
+      "name": "设备和专业技术能力承诺书",
+      "requirement_id": "AUTO-100",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人须提供",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        82
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-066",
+      "name": "社保缴纳证明",
+      "requirement_id": "AUTO-101",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人须提供",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-067",
+      "name": "税收缴纳证明",
+      "requirement_id": "AUTO-102",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人须提供",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-068",
+      "name": "投标人书面声明函及信用查询记录",
+      "requirement_id": "AUTO-103",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人须提供",
+      "model_pdf_pages": [
+        80
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-069",
+      "name": "法定代表人授权委托书",
+      "requirement_id": "AUTO-104",
+      "source_id": "shaanxi-equipment",
+      "condition": "法定代表人未亲自参加开标时须提供",
+      "model_pdf_pages": [
+        83
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82,
+        83
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-070",
+      "name": "投标人企业关系关联承诺书",
+      "requirement_id": "AUTO-105",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人须提供",
+      "model_pdf_pages": [
+        86
+      ],
+      "quote_candidate_pdf_pages": [
+        81,
+        82,
+        86
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-071",
+      "name": "榆林市政府采购供应商信用承诺书",
+      "requirement_id": "AUTO-106",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人须提供",
+      "model_pdf_pages": [
+        88
+      ],
+      "quote_candidate_pdf_pages": [
+        82
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-072",
+      "name": "资格响应文件",
+      "requirement_id": "AUTO-107",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标人须按要求编制",
+      "model_pdf_pages": [
+        82
+      ],
+      "quote_candidate_pdf_pages": [
+        82
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-073",
+      "name": "纸质资格响应文件一式三份",
+      "requirement_id": "AUTO-109",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标截止时间前",
+      "model_pdf_pages": [
+        92
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-074",
+      "name": "纸质商务及技术响应文件一式三份",
+      "requirement_id": "AUTO-109",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标截止时间前",
+      "model_pdf_pages": [
+        92
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-075",
+      "name": "电子响应文件（U盘）一式三份",
+      "requirement_id": "AUTO-109",
+      "source_id": "shaanxi-equipment",
+      "condition": "投标截止时间前",
+      "model_pdf_pages": [
+        92
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-076",
+      "name": "★参数和▲标逐条响应",
+      "requirement_id": "AUTO-114",
+      "source_id": "shaanxi-equipment",
+      "condition": "按第四章采购清单逐条响应",
+      "model_pdf_pages": [
+        97
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-077",
+      "name": "第三方检测报告、厂家检验报告、产品彩页或说明书、官网功能截图等",
+      "requirement_id": "AUTO-115",
+      "source_id": "shaanxi-equipment",
+      "condition": "出现正偏离",
+      "model_pdf_pages": [
+        97
+      ],
+      "quote_candidate_pdf_pages": [
+        97
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-078",
+      "name": "节能认证证书",
+      "requirement_id": "AUTO-117",
+      "source_id": "shaanxi-equipment",
+      "condition": "投所投电脑、液晶显示器",
+      "model_pdf_pages": [
+        97
+      ],
+      "quote_candidate_pdf_pages": [],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-079",
+      "name": "中小企业声明函",
+      "requirement_id": "AUTO-118",
+      "source_id": "shaanxi-equipment",
+      "condition": "中小企业制造",
+      "model_pdf_pages": [
+        109
+      ],
+      "quote_candidate_pdf_pages": [
+        109
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-080",
+      "name": "残疾人福利性单位声明函",
+      "requirement_id": "AUTO-119",
+      "source_id": "shaanxi-equipment",
+      "condition": "残疾人福利性单位",
+      "model_pdf_pages": [
+        111
+      ],
+      "quote_candidate_pdf_pages": [
+        111
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    },
+    {
+      "id": "MAT-AUTO-081",
+      "name": "监狱企业证明函",
+      "requirement_id": "AUTO-120",
+      "source_id": "shaanxi-equipment",
+      "condition": "监狱企业",
+      "model_pdf_pages": [
+        112
+      ],
+      "quote_candidate_pdf_pages": [
+        112
+      ],
+      "supplier_file": "",
+      "status": "未提供真实企业材料，尚未核验"
+    }
+  ]
+}

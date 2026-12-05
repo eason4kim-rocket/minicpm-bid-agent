@@ -1,0 +1,337 @@
+{
+  "image_id": "shaanxi-equipment_page_030",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_030",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 29
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        191,
+        158,
+        1009,
+        195
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "评标结果汇总完成后，除下列情形外，任何人不得修改评标结果：",
+      "raw_content": "评标结果汇总完成后，除下列情形外，任何人不得修改评标结果：",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        206,
+        208,
+        544,
+        244
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "(1) 分值汇总计算错误的；",
+      "raw_content": "(1) 分值汇总计算错误的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        205,
+        258,
+        657,
+        294
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "(2) 分项评分超出评分标准范围的；",
+      "raw_content": "(2) 分项评分超出评分标准范围的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        206,
+        308,
+        855,
+        345
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "(3) 评标委员会成员对客观评审因素评分不一致的；",
+      "raw_content": "(3) 评标委员会成员对客观评审因素评分不一致的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        207,
+        358,
+        742,
+        394
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "（4）经评标委员会认定评分畸高、畸低的。",
+      "raw_content": "（4）经评标委员会认定评分畸高、畸低的。",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        134,
+        409,
+        1053,
+        595
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "评标报告签署前，经复核发现存在以上情形之一的，评标委员会应当当场修改评标结果，并在评标报告中记载；评标报告签署后，采购人或者采购代理机构发现存在以上情形之一的，应当组织原评标委员会进行重新评审，重新评审改变评标结果的，书面报告本级财政部门。",
+      "raw_content": "评标报告签署前，经复核发现存在以上情形之一的，评标委员会应当当场修改评标结果，并在评标报告中记载；评标报告签署后，采购人或者采购代理机构发现存在以上情形之一的，应当组织原评标委员会进行重新评审，重新评审改变评标结果的，书面报告本级财政部门。",
+      "inline_formula_mixed": false,
+      "output_token_count": 62
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        190,
+        608,
+        940,
+        645
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "7.7 有下列情形之一的，视为投标人串通投标，其投标无效：",
+      "raw_content": "7.7 有下列情形之一的，视为投标人串通投标，其投标无效：",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        204,
+        658,
+        885,
+        694
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "(1) 不同投标人的投标文件由同一单位或者个人编制；",
+      "raw_content": "(1) 不同投标人的投标文件由同一单位或者个人编制；",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        205,
+        708,
+        800,
+        744
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "(2) 不同投标人的投标文件由同一台电脑编制；",
+      "raw_content": "(2) 不同投标人的投标文件由同一台电脑编制；",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        206,
+        758,
+        884,
+        794
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "(3) 不同投标人委托同一单位或者个人办理投标事宜；",
+      "raw_content": "(3) 不同投标人委托同一单位或者个人办理投标事宜；",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        135,
+        808,
+        1051,
+        894
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "（4）不同投标人的投标文件载明的项目管理成员或者联系人员为同一人；",
+      "raw_content": "（4）不同投标人的投标文件载明的项目管理成员或者联系人员为同一人；",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        204,
+        908,
+        1025,
+        945
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "(5) 不同投标人的投标文件异常一致或者投标报价呈规律性差异；",
+      "raw_content": "(5) 不同投标人的投标文件异常一致或者投标报价呈规律性差异；",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        205,
+        951,
+        685,
+        985
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "(6) 不同投标人的投标文件相互混装；",
+      "raw_content": "(6) 不同投标人的投标文件相互混装；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        205,
+        991,
+        853,
+        1026
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "(7) 政府采购法律法规及招标文件规定的其他情形。",
+      "raw_content": "(7) 政府采购法律法规及招标文件规定的其他情形。",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "paragraph_title",
+      "order": 15,
+      "bbox": [
+        558,
+        1036,
+        695,
+        1072
+      ],
+      "crop_filename": "015_paragraph_title.png",
+      "status": "ok",
+      "content": "八、中标",
+      "raw_content": "八、中标",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        136,
+        1089,
+        1049,
+        1175
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "8.1 府谷县政府投资和采购服务中心在评标工作结束后 2 个工作日内将评标报告送采购人。",
+      "raw_content": "8.1 府谷县政府投资和采购服务中心在评标工作结束后 2 个工作日内将评标报告送采购人。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        137,
+        1190,
+        1051,
+        1376
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "8.2 采购人在收到评标报告之日起 5 个工作日内，在评标报告确定的中标候选人名单中按顺序确定中标人。采购人在收到评标报告 5 个工作日内未按评标报告推荐的中标候选人顺序确定中标人，又不能说明合法理由的，视同按评标报告推荐的顺序确定排名第一的中标候选人为中标人。",
+      "raw_content": "8.2 采购人在收到评标报告之日起 5 个工作日内，在评标报告确定的中标候选人名单中按顺序确定中标人。采购人在收到评标报告 5 个工作日内未按评标报告推荐的中标候选人顺序确定中标人，又不能说明合法理由的，视同按评标报告推荐的顺序确定排名第一的中标候选人为中标人。",
+      "inline_formula_mixed": false,
+      "output_token_count": 73
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        137,
+        1390,
+        1052,
+        1526
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "8.3 府谷县政府投资和采购服务中心将在中标人确定之日起2个工作日内，在【陕西省政府采购网（www.ccgp-shaanxi.gov.cn）】、【全国公共资源交易平台（陕西省）（http://www.sxggzyjy.cn/）】上公告中标结果。",
+      "raw_content": "8.3 府谷县政府投资和采购服务中心将在中标人确定之日起2个工作日内，在【陕西省政府采购网（www.ccgp-shaanxi.gov.cn）】、【全国公共资源交易平台（陕西省）（http://www.sxggzyjy.cn/）】上公告中标结果。",
+      "inline_formula_mixed": false,
+      "output_token_count": 64
+    },
+    {
+      "label": "number",
+      "order": 19,
+      "bbox": [
+        520,
+        1562,
+        670,
+        1586
+      ],
+      "crop_filename": "019_number.png",
+      "status": "ok",
+      "content": "第28页 共113页",
+      "raw_content": "第28页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "评标结果汇总完成后，除下列情形外，任何人不得修改评标结果：\n\n(1) 分值汇总计算错误的；\n\n(2) 分项评分超出评分标准范围的；\n\n(3) 评标委员会成员对客观评审因素评分不一致的；\n\n（4）经评标委员会认定评分畸高、畸低的。\n\n评标报告签署前，经复核发现存在以上情形之一的，评标委员会应当当场修改评标结果，并在评标报告中记载；评标报告签署后，采购人或者采购代理机构发现存在以上情形之一的，应当组织原评标委员会进行重新评审，重新评审改变评标结果的，书面报告本级财政部门。\n\n7.7 有下列情形之一的，视为投标人串通投标，其投标无效：\n\n(1) 不同投标人的投标文件由同一单位或者个人编制；\n\n(2) 不同投标人的投标文件由同一台电脑编制；\n\n(3) 不同投标人委托同一单位或者个人办理投标事宜；\n\n（4）不同投标人的投标文件载明的项目管理成员或者联系人员为同一人；\n\n(5) 不同投标人的投标文件异常一致或者投标报价呈规律性差异；\n\n(6) 不同投标人的投标文件相互混装；\n\n(7) 政府采购法律法规及招标文件规定的其他情形。\n\n## 八、中标\n\n8.1 府谷县政府投资和采购服务中心在评标工作结束后 2 个工作日内将评标报告送采购人。\n\n8.2 采购人在收到评标报告之日起 5 个工作日内，在评标报告确定的中标候选人名单中按顺序确定中标人。采购人在收到评标报告 5 个工作日内未按评标报告推荐的中标候选人顺序确定中标人，又不能说明合法理由的，视同按评标报告推荐的顺序确定排名第一的中标候选人为中标人。\n\n8.3 府谷县政府投资和采购服务中心将在中标人确定之日起2个工作日内，在【陕西省政府采购网（www.ccgp-shaanxi.gov.cn）】、【全国公共资源交易平台（陕西省）（http://www.sxggzyjy.cn/）】上公告中标结果。",
+  "result_stage": "infer_final"
+}

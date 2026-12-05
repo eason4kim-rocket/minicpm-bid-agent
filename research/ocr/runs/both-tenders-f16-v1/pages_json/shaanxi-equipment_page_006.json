@@ -1,0 +1,330 @@
+{
+  "metadata": {
+    "page_index": 5
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "2、获取方式：登录全国公共资源交易平台（陕西省·榆林市）（www.sxggzyjy.cn）使用数字认证证书（CA锁）报名后自行下载招标文件。\n\n售价：免费\n\n备注：投标人可登录全国公共资源交易中心平台（陕西省·榆林市）（http://www.sxggzyjy.cn/），选择“电子交易平台-陕西政府采购交易系统-企业端”进行登录，登录后选择“交易乙方”身份进入投标人界面后，选择有意向的项目点击“我要投标”，参与投标活动。然后即可在『我的项目』中点击“项目流程>交易文件下载”免费下载电子招标文件。\n\n## 四、投标文件递交截止时间、开标时间和地点\n\n1、投标文件递交截止时间、开标时间：2024年7月17日上午9时30分\n\n2、投标文件递交地点：网上递交\n\n电子投标文件（*.SXSTF）可于投标文件递交截止时间前任意时段登录全国公共资源交易平台（陕西省·榆林市）网站进行递交，逾期系统将拒绝接收。\n\n4、开标地点：榆林市公共资源交易中心十楼开标6室\n\n5、开标形式：本项目采用不见面开标方式：（1）投标人应在投标文件递交截止时间前通过全国公共资源交易平台（陕西省.榆林市）（http://yl.sxggzyjy.cn/）在线递交投标文件并完成在线签到；（2）电子投标文件解密时间为发出解密指令后30分钟内完成；（3）开标地点：招标人在全国公共资源交易平台（陕西省.榆林市）榆林市不见面开标大厅进行公开开标，所有投标人均应当准时在线参加开标。\n\n## 五、公告期限\n\n本公告在《陕西省政府采购网》《陕西省公共资源交易平台》媒介发布，自本公告发布之日起5个工作日。\n\n## 六、其他补充事宜"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          116
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            116
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          137,
+          160,
+          1053,
+          292
+        ],
+        "regions": [
+          [
+            137,
+            160,
+            1053,
+            292
+          ]
+        ],
+        "content": "2、获取方式：登录全国公共资源交易平台（陕西省·榆林市）（www.sxggzyjy.cn）使用数字认证证书（CA锁）报名后自行下载招标文件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          207,
+          309,
+          359,
+          343
+        ],
+        "regions": [
+          [
+            207,
+            309,
+            359,
+            343
+          ]
+        ],
+        "content": "售价：免费",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          134,
+          359,
+          1054,
+          596
+        ],
+        "regions": [
+          [
+            134,
+            359,
+            1054,
+            596
+          ]
+        ],
+        "content": "备注：投标人可登录全国公共资源交易中心平台（陕西省·榆林市）（http://www.sxggzyjy.cn/），选择“电子交易平台-陕西政府采购交易系统-企业端”进行登录，登录后选择“交易乙方”身份进入投标人界面后，选择有意向的项目点击“我要投标”，参与投标活动。然后即可在『我的项目』中点击“项目流程>交易文件下载”免费下载电子招标文件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "paragraph_title",
+        "bbox": [
+          192,
+          610,
+          697,
+          642
+        ],
+        "regions": [
+          [
+            192,
+            610,
+            697,
+            642
+          ]
+        ],
+        "content": "四、投标文件递交截止时间、开标时间和地点",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          191,
+          659,
+          1028,
+          693
+        ],
+        "regions": [
+          [
+            191,
+            659,
+            1028,
+            693
+          ]
+        ],
+        "content": "1、投标文件递交截止时间、开标时间：2024年7月17日上午9时30分",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          190,
+          709,
+          613,
+          743
+        ],
+        "regions": [
+          [
+            190,
+            709,
+            613,
+            743
+          ]
+        ],
+        "content": "2、投标文件递交地点：网上递交",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          135,
+          760,
+          1053,
+          894
+        ],
+        "regions": [
+          [
+            135,
+            760,
+            1053,
+            894
+          ]
+        ],
+        "content": "电子投标文件（*.SXSTF）可于投标文件递交截止时间前任意时段登录全国公共资源交易平台（陕西省·榆林市）网站进行递交，逾期系统将拒绝接收。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          190,
+          910,
+          868,
+          944
+        ],
+        "regions": [
+          [
+            190,
+            910,
+            868,
+            944
+          ]
+        ],
+        "content": "4、开标地点：榆林市公共资源交易中心十楼开标6室",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          134,
+          958,
+          1055,
+          1245
+        ],
+        "regions": [
+          [
+            134,
+            958,
+            1055,
+            1245
+          ]
+        ],
+        "content": "5、开标形式：本项目采用不见面开标方式：（1）投标人应在投标文件递交截止时间前通过全国公共资源交易平台（陕西省.榆林市）（http://yl.sxggzyjy.cn/）在线递交投标文件并完成在线签到；（2）电子投标文件解密时间为发出解密指令后30分钟内完成；（3）开标地点：招标人在全国公共资源交易平台（陕西省.榆林市）榆林市不见面开标大厅进行公开开标，所有投标人均应当准时在线参加开标。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "paragraph_title",
+        "bbox": [
+          195,
+          1261,
+          356,
+          1292
+        ],
+        "regions": [
+          [
+            195,
+            1261,
+            356,
+            1292
+          ]
+        ],
+        "content": "五、公告期限",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          134,
+          1310,
+          1052,
+          1395
+        ],
+        "regions": [
+          [
+            134,
+            1310,
+            1052,
+            1395
+          ]
+        ],
+        "content": "本公告在《陕西省政府采购网》《陕西省公共资源交易平台》媒介发布，自本公告发布之日起5个工作日。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "paragraph_title",
+        "bbox": [
+          194,
+          1411,
+          404,
+          1442
+        ],
+        "regions": [
+          [
+            194,
+            1411,
+            404,
+            1442
+          ]
+        ],
+        "content": "六、其他补充事宜",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "number",
+        "bbox": [
+          520,
+          1562,
+          660,
+          1585
+        ],
+        "regions": [
+          [
+            520,
+            1562,
+            660,
+            1585
+          ]
+        ],
+        "content": "第4页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5401,
+    "completion_tokens": 406,
+    "total_tokens": 5807
+  }
+}

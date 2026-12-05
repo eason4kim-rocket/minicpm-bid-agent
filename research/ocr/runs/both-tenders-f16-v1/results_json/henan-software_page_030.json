@@ -1,0 +1,417 @@
+{
+  "image_id": "henan-software_page_030",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_030",
+    "original_stem": "henan-software",
+    "page_index": 29
+  },
+  "crop_blocks": [
+    {
+      "label": "doc_title",
+      "order": 0,
+      "bbox": [
+        369,
+        143,
+        827,
+        183
+      ],
+      "crop_filename": "000_doc_title.png",
+      "status": "ok",
+      "content": "第四章 合同主要条款及格式",
+      "raw_content": "第四章 合同主要条款及格式",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "doc_title",
+      "order": 1,
+      "bbox": [
+        336,
+        195,
+        852,
+        222
+      ],
+      "crop_filename": "001_doc_title.png",
+      "status": "ok",
+      "content": "（本合同仅供参考，以采购人和中标人实际签订为准）",
+      "raw_content": "（本合同仅供参考，以采购人和中标人实际签订为准）",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        183,
+        242,
+        286,
+        269
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "甲方：",
+      "raw_content": "甲方：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        183,
+        284,
+        287,
+        310
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "乙方：",
+      "raw_content": "乙方：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        324,
+        1053,
+        511
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "____根据____的批复，组织对____进行公开招标，采购项目编号（____），于____年____月____日通过公开招标，确定乙方为____的中标人。为了保护供需各方合法权益，根据《中华人民共和国政府采购法》、《中华人民共和国民法典》等相关法律、法规的规定，并严格遵循政府采购项目采购文件的相关规定，经甲乙双方协商一致，订立本合同。",
+      "raw_content": "____根据____的批复，组织对____进行公开招标，采购项目编号（____），于____年____月____日通过公开招标，确定乙方为____的中标人。为了保护供需各方合法权益，根据《中华人民共和国政府采购法》、《中华人民共和国民法典》等相关法律、法规的规定，并严格遵循政府采购项目采购文件的相关规定，经甲乙双方协商一致，订立本合同。",
+      "inline_formula_mixed": false,
+      "output_token_count": 76
+    },
+    {
+      "label": "paragraph_title",
+      "order": 5,
+      "bbox": [
+        180,
+        523,
+        641,
+        549
+      ],
+      "crop_filename": "005_paragraph_title.png",
+      "status": "ok",
+      "content": "一、项目概况、合同金额（详见报价表，附后）",
+      "raw_content": "一、项目概况、合同金额（详见报价表，附后）",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        190,
+        564,
+        569,
+        590
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "1. 采购项目编号：____。",
+      "raw_content": "1. 采购项目编号：____。",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        188,
+        604,
+        527,
+        630
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "2. 项目名称：____。",
+      "raw_content": "2. 项目名称：____。",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        188,
+        643,
+        517,
+        670
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "3. 具体内容：（详见乙方报价表）",
+      "raw_content": "3. 具体内容：（详见乙方报价表）",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        684,
+        1048,
+        791
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "4. 合同金额：人民币____元（大写：____），以上价格以人民币结算，该价格中包含该项服务所涉及的设备的采购、包装、运输（运至甲方指定地点）、装卸、保险、税费、调试、配合验收和培训的技术服务（包括技术资料提供）、检验、售后服务保障等费用。",
+      "raw_content": "4. 合同金额：人民币____元（大写：____），以上价格以人民币结算，该价格中包含该项服务所涉及的设备的采购、包装、运输（运至甲方指定地点）、装卸、保险、税费、调试、配合验收和培训的技术服务（包括技术资料提供）、检验、售后服务保障等费用。",
+      "inline_formula_mixed": false,
+      "output_token_count": 67
+    },
+    {
+      "label": "paragraph_title",
+      "order": 10,
+      "bbox": [
+        181,
+        803,
+        325,
+        830
+      ],
+      "crop_filename": "010_paragraph_title.png",
+      "status": "ok",
+      "content": "二、付款方式",
+      "raw_content": "二、付款方式",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        179,
+        844,
+        1028,
+        871
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "____",
+      "raw_content": "____",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    },
+    {
+      "label": "paragraph_title",
+      "order": 12,
+      "bbox": [
+        181,
+        883,
+        411,
+        910
+      ],
+      "crop_filename": "012_paragraph_title.png",
+      "status": "ok",
+      "content": "三、交货期、交货地点",
+      "raw_content": "三、交货期、交货地点",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        181,
+        923,
+        616,
+        950
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "1. 交货期：____年____月____日。",
+      "raw_content": "1. 交货期：____年____月____日。",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        180,
+        964,
+        695,
+        991
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "2. 交货地点：",
+      "raw_content": "2. 交货地点：",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "paragraph_title",
+      "order": 15,
+      "bbox": [
+        182,
+        1003,
+        324,
+        1030
+      ],
+      "crop_filename": "015_paragraph_title.png",
+      "status": "ok",
+      "content": "四、履约验收",
+      "raw_content": "四、履约验收",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        136,
+        1043,
+        1037,
+        1110
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "1. 乙方提供的服务应为符合现行国家标准，规范和强制性条文，并满足招标人就本项目提出的服务技术要求。",
+      "raw_content": "1. 乙方提供的服务应为符合现行国家标准，规范和强制性条文，并满足招标人就本项目提出的服务技术要求。",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        136,
+        1123,
+        1047,
+        1190
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "2. 乙方所交产品/服务不符合规定或质量不合格的，由乙方负责包换，并承担换货而支付的一切费用。乙方不能调换的，按不能交货处理。",
+      "raw_content": "2. 乙方所交产品/服务不符合规定或质量不合格的，由乙方负责包换，并承担换货而支付的一切费用。乙方不能调换的，按不能交货处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 41
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        135,
+        1203,
+        1047,
+        1311
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "3. 乙方应保证所提供的服务技术不侵犯第三方的专利权、商标权、著作权或其他知识产权。若乙方的行为侵犯了第三方的前述权利，并造成了第三方追究甲方的责任，甲方为此所受到的损失，应由乙方承担。",
+      "raw_content": "3. 乙方应保证所提供的服务技术不侵犯第三方的专利权、商标权、著作权或其他知识产权。若乙方的行为侵犯了第三方的前述权利，并造成了第三方追究甲方的责任，甲方为此所受到的损失，应由乙方承担。",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "text",
+      "order": 19,
+      "bbox": [
+        189,
+        1324,
+        936,
+        1350
+      ],
+      "crop_filename": "019_text.png",
+      "status": "ok",
+      "content": "4. 甲方按国家相关标准和本招标文件的相关要求自行组织有关专业人员验收。",
+      "raw_content": "4. 甲方按国家相关标准和本招标文件的相关要求自行组织有关专业人员验收。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "paragraph_title",
+      "order": 20,
+      "bbox": [
+        182,
+        1364,
+        432,
+        1390
+      ],
+      "crop_filename": "020_paragraph_title.png",
+      "status": "ok",
+      "content": "五、保修条款、售后服务",
+      "raw_content": "五、保修条款、售后服务",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 21,
+      "bbox": [
+        180,
+        1404,
+        616,
+        1429
+      ],
+      "crop_filename": "021_text.png",
+      "status": "ok",
+      "content": "严格遵守售后服务承诺，服务期限为____年。",
+      "raw_content": "严格遵守售后服务承诺，服务期限为____年。",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "paragraph_title",
+      "order": 22,
+      "bbox": [
+        181,
+        1444,
+        388,
+        1469
+      ],
+      "crop_filename": "022_paragraph_title.png",
+      "status": "ok",
+      "content": "六、相关权利及义务",
+      "raw_content": "六、相关权利及义务",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 23,
+      "bbox": [
+        180,
+        1483,
+        923,
+        1509
+      ],
+      "crop_filename": "023_text.png",
+      "status": "ok",
+      "content": "1. 甲方在验收时对不符合招标文件要求的产品有权拒绝接收和追究违约责任。",
+      "raw_content": "1. 甲方在验收时对不符合招标文件要求的产品有权拒绝接收和追究违约责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "number",
+      "order": 24,
+      "bbox": [
+        602,
+        1565,
+        626,
+        1584
+      ],
+      "crop_filename": "024_number.png",
+      "status": "ok",
+      "content": "30",
+      "raw_content": "30",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "# 第四章 合同主要条款及格式\n\n# （本合同仅供参考，以采购人和中标人实际签订为准）\n\n甲方：\n\n乙方：\n\n____根据____的批复，组织对____进行公开招标，采购项目编号（____），于____年____月____日通过公开招标，确定乙方为____的中标人。为了保护供需各方合法权益，根据《中华人民共和国政府采购法》、《中华人民共和国民法典》等相关法律、法规的规定，并严格遵循政府采购项目采购文件的相关规定，经甲乙双方协商一致，订立本合同。\n\n## 一、项目概况、合同金额（详见报价表，附后）\n\n1. 采购项目编号：____。\n\n2. 项目名称：____。\n\n3. 具体内容：（详见乙方报价表）\n\n4. 合同金额：人民币____元（大写：____），以上价格以人民币结算，该价格中包含该项服务所涉及的设备的采购、包装、运输（运至甲方指定地点）、装卸、保险、税费、调试、配合验收和培训的技术服务（包括技术资料提供）、检验、售后服务保障等费用。\n\n## 二、付款方式\n\n____\n\n## 三、交货期、交货地点\n\n1. 交货期：____年____月____日。\n\n2. 交货地点：\n\n## 四、履约验收\n\n1. 乙方提供的服务应为符合现行国家标准，规范和强制性条文，并满足招标人就本项目提出的服务技术要求。\n\n2. 乙方所交产品/服务不符合规定或质量不合格的，由乙方负责包换，并承担换货而支付的一切费用。乙方不能调换的，按不能交货处理。\n\n3. 乙方应保证所提供的服务技术不侵犯第三方的专利权、商标权、著作权或其他知识产权。若乙方的行为侵犯了第三方的前述权利，并造成了第三方追究甲方的责任，甲方为此所受到的损失，应由乙方承担。\n\n4. 甲方按国家相关标准和本招标文件的相关要求自行组织有关专业人员验收。\n\n## 五、保修条款、售后服务\n\n严格遵守售后服务承诺，服务期限为____年。\n\n## 六、相关权利及义务\n\n1. 甲方在验收时对不符合招标文件要求的产品有权拒绝接收和追究违约责任。",
+  "result_stage": "infer_final"
+}

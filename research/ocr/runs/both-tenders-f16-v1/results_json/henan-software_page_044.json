@@ -1,0 +1,305 @@
+{
+  "image_id": "henan-software_page_044",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_044",
+    "original_stem": "henan-software",
+    "page_index": 43
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        435,
+        160,
+        754,
+        194
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "一、投标函及投标函附录",
+      "raw_content": "一、投标函及投标函附录",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        547,
+        223,
+        712,
+        256
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "（一）投标函",
+      "raw_content": "（一）投标函",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        184,
+        281,
+        409,
+        310
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "致：（采购人）",
+      "raw_content": "致：（采购人）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        138,
+        329,
+        1057,
+        454
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "1. 我方已仔细研究了____（项目名称）招标文件的全部内容，愿以人民币（大写）（¥____元）的投标总报价，提供招标文件规定的各项技术服务，并按合同约定履行义务。",
+      "raw_content": "1. 我方已仔细研究了____（项目名称）招标文件的全部内容，愿以人民币（大写）（¥____元）的投标总报价，提供招标文件规定的各项技术服务，并按合同约定履行义务。",
+      "inline_formula_mixed": false,
+      "output_token_count": 43
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        472,
+        1040,
+        548
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "2. 我方承诺投标有效期为自投标截止之日起 60 日历天。在投标有效期内不修改、撤销投标文件。",
+      "raw_content": "2. 我方承诺投标有效期为自投标截止之日起 60 日历天。在投标有效期内不修改、撤销投标文件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        182,
+        567,
+        347,
+        595
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "3. 如我方中标：",
+      "raw_content": "3. 如我方中标：",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        171,
+        614,
+        1031,
+        643
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "（1）我方承诺在收到中标通知书后，在中标通知书规定的期限内与你方签订合同。",
+      "raw_content": "（1）我方承诺在收到中标通知书后，在中标通知书规定的期限内与你方签订合同。",
+      "inline_formula_mixed": false,
+      "output_token_count": 22
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        172,
+        662,
+        840,
+        691
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "（2）随同本投标函递交的投标函附录属于合同文件的组成部分。",
+      "raw_content": "（2）随同本投标函递交的投标函附录属于合同文件的组成部分。",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        172,
+        709,
+        743,
+        737
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "（3）我方承诺按照招标文件规定向你方递交履约担保。",
+      "raw_content": "（3）我方承诺按照招标文件规定向你方递交履约担保。",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        171,
+        757,
+        1030,
+        786
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "（4）如果我方中标，同意按招标文件规定的收费标准向采购代理机构支付服务费。",
+      "raw_content": "（4）如果我方中标，同意按招标文件规定的收费标准向采购代理机构支付服务费。",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        137,
+        804,
+        1052,
+        881
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "4. 我方在此声明，所递交的投标文件及有关资料内容完整、真实和准确，且不存在第二章“投标人须知”第1.4.3项规定的任何一种情形。",
+      "raw_content": "4. 我方在此声明，所递交的投标文件及有关资料内容完整、真实和准确，且不存在第二章“投标人须知”第1.4.3项规定的任何一种情形。",
+      "inline_formula_mixed": false,
+      "output_token_count": 39
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        184,
+        899,
+        432,
+        928
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "5. （其他补充说明）。",
+      "raw_content": "5. （其他补充说明）。",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        496,
+        995,
+        782,
+        1023
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "投标人：（单位电子签章）",
+      "raw_content": "投标人：（单位电子签章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        495,
+        1041,
+        1021,
+        1071
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "法定代表人或其委托代理人：（电子签名或盖章）",
+      "raw_content": "法定代表人或其委托代理人：（电子签名或盖章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        497,
+        1090,
+        561,
+        1118
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "地址：",
+      "raw_content": "地址：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        499,
+        1137,
+        561,
+        1165
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "电话：",
+      "raw_content": "电话：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        760,
+        1184,
+        901,
+        1213
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 17,
+      "bbox": [
+        601,
+        1565,
+        625,
+        1583
+      ],
+      "crop_filename": "017_number.png",
+      "status": "ok",
+      "content": "44",
+      "raw_content": "44",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 一、投标函及投标函附录\n\n## （一）投标函\n\n致：（采购人）\n\n1. 我方已仔细研究了____（项目名称）招标文件的全部内容，愿以人民币（大写）（¥____元）的投标总报价，提供招标文件规定的各项技术服务，并按合同约定履行义务。\n\n2. 我方承诺投标有效期为自投标截止之日起 60 日历天。在投标有效期内不修改、撤销投标文件。\n\n3. 如我方中标：\n\n（1）我方承诺在收到中标通知书后，在中标通知书规定的期限内与你方签订合同。\n\n（2）随同本投标函递交的投标函附录属于合同文件的组成部分。\n\n（3）我方承诺按照招标文件规定向你方递交履约担保。\n\n（4）如果我方中标，同意按招标文件规定的收费标准向采购代理机构支付服务费。\n\n4. 我方在此声明，所递交的投标文件及有关资料内容完整、真实和准确，且不存在第二章“投标人须知”第1.4.3项规定的任何一种情形。\n\n5. （其他补充说明）。\n\n投标人：（单位电子签章）\n\n法定代表人或其委托代理人：（电子签名或盖章）\n\n地址：\n\n电话：\n\n年 月 日",
+  "result_stage": "infer_final"
+}

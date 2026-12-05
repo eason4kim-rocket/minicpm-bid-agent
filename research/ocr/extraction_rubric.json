@@ -1,0 +1,836 @@
+{
+  "HN-E01": {
+    "question": "提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。",
+    "pdf_pages": [
+      26
+    ],
+    "gold_requirements": [
+      {
+        "id": "HN-R032",
+        "title": "价格评分30分",
+        "requirement": "价格分按评审基准价/投标报价×30计算；没有其他投标报价不能预测真实分数。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "报价数据"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 26,
+            "printed_page": 26,
+            "anchor": "投标报价得分=（评标基准价/投标报价）×30 分",
+            "block_ids": [
+              "henan-software:p26:b13"
+            ],
+            "bboxes": [
+              [
+                220.67999267578125,
+                156.14854431152344,
+                539.7689819335938,
+                389.07855224609375
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "HN-R033",
+        "title": "价格扣除材料",
+        "requirement": "符合小微等适用条件才按项目规则享受20%价格扣除并提供声明及产品明细；不是合同价降20%。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "中小企业声明函",
+          "企业产品明细表"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 26,
+            "printed_page": 26,
+            "anchor": "本项目的扣除比例为",
+            "block_ids": [
+              "henan-software:p26:b13"
+            ],
+            "bboxes": [
+              [
+                220.67999267578125,
+                156.14854431152344,
+                539.7689819335938,
+                389.07855224609375
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "HN-R034",
+        "title": "重点与普通参数扣分",
+        "requirement": "▲参数负偏离每项扣2分，普通参数每项扣0.5分，均明确不作为废标处理；保留第29页概括性技术废标条款待专业核对。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "技术偏差表"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 26,
+            "printed_page": 26,
+            "anchor": "不作为废标处理",
+            "block_ids": [
+              "henan-software:p26:b22",
+              "henan-software:p26:b23"
+            ],
+            "bboxes": [
+              [
+                220.67999267578125,
+                458.7885437011719,
+                539.7682495117188,
+                469.83856201171875
+              ],
+              [
+                220.67999267578125,
+                478.7075500488281,
+                495.6064758300781,
+                489.757568359375
+              ]
+            ]
+          },
+          {
+            "source_id": "henan-software",
+            "pdf_page": 29,
+            "printed_page": 29,
+            "anchor": "明显不符合技术规格、技术标准的要求"
+          }
+        ]
+      },
+      {
+        "id": "HN-R035",
+        "title": "技术参数证据页码",
+        "requirement": "要求证明材料的参数应提交相应截图或证书，并在备注写成品标书具体页码。",
+        "condition": "始终适用",
+        "materials": [
+          "技术偏差表",
+          "参数证明材料"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 26,
+            "printed_page": 26,
+            "anchor": "证明材料所在标书中的具体页码",
+            "block_ids": [
+              "henan-software:p26:b27"
+            ],
+            "bboxes": [
+              [
+                220.67999267578125,
+                558.74853515625,
+                539.7637939453125,
+                569.7985229492188
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "HN-R036",
+        "title": "实施方案3分",
+        "requirement": "编写实施计划、流程、过程管理与进度；不提供不得分。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "实施方案"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 26,
+            "printed_page": 26,
+            "anchor": "实施方案（3 分）",
+            "block_ids": [
+              "henan-software:p26:b32"
+            ],
+            "bboxes": [
+              [
+                122.04000091552734,
+                677.1885375976562,
+                207.36985778808594,
+                688.238525390625
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "HN-R037",
+        "title": "接口方案5分",
+        "requirement": "提供接口连接方案，按完整性和贴合项目情况评审，最高5分。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "接口方案"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 26,
+            "printed_page": 26,
+            "anchor": "接口方案合理性",
+            "block_ids": [
+              "henan-software:p26:b36"
+            ],
+            "bboxes": [
+              [
+                126.23999786376953,
+                725.7885131835938,
+                203.2885284423828,
+                736.8385009765625
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "review_dimensions": [
+      "关键要求是否漏掉",
+      "条件与豁免是否保留",
+      "材料是否挂到正确要求",
+      "数值、期限、分值是否正确",
+      "不满足后果是否正确",
+      "引文和PDF页序是否正确"
+    ]
+  },
+  "HN-E02": {
+    "question": "提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。",
+    "pdf_pages": [
+      27
+    ],
+    "gold_requirements": [
+      {
+        "id": "HN-R038",
+        "title": "培训方案5分",
+        "requirement": "覆盖操作维护等培训的方式、内容、地点、时间、准备资料和效果。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "培训方案"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 27,
+            "printed_page": 27,
+            "anchor": "培训方案（5 分）",
+            "block_ids": [
+              "henan-software:p27:b1"
+            ],
+            "bboxes": [
+              [
+                119.5199966430664,
+                108.9885482788086,
+                204.84886169433594,
+                120.03854370117188
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "HN-R039",
+        "title": "软件著作权6分",
+        "requirement": "六类相关著作权每项1分上限6分；权利人名称须与申请公司一致，名称需包含指定内容。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "软件著作权证书"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 27,
+            "printed_page": 27,
+            "anchor": "版权所有人必须与申请人公司名称完全相符",
+            "block_ids": [
+              "henan-software:p27:b14"
+            ],
+            "bboxes": [
+              [
+                220.67999267578125,
+                219.50755310058594,
+                539.7632446289062,
+                230.55755615234375
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "HN-R040",
+        "title": "业绩证据组合6分",
+        "requirement": "近三年类似医保项目每项2分上限6分，合同、验收及首款发票组合齐全，主体一致；发票查询打印件盖章。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "销售合同",
+          "验收报告",
+          "首款发票",
+          "发票查验打印件"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 27,
+            "printed_page": 27,
+            "anchor": "合同首款发票",
+            "block_ids": [
+              "henan-software:p27:b19"
+            ],
+            "bboxes": [
+              [
+                220.67999267578125,
+                300.0285339355469,
+                539.7632446289062,
+                311.07855224609375
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "HN-R041",
+        "title": "售后服务5分",
+        "requirement": "对服务方式、现场支持、应急预案评审，最高5分。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "售后方案"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 27,
+            "printed_page": 27,
+            "anchor": "售后服务（5 分）",
+            "block_ids": [
+              "henan-software:p27:b24"
+            ],
+            "bboxes": [
+              [
+                122.04000091552734,
+                413.54852294921875,
+                207.36985778808594,
+                424.5985412597656
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "HN-R042",
+        "title": "延长质保计分",
+        "requirement": "免费质保4、5、6年对应1、2、3分，承诺需企业授权，基础维护要求另见41页。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "质保承诺"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 27,
+            "printed_page": 27,
+            "anchor": "免费质保时间四年得1 分",
+            "block_ids": [
+              "henan-software:p27:b28"
+            ],
+            "bboxes": [
+              [
+                220.67999267578125,
+                449.0675354003906,
+                484.6898498535156,
+                475.9575500488281
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "review_dimensions": [
+      "关键要求是否漏掉",
+      "条件与豁免是否保留",
+      "材料是否挂到正确要求",
+      "数值、期限、分值是否正确",
+      "不满足后果是否正确",
+      "引文和PDF页序是否正确"
+    ]
+  },
+  "HN-E03": {
+    "question": "提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。",
+    "pdf_pages": [
+      51
+    ],
+    "gold_requirements": [
+      {
+        "id": "HN-R051",
+        "title": "按真实产品响应禁止照抄",
+        "requirement": "如实填写所投实际技术指标，照抄复制主要技术指标按无效投标处理。",
+        "condition": "始终适用",
+        "materials": [
+          "技术偏差表",
+          "产品资料"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 51,
+            "printed_page": 51,
+            "anchor": "照抄、复制招标文件主要技术指标要求的按无效投标处理",
+            "block_ids": [
+              "henan-software:p51:b16",
+              "henan-software:p51:b17",
+              "henan-software:p51:b21"
+            ],
+            "bboxes": [
+              [
+                70.80000305175781,
+                518.9317016601562,
+                524.390869140625,
+                530.9317016601562
+              ],
+              [
+                70.80000305175781,
+                538.9716796875,
+                524.3999633789062,
+                550.9716796875
+              ],
+              [
+                238.8000030517578,
+                638.9317016601562,
+                502.79998779296875,
+                650.9317016601562
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "HN-R052",
+        "title": "偏差表以外承诺",
+        "requirement": "列明偏差之外响应全部要求，须另提供格式自拟承诺，否则被否决。",
+        "condition": "始终适用",
+        "materials": [
+          "偏差表以外响应承诺"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "henan-software",
+            "pdf_page": 51,
+            "printed_page": 51,
+            "anchor": "格式自拟，否则投标将被否决",
+            "block_ids": [
+              "henan-software:p51:b19"
+            ],
+            "bboxes": [
+              [
+                70.80000305175781,
+                578.9317016601562,
+                478.79998779296875,
+                590.9317016601562
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "review_dimensions": [
+      "关键要求是否漏掉",
+      "条件与豁免是否保留",
+      "材料是否挂到正确要求",
+      "数值、期限、分值是否正确",
+      "不满足后果是否正确",
+      "引文和PDF页序是否正确"
+    ]
+  },
+  "SX-E01": {
+    "question": "提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。",
+    "pdf_pages": [
+      35
+    ],
+    "gold_requirements": [
+      {
+        "id": "SX-R006",
+        "title": "社保月份条件",
+        "requirement": "2024年5、6、7月内至少1个月的缴费证明，五险一金任一项且可查询；免缴提供证明。",
+        "condition": "始终适用",
+        "materials": [
+          "社保缴费证明或免缴证明"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 35,
+            "printed_page": 33,
+            "anchor": "2024 年5、6、7 月",
+            "block_ids": [
+              "shaanxi-equipment:p35:b6"
+            ],
+            "bboxes": [
+              [
+                274.67999267578125,
+                79.14630126953125,
+                482.5299987792969,
+                92.74174499511719
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SX-R007",
+        "title": "纳税期间条件",
+        "requirement": "2024年1至6月内至少1个季度纳税或完税证明，带征收机构印章；免税提供证明。",
+        "condition": "始终适用",
+        "materials": [
+          "纳税证明或免税证明"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 35,
+            "printed_page": 33,
+            "anchor": "至少1 个季度",
+            "block_ids": [
+              "shaanxi-equipment:p35:b15"
+            ],
+            "bboxes": [
+              [
+                274.67999267578125,
+                185.34629821777344,
+                480.489990234375,
+                198.94174194335938
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SX-R008",
+        "title": "信用记录组合",
+        "requirement": "声明无重大违法，并提供指定网站信用记录和近三年无行贿截图，查询期间在公告至截止之间。",
+        "condition": "始终适用",
+        "materials": [
+          "书面声明",
+          "信用报告或完整截图",
+          "无行贿查询截图"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 35,
+            "printed_page": 33,
+            "anchor": "投标人书面声明函",
+            "block_ids": [],
+            "bboxes": []
+          }
+        ]
+      },
+      {
+        "id": "SX-R009",
+        "title": "代表身份与社保",
+        "requirement": "法人亲自参加提交本人身份证；授权代表须在投标人社保名单中并提供授权委托书。",
+        "condition": "按本条指定身份、阶段或替代路径适用",
+        "materials": [
+          "身份证",
+          "授权委托书",
+          "社保名单"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 35,
+            "printed_page": 33,
+            "anchor": "被授权人必须在投标人提供的社保机构",
+            "block_ids": [
+              "shaanxi-equipment:p35:b44"
+            ],
+            "bboxes": [
+              [
+                274.67999267578125,
+                639.3052978515625,
+                479.52978515625,
+                652.9007568359375
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "review_dimensions": [
+      "关键要求是否漏掉",
+      "条件与豁免是否保留",
+      "材料是否挂到正确要求",
+      "数值、期限、分值是否正确",
+      "不满足后果是否正确",
+      "引文和PDF页序是否正确"
+    ]
+  },
+  "SX-E02": {
+    "question": "提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。",
+    "pdf_pages": [
+      42
+    ],
+    "gold_requirements": [
+      {
+        "id": "SX-R029",
+        "title": "售后服务3分",
+        "requirement": "售后覆盖维修应对、质保范围、人员配置、日常维护及响应时间。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "售后服务方案"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 42,
+            "printed_page": 40,
+            "anchor": "故障维修及应对措施",
+            "block_ids": [
+              "shaanxi-equipment:p42:b6",
+              "shaanxi-equipment:p42:b15"
+            ],
+            "bboxes": [
+              [
+                161.27999877929688,
+                71.85800170898438,
+                468.3575744628906,
+                87.47000122070312
+              ],
+              [
+                161.27999877929688,
+                252.697998046875,
+                496.079833984375,
+                268.30999755859375
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SX-R030",
+        "title": "原厂质保加分4分",
+        "requirement": "基础质保3年得1分，每增加1年原厂质保加1分，最高4分。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "原厂质保承诺"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 42,
+            "printed_page": 40,
+            "anchor": "每增加一年原厂质保得1 分",
+            "block_ids": [
+              "shaanxi-equipment:p42:b28"
+            ],
+            "bboxes": [
+              [
+                161.27999877929688,
+                480.2179870605469,
+                428.636962890625,
+                495.8299865722656
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SX-R031",
+        "title": "业绩合同与发票4分",
+        "requirement": "2021年1月1日以来类似项目，完整合同和任意一张对应销售发票均需提供；合同含所投核心产品。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "完整业绩合同",
+          "对应销售发票"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 42,
+            "printed_page": 40,
+            "anchor": "两种证明材料同时提供方可得分",
+            "block_ids": [
+              "shaanxi-equipment:p42:b32"
+            ],
+            "bboxes": [
+              [
+                161.27999877929688,
+                547.177001953125,
+                493.07318115234375,
+                562.7890014648438
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SX-R032",
+        "title": "客户质量好评2分",
+        "requirement": "对应合格业绩且购买单位盖章的货物质量好评，每份1分最高2分。",
+        "condition": "申请对应评分或优惠时适用，非全部供应商统一资格材料",
+        "materials": [
+          "客户质量好评证明"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 42,
+            "printed_page": 40,
+            "anchor": "由货物购买单位加盖公章",
+            "block_ids": [
+              "shaanxi-equipment:p42:b35"
+            ],
+            "bboxes": [
+              [
+                161.27999877929688,
+                607.4180297851562,
+                503.6400146484375,
+                623.030029296875
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "review_dimensions": [
+      "关键要求是否漏掉",
+      "条件与豁免是否保留",
+      "材料是否挂到正确要求",
+      "数值、期限、分值是否正确",
+      "不满足后果是否正确",
+      "引文和PDF页序是否正确"
+    ]
+  },
+  "SX-E03": {
+    "question": "提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。",
+    "pdf_pages": [
+      97
+    ],
+    "gold_requirements": [
+      {
+        "id": "SX-R046",
+        "title": "技术表注与评分冲突",
+        "requirement": "响应表注写本项目技术参数不接受负偏离，与39页允许部分▲负偏离扣分存在范围冲突，应保留两处并澄清。",
+        "condition": "始终适用",
+        "materials": [
+          "专业澄清记录"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 97,
+            "printed_page": 95,
+            "anchor": "本项目技术参数不接受“负偏离”",
+            "block_ids": [
+              "shaanxi-equipment:p97:b18"
+            ],
+            "bboxes": [
+              [
+                70.80000305175781,
+                392.73699951171875,
+                756.9572143554688,
+                408.3489990234375
+              ]
+            ]
+          },
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 39,
+            "printed_page": 37,
+            "anchor": "每有一项负偏离扣5 分"
+          }
+        ]
+      },
+      {
+        "id": "SX-R047",
+        "title": "技术指标表字段",
+        "requirement": "按项目给定字段填写产品、型号、招标参数、实际响应、偏离、说明及佐证资料，保留原序号。",
+        "condition": "始终适用",
+        "materials": [
+          "技术指标偏离表"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 97,
+            "printed_page": 95,
+            "anchor": "投标文件技术参数响应情况",
+            "block_ids": [
+              "shaanxi-equipment:p97:b8"
+            ],
+            "bboxes": [
+              [
+                171.95899963378906,
+                216.8179931640625,
+                658.6776123046875,
+                232.42999267578125
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SX-R048",
+        "title": "正偏离证据",
+        "requirement": "正偏离需证明，证据不能证明优于或满足时不予加分。",
+        "condition": "始终适用",
+        "materials": [
+          "正偏离证明"
+        ],
+        "consequence": "按项目原文核对",
+        "references": [
+          {
+            "source_id": "shaanxi-equipment",
+            "pdf_page": 97,
+            "printed_page": 95,
+            "anchor": "正偏离的需提供佐证材料予以证明",
+            "block_ids": [
+              "shaanxi-equipment:p97:b18"
+            ],
+            "bboxes": [
+              [
+                70.80000305175781,
+                392.73699951171875,
+                756.9572143554688,
+                408.3489990234375
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "review_dimensions": [
+      "关键要求是否漏掉",
+      "条件与豁免是否保留",
+      "材料是否挂到正确要求",
+      "数值、期限、分值是否正确",
+      "不满足后果是否正确",
+      "引文和PDF页序是否正确"
+    ]
+  }
+}

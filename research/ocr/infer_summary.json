@@ -1,0 +1,74 @@
+{
+  "counts": {
+    "planned": 181,
+    "ok": 181,
+    "failed": 0,
+    "blocks": 1813,
+    "vlm_blocks": 1813,
+    "failed_blocks": 0,
+    "pages_with_failed_blocks": 0
+  },
+  "timing_sec": {
+    "mean": 22.37547,
+    "median": 23.234827,
+    "p90": 32.385065
+  },
+  "stage_sec_total": {
+    "layout": 0.100892,
+    "extract_prep": 5.436216,
+    "extract_infer": 7006.63986,
+    "post_process": 0.060901,
+    "queue_wait": 18238.381717
+  },
+  "extract": {
+    "ocr_calls": 1813,
+    "chars": 116500
+  },
+  "metric_definition": {
+    "pipeline_mode": "full",
+    "page_metric": [
+      "page_total_wall_sec",
+      "layout_stage_sec",
+      "extract_prep_sec",
+      "extract_infer_sec",
+      "post_process_sec",
+      "queue_wait_sec"
+    ],
+    "crop_metric": [
+      "label",
+      "duration_sec",
+      "status",
+      "queue_wait_sec"
+    ],
+    "ae_metric": [
+      "image_encode_time_sec",
+      "prefill_time_sec",
+      "decode_time_sec",
+      "decode_speed_tps",
+      "output_token_count"
+    ],
+    "tts_metric": [
+      "raw_candidate_count",
+      "n_candidates",
+      "best_index",
+      "rm_used",
+      "rm_error",
+      "greedy_sec",
+      "sample_sec",
+      "rm_sec",
+      "rm_wait_sec",
+      "rm_call_sec",
+      "rm_stage_sec",
+      "rm_batch_size",
+      "rm_batch_items"
+    ],
+    "adaptive_metric": [
+      "rounds_used",
+      "stop_reason",
+      "exhausted",
+      "best_score",
+      "rm_calls",
+      "round_log"
+    ]
+  }
+}

@@ -1,0 +1,456 @@
+{
+  "metadata": {
+    "page_index": 9
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "3.4 请投标人下载招标文件后及时关注系统业务菜单（“答疑澄清文件领取”，“控制价文件领取”）内该项目是否有新的答疑澄清文件或控制价文件。如有请直接下载，不再另行通知。\n\n4、售价：招标文件售价0元。\n\n## 四、投标文件提交的截止时间及地点\n\n1、时间：2025年6月26日09时30分（北京时间）\n\n2、地点：本项目为不见面开标项目，投标文件递交地点为《信阳市公共资源交易网（http://https://ggzyjy.xinyang.gov.cn/）》电子招投标平台会员系统指定位置。\n\n3、加密电子投标文件逾期上传采购人不予受理。\n\n## 五、投标文件的开启时间及地点\n\n1、时间：2025年6月26日09时30分（北京时间）\n\n2、地点：信阳市公共资源交易中心第六开标厅。\n\n## 六、发布公告的媒介及公告期限\n\n本次招标公告在《河南省政府采购网》、《中国招标投标公共服务平台》、《全国公共资源交易平台（河南省·信阳市）》网上发布，招标公告期限为五个工作日。\n\n## 七、其他补充事宜\n\n1、本项目采用“不见面开标”交易方式，不见面开标大厅网址为https://ggzyjy.xinyang.gov.cn/BidOpening，投标人无需寄送和递交非加密的电子投标文件，无需到现场参加开标会议，无需到达现场提交原件资料。\n\n2、投标人应当在投标截止时间前，使用投标人 CA 数字证书登录不见面开标大厅，在线签到并准时参加开标活动，并在规定时间内完成投标文件解密、答疑澄清等。\n\n3、逾期解密或者没有准时在线参加开标活动导致的一切后果投标人自行承担。\n\n4、不见面开标服务的具体事宜，请查阅信阳市公共资源交易中心网站首页—下载中心—信阳市不见面开标大厅系统操作手册。\n\n5、监督部门信息：信阳市财政局政府采购科 联系电话：0376-6699188\n\n6、本项目代理服务费按“豫招协〔2023〕002号”规定的收费标准收取，收费金额为15600元\n\n特别提示：投标人在线签到时，应如实准确的填写授权委托人的联系电话，开标当天请务必保证电话保持畅通。投标人在评标过程中应当时刻关注评标进程，在短信"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          139,
+          159,
+          1053,
+          283
+        ],
+        "regions": [
+          [
+            139,
+            159,
+            1053,
+            283
+          ]
+        ],
+        "content": "3.4 请投标人下载招标文件后及时关注系统业务菜单（“答疑澄清文件领取”，“控制价文件领取”）内该项目是否有新的答疑澄清文件或控制价文件。如有请直接下载，不再另行通知。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          184,
+          301,
+          504,
+          330
+        ],
+        "regions": [
+          [
+            184,
+            301,
+            504,
+            330
+          ]
+        ],
+        "content": "4、售价：招标文件售价0元。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "paragraph_title",
+        "bbox": [
+          185,
+          347,
+          580,
+          377
+        ],
+        "regions": [
+          [
+            185,
+            347,
+            580,
+            377
+          ]
+        ],
+        "content": "四、投标文件提交的截止时间及地点",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          185,
+          394,
+          764,
+          424
+        ],
+        "regions": [
+          [
+            185,
+            394,
+            764,
+            424
+          ]
+        ],
+        "content": "1、时间：2025年6月26日09时30分（北京时间）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          136,
+          442,
+          1055,
+          520
+        ],
+        "regions": [
+          [
+            136,
+            442,
+            1055,
+            520
+          ]
+        ],
+        "content": "2、地点：本项目为不见面开标项目，投标文件递交地点为《信阳市公共资源交易网（http://https://ggzyjy.xinyang.gov.cn/）》电子招投标平台会员系统指定位置。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          182,
+          535,
+          697,
+          565
+        ],
+        "regions": [
+          [
+            182,
+            535,
+            697,
+            565
+          ]
+        ],
+        "content": "3、加密电子投标文件逾期上传采购人不予受理。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          582,
+          532,
+          611
+        ],
+        "regions": [
+          [
+            184,
+            582,
+            532,
+            611
+          ]
+        ],
+        "content": "五、投标文件的开启时间及地点",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          185,
+          630,
+          763,
+          659
+        ],
+        "regions": [
+          [
+            185,
+            630,
+            763,
+            659
+          ]
+        ],
+        "content": "1、时间：2025年6月26日09时30分（北京时间）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          183,
+          677,
+          720,
+          706
+        ],
+        "regions": [
+          [
+            183,
+            677,
+            720,
+            706
+          ]
+        ],
+        "content": "2、地点：信阳市公共资源交易中心第六开标厅。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "paragraph_title",
+        "bbox": [
+          183,
+          723,
+          531,
+          753
+        ],
+        "regions": [
+          [
+            183,
+            723,
+            531,
+            753
+          ]
+        ],
+        "content": "六、发布公告的媒介及公告期限",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          137,
+          771,
+          1034,
+          848
+        ],
+        "regions": [
+          [
+            137,
+            771,
+            1034,
+            848
+          ]
+        ],
+        "content": "本次招标公告在《河南省政府采购网》、《中国招标投标公共服务平台》、《全国公共资源交易平台（河南省·信阳市）》网上发布，招标公告期限为五个工作日。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          864,
+          388,
+          894
+        ],
+        "regions": [
+          [
+            184,
+            864,
+            388,
+            894
+          ]
+        ],
+        "content": "七、其他补充事宜",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          135,
+          912,
+          1053,
+          1036
+        ],
+        "regions": [
+          [
+            135,
+            912,
+            1053,
+            1036
+          ]
+        ],
+        "content": "1、本项目采用“不见面开标”交易方式，不见面开标大厅网址为https://ggzyjy.xinyang.gov.cn/BidOpening，投标人无需寄送和递交非加密的电子投标文件，无需到现场参加开标会议，无需到达现场提交原件资料。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          137,
+          1053,
+          1042,
+          1130
+        ],
+        "regions": [
+          [
+            137,
+            1053,
+            1042,
+            1130
+          ]
+        ],
+        "content": "2、投标人应当在投标截止时间前，使用投标人 CA 数字证书登录不见面开标大厅，在线签到并准时参加开标活动，并在规定时间内完成投标文件解密、答疑澄清等。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          183,
+          1146,
+          1008,
+          1176
+        ],
+        "regions": [
+          [
+            183,
+            1146,
+            1008,
+            1176
+          ]
+        ],
+        "content": "3、逾期解密或者没有准时在线参加开标活动导致的一切后果投标人自行承担。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          137,
+          1194,
+          1054,
+          1270
+        ],
+        "regions": [
+          [
+            137,
+            1194,
+            1054,
+            1270
+          ]
+        ],
+        "content": "4、不见面开标服务的具体事宜，请查阅信阳市公共资源交易中心网站首页—下载中心—信阳市不见面开标大厅系统操作手册。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          184,
+          1287,
+          975,
+          1317
+        ],
+        "regions": [
+          [
+            184,
+            1287,
+            975,
+            1317
+          ]
+        ],
+        "content": "5、监督部门信息：信阳市财政局政府采购科 联系电话：0376-6699188",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          137,
+          1335,
+          1053,
+          1412
+        ],
+        "regions": [
+          [
+            137,
+            1335,
+            1053,
+            1412
+          ]
+        ],
+        "content": "6、本项目代理服务费按“豫招协〔2023〕002号”规定的收费标准收取，收费金额为15600元",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          138,
+          1428,
+          1053,
+          1506
+        ],
+        "regions": [
+          [
+            138,
+            1428,
+            1053,
+            1506
+          ]
+        ],
+        "content": "特别提示：投标人在线签到时，应如实准确的填写授权委托人的联系电话，开标当天请务必保证电话保持畅通。投标人在评标过程中应当时刻关注评标进程，在短信",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "number",
+        "bbox": [
+          602,
+          1565,
+          626,
+          1585
+        ],
+        "regions": [
+          [
+            602,
+            1565,
+            626,
+            1585
+          ]
+        ],
+        "content": "10",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5704,
+    "completion_tokens": 503,
+    "total_tokens": 6207
+  }
+}

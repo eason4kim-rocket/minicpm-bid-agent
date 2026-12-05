@@ -1,0 +1,321 @@
+{
+  "image_id": "shaanxi-equipment_page_024",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_024",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 23
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        159,
+        1052,
+        242
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "出询问或回避申请，采购人、府谷县政府投资和采购服务中心应当及时处理。",
+      "raw_content": "出询问或回避申请，采购人、府谷县政府投资和采购服务中心应当及时处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        190,
+        259,
+        1032,
+        294
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "5.7 投标人在投标文件解密后未参加开标会的，视同认可开标结果。",
+      "raw_content": "5.7 投标人在投标文件解密后未参加开标会的，视同认可开标结果。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        191,
+        309,
+        1003,
+        343
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "5.8 在开启环节出现下列情况之一的，其响应文件视为无效文件：",
+      "raw_content": "5.8 在开启环节出现下列情况之一的，其响应文件视为无效文件：",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        207,
+        359,
+        769,
+        394
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "(1) 投标人拒绝对电子响应文件进行解密的；",
+      "raw_content": "(1) 投标人拒绝对电子响应文件进行解密的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        207,
+        409,
+        797,
+        444
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "(2) 投标人在规定时间内无法解密响应文件的；",
+      "raw_content": "(2) 投标人在规定时间内无法解密响应文件的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        207,
+        458,
+        683,
+        494
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "(3) 上传的电子响应文件无法打开的；",
+      "raw_content": "(3) 上传的电子响应文件无法打开的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        207,
+        509,
+        768,
+        544
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "(4) 政府采购法律法规规定的其他无效情形。",
+      "raw_content": "(4) 政府采购法律法规规定的其他无效情形。",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "paragraph_title",
+      "order": 8,
+      "bbox": [
+        191,
+        558,
+        549,
+        591
+      ],
+      "crop_filename": "008_paragraph_title.png",
+      "status": "ok",
+      "content": "5.9 特殊情形下的应急处置：",
+      "raw_content": "5.9 特殊情形下的应急处置：",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        604,
+        1048,
+        693
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "在开标、评审过程中，如因停电、断网、电子化系统故障等特殊原因导致电子化开、评审无法正常进行时，将视文件解密情况特殊处理。",
+      "raw_content": "在开标、评审过程中，如因停电、断网、电子化系统故障等特殊原因导致电子化开、评审无法正常进行时，将视文件解密情况特殊处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 35
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        191,
+        711,
+        965,
+        745
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "1、开标时文件未解密的，将另行确定时间继续完成开标程序；",
+      "raw_content": "1、开标时文件未解密的，将另行确定时间继续完成开标程序；",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        136,
+        765,
+        1052,
+        852
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "2、开标后文件已解密但评审结论未形成的，将发布废标公告，重新组织采购活动；",
+      "raw_content": "2、开标后文件已解密但评审结论未形成的，将发布废标公告，重新组织采购活动；",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        137,
+        870,
+        1053,
+        960
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "3、开标后文件已解密且评审结论已形成的，待特殊情况排除后，继续完成评审活动。",
+      "raw_content": "3、开标后文件已解密且评审结论已形成的，待特殊情况排除后，继续完成评审活动。",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "paragraph_title",
+      "order": 13,
+      "bbox": [
+        526,
+        988,
+        719,
+        1024
+      ],
+      "crop_filename": "013_paragraph_title.png",
+      "status": "ok",
+      "content": "六、资格审查",
+      "raw_content": "六、资格审查",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        134,
+        1058,
+        1055,
+        1244
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "6.1 投标人的资格由采购人组建的资审小组进行审查。资审小组由3人及以上单数组成，资审小组组长由采购人代表担任，成员由采购人和府谷县政府投资和采购服务中心人员组成。开标结束后，资审小组依据招标文件的资格审查标准，对投标人递交的资格证明文件进行审查。",
+      "raw_content": "6.1 投标人的资格由采购人组建的资审小组进行审查。资审小组由3人及以上单数组成，资审小组组长由采购人代表担任，成员由采购人和府谷县政府投资和采购服务中心人员组成。开标结束后，资审小组依据招标文件的资格审查标准，对投标人递交的资格证明文件进行审查。",
+      "inline_formula_mixed": false,
+      "output_token_count": 75
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        190,
+        1258,
+        777,
+        1293
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "6.2 出现下列情形的，投标文件将被视为无效：",
+      "raw_content": "6.2 出现下列情形的，投标文件将被视为无效：",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        190,
+        1309,
+        742,
+        1344
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "6.2.1 不具备招标文件中规定的资格要求的；",
+      "raw_content": "6.2.1 不具备招标文件中规定的资格要求的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        138,
+        1358,
+        1053,
+        1443
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "6.2.2 未按招标文件要求提供资格证明文件，或未按招标文件要求加盖公章的；",
+      "raw_content": "6.2.2 未按招标文件要求提供资格证明文件，或未按招标文件要求加盖公章的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "number",
+      "order": 18,
+      "bbox": [
+        521,
+        1562,
+        669,
+        1585
+      ],
+      "crop_filename": "018_number.png",
+      "status": "ok",
+      "content": "第22页 共113页",
+      "raw_content": "第22页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "出询问或回避申请，采购人、府谷县政府投资和采购服务中心应当及时处理。\n\n5.7 投标人在投标文件解密后未参加开标会的，视同认可开标结果。\n\n## 5.8 在开启环节出现下列情况之一的，其响应文件视为无效文件：\n\n(1) 投标人拒绝对电子响应文件进行解密的；\n\n(2) 投标人在规定时间内无法解密响应文件的；\n\n(3) 上传的电子响应文件无法打开的；\n\n(4) 政府采购法律法规规定的其他无效情形。\n\n## 5.9 特殊情形下的应急处置：\n\n在开标、评审过程中，如因停电、断网、电子化系统故障等特殊原因导致电子化开、评审无法正常进行时，将视文件解密情况特殊处理。\n\n1、开标时文件未解密的，将另行确定时间继续完成开标程序；\n\n2、开标后文件已解密但评审结论未形成的，将发布废标公告，重新组织采购活动；\n\n3、开标后文件已解密且评审结论已形成的，待特殊情况排除后，继续完成评审活动。\n\n## 六、资格审查\n\n6.1 投标人的资格由采购人组建的资审小组进行审查。资审小组由3人及以上单数组成，资审小组组长由采购人代表担任，成员由采购人和府谷县政府投资和采购服务中心人员组成。开标结束后，资审小组依据招标文件的资格审查标准，对投标人递交的资格证明文件进行审查。\n\n6.2 出现下列情形的，投标文件将被视为无效：\n\n6.2.1 不具备招标文件中规定的资格要求的；\n\n6.2.2 未按招标文件要求提供资格证明文件，或未按招标文件要求加盖公章的；",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "page_index": 32
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "有关人员对评标情况以及在评标过程中获悉的国家秘密、商业秘密负有保密责任。\n\n10.5 招标文件未明确的其他事项，按《政府采购法》及其相关法律法规执行。\n\n## 十一、采购代理服务费：免费"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          137,
+          161,
+          1050,
+          243
+        ],
+        "regions": [
+          [
+            137,
+            161,
+            1050,
+            243
+          ]
+        ],
+        "content": "有关人员对评标情况以及在评标过程中获悉的国家秘密、商业秘密负有保密责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          137,
+          261,
+          1051,
+          343
+        ],
+        "regions": [
+          [
+            137,
+            261,
+            1051,
+            343
+          ]
+        ],
+        "content": "10.5 招标文件未明确的其他事项，按《政府采购法》及其相关法律法规执行。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "paragraph_title",
+        "bbox": [
+          430,
+          358,
+          814,
+          392
+        ],
+        "regions": [
+          [
+            430,
+            358,
+            814,
+            392
+          ]
+        ],
+        "content": "十一、采购代理服务费：免费",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "number",
+        "bbox": [
+          521,
+          1563,
+          670,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1563,
+            670,
+            1585
+          ]
+        ],
+        "content": "第31页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1407,
+    "completion_tokens": 81,
+    "total_tokens": 1488
+  }
+}

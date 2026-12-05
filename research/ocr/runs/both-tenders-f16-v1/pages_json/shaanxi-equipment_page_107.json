@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "page_index": 106
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 九、供应商性质及其概况\n\n## （一）供应商基本信息\n\n<table><tr><td colspan=\"7\">单位基本情况</td></tr><tr><td>供应商全称</td><td colspan=\"6\"></td></tr><tr><td>注册地址</td><td colspan=\"2\"></td><td>成立时间</td><td colspan=\"3\"></td></tr><tr><td>登记证号</td><td colspan=\"2\"></td><td>单位性质</td><td colspan=\"3\"></td></tr><tr><td>法定代表人</td><td colspan=\"2\"></td><td>所属行业</td><td colspan=\"3\"></td></tr><tr><td>上年度营业收入</td><td colspan=\"2\"></td><td>资产总额</td><td colspan=\"3\"></td></tr><tr><td>所获得资质及等级(国家行政部门颁发)</td><td colspan=\"6\"></td></tr><tr><td>经营范围</td><td colspan=\"6\"></td></tr><tr><td colspan=\"7\">人员情况</td></tr><tr><td rowspan=\"2\">从业人员总数</td><td rowspan=\"2\"></td><td>管理人员数量</td><td></td><td>专业技术人员数量</td><td colspan=\"2\"></td></tr><tr><td>残疾人人数</td><td></td><td>少数民族人数</td><td colspan=\"2\"></td></tr><tr><td colspan=\"7\">存在直接控股、管理关系的相关供应商</td></tr><tr><td>关系</td><td colspan=\"6\">供应商名称</td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td>说明</td><td colspan=\"6\">1、登记证号指营业执照中的登记号。2、供应商应如实填写上述信息。3、供应商为小微企业、监狱企业、残疾人福利企业的按以下证明材料格式提供相应证明。</td></tr></table>"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          86,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            86,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          413,
+          221,
+          777,
+          259
+        ],
+        "regions": [
+          [
+            413,
+            221,
+            777,
+            259
+          ]
+        ],
+        "content": "九、供应商性质及其概况",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "paragraph_title",
+        "bbox": [
+          209,
+          360,
+          480,
+          394
+        ],
+        "regions": [
+          [
+            209,
+            360,
+            480,
+            394
+          ]
+        ],
+        "content": "（一）供应商基本信息",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "table",
+        "bbox": [
+          132,
+          396,
+          1058,
+          1510
+        ],
+        "regions": [
+          [
+            132,
+            396,
+            1058,
+            1510
+          ]
+        ],
+        "content": "<table><tr><td colspan=\"7\">单位基本情况</td></tr><tr><td>供应商全称</td><td colspan=\"6\"></td></tr><tr><td>注册地址</td><td colspan=\"2\"></td><td>成立时间</td><td colspan=\"3\"></td></tr><tr><td>登记证号</td><td colspan=\"2\"></td><td>单位性质</td><td colspan=\"3\"></td></tr><tr><td>法定代表人</td><td colspan=\"2\"></td><td>所属行业</td><td colspan=\"3\"></td></tr><tr><td>上年度营业收入</td><td colspan=\"2\"></td><td>资产总额</td><td colspan=\"3\"></td></tr><tr><td>所获得资质及等级(国家行政部门颁发)</td><td colspan=\"6\"></td></tr><tr><td>经营范围</td><td colspan=\"6\"></td></tr><tr><td colspan=\"7\">人员情况</td></tr><tr><td rowspan=\"2\">从业人员总数</td><td rowspan=\"2\"></td><td>管理人员数量</td><td></td><td>专业技术人员数量</td><td colspan=\"2\"></td></tr><tr><td>残疾人人数</td><td></td><td>少数民族人数</td><td colspan=\"2\"></td></tr><tr><td colspan=\"7\">存在直接控股、管理关系的相关供应商</td></tr><tr><td>关系</td><td colspan=\"6\">供应商名称</td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td></td><td colspan=\"6\"></td></tr><tr><td>说明</td><td colspan=\"6\">1、登记证号指营业执照中的登记号。2、供应商应如实填写上述信息。3、供应商为小微企业、监狱企业、残疾人福利企业的按以下证明材料格式提供相应证明。</td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "number",
+        "bbox": [
+          520,
+          1562,
+          679,
+          1585
+        ],
+        "regions": [
+          [
+            520,
+            1562,
+            679,
+            1585
+          ]
+        ],
+        "content": "第105页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2915,
+    "completion_tokens": 285,
+    "total_tokens": 3200
+  }
+}

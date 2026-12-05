@@ -1,0 +1,77 @@
+{
+  "source_id": "shaanxi-equipment",
+  "first_pdf_page": 109,
+  "last_pdf_page": 115,
+  "seconds": 12.627387708052993,
+  "raw_output": "{\"items\":[{\"category\":\"资格\",\"requirement\":\"中小企业声明函\",\"condition\":\"中小企业制造\",\"materials\":[\"中小企业声明函\"],\"consequence\":\"不满足后果或评分\",\"pdf_pages\":[109],\"quote\":\"中小企业声明函（格式）\"},{\"category\":\"资格\",\"requirement\":\"残疾人福利性单位声明函\",\"condition\":\"残疾人福利性单位\",\"materials\":[\"残疾人福利性单位声明函\"],\"consequence\":\"不满足后果或评分\",\"pdf_pages\":[111],\"quote\":\"残疾人福利性单位声明函（格式）\"},{\"category\":\"资格\",\"requirement\":\"监狱企业证明函\",\"condition\":\"监狱企业\",\"materials\":[\"监狱企业证明函\"],\"consequence\":\"不满足后果或评分\",\"pdf_pages\":[112],\"quote\":\"监狱企业证明函\"},{\"category\":\"响应格式\",\"requirement\":\"封袋正面标识式样\",\"condition\":\"投标文件密封\",\"materials\":[],\"consequence\":\"不满足后果或评分\",\"pdf_pages\":[114],\"quote\":\"第七章 封袋正面标识式样\"}],\"more_requirements_possible\":true}",
+  "parsed": {
+    "items": [
+      {
+        "category": "资格",
+        "requirement": "中小企业声明函",
+        "condition": "中小企业制造",
+        "materials": [
+          "中小企业声明函"
+        ],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          109
+        ],
+        "quote": "中小企业声明函（格式）"
+      },
+      {
+        "category": "资格",
+        "requirement": "残疾人福利性单位声明函",
+        "condition": "残疾人福利性单位",
+        "materials": [
+          "残疾人福利性单位声明函"
+        ],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          111
+        ],
+        "quote": "残疾人福利性单位声明函（格式）"
+      },
+      {
+        "category": "资格",
+        "requirement": "监狱企业证明函",
+        "condition": "监狱企业",
+        "materials": [
+          "监狱企业证明函"
+        ],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          112
+        ],
+        "quote": "监狱企业证明函"
+      },
+      {
+        "category": "响应格式",
+        "requirement": "封袋正面标识式样",
+        "condition": "投标文件密封",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          114
+        ],
+        "quote": "第七章 封袋正面标识式样"
+      }
+    ],
+    "more_requirements_possible": true
+  },
+  "error": null,
+  "output_tokens": 217,
+  "hit_token_limit": false,
+  "ocr_input_hashes": {
+    "shaanxi-equipment_page_109.json": "4d9a08384dec3e2b20186f305ae198e3f4d58af563984e4a1ee00c20a290b8b6",
+    "shaanxi-equipment_page_110.json": "de1e60b64863ef08c7cfc67824bc9dc1699b0600703d8d210177e6459456bf8a",
+    "shaanxi-equipment_page_111.json": "e40ca3bbc6e9b34c728b03677ef68095baa4dc50603eceafb96350ba3dba156c",
+    "shaanxi-equipment_page_112.json": "bc3fab4e2b64d0a9c327973fda2abc970fedc6b1dd9ee2db2002f13e0f1f37a8",
+    "shaanxi-equipment_page_113.json": "ea5a631b1f18ea06b3790bd603f4f5f75bcbf14cb249d60e0ab968a0f4931b7a",
+    "shaanxi-equipment_page_114.json": "034f234e8917bef5e2cfd207997ba43296860765bbaf860c1687317ab69bbae9",
+    "shaanxi-equipment_page_115.json": "05ceb951ace241000e0ffc916ad011e544bef809ac314d41b1fb77152b4e5f28"
+  },
+  "prompt_sha256": "994e95399c9662fa7749c58837ff85c003e39ae729ca885a329c9ff46b908728",
+  "status": "unreviewed_model_draft",
+  "scope": "Key business requirements only; detailed product parameters remain in OCR source; no complete-recall claim"
+}

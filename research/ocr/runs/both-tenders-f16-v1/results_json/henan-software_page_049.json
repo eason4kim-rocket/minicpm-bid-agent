@@ -1,0 +1,193 @@
+{
+  "image_id": "henan-software_page_049",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_049",
+    "original_stem": "henan-software",
+    "page_index": 48
+  },
+  "crop_blocks": [
+    {
+      "label": "doc_title",
+      "order": 0,
+      "bbox": [
+        263,
+        167,
+        936,
+        199
+      ],
+      "crop_filename": "000_doc_title.png",
+      "status": "ok",
+      "content": "（二）小型、微型（监狱、残疾人福利性单位）企业产品明细表",
+      "raw_content": "（二）小型、微型（监狱、残疾人福利性单位）企业产品明细表",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "table",
+      "order": 1,
+      "bbox": [
+        74,
+        255,
+        1117,
+        813
+      ],
+      "crop_filename": "001_table.png",
+      "status": "ok",
+      "content": "<table><tr><td rowspan=\"7\">中小企业扶持政策</td><td colspan=\"7\">如属所列情形的,请在括号内打“√”: ( ) 小型、微型企业投标且提供本企业制造的产品。 ( ) 小微企业投标且提供其他小型、微型企业产品的,请填写下表内容:</td></tr><tr><td>名称</td><td>品牌/规格型号</td><td>制造商</td><td>制造商企业类型</td><td>数量</td><td>单价</td><td>金额</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"4\">小型、微型企业产品合计</td><td></td><td></td><td></td></tr></table>",
+      "raw_content": "<otsl><fcel>中小企业扶持政策<fcel>如属所列情形的,请在括号内打“√”: ( ) 小型、微型企业投标且提供本企业制造的产品。 ( ) 小微企业投标且提供其他小型、微型企业产品的,请填写下表内容:<lcel><lcel><lcel><lcel><lcel><lcel><nl><ucel><fcel>名称<fcel>品牌/规格型号<fcel>制造商<fcel>制造商企业类型<fcel>数量<fcel>单价<fcel>金额<nl><ucel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><ucel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><ucel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><ucel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><ucel><fcel>小型、微型企业产品合计<lcel><lcel><lcel><ecel><ecel><ecel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 138
+    },
+    {
+      "label": "vision_footnote",
+      "order": 2,
+      "bbox": [
+        183,
+        823,
+        299,
+        852
+      ],
+      "crop_filename": "002_vision_footnote.png",
+      "status": "ok",
+      "content": "填报要求：",
+      "raw_content": "填报要求：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "vision_footnote",
+      "order": 3,
+      "bbox": [
+        183,
+        862,
+        1033,
+        894
+      ],
+      "crop_filename": "003_vision_footnote.png",
+      "status": "ok",
+      "content": "1、本表的产品名称、规格型号和注册商标、金额应与《分项报价一览表》一致。",
+      "raw_content": "1、本表的产品名称、规格型号和注册商标、金额应与《分项报价一览表》一致。",
+      "inline_formula_mixed": false,
+      "output_token_count": 22
+    },
+    {
+      "label": "vision_footnote",
+      "order": 4,
+      "bbox": [
+        136,
+        903,
+        1046,
+        973
+      ],
+      "crop_filename": "004_vision_footnote.png",
+      "status": "ok",
+      "content": "2、制造商为小型或微型企业时才需要填 “制造商企业类型” 栏，填写内容为 “小型” 或 “微型”。（监狱企业、残疾人福利企业视同小微企业）",
+      "raw_content": "2、制造商为小型或微型企业时才需要填 “制造商企业类型” 栏，填写内容为 “小型” 或 “微型”。（监狱企业、残疾人福利企业视同小微企业）",
+      "inline_formula_mixed": false,
+      "output_token_count": 42
+    },
+    {
+      "label": "vision_footnote",
+      "order": 5,
+      "bbox": [
+        136,
+        983,
+        1046,
+        1053
+      ],
+      "crop_filename": "005_vision_footnote.png",
+      "status": "ok",
+      "content": "3、请投标人正确填写本表，所填内容将作为评审的依据。其内容或数据应与对应的证明资料相符。",
+      "raw_content": "3、请投标人正确填写本表，所填内容将作为评审的依据。其内容或数据应与对应的证明资料相符。",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "vision_footnote",
+      "order": 6,
+      "bbox": [
+        181,
+        1063,
+        936,
+        1093
+      ],
+      "crop_filename": "006_vision_footnote.png",
+      "status": "ok",
+      "content": "4、如产品较多时，投标人可自行增加表格。没有相关产品可不填此表。",
+      "raw_content": "4、如产品较多时，投标人可自行增加表格。没有相关产品可不填此表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        182,
+        1198,
+        699,
+        1228
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "法定代表人或授权委托人：（电子签名或盖章）",
+      "raw_content": "法定代表人或授权委托人：（电子签名或盖章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        183,
+        1246,
+        423,
+        1276
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "供应商：（盖单位章）",
+      "raw_content": "供应商：（盖单位章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        186,
+        1293,
+        287,
+        1322
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "日期：",
+      "raw_content": "日期：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "number",
+      "order": 10,
+      "bbox": [
+        601,
+        1565,
+        625,
+        1584
+      ],
+      "crop_filename": "010_number.png",
+      "status": "ok",
+      "content": "49",
+      "raw_content": "49",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "# （二）小型、微型（监狱、残疾人福利性单位）企业产品明细表\n\n<table><tr><td rowspan=\"7\">中小企业扶持政策</td><td colspan=\"7\">如属所列情形的,请在括号内打“√”: ( ) 小型、微型企业投标且提供本企业制造的产品。 ( ) 小微企业投标且提供其他小型、微型企业产品的,请填写下表内容:</td></tr><tr><td>名称</td><td>品牌/规格型号</td><td>制造商</td><td>制造商企业类型</td><td>数量</td><td>单价</td><td>金额</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"4\">小型、微型企业产品合计</td><td></td><td></td><td></td></tr></table>\n\n填报要求：\n\n1、本表的产品名称、规格型号和注册商标、金额应与《分项报价一览表》一致。\n\n2、制造商为小型或微型企业时才需要填 “制造商企业类型” 栏，填写内容为 “小型” 或 “微型”。（监狱企业、残疾人福利企业视同小微企业）\n\n3、请投标人正确填写本表，所填内容将作为评审的依据。其内容或数据应与对应的证明资料相符。\n\n4、如产品较多时，投标人可自行增加表格。没有相关产品可不填此表。\n\n法定代表人或授权委托人：（电子签名或盖章）\n\n供应商：（盖单位章）\n\n日期：",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,414 @@
+{
+  "metadata": {
+    "page_index": 81
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 资格响应文件编制说明\n\n1、投标人应按照投标文件“第二章4.2.2资格响应文件”编制要求提供全部资格证明文件（逐页电子签章）。缺少其中任何一项，其投标文件将被视为无效文件。\n\n2、其中，《法定代表人授权委托书》、《投标人书面声明函》、《投标人企业关系关联承诺书》、《榆林市政府采购供应商信用承诺书》、须按下文给定附件格式填写，否则按无效处理。\n\n3、特别说明，法定代表人亲自参加开标的，可不提供法定代表人授权委托书，但须提供其本人身份证（正反面）复印件。\n\n4、设备和专业技术能力承诺书为具有履行合同所必需的设备和专业技术能力的承诺，格式由投标人自拟。\n\n5、资格响应文件装订顺序为：\n\n(1) 营业执照等主体资格证明文件\n\n(2) 财务状况报告\n\n(3) 设备和专业技术能力承诺书\n\n(4) 社保缴纳证明\n\n(5) 税收缴纳证明\n\n(6) 投标人书面声明函及信用查询记录\n\n(7) 身份证明文件\n\n(8) 信用承诺书\n\n(9) 投标人企业关系关联承诺书\n\n(10) 纸质版响应文件邮寄回执单"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          190,
+          86,
+          995,
+          116
+        ],
+        "regions": [
+          [
+            190,
+            86,
+            995,
+            116
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          431,
+          237,
+          769,
+          277
+        ],
+        "regions": [
+          [
+            431,
+            237,
+            769,
+            277
+          ]
+        ],
+        "content": "资格响应文件编制说明",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          134,
+          308,
+          1033,
+          444
+        ],
+        "regions": [
+          [
+            134,
+            308,
+            1033,
+            444
+          ]
+        ],
+        "content": "1、投标人应按照投标文件“第二章4.2.2资格响应文件”编制要求提供全部资格证明文件（逐页电子签章）。缺少其中任何一项，其投标文件将被视为无效文件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          134,
+          451,
+          1032,
+          567
+        ],
+        "regions": [
+          [
+            134,
+            451,
+            1032,
+            567
+          ]
+        ],
+        "content": "2、其中，《法定代表人授权委托书》、《投标人书面声明函》、《投标人企业关系关联承诺书》、《榆林市政府采购供应商信用承诺书》、须按下文给定附件格式填写，否则按无效处理。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          135,
+          578,
+          1031,
+          666
+        ],
+        "regions": [
+          [
+            135,
+            578,
+            1031,
+            666
+          ]
+        ],
+        "content": "3、特别说明，法定代表人亲自参加开标的，可不提供法定代表人授权委托书，但须提供其本人身份证（正反面）复印件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          136,
+          679,
+          1029,
+          764
+        ],
+        "regions": [
+          [
+            136,
+            679,
+            1029,
+            764
+          ]
+        ],
+        "content": "4、设备和专业技术能力承诺书为具有履行合同所必需的设备和专业技术能力的承诺，格式由投标人自拟。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          189,
+          778,
+          576,
+          814
+        ],
+        "regions": [
+          [
+            189,
+            778,
+            576,
+            814
+          ]
+        ],
+        "content": "5、资格响应文件装订顺序为：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          204,
+          827,
+          648,
+          866
+        ],
+        "regions": [
+          [
+            204,
+            827,
+            648,
+            866
+          ]
+        ],
+        "content": "(1) 营业执照等主体资格证明文件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          206,
+          877,
+          449,
+          916
+        ],
+        "regions": [
+          [
+            206,
+            877,
+            449,
+            916
+          ]
+        ],
+        "content": "(2) 财务状况报告",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          206,
+          927,
+          618,
+          966
+        ],
+        "regions": [
+          [
+            206,
+            927,
+            618,
+            966
+          ]
+        ],
+        "content": "(3) 设备和专业技术能力承诺书",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          207,
+          977,
+          449,
+          1015
+        ],
+        "regions": [
+          [
+            207,
+            977,
+            449,
+            1015
+          ]
+        ],
+        "content": "(4) 社保缴纳证明",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          208,
+          1027,
+          449,
+          1065
+        ],
+        "regions": [
+          [
+            208,
+            1027,
+            449,
+            1065
+          ]
+        ],
+        "content": "(5) 税收缴纳证明",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          208,
+          1077,
+          706,
+          1116
+        ],
+        "regions": [
+          [
+            208,
+            1077,
+            706,
+            1116
+          ]
+        ],
+        "content": "(6) 投标人书面声明函及信用查询记录",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          208,
+          1127,
+          448,
+          1166
+        ],
+        "regions": [
+          [
+            208,
+            1127,
+            448,
+            1166
+          ]
+        ],
+        "content": "(7) 身份证明文件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          208,
+          1177,
+          420,
+          1215
+        ],
+        "regions": [
+          [
+            208,
+            1177,
+            420,
+            1215
+          ]
+        ],
+        "content": "(8) 信用承诺书",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          208,
+          1226,
+          619,
+          1266
+        ],
+        "regions": [
+          [
+            208,
+            1226,
+            619,
+            1266
+          ]
+        ],
+        "content": "(9) 投标人企业关系关联承诺书",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          207,
+          1277,
+          635,
+          1316
+        ],
+        "regions": [
+          [
+            207,
+            1277,
+            635,
+            1316
+          ]
+        ],
+        "content": "(10) 纸质版响应文件邮寄回执单",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          670,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            670,
+            1585
+          ]
+        ],
+        "content": "第80页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 4917,
+    "completion_tokens": 281,
+    "total_tokens": 5198
+  }
+}

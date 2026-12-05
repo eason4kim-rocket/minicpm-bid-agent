@@ -1,0 +1,513 @@
+{
+  "image_id": "henan-software_page_016",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_016",
+    "original_stem": "henan-software",
+    "page_index": 15
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        185,
+        152,
+        267,
+        183
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "1. 总则",
+      "raw_content": "1. 总则",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        185,
+        193,
+        334,
+        223
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "1.1 项目概况",
+      "raw_content": "1.1 项目概况",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        233,
+        1052,
+        304
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "1.1.1 根据《中华人民共和国政府采购法》等有关法律、法规和规章的规定，本招标项目已具备招标条件，现对本项目进行公开招标。",
+      "raw_content": "1.1.1 根据《中华人民共和国政府采购法》等有关法律、法规和规章的规定，本招标项目已具备招标条件，现对本项目进行公开招标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        185,
+        313,
+        583,
+        343
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "1.1.2 采购人：见投标人须知前附表。",
+      "raw_content": "1.1.2 采购人：见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        185,
+        353,
+        654,
+        384
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "1.1.3 采购代理机构：见投标人须知前附表。",
+      "raw_content": "1.1.3 采购代理机构：见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        185,
+        393,
+        607,
+        423
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "1.1.4 项目名称：见投标人须知前附表。",
+      "raw_content": "1.1.4 项目名称：见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        185,
+        433,
+        607,
+        463
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "1.1.5 招标方式：见投标人须知前附表。",
+      "raw_content": "1.1.5 招标方式：见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        184,
+        473,
+        726,
+        503
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "1.1.6 预算价（最高限价）：见投标人须知前附表。",
+      "raw_content": "1.1.6 预算价（最高限价）：见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "paragraph_title",
+      "order": 8,
+      "bbox": [
+        185,
+        513,
+        453,
+        543
+      ],
+      "crop_filename": "008_paragraph_title.png",
+      "status": "ok",
+      "content": "1.2 资金来源和落实情况",
+      "raw_content": "1.2 资金来源和落实情况",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        184,
+        553,
+        725,
+        584
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "1.2.1 资金来源及落实情况：见投标人须知前附表。",
+      "raw_content": "1.2.1 资金来源及落实情况：见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        185,
+        593,
+        607,
+        623
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "1.2.2 出资比例：见投标人须知前附表。",
+      "raw_content": "1.2.2 出资比例：见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "paragraph_title",
+      "order": 11,
+      "bbox": [
+        185,
+        633,
+        622,
+        663
+      ],
+      "crop_filename": "011_paragraph_title.png",
+      "status": "ok",
+      "content": "1.3 采购内容、质量要求、合同履行期限",
+      "raw_content": "1.3 采购内容、质量要求、合同履行期限",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        185,
+        673,
+        606,
+        704
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "1.3.1 采购内容：见投标人须知前附表。",
+      "raw_content": "1.3.1 采购内容：见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        186,
+        714,
+        607,
+        744
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "1.3.2 质量要求：见投标人须知前附表。",
+      "raw_content": "1.3.2 质量要求：见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        185,
+        753,
+        654,
+        784
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "1.3.3 合同履行期限：见投标人须知前附表。",
+      "raw_content": "1.3.3 合同履行期限：见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "paragraph_title",
+      "order": 15,
+      "bbox": [
+        185,
+        793,
+        406,
+        823
+      ],
+      "crop_filename": "015_paragraph_title.png",
+      "status": "ok",
+      "content": "1.4 投标人资格要求",
+      "raw_content": "1.4 投标人资格要求",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        185,
+        833,
+        678,
+        863
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "1.4.1 投标人资格要求：见投标人须知前附表。",
+      "raw_content": "1.4.1 投标人资格要求：见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        135,
+        874,
+        1054,
+        1024
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "1.4.2 合格的投标供应商不应有违法行为，在近三年内无不良经营行为。投标供应商如果在本次招标投标活动中，被有关管理部门认定有违法行为，采购人有权拒绝其投标、取消其中标资格。投标供应商须在投标文件中提供相关承诺，格式自拟，否则投标将被否决。",
+      "raw_content": "1.4.2 合格的投标供应商不应有违法行为，在近三年内无不良经营行为。投标供应商如果在本次招标投标活动中，被有关管理部门认定有违法行为，采购人有权拒绝其投标、取消其中标资格。投标供应商须在投标文件中提供相关承诺，格式自拟，否则投标将被否决。",
+      "inline_formula_mixed": false,
+      "output_token_count": 65
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        185,
+        1034,
+        539,
+        1063
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "1.4.3 投标人不得存在下列情形：",
+      "raw_content": "1.4.3 投标人不得存在下列情形：",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 19,
+      "bbox": [
+        193,
+        1073,
+        791,
+        1104
+      ],
+      "crop_filename": "019_text.png",
+      "status": "ok",
+      "content": "（1）为采购人不具有独立法人资格的附属机构（单位）；",
+      "raw_content": "（1）为采购人不具有独立法人资格的附属机构（单位）；",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 20,
+      "bbox": [
+        197,
+        1113,
+        407,
+        1143
+      ],
+      "crop_filename": "020_text.png",
+      "status": "ok",
+      "content": "(2) 被责令停业的;",
+      "raw_content": "(2) 被责令停业的;",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 21,
+      "bbox": [
+        197,
+        1153,
+        525,
+        1183
+      ],
+      "crop_filename": "021_text.png",
+      "status": "ok",
+      "content": "（3）被暂停或取消投标资格的；",
+      "raw_content": "（3）被暂停或取消投标资格的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 22,
+      "bbox": [
+        197,
+        1194,
+        478,
+        1223
+      ],
+      "crop_filename": "022_text.png",
+      "status": "ok",
+      "content": "（4）财产被接管或冻结的；",
+      "raw_content": "（4）财产被接管或冻结的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 23,
+      "bbox": [
+        196,
+        1233,
+        670,
+        1263
+      ],
+      "crop_filename": "023_text.png",
+      "status": "ok",
+      "content": "（5）在最近三年内有骗取中标或严重违约的；",
+      "raw_content": "（5）在最近三年内有骗取中标或严重违约的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 24,
+      "bbox": [
+        196,
+        1274,
+        671,
+        1303
+      ],
+      "crop_filename": "024_text.png",
+      "status": "ok",
+      "content": "（6）在招标活动中曾出现过违规违纪行为的。",
+      "raw_content": "（6）在招标活动中曾出现过违规违纪行为的。",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "paragraph_title",
+      "order": 25,
+      "bbox": [
+        186,
+        1313,
+        334,
+        1343
+      ],
+      "crop_filename": "025_paragraph_title.png",
+      "status": "ok",
+      "content": "1.5 付款方式",
+      "raw_content": "1.5 付款方式",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 26,
+      "bbox": [
+        187,
+        1353,
+        419,
+        1382
+      ],
+      "crop_filename": "026_text.png",
+      "status": "ok",
+      "content": "见投标人须知前附表。",
+      "raw_content": "见投标人须知前附表。",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "paragraph_title",
+      "order": 27,
+      "bbox": [
+        180,
+        1393,
+        327,
+        1423
+      ],
+      "crop_filename": "027_paragraph_title.png",
+      "status": "ok",
+      "content": "1.6 费用承担",
+      "raw_content": "1.6 费用承担",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 28,
+      "bbox": [
+        182,
+        1433,
+        659,
+        1463
+      ],
+      "crop_filename": "028_text.png",
+      "status": "ok",
+      "content": "投标人准备和参加投标活动发生的费用自理。",
+      "raw_content": "投标人准备和参加投标活动发生的费用自理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "paragraph_title",
+      "order": 29,
+      "bbox": [
+        180,
+        1473,
+        279,
+        1503
+      ],
+      "crop_filename": "029_paragraph_title.png",
+      "status": "ok",
+      "content": "1.7 保密",
+      "raw_content": "1.7 保密",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 30,
+      "bbox": [
+        602,
+        1565,
+        626,
+        1585
+      ],
+      "crop_filename": "030_number.png",
+      "status": "ok",
+      "content": "16",
+      "raw_content": "16",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 1. 总则\n\n## 1.1 项目概况\n\n1.1.1 根据《中华人民共和国政府采购法》等有关法律、法规和规章的规定，本招标项目已具备招标条件，现对本项目进行公开招标。\n\n1.1.2 采购人：见投标人须知前附表。\n\n1.1.3 采购代理机构：见投标人须知前附表。\n\n1.1.4 项目名称：见投标人须知前附表。\n\n1.1.5 招标方式：见投标人须知前附表。\n\n1.1.6 预算价（最高限价）：见投标人须知前附表。\n\n## 1.2 资金来源和落实情况\n\n1.2.1 资金来源及落实情况：见投标人须知前附表。\n\n1.2.2 出资比例：见投标人须知前附表。\n\n## 1.3 采购内容、质量要求、合同履行期限\n\n1.3.1 采购内容：见投标人须知前附表。\n\n1.3.2 质量要求：见投标人须知前附表。\n\n1.3.3 合同履行期限：见投标人须知前附表。\n\n## 1.4 投标人资格要求\n\n1.4.1 投标人资格要求：见投标人须知前附表。\n\n1.4.2 合格的投标供应商不应有违法行为，在近三年内无不良经营行为。投标供应商如果在本次招标投标活动中，被有关管理部门认定有违法行为，采购人有权拒绝其投标、取消其中标资格。投标供应商须在投标文件中提供相关承诺，格式自拟，否则投标将被否决。\n\n1.4.3 投标人不得存在下列情形：\n\n（1）为采购人不具有独立法人资格的附属机构（单位）；\n\n(2) 被责令停业的;\n\n（3）被暂停或取消投标资格的；\n\n（4）财产被接管或冻结的；\n\n（5）在最近三年内有骗取中标或严重违约的；\n\n（6）在招标活动中曾出现过违规违纪行为的。\n\n## 1.5 付款方式\n\n见投标人须知前附表。\n\n## 1.6 费用承担\n\n投标人准备和参加投标活动发生的费用自理。\n\n## 1.7 保密",
+  "result_stage": "infer_final"
+}

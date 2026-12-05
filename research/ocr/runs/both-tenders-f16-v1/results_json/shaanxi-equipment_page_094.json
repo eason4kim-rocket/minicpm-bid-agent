@@ -1,0 +1,177 @@
+{
+  "image_id": "shaanxi-equipment_page_094",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_094",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 93
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        464,
+        237,
+        704,
+        276
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "二、开标一览表",
+      "raw_content": "二、开标一览表",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        138,
+        309,
+        272,
+        342
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "项目编号：",
+      "raw_content": "项目编号：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        138,
+        359,
+        358,
+        392
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "项目名称及标段：",
+      "raw_content": "项目名称及标段：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "vision_footnote",
+      "order": 4,
+      "bbox": [
+        914,
+        407,
+        1030,
+        439
+      ],
+      "crop_filename": "004_vision_footnote.png",
+      "status": "ok",
+      "content": "单位：元",
+      "raw_content": "单位：元",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "table",
+      "order": 5,
+      "bbox": [
+        162,
+        441,
+        1028,
+        891
+      ],
+      "crop_filename": "005_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>投标报价</td><td>大写:小写:¥ 元</td></tr><tr><td>交货期</td><td>自合同签订之日起____天完成供货、安装、调试</td></tr><tr><td>质保期</td><td>自安装调试完成验收合格之日起____年</td></tr><tr><td>备注</td><td>表内报价以元为单位,精确到小数点后两位。</td></tr></table>",
+      "raw_content": "<otsl><fcel>投标报价<fcel>大写:小写:¥ 元<nl><fcel>交货期<fcel>自合同签订之日起____天完成供货、安装、调试<nl><fcel>质保期<fcel>自安装调试完成验收合格之日起____年<nl><fcel>备注<fcel>表内报价以元为单位,精确到小数点后两位。<nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 70
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        1246,
+        420,
+        1280
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "投标人全称：（公章）",
+      "raw_content": "投标人全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        137,
+        1296,
+        561,
+        1330
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "法定代表人或授权代表：（签字）",
+      "raw_content": "法定代表人或授权代表：（签字）",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        752,
+        1474,
+        1027,
+        1509
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 9,
+      "bbox": [
+        521,
+        1562,
+        670,
+        1585
+      ],
+      "crop_filename": "009_number.png",
+      "status": "ok",
+      "content": "第92页 共113页",
+      "raw_content": "第92页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 二、开标一览表\n\n项目编号：\n\n项目名称及标段：\n\n单位：元\n\n<table><tr><td>投标报价</td><td>大写:小写:¥ 元</td></tr><tr><td>交货期</td><td>自合同签订之日起____天完成供货、安装、调试</td></tr><tr><td>质保期</td><td>自安装调试完成验收合格之日起____年</td></tr><tr><td>备注</td><td>表内报价以元为单位,精确到小数点后两位。</td></tr></table>\n\n投标人全称：（公章）\n\n法定代表人或授权代表：（签字）\n\n年 月 日",
+  "result_stage": "infer_final"
+}

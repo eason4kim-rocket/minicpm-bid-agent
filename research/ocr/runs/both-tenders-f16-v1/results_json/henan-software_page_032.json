@@ -1,0 +1,209 @@
+{
+  "image_id": "henan-software_page_032",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_032",
+    "original_stem": "henan-software",
+    "page_index": 31
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        292,
+        156,
+        897,
+        197
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "第五章 采购项目产品技术标准与要求",
+      "raw_content": "第五章 采购项目产品技术标准与要求",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        218,
+        1054,
+        438
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "2018 年国家医疗保障局成立，医保改革不断深化。国家医疗保障局采用多拳出击的方式，大力推行医保智能审核和实时监控，并发布政策文件要求将支付政策规则嵌入医院信息系统，严格医疗行为和费用监管，明确要求规范医疗机构和医务人员诊疗行为。几年来，在建立健全医保统一信息化系统、医保支付方式和激励约束机制，全面推行以按病种付费为主的多元复合支付方式等方面，已经取得成效显著。",
+      "raw_content": "2018 年国家医疗保障局成立，医保改革不断深化。国家医疗保障局采用多拳出击的方式，大力推行医保智能审核和实时监控，并发布政策文件要求将支付政策规则嵌入医院信息系统，严格医疗行为和费用监管，明确要求规范医疗机构和医务人员诊疗行为。几年来，在建立健全医保统一信息化系统、医保支付方式和激励约束机制，全面推行以按病种付费为主的多元复合支付方式等方面，已经取得成效显著。",
+      "inline_formula_mixed": false,
+      "output_token_count": 94
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        135,
+        456,
+        1054,
+        676
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "随着医保目录统一、支付方式调整，医保智能审核管理被提升到了一个相当的高度，这就要求医院建立符合实际需求的医保智能监管系统项目。并通过项目的建立，实现“事前院内规划、事中院内审核、事后区域大数据分析”的全方位的医保智能管理模式，更好的管理医保业务，保障医疗服务的合理开展，医疗费用的合理使用，提升医疗服务水平，实现经济效益与社会效益的双赢。",
+      "raw_content": "随着医保目录统一、支付方式调整，医保智能审核管理被提升到了一个相当的高度，这就要求医院建立符合实际需求的医保智能监管系统项目。并通过项目的建立，实现“事前院内规划、事中院内审核、事后区域大数据分析”的全方位的医保智能管理模式，更好的管理医保业务，保障医疗服务的合理开展，医疗费用的合理使用，提升医疗服务水平，实现经济效益与社会效益的双赢。",
+      "inline_formula_mixed": false,
+      "output_token_count": 83
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        184,
+        692,
+        468,
+        722
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "本项目需达到的目标如下：",
+      "raw_content": "本项目需达到的目标如下：",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        740,
+        1053,
+        819
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "整个系统的建设应突出智能的特点，减少人工环节，提高自动化的程度，增加辅助支持的功能,如辅助诊断,辅助治疗,自动提醒等。",
+      "raw_content": "整个系统的建设应突出智能的特点，减少人工环节，提高自动化的程度，增加辅助支持的功能,如辅助诊断,辅助治疗,自动提醒等。",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        135,
+        836,
+        1053,
+        961
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "辅助医生开具处方或医嘱时要满足合理、合规的要求。智能审核医嘱是否符合适应证等各类医疗、医保相关要求、结合检查检验及历史医嘱进行合理性判断，对于有违规风险的项目进行主动警示提醒。",
+      "raw_content": "辅助医生开具处方或医嘱时要满足合理、合规的要求。智能审核医嘱是否符合适应证等各类医疗、医保相关要求、结合检查检验及历史医嘱进行合理性判断，对于有违规风险的项目进行主动警示提醒。",
+      "inline_formula_mixed": false,
+      "output_token_count": 47
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        979,
+        1051,
+        1054
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "辅助护士进行住院病人出院、转科的预审核，将违规及不合理行为第一时间进行提示和处理。",
+      "raw_content": "辅助护士进行住院病人出院、转科的预审核，将违规及不合理行为第一时间进行提示和处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        137,
+        1074,
+        1052,
+        1151
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "提高医疗工作的效率,同时加强医疗质量的监督与控制,对医疗误差进行及时准确的预警,规范医疗行为,提高医疗质量和医疗水平;",
+      "raw_content": "提高医疗工作的效率,同时加强医疗质量的监督与控制,对医疗误差进行及时准确的预警,规范医疗行为,提高医疗质量和医疗水平;",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        137,
+        1169,
+        1043,
+        1247
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "通过规则库的建立，对诊疗行为形成 “过滤网”，实现医院医保管理事前、事中、事后全监管链条，防止 “骗保” 或 “过度医疗” 等不合理现象发生。",
+      "raw_content": "通过规则库的建立，对诊疗行为形成 “过滤网”，实现医院医保管理事前、事中、事后全监管链条，防止 “骗保” 或 “过度医疗” 等不合理现象发生。",
+      "inline_formula_mixed": false,
+      "output_token_count": 44
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        186,
+        1264,
+        444,
+        1292
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "本项目建设的内容如下：",
+      "raw_content": "本项目建设的内容如下：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "table",
+      "order": 10,
+      "bbox": [
+        155,
+        1299,
+        1034,
+        1492
+      ],
+      "crop_filename": "010_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>序号</td><td>系统名称</td><td>系统模块</td><td>备注</td></tr><tr><td rowspan=\"2\">1</td><td rowspan=\"2\">医保智能管理系统</td><td>医保数据统计模块</td><td></td></tr><tr><td>医保指标监控模块</td><td></td></tr></table>",
+      "raw_content": "<otsl><fcel>序号<fcel>系统名称<fcel>系统模块<fcel>备注<nl><fcel>1<fcel>医保智能管理系统<fcel>医保数据统计模块<ecel><nl><ucel><ucel><fcel>医保指标监控模块<ecel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 42
+    },
+    {
+      "label": "number",
+      "order": 11,
+      "bbox": [
+        602,
+        1565,
+        626,
+        1585
+      ],
+      "crop_filename": "011_number.png",
+      "status": "ok",
+      "content": "32",
+      "raw_content": "32",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 第五章 采购项目产品技术标准与要求\n\n2018 年国家医疗保障局成立，医保改革不断深化。国家医疗保障局采用多拳出击的方式，大力推行医保智能审核和实时监控，并发布政策文件要求将支付政策规则嵌入医院信息系统，严格医疗行为和费用监管，明确要求规范医疗机构和医务人员诊疗行为。几年来，在建立健全医保统一信息化系统、医保支付方式和激励约束机制，全面推行以按病种付费为主的多元复合支付方式等方面，已经取得成效显著。\n\n随着医保目录统一、支付方式调整，医保智能审核管理被提升到了一个相当的高度，这就要求医院建立符合实际需求的医保智能监管系统项目。并通过项目的建立，实现“事前院内规划、事中院内审核、事后区域大数据分析”的全方位的医保智能管理模式，更好的管理医保业务，保障医疗服务的合理开展，医疗费用的合理使用，提升医疗服务水平，实现经济效益与社会效益的双赢。\n\n本项目需达到的目标如下：\n\n整个系统的建设应突出智能的特点，减少人工环节，提高自动化的程度，增加辅助支持的功能,如辅助诊断,辅助治疗,自动提醒等。\n\n辅助医生开具处方或医嘱时要满足合理、合规的要求。智能审核医嘱是否符合适应证等各类医疗、医保相关要求、结合检查检验及历史医嘱进行合理性判断，对于有违规风险的项目进行主动警示提醒。\n\n辅助护士进行住院病人出院、转科的预审核，将违规及不合理行为第一时间进行提示和处理。\n\n提高医疗工作的效率,同时加强医疗质量的监督与控制,对医疗误差进行及时准确的预警,规范医疗行为,提高医疗质量和医疗水平;\n\n通过规则库的建立，对诊疗行为形成 “过滤网”，实现医院医保管理事前、事中、事后全监管链条，防止 “骗保” 或 “过度医疗” 等不合理现象发生。\n\n本项目建设的内容如下：\n\n<table><tr><td>序号</td><td>系统名称</td><td>系统模块</td><td>备注</td></tr><tr><td rowspan=\"2\">1</td><td rowspan=\"2\">医保智能管理系统</td><td>医保数据统计模块</td><td></td></tr><tr><td>医保指标监控模块</td><td></td></tr></table>",
+  "result_stage": "infer_final"
+}

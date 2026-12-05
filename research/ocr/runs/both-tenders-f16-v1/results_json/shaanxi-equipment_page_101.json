@@ -1,0 +1,161 @@
+{
+  "image_id": "shaanxi-equipment_page_101",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_101",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 100
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        359,
+        229,
+        889,
+        257
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "（三）电子投标文件与纸质投标文件一致的承诺书",
+      "raw_content": "（三）电子投标文件与纸质投标文件一致的承诺书",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        318,
+        1054,
+        446
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "我方在此声明：我方在《项目名称》（项目编号：）第____标段的采购活动中在榆林市公共资源交易平台所递交的电子投标文件与邮寄的纸质投标文件完全一致（纸质文件邮寄回执单除外）。",
+      "raw_content": "我方在此声明：我方在《项目名称》（项目编号：）第____标段的采购活动中在榆林市公共资源交易平台所递交的电子投标文件与邮寄的纸质投标文件完全一致（纸质文件邮寄回执单除外）。",
+      "inline_formula_mixed": false,
+      "output_token_count": 46
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        184,
+        467,
+        732,
+        494
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "如因以上资料不一致，导致的一切后果由我方承担。",
+      "raw_content": "如因以上资料不一致，导致的一切后果由我方承担。",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        186,
+        505,
+        290,
+        532
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "特此承诺",
+      "raw_content": "特此承诺",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        138,
+        747,
+        373,
+        773
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "供应商全称：（公章）",
+      "raw_content": "供应商全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        137,
+        836,
+        490,
+        864
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "法定代表人或被授权人（签字）：",
+      "raw_content": "法定代表人或被授权人（签字）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        765,
+        936,
+        914,
+        963
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 8,
+      "bbox": [
+        521,
+        1564,
+        669,
+        1584
+      ],
+      "crop_filename": "008_number.png",
+      "status": "ok",
+      "content": "第99页 共113页",
+      "raw_content": "第99页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## （三）电子投标文件与纸质投标文件一致的承诺书\n\n我方在此声明：我方在《项目名称》（项目编号：）第____标段的采购活动中在榆林市公共资源交易平台所递交的电子投标文件与邮寄的纸质投标文件完全一致（纸质文件邮寄回执单除外）。\n\n如因以上资料不一致，导致的一切后果由我方承担。\n\n特此承诺\n\n供应商全称：（公章）\n\n法定代表人或被授权人（签字）：\n\n年 月 日",
+  "result_stage": "infer_final"
+}

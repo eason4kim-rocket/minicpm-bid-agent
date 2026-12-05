@@ -1,0 +1,161 @@
+{
+  "image_id": "henan-software_page_051",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_051",
+    "original_stem": "henan-software",
+    "page_index": 50
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        505,
+        184,
+        696,
+        214
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "（二）技术偏差表",
+      "raw_content": "（二）技术偏差表",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        185,
+        268,
+        298,
+        296
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "项目名称：",
+      "raw_content": "项目名称：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        186,
+        308,
+        298,
+        336
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "项目编号：",
+      "raw_content": "项目编号：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "table",
+      "order": 3,
+      "bbox": [
+        114,
+        337,
+        1075,
+        926
+      ],
+      "crop_filename": "003_table.png",
+      "status": "ok",
+      "content": "<table><tr><td rowspan=\"2\">序号</td><td rowspan=\"2\">名称</td><td colspan=\"2\">技术参数及要求</td><td rowspan=\"2\">对招标文件偏差</td><td rowspan=\"2\">偏差说明</td></tr><tr><td>招标技术要求</td><td>投标技术指标</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>6</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "raw_content": "<otsl><fcel>序号<fcel>名称<fcel>技术参数及要求<lcel><fcel>对招标文件偏差<fcel>偏差说明<nl><ucel><ucel><fcel>招标技术要求<fcel>投标技术指标<ucel><ucel><nl><fcel>1<ecel><ecel><ecel><ecel><ecel><nl><fcel>2<ecel><ecel><ecel><ecel><ecel><nl><fcel>3<ecel><ecel><ecel><ecel><ecel><nl><fcel>4<ecel><ecel><ecel><ecel><ecel><nl><fcel>5<ecel><ecel><ecel><ecel><ecel><nl><fcel>6<ecel><ecel><ecel><ecel><ecel><nl><fcel>...<ecel><ecel><ecel><ecel><ecel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 94
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        134,
+        996,
+        1055,
+        1188
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "注：投标人应按招标文件中的采购项目产品技术标准与要求，根据投报产品进行相应响应，投标人必须根据所投产品的实际情况如实填写，照抄、复制招标文件主要技术指标要求的按无效投标处理。偏差情况填写“负偏差”或“正偏差”或“无偏差”。投标人保证：除商务和技术偏差表列出的偏差外，投标人响应招标文件的全部要求，投标人须在投标文件中提供相关承诺，格式自拟，否则投标将被否决。",
+      "raw_content": "注：投标人应按招标文件中的采购项目产品技术标准与要求，根据投报产品进行相应响应，投标人必须根据所投产品的实际情况如实填写，照抄、复制招标文件主要技术指标要求的按无效投标处理。偏差情况填写“负偏差”或“正偏差”或“无偏差”。投标人保证：除商务和技术偏差表列出的偏差外，投标人响应招标文件的全部要求，投标人须在投标文件中提供相关承诺，格式自拟，否则投标将被否决。",
+      "inline_formula_mixed": false,
+      "output_token_count": 98
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        471,
+        1235,
+        759,
+        1264
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "投标人：（单位电子签章）",
+      "raw_content": "投标人：（单位电子签章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        471,
+        1276,
+        998,
+        1306
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "法定代表人或其委托代理人：（电子签名或盖章）",
+      "raw_content": "法定代表人或其委托代理人：（电子签名或盖章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        604,
+        1316,
+        734,
+        1345
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 8,
+      "bbox": [
+        601,
+        1565,
+        625,
+        1584
+      ],
+      "crop_filename": "008_number.png",
+      "status": "ok",
+      "content": "51",
+      "raw_content": "51",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## （二）技术偏差表\n\n项目名称：\n\n项目编号：\n\n<table><tr><td rowspan=\"2\">序号</td><td rowspan=\"2\">名称</td><td colspan=\"2\">技术参数及要求</td><td rowspan=\"2\">对招标文件偏差</td><td rowspan=\"2\">偏差说明</td></tr><tr><td>招标技术要求</td><td>投标技术指标</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>6</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td></tr></table>\n\n注：投标人应按招标文件中的采购项目产品技术标准与要求，根据投报产品进行相应响应，投标人必须根据所投产品的实际情况如实填写，照抄、复制招标文件主要技术指标要求的按无效投标处理。偏差情况填写“负偏差”或“正偏差”或“无偏差”。投标人保证：除商务和技术偏差表列出的偏差外，投标人响应招标文件的全部要求，投标人须在投标文件中提供相关承诺，格式自拟，否则投标将被否决。\n\n投标人：（单位电子签章）\n\n法定代表人或其委托代理人：（电子签名或盖章）\n\n年 月 日",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,372 @@
+{
+  "metadata": {
+    "page_index": 25
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "(10) 处理与评标有关的其他事项。\n\n7.2 采购人可以在评审前说明项目背景和采购需求，说明内容不得含有歧视性、倾向性意见，不得超出招标文件所述范围。\n\n## 7.3 评标委员会负责具体评审事务，并独立履行下列职责：\n\n7.3.1 严格遵守评审工作纪律,按照客观、公正、审慎的原则,根据招标文件规定的评审程序、评审方法和评审标准进行独立评审;\n\n7.3.2 现招标文件内容违反国家有关强制性规定或者招标文件存在歧义、重大缺陷导致评审工作无法进行时,应当停止评审并向采购人或者采购代理机构书面说明情况;\n\n7.3.3 审查、评价投标文件是否符合招标文件的商务、技术等实质性要求，要求投标人对投标文件有关事项作出澄清或者说明；\n\n7.3.4 对投标文件进行比较和评价；\n\n7.3.5 确定中标候选人名单，以及根据采购人委托直接确定中标人，编写评审报告；\n\n7.3.6 配合答复投标人的询问、质疑和投诉等事项,不得泄露评审文件、评审情况和在评审过程中获悉的商业秘密；\n\n7.3.7 向采购人、采购代理机构或者有关部门报告评审中发现的违法行为。\n\n## 7.4 组建评标委员会\n\n7.4.1 为了确保评标工作的公平、公正，依据政府采购法和政府采购相关法规、规章，成立评标委员会。评标委员会由采购人代表和评审专家组成，成员人数为 5 人以上单数。其中，评审专家不得少于成员总数的三分之二。\n\n评审专家对本单位的采购项目只能作为采购人代表参与评标。采购代理机构工作人员不得参加由本机构代理的政府采购项目的评标。\n\n评标委员会成员名单在评标结果公告前应当保密。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          86,
+          995,
+          116
+        ],
+        "regions": [
+          [
+            191,
+            86,
+            995,
+            116
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          206,
+          159,
+          639,
+          193
+        ],
+        "regions": [
+          [
+            206,
+            159,
+            639,
+            193
+          ]
+        ],
+        "content": "(10) 处理与评标有关的其他事项。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          137,
+          209,
+          1042,
+          294
+        ],
+        "regions": [
+          [
+            137,
+            209,
+            1042,
+            294
+          ]
+        ],
+        "content": "7.2 采购人可以在评审前说明项目背景和采购需求，说明内容不得含有歧视性、倾向性意见，不得超出招标文件所述范围。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "paragraph_title",
+        "bbox": [
+          191,
+          309,
+          915,
+          344
+        ],
+        "regions": [
+          [
+            191,
+            309,
+            915,
+            344
+          ]
+        ],
+        "content": "7.3 评标委员会负责具体评审事务，并独立履行下列职责：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          137,
+          360,
+          1052,
+          445
+        ],
+        "regions": [
+          [
+            137,
+            360,
+            1052,
+            445
+          ]
+        ],
+        "content": "7.3.1 严格遵守评审工作纪律,按照客观、公正、审慎的原则,根据招标文件规定的评审程序、评审方法和评审标准进行独立评审;",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          136,
+          459,
+          1051,
+          594
+        ],
+        "regions": [
+          [
+            136,
+            459,
+            1051,
+            594
+          ]
+        ],
+        "content": "7.3.2 现招标文件内容违反国家有关强制性规定或者招标文件存在歧义、重大缺陷导致评审工作无法进行时,应当停止评审并向采购人或者采购代理机构书面说明情况;",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          137,
+          609,
+          1051,
+          695
+        ],
+        "regions": [
+          [
+            137,
+            609,
+            1051,
+            695
+          ]
+        ],
+        "content": "7.3.3 审查、评价投标文件是否符合招标文件的商务、技术等实质性要求，要求投标人对投标文件有关事项作出澄清或者说明；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          192,
+          709,
+          615,
+          743
+        ],
+        "regions": [
+          [
+            192,
+            709,
+            615,
+            743
+          ]
+        ],
+        "content": "7.3.4 对投标文件进行比较和评价；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          138,
+          760,
+          1052,
+          844
+        ],
+        "regions": [
+          [
+            138,
+            760,
+            1052,
+            844
+          ]
+        ],
+        "content": "7.3.5 确定中标候选人名单，以及根据采购人委托直接确定中标人，编写评审报告；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          136,
+          860,
+          1046,
+          944
+        ],
+        "regions": [
+          [
+            136,
+            860,
+            1046,
+            944
+          ]
+        ],
+        "content": "7.3.6 配合答复投标人的询问、质疑和投诉等事项,不得泄露评审文件、评审情况和在评审过程中获悉的商业秘密；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          137,
+          960,
+          1051,
+          1043
+        ],
+        "regions": [
+          [
+            137,
+            960,
+            1051,
+            1043
+          ]
+        ],
+        "content": "7.3.7 向采购人、采购代理机构或者有关部门报告评审中发现的违法行为。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "paragraph_title",
+        "bbox": [
+          192,
+          1060,
+          441,
+          1093
+        ],
+        "regions": [
+          [
+            192,
+            1060,
+            441,
+            1093
+          ]
+        ],
+        "content": "7.4 组建评标委员会",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          134,
+          1110,
+          1052,
+          1294
+        ],
+        "regions": [
+          [
+            134,
+            1110,
+            1052,
+            1294
+          ]
+        ],
+        "content": "7.4.1 为了确保评标工作的公平、公正，依据政府采购法和政府采购相关法规、规章，成立评标委员会。评标委员会由采购人代表和评审专家组成，成员人数为 5 人以上单数。其中，评审专家不得少于成员总数的三分之二。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          136,
+          1309,
+          1052,
+          1394
+        ],
+        "regions": [
+          [
+            136,
+            1309,
+            1052,
+            1394
+          ]
+        ],
+        "content": "评审专家对本单位的采购项目只能作为采购人代表参与评标。采购代理机构工作人员不得参加由本机构代理的政府采购项目的评标。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          191,
+          1409,
+          812,
+          1444
+        ],
+        "regions": [
+          [
+            191,
+            1409,
+            812,
+            1444
+          ]
+        ],
+        "content": "评标委员会成员名单在评标结果公告前应当保密。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          669,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            669,
+            1585
+          ]
+        ],
+        "content": "第24页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 4468,
+    "completion_tokens": 398,
+    "total_tokens": 4866
+  }
+}

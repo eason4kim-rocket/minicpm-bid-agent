@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "page_index": 44
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## （二）投标函附录\n\n<table><tr><td>项目名称</td><td></td></tr><tr><td>投标人名称</td><td></td></tr><tr><td>投标报价(元)</td><td></td></tr><tr><td>投标有效期</td><td></td></tr><tr><td>质量要求</td><td></td></tr><tr><td>交货地点</td><td>采购人指定地点</td></tr><tr><td>合同履行期限</td><td></td></tr><tr><td>价格折扣(非专门面向中小企业采购时使用)</td><td>符合小微企业价格折扣(是/否)</td></tr><tr><td>备注</td><td></td></tr></table>\n\n投标人：（单位电子签章）\n\n法定代表人或其委托代理人：（电子签名或盖章）\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          519,
+          150,
+          740,
+          183
+        ],
+        "regions": [
+          [
+            519,
+            150,
+            740,
+            183
+          ]
+        ],
+        "content": "（二）投标函附录",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "table",
+        "bbox": [
+          154,
+          222,
+          1036,
+          1169
+        ],
+        "regions": [
+          [
+            154,
+            222,
+            1036,
+            1169
+          ]
+        ],
+        "content": "<table><tr><td>项目名称</td><td></td></tr><tr><td>投标人名称</td><td></td></tr><tr><td>投标报价(元)</td><td></td></tr><tr><td>投标有效期</td><td></td></tr><tr><td>质量要求</td><td></td></tr><tr><td>交货地点</td><td>采购人指定地点</td></tr><tr><td>合同履行期限</td><td></td></tr><tr><td>价格折扣(非专门面向中小企业采购时使用)</td><td>符合小微企业价格折扣(是/否)</td></tr><tr><td>备注</td><td></td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          497,
+          1219,
+          782,
+          1248
+        ],
+        "regions": [
+          [
+            497,
+            1219,
+            782,
+            1248
+          ]
+        ],
+        "content": "投标人：（单位电子签章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          496,
+          1299,
+          1022,
+          1330
+        ],
+        "regions": [
+          [
+            496,
+            1299,
+            1022,
+            1330
+          ]
+        ],
+        "content": "法定代表人或其委托代理人：（电子签名或盖章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          809,
+          1379,
+          972,
+          1408
+        ],
+        "regions": [
+          [
+            809,
+            1379,
+            972,
+            1408
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            625,
+            1584
+          ]
+        ],
+        "content": "45",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2678,
+    "completion_tokens": 114,
+    "total_tokens": 2792
+  }
+}

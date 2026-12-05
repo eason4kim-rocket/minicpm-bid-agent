@@ -1,0 +1,27 @@
+{
+  "status": "ok",
+  "provider": "ppdoclayout3_torch",
+  "device": "cpu",
+  "model_dir": "/Users/eason/Documents/ChatGPT/123面壁/research/models/ppdoclayout-v3-torch",
+  "model_ref": "/Users/eason/Documents/ChatGPT/123面壁/research/models/ppdoclayout-v3-torch",
+  "active_intermediate_dir": "/Users/eason/Documents/ChatGPT/123面壁/research/ocr/runs/both-tenders-f16-v1/runtime/intermediate",
+  "num_pages": 181,
+  "ok_pages": 181,
+  "failed_pages": 0,
+  "model_load_sec": 3.317961,
+  "timing_sec": {
+    "stage_sec": 93.978,
+    "loop_sec": 88.836,
+    "page_work_sec": 88.833,
+    "loop_overhead_sec": 0.002,
+    "phase_totals": {
+      "image_load_sec": 0.181,
+      "upright_sec": 0.0,
+      "detect_sec": 76.715,
+      "crop_sec": 0.326,
+      "png_save_sec": 4.094,
+      "page_save_sec": 7.423,
+      "write_sec": 0.093
+    }
+  }
+}

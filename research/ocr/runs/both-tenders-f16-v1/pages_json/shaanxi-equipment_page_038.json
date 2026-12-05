@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "page_index": 37
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "<table><tr><td></td><td></td><td>现无负偏离情况≤10%。</td><td></td></tr><tr><td>7</td><td>强制节能认证</td><td>台式计算机、液晶显示器属强制节能产品，需提供国家确定的认证机构出具的、处于有效期之内的节能产品认证证书，且认证证书需包含本次所投产品的具体型号。3C强制认证证书。未提供的按无效投标处理。</td><td></td></tr><tr><td>8</td><td>商务及合同条款响应</td><td>完全理解并接受招标文件第五章“商务及合同主要条款”要求。对，交货期、质保期、付款方式、验收等商务要求进行明确响应。</td><td></td></tr><tr><td>9</td><td>无招标文件或法律法规明确规定响应无效的事项</td><td>没有招标文件或法律法规明确规定的被视为无效响应的条款。</td><td></td></tr><tr><td colspan=\"4\">评标委员会成员签字：</td></tr></table>"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          192,
+          86,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            192,
+            86,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "table",
+        "bbox": [
+          138,
+          137,
+          1053,
+          633
+        ],
+        "regions": [
+          [
+            138,
+            137,
+            1053,
+            633
+          ]
+        ],
+        "content": "<table><tr><td></td><td></td><td>现无负偏离情况≤10%。</td><td></td></tr><tr><td>7</td><td>强制节能认证</td><td>台式计算机、液晶显示器属强制节能产品，需提供国家确定的认证机构出具的、处于有效期之内的节能产品认证证书，且认证证书需包含本次所投产品的具体型号。3C强制认证证书。未提供的按无效投标处理。</td><td></td></tr><tr><td>8</td><td>商务及合同条款响应</td><td>完全理解并接受招标文件第五章“商务及合同主要条款”要求。对，交货期、质保期、付款方式、验收等商务要求进行明确响应。</td><td></td></tr><tr><td>9</td><td>无招标文件或法律法规明确规定响应无效的事项</td><td>没有招标文件或法律法规明确规定的被视为无效响应的条款。</td><td></td></tr><tr><td colspan=\"4\">评标委员会成员签字：</td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          670,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            670,
+            1585
+          ]
+        ],
+        "content": "第36页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1336,
+    "completion_tokens": 198,
+    "total_tokens": 1534
+  }
+}

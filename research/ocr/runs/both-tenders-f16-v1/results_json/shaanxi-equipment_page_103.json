@@ -1,0 +1,129 @@
+{
+  "image_id": "shaanxi-equipment_page_103",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_103",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 102
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        381,
+        267,
+        809,
+        304
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "五、商务及合同主要条款响应",
+      "raw_content": "五、商务及合同主要条款响应",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        193,
+        372,
+        1052,
+        406
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "完全理解并接受招标文件中第五章“商务响应及合同主要条款”要求。",
+      "raw_content": "完全理解并接受招标文件中第五章“商务响应及合同主要条款”要求。",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        137,
+        972,
+        409,
+        1004
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "投标人全称：（公章）",
+      "raw_content": "投标人全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        137,
+        1061,
+        549,
+        1093
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "法定代表人或授权代表（签字）：",
+      "raw_content": "法定代表人或授权代表（签字）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        847,
+        1362,
+        1048,
+        1394
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 6,
+      "bbox": [
+        520,
+        1563,
+        679,
+        1585
+      ],
+      "crop_filename": "006_number.png",
+      "status": "ok",
+      "content": "第101页 共113页",
+      "raw_content": "第101页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    }
+  ],
+  "markdown": "## 五、商务及合同主要条款响应\n\n完全理解并接受招标文件中第五章“商务响应及合同主要条款”要求。\n\n投标人全称：（公章）\n\n法定代表人或授权代表（签字）：\n\n年 月 日",
+  "result_stage": "infer_final"
+}

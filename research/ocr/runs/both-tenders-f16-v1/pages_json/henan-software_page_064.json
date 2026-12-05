@@ -1,0 +1,330 @@
+{
+  "metadata": {
+    "page_index": 63
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "标文件要求导致未能中标的，我公司愿意承担相应不利后果。（如提供样品）\n\n## 十、存在以下行为之一的愿意接受相关部门的处理：\n\n（一）投标有效期内撤销投标文件的；\n\n（二）在采购人确定成交人以前放弃中标候选资格的；\n\n（三）由于成交人的原因未能按照招标文件的规定与采购人签订合同；\n\n（四）在投标文件中提供虚假材料谋取中标；\n\n（五）与采购人、其他供应商或者采购代理机构恶意串通的；\n\n（六）投标有效期内，供应商在政府采购活动中有违法、违规、违纪行为。\n\n由此产生的一切法律后果和责任由我公司承担。我公司声明放弃对此提出任何异议和追索的权利。\n\n本公司对上述承诺的内容事项真实性负责。如经查实上述承诺的内容事项存在虚假，我公司愿意接受以提供虚假材料谋取中标追究法律责任。\n\n供应商名称：____（单位电子签章）\n\n法定代表人或授权代表：____（电子签名或盖章）\n\n日期："
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          136,
+          169,
+          949,
+          199
+        ],
+        "regions": [
+          [
+            136,
+            169,
+            949,
+            199
+          ]
+        ],
+        "content": "标文件要求导致未能中标的，我公司愿意承担相应不利后果。（如提供样品）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          183,
+          216,
+          731,
+          246
+        ],
+        "regions": [
+          [
+            183,
+            216,
+            731,
+            246
+          ]
+        ],
+        "content": "十、存在以下行为之一的愿意接受相关部门的处理：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          194,
+          264,
+          588,
+          294
+        ],
+        "regions": [
+          [
+            194,
+            264,
+            588,
+            294
+          ]
+        ],
+        "content": "（一）投标有效期内撤销投标文件的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          195,
+          311,
+          755,
+          341
+        ],
+        "regions": [
+          [
+            195,
+            311,
+            755,
+            341
+          ]
+        ],
+        "content": "（二）在采购人确定成交人以前放弃中标候选资格的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          195,
+          359,
+          923,
+          389
+        ],
+        "regions": [
+          [
+            195,
+            359,
+            923,
+            389
+          ]
+        ],
+        "content": "（三）由于成交人的原因未能按照招标文件的规定与采购人签订合同；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          196,
+          406,
+          660,
+          436
+        ],
+        "regions": [
+          [
+            196,
+            406,
+            660,
+            436
+          ]
+        ],
+        "content": "（四）在投标文件中提供虚假材料谋取中标；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          195,
+          454,
+          827,
+          484
+        ],
+        "regions": [
+          [
+            195,
+            454,
+            827,
+            484
+          ]
+        ],
+        "content": "（五）与采购人、其他供应商或者采购代理机构恶意串通的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          194,
+          501,
+          972,
+          532
+        ],
+        "regions": [
+          [
+            194,
+            501,
+            972,
+            532
+          ]
+        ],
+        "content": "（六）投标有效期内，供应商在政府采购活动中有违法、违规、违纪行为。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          137,
+          550,
+          1052,
+          627
+        ],
+        "regions": [
+          [
+            137,
+            550,
+            1052,
+            627
+          ]
+        ],
+        "content": "由此产生的一切法律后果和责任由我公司承担。我公司声明放弃对此提出任何异议和追索的权利。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          137,
+          645,
+          1053,
+          724
+        ],
+        "regions": [
+          [
+            137,
+            645,
+            1053,
+            724
+          ]
+        ],
+        "content": "本公司对上述承诺的内容事项真实性负责。如经查实上述承诺的内容事项存在虚假，我公司愿意接受以提供虚假材料谋取中标追究法律责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          182,
+          788,
+          950,
+          817
+        ],
+        "regions": [
+          [
+            182,
+            788,
+            950,
+            817
+          ]
+        ],
+        "content": "供应商名称：____（单位电子签章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          184,
+          834,
+          1045,
+          865
+        ],
+        "regions": [
+          [
+            184,
+            834,
+            1045,
+            865
+          ]
+        ],
+        "content": "法定代表人或授权代表：____（电子签名或盖章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          186,
+          883,
+          603,
+          913
+        ],
+        "regions": [
+          [
+            186,
+            883,
+            603,
+            913
+          ]
+        ],
+        "content": "日期：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            625,
+            1584
+          ]
+        ],
+        "content": "64",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3785,
+    "completion_tokens": 208,
+    "total_tokens": 3993
+  }
+}

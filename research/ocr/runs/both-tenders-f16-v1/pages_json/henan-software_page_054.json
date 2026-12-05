@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "page_index": 53
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 八、资格审查资料\n\n*1、投标人基本情况表*\n\n<table><tr><td>投标人名称</td><td colspan=\"6\"></td></tr><tr><td>注册地址</td><td colspan=\"3\"></td><td>邮政编码</td><td colspan=\"2\"></td></tr><tr><td>注册资金</td><td colspan=\"3\"></td><td>成立时间</td><td colspan=\"2\"></td></tr><tr><td rowspan=\"2\">联系方式</td><td>联系人</td><td colspan=\"2\"></td><td>电话</td><td colspan=\"2\"></td></tr><tr><td>传真</td><td colspan=\"2\"></td><td>网址</td><td colspan=\"2\"></td></tr><tr><td>法定代表人</td><td>姓名</td><td></td><td>技术职称</td><td></td><td>电话</td><td></td></tr><tr><td>投标人须知要求投标人需具有的各类资质证书(若有)</td><td colspan=\"6\">类型: 等级: 证书号:</td></tr><tr><td>基本账户开户银行</td><td colspan=\"6\"></td></tr><tr><td>基本账户银行账号</td><td colspan=\"6\"></td></tr><tr><td>近三年营业额</td><td colspan=\"6\"></td></tr><tr><td>投标人关联企业情况(包括但不限于与投标人法定代表人为同一人或者存在控股、管理关系的不同单位)</td><td colspan=\"6\"></td></tr><tr><td>经营范围备注</td><td colspan=\"6\"></td></tr></table>\n\n注：1. 投标人应根据投标人须知 “投标人资格要求” 在本表后附供应商信用承诺函。\n\n2. 本项目的特定资格要求（如有）：需提供相应的证明材料。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          479,
+          175,
+          711,
+          208
+        ],
+        "regions": [
+          [
+            479,
+            175,
+            711,
+            208
+          ]
+        ],
+        "content": "八、资格审查资料",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "figure_title",
+        "bbox": [
+          477,
+          232,
+          712,
+          260
+        ],
+        "regions": [
+          [
+            477,
+            232,
+            712,
+            260
+          ]
+        ],
+        "content": "1、投标人基本情况表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "table",
+        "bbox": [
+          115,
+          257,
+          1075,
+          1201
+        ],
+        "regions": [
+          [
+            115,
+            257,
+            1075,
+            1201
+          ]
+        ],
+        "content": "<table><tr><td>投标人名称</td><td colspan=\"6\"></td></tr><tr><td>注册地址</td><td colspan=\"3\"></td><td>邮政编码</td><td colspan=\"2\"></td></tr><tr><td>注册资金</td><td colspan=\"3\"></td><td>成立时间</td><td colspan=\"2\"></td></tr><tr><td rowspan=\"2\">联系方式</td><td>联系人</td><td colspan=\"2\"></td><td>电话</td><td colspan=\"2\"></td></tr><tr><td>传真</td><td colspan=\"2\"></td><td>网址</td><td colspan=\"2\"></td></tr><tr><td>法定代表人</td><td>姓名</td><td></td><td>技术职称</td><td></td><td>电话</td><td></td></tr><tr><td>投标人须知要求投标人需具有的各类资质证书(若有)</td><td colspan=\"6\">类型: 等级: 证书号:</td></tr><tr><td>基本账户开户银行</td><td colspan=\"6\"></td></tr><tr><td>基本账户银行账号</td><td colspan=\"6\"></td></tr><tr><td>近三年营业额</td><td colspan=\"6\"></td></tr><tr><td>投标人关联企业情况(包括但不限于与投标人法定代表人为同一人或者存在控股、管理关系的不同单位)</td><td colspan=\"6\"></td></tr><tr><td>经营范围备注</td><td colspan=\"6\"></td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "vision_footnote",
+        "bbox": [
+          137,
+          1248,
+          1053,
+          1318
+        ],
+        "regions": [
+          [
+            137,
+            1248,
+            1053,
+            1318
+          ]
+        ],
+        "content": "注：1. 投标人应根据投标人须知 “投标人资格要求” 在本表后附供应商信用承诺函。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          196,
+          1327,
+          844,
+          1359
+        ],
+        "regions": [
+          [
+            196,
+            1327,
+            844,
+            1359
+          ]
+        ],
+        "content": "2. 本项目的特定资格要求（如有）：需提供相应的证明材料。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "number",
+        "bbox": [
+          601,
+          1564,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            601,
+            1564,
+            625,
+            1584
+          ]
+        ],
+        "content": "54",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2708,
+    "completion_tokens": 230,
+    "total_tokens": 2938
+  }
+}

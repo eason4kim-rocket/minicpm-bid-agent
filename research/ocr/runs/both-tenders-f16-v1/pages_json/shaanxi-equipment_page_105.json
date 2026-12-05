@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "page_index": 104
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 七、投标人完成的类似项目情况表\n\n<table><tr><td>项目名称</td><td></td></tr><tr><td>项目所在地</td><td></td></tr><tr><td>发包人名称</td><td></td></tr><tr><td>发包人电话</td><td></td></tr><tr><td>合同价格</td><td></td></tr><tr><td>服务期限</td><td></td></tr><tr><td>工作内容</td><td></td></tr><tr><td>项目负责人</td><td></td></tr><tr><td>项目简要描述</td><td></td></tr><tr><td>备注</td><td></td></tr></table>\n\n注：每张表格只填写一个项目，并按照评审要求附相关材料扫描件加盖公章；提供多项类似业绩的需标明序号。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          369,
+          182,
+          862,
+          219
+        ],
+        "regions": [
+          [
+            369,
+            182,
+            862,
+            219
+          ]
+        ],
+        "content": "七、投标人完成的类似项目情况表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "table",
+        "bbox": [
+          126,
+          219,
+          1060,
+          1043
+        ],
+        "regions": [
+          [
+            126,
+            219,
+            1060,
+            1043
+          ]
+        ],
+        "content": "<table><tr><td>项目名称</td><td></td></tr><tr><td>项目所在地</td><td></td></tr><tr><td>发包人名称</td><td></td></tr><tr><td>发包人电话</td><td></td></tr><tr><td>合同价格</td><td></td></tr><tr><td>服务期限</td><td></td></tr><tr><td>工作内容</td><td></td></tr><tr><td>项目负责人</td><td></td></tr><tr><td>项目简要描述</td><td></td></tr><tr><td>备注</td><td></td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "vision_footnote",
+        "bbox": [
+          136,
+          1055,
+          1053,
+          1143
+        ],
+        "regions": [
+          [
+            136,
+            1055,
+            1053,
+            1143
+          ]
+        ],
+        "content": "注：每张表格只填写一个项目，并按照评审要求附相关材料扫描件加盖公章；提供多项类似业绩的需标明序号。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          679,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            679,
+            1585
+          ]
+        ],
+        "content": "第103页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2378,
+    "completion_tokens": 133,
+    "total_tokens": 2511
+  }
+}

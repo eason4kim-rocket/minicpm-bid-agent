@@ -1,0 +1,204 @@
+{
+  "metadata": {
+    "page_index": 7
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "联系方式：0912-8030203\n\n3、项目联系方式\n\n项目联系人：武工\n\n联系电话：18691264470\n\n府谷县政府投资和采购服务中心\n\n2024年6月20日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          994,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            994,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          208,
+          160,
+          515,
+          192
+        ],
+        "regions": [
+          [
+            208,
+            160,
+            515,
+            192
+          ]
+        ],
+        "content": "联系方式：0912-8030203",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          221,
+          209,
+          442,
+          242
+        ],
+        "regions": [
+          [
+            221,
+            209,
+            442,
+            242
+          ]
+        ],
+        "content": "3、项目联系方式",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          209,
+          252,
+          442,
+          283
+        ],
+        "regions": [
+          [
+            209,
+            252,
+            442,
+            283
+          ]
+        ],
+        "content": "项目联系人：武工",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          208,
+          293,
+          517,
+          323
+        ],
+        "regions": [
+          [
+            208,
+            293,
+            517,
+            323
+          ]
+        ],
+        "content": "联系电话：18691264470",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          593,
+          340,
+          995,
+          373
+        ],
+        "regions": [
+          [
+            593,
+            340,
+            995,
+            373
+          ]
+        ],
+        "content": "府谷县政府投资和采购服务中心",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          809,
+          391,
+          990,
+          421
+        ],
+        "regions": [
+          [
+            809,
+            391,
+            990,
+            421
+          ]
+        ],
+        "content": "2024年6月20日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "number",
+        "bbox": [
+          521,
+          1563,
+          660,
+          1584
+        ],
+        "regions": [
+          [
+            521,
+            1563,
+            660,
+            1584
+          ]
+        ],
+        "content": "第6页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2185,
+    "completion_tokens": 91,
+    "total_tokens": 2276
+  }
+}

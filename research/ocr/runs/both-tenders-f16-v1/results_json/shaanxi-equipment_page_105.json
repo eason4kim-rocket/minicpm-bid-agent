@@ -1,0 +1,97 @@
+{
+  "image_id": "shaanxi-equipment_page_105",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_105",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 104
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        369,
+        182,
+        862,
+        219
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "七、投标人完成的类似项目情况表",
+      "raw_content": "七、投标人完成的类似项目情况表",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "table",
+      "order": 2,
+      "bbox": [
+        126,
+        219,
+        1060,
+        1043
+      ],
+      "crop_filename": "002_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>项目名称</td><td></td></tr><tr><td>项目所在地</td><td></td></tr><tr><td>发包人名称</td><td></td></tr><tr><td>发包人电话</td><td></td></tr><tr><td>合同价格</td><td></td></tr><tr><td>服务期限</td><td></td></tr><tr><td>工作内容</td><td></td></tr><tr><td>项目负责人</td><td></td></tr><tr><td>项目简要描述</td><td></td></tr><tr><td>备注</td><td></td></tr></table>",
+      "raw_content": "<otsl><fcel>项目名称<ecel><nl><fcel>项目所在地<ecel><nl><fcel>发包人名称<ecel><nl><fcel>发包人电话<ecel><nl><fcel>合同价格<ecel><nl><fcel>服务期限<ecel><nl><fcel>工作内容<ecel><nl><fcel>项目负责人<ecel><nl><fcel>项目简要描述<ecel><nl><fcel>备注<ecel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 59
+    },
+    {
+      "label": "vision_footnote",
+      "order": 3,
+      "bbox": [
+        136,
+        1055,
+        1053,
+        1143
+      ],
+      "crop_filename": "003_vision_footnote.png",
+      "status": "ok",
+      "content": "注：每张表格只填写一个项目，并按照评审要求附相关材料扫描件加盖公章；提供多项类似业绩的需标明序号。",
+      "raw_content": "注：每张表格只填写一个项目，并按照评审要求附相关材料扫描件加盖公章；提供多项类似业绩的需标明序号。",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "number",
+      "order": 4,
+      "bbox": [
+        521,
+        1562,
+        679,
+        1585
+      ],
+      "crop_filename": "004_number.png",
+      "status": "ok",
+      "content": "第103页 共113页",
+      "raw_content": "第103页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    }
+  ],
+  "markdown": "## 七、投标人完成的类似项目情况表\n\n<table><tr><td>项目名称</td><td></td></tr><tr><td>项目所在地</td><td></td></tr><tr><td>发包人名称</td><td></td></tr><tr><td>发包人电话</td><td></td></tr><tr><td>合同价格</td><td></td></tr><tr><td>服务期限</td><td></td></tr><tr><td>工作内容</td><td></td></tr><tr><td>项目负责人</td><td></td></tr><tr><td>项目简要描述</td><td></td></tr><tr><td>备注</td><td></td></tr></table>\n\n注：每张表格只填写一个项目，并按照评审要求附相关材料扫描件加盖公章；提供多项类似业绩的需标明序号。",
+  "result_stage": "infer_final"
+}

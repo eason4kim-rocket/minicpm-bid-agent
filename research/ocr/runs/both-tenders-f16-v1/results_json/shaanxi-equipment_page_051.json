@@ -1,0 +1,97 @@
+{
+  "image_id": "shaanxi-equipment_page_051",
+  "image_width": 1684,
+  "image_height": 1191,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_051",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 50
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        436,
+        86,
+        1244,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "table",
+      "order": 1,
+      "bbox": [
+        129,
+        132,
+        1545,
+        562
+      ],
+      "crop_filename": "001_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>6</td><td>音箱</td><td>1.采用功放与有源音箱一体化设计,内置麦克风无线接收模块,帮助教师实现多媒体扩音以及本地扩声功能。2.双音箱有线连接,机箱采用塑胶材质,保护设备免受环境影响。3.为确保与教室白色墙面一致,音箱采取白色外观设计,更加美观。4.双音箱总重量不超过5KG。5.输出额定功率$\\geqslant$2*15W,喇叭单元尺寸$\\geqslant$5寸。6.端口:电源接口$\\geqslant$1个、Line in$\\geqslant$1个、USB$\\geqslant$1个。USB接口可外接U盘设备对音箱固件进行升级。7.频率响应:110Hz~15KHz。8.专门为教室声学环境设计的合适扩声效果,距离音箱10米处声压级达到75dB或以上。9.配置独立音频数字信号处理芯片,支持啸叫抑制功能。10.支持扩声和输入音源叠加输出。</td><td>127</td></tr></table>",
+      "raw_content": "<otsl><fcel>6<fcel>音箱<fcel>1.采用功放与有源音箱一体化设计,内置麦克风无线接收模块,帮助教师实现多媒体扩音以及本地扩声功能。2.双音箱有线连接,机箱采用塑胶材质,保护设备免受环境影响。3.为确保与教室白色墙面一致,音箱采取白色外观设计,更加美观。4.双音箱总重量不超过5KG。5.输出额定功率\\( \\geqslant \\)2*15W,喇叭单元尺寸\\( \\geqslant \\)5寸。6.端口:电源接口\\( \\geqslant \\)1个、Line in\\( \\geqslant \\)1个、USB\\( \\geqslant \\)1个。USB接口可外接U盘设备对音箱固件进行升级。7.频率响应:110Hz~15KHz。8.专门为教室声学环境设计的合适扩声效果,距离音箱10米处声压级达到75dB或以上。9.配置独立音频数字信号处理芯片,支持啸叫抑制功能。10.支持扩声和输入音源叠加输出。<fcel>127<nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 253
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        133,
+        608,
+        1521,
+        680
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "备注：所有★标10项技术参数不接受负偏离；▲标记5项为重要技术参数需在偏离表中逐项响应，正偏离须提供佐证材料方可加分。",
+      "raw_content": "备注：所有★标10项技术参数不接受负偏离；▲标记5项为重要技术参数需在偏离表中逐项响应，正偏离须提供佐证材料方可加分。",
+      "inline_formula_mixed": false,
+      "output_token_count": 36
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        174,
+        689,
+        1164,
+        721
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "以上参数如涉及或指定到某品牌参数的为描述性能参考，所投产品功能不低于该参数即可。",
+      "raw_content": "以上参数如涉及或指定到某品牌参数的为描述性能参考，所投产品功能不低于该参数即可。",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "number",
+      "order": 4,
+      "bbox": [
+        519,
+        1068,
+        671,
+        1091
+      ],
+      "crop_filename": "004_number.png",
+      "status": "ok",
+      "content": "第49页 共113页",
+      "raw_content": "第49页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "<table><tr><td>6</td><td>音箱</td><td>1.采用功放与有源音箱一体化设计,内置麦克风无线接收模块,帮助教师实现多媒体扩音以及本地扩声功能。2.双音箱有线连接,机箱采用塑胶材质,保护设备免受环境影响。3.为确保与教室白色墙面一致,音箱采取白色外观设计,更加美观。4.双音箱总重量不超过5KG。5.输出额定功率$\\geqslant$2*15W,喇叭单元尺寸$\\geqslant$5寸。6.端口:电源接口$\\geqslant$1个、Line in$\\geqslant$1个、USB$\\geqslant$1个。USB接口可外接U盘设备对音箱固件进行升级。7.频率响应:110Hz~15KHz。8.专门为教室声学环境设计的合适扩声效果,距离音箱10米处声压级达到75dB或以上。9.配置独立音频数字信号处理芯片,支持啸叫抑制功能。10.支持扩声和输入音源叠加输出。</td><td>127</td></tr></table>\n\n备注：所有★标10项技术参数不接受负偏离；▲标记5项为重要技术参数需在偏离表中逐项响应，正偏离须提供佐证材料方可加分。\n\n以上参数如涉及或指定到某品牌参数的为描述性能参考，所投产品功能不低于该参数即可。",
+  "result_stage": "infer_final"
+}

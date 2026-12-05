@@ -1,0 +1,241 @@
+{
+  "image_id": "henan-software_page_064",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_064",
+    "original_stem": "henan-software",
+    "page_index": 63
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        136,
+        169,
+        949,
+        199
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "标文件要求导致未能中标的，我公司愿意承担相应不利后果。（如提供样品）",
+      "raw_content": "标文件要求导致未能中标的，我公司愿意承担相应不利后果。（如提供样品）",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        183,
+        216,
+        731,
+        246
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "十、存在以下行为之一的愿意接受相关部门的处理：",
+      "raw_content": "十、存在以下行为之一的愿意接受相关部门的处理：",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        194,
+        264,
+        588,
+        294
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "（一）投标有效期内撤销投标文件的；",
+      "raw_content": "（一）投标有效期内撤销投标文件的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        195,
+        311,
+        755,
+        341
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "（二）在采购人确定成交人以前放弃中标候选资格的；",
+      "raw_content": "（二）在采购人确定成交人以前放弃中标候选资格的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        195,
+        359,
+        923,
+        389
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "（三）由于成交人的原因未能按照招标文件的规定与采购人签订合同；",
+      "raw_content": "（三）由于成交人的原因未能按照招标文件的规定与采购人签订合同；",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        196,
+        406,
+        660,
+        436
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "（四）在投标文件中提供虚假材料谋取中标；",
+      "raw_content": "（四）在投标文件中提供虚假材料谋取中标；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        195,
+        454,
+        827,
+        484
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "（五）与采购人、其他供应商或者采购代理机构恶意串通的；",
+      "raw_content": "（五）与采购人、其他供应商或者采购代理机构恶意串通的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        194,
+        501,
+        972,
+        532
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "（六）投标有效期内，供应商在政府采购活动中有违法、违规、违纪行为。",
+      "raw_content": "（六）投标有效期内，供应商在政府采购活动中有违法、违规、违纪行为。",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        137,
+        550,
+        1052,
+        627
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "由此产生的一切法律后果和责任由我公司承担。我公司声明放弃对此提出任何异议和追索的权利。",
+      "raw_content": "由此产生的一切法律后果和责任由我公司承担。我公司声明放弃对此提出任何异议和追索的权利。",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        137,
+        645,
+        1053,
+        724
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "本公司对上述承诺的内容事项真实性负责。如经查实上述承诺的内容事项存在虚假，我公司愿意接受以提供虚假材料谋取中标追究法律责任。",
+      "raw_content": "本公司对上述承诺的内容事项真实性负责。如经查实上述承诺的内容事项存在虚假，我公司愿意接受以提供虚假材料谋取中标追究法律责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        182,
+        788,
+        950,
+        817
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "供应商名称：____（单位电子签章）",
+      "raw_content": "供应商名称：____（单位电子签章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        184,
+        834,
+        1045,
+        865
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "法定代表人或授权代表：____（电子签名或盖章）",
+      "raw_content": "法定代表人或授权代表：____（电子签名或盖章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        186,
+        883,
+        603,
+        913
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "日期：",
+      "raw_content": "日期：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "number",
+      "order": 13,
+      "bbox": [
+        601,
+        1565,
+        625,
+        1584
+      ],
+      "crop_filename": "013_number.png",
+      "status": "ok",
+      "content": "64",
+      "raw_content": "64",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "标文件要求导致未能中标的，我公司愿意承担相应不利后果。（如提供样品）\n\n## 十、存在以下行为之一的愿意接受相关部门的处理：\n\n（一）投标有效期内撤销投标文件的；\n\n（二）在采购人确定成交人以前放弃中标候选资格的；\n\n（三）由于成交人的原因未能按照招标文件的规定与采购人签订合同；\n\n（四）在投标文件中提供虚假材料谋取中标；\n\n（五）与采购人、其他供应商或者采购代理机构恶意串通的；\n\n（六）投标有效期内，供应商在政府采购活动中有违法、违规、违纪行为。\n\n由此产生的一切法律后果和责任由我公司承担。我公司声明放弃对此提出任何异议和追索的权利。\n\n本公司对上述承诺的内容事项真实性负责。如经查实上述承诺的内容事项存在虚假，我公司愿意接受以提供虚假材料谋取中标追究法律责任。\n\n供应商名称：____（单位电子签章）\n\n法定代表人或授权代表：____（电子签名或盖章）\n\n日期：",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,168 @@
+{
+  "source_id": "shaanxi-equipment",
+  "first_pdf_page": 73,
+  "last_pdf_page": 90,
+  "seconds": 48.1542871670099,
+  "raw_output": "```json\n{\n  \"items\": [\n    {\n      \"category\": \"资格响应文件\",\n      \"requirement\": \"提供营业执照等主体资格证明文件\",\n      \"condition\": \"投标人须提供\",\n      \"materials\": [\"营业执照等主体资格证明文件\"],\n      \"consequence\": \"缺少视为无效文件\",\n      \"pdf_pages\": [80],\n      \"quote\": \"营业执照等主体资格证明文件\"\n    },\n    {\n      \"category\": \"资格响应文件\",\n      \"requirement\": \"提供财务状况报告\",\n      \"condition\": \"投标人须提供\",\n      \"materials\": [\"财务状况报告\"],\n      \"consequence\": \"缺少视为无效文件\",\n      \"pdf_pages\": [80],\n      \"quote\": \"财务状况报告\"\n    },\n    {\n      \"category\": \"资格响应文件\",\n      \"requirement\": \"提供设备和专业技术能力承诺书\",\n      \"condition\": \"投标人须提供\",\n      \"materials\": [\"设备和专业技术能力承诺书\"],\n      \"consequence\": \"缺少视为无效文件\",\n      \"pdf_pages\": [80],\n      \"quote\": \"设备和专业技术能力承诺书\"\n    },\n    {\n      \"category\": \"资格响应文件\",\n      \"requirement\": \"提供社保缴纳证明\",\n      \"condition\": \"投标人须提供\",\n      \"materials\": [\"社保缴纳证明\"],\n      \"consequence\": \"缺少视为无效文件\",\n      \"pdf_pages\": [80],\n      \"quote\": \"社保缴纳证明\"\n    },\n    {\n      \"category\": \"资格响应文件\",\n      \"requirement\": \"提供税收缴纳证明\",\n      \"condition\": \"投标人须提供\",\n      \"materials\": [\"税收缴纳证明\"],\n      \"consequence\": \"缺少视为无效文件\",\n      \"pdf_pages\": [80],\n      \"quote\": \"税收缴纳证明\"\n    },\n    {\n      \"category\": \"资格响应文件\",\n      \"requirement\": \"提供投标人书面声明函及信用查询记录\",\n      \"condition\": \"投标人须提供\",\n      \"materials\": [\"投标人书面声明函及信用查询记录\"],\n      \"consequence\": \"缺少视为无效文件\",\n      \"pdf_pages\": [80],\n      \"quote\": \"投标人书面声明函及信用查询记录\"\n    },\n    {\n      \"category\": \"资格响应文件\",\n      \"requirement\": \"提供法定代表人授权委托书\",\n      \"condition\": \"法定代表人未亲自参加开标时须提供\",\n      \"materials\": [\"法定代表人授权委托书\"],\n      \"consequence\": \"按无效处理\",\n      \"pdf_pages\": [83],\n      \"quote\": \"法定代表人授权委托书\"\n    },\n    {\n      \"category\": \"资格响应文件\",\n      \"requirement\": \"提供投标人企业关系关联承诺书\",\n      \"condition\": \"投标人须提供\",\n      \"materials\": [\"投标人企业关系关联承诺书\"],\n      \"consequence\": \"按无效处理\",\n      \"pdf_pages\": [86],\n      \"quote\": \"投标人企业关系关联承诺书\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"提供榆林市政府采购供应商信用承诺书\",\n      \"condition\": \"投标人须提供\",\n      \"materials\": [\"榆林市政府采购供应商信用承诺书\"],\n      \"consequence\": \"按无效处理\",\n      \"pdf_pages\": [88],\n      \"quote\": \"榆林市政府采购供应商信用承诺书\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"投标文件须按指定格式编制并逐页电子签章\",\n      \"condition\": \"投标人须按要求编制\",\n      \"materials\": [\"资格响应文件\"],\n      \"consequence\": \"缺少视为无效文件\",\n      \"pdf_pages\": [82],\n      \"quote\": \"资格响应文件编制说明\"\n    }\n  ],\n  \"more_requirements_possible\": true\n}\n```",
+  "parsed": {
+    "items": [
+      {
+        "category": "资格响应文件",
+        "requirement": "提供营业执照等主体资格证明文件",
+        "condition": "投标人须提供",
+        "materials": [
+          "营业执照等主体资格证明文件"
+        ],
+        "consequence": "缺少视为无效文件",
+        "pdf_pages": [
+          80
+        ],
+        "quote": "营业执照等主体资格证明文件"
+      },
+      {
+        "category": "资格响应文件",
+        "requirement": "提供财务状况报告",
+        "condition": "投标人须提供",
+        "materials": [
+          "财务状况报告"
+        ],
+        "consequence": "缺少视为无效文件",
+        "pdf_pages": [
+          80
+        ],
+        "quote": "财务状况报告"
+      },
+      {
+        "category": "资格响应文件",
+        "requirement": "提供设备和专业技术能力承诺书",
+        "condition": "投标人须提供",
+        "materials": [
+          "设备和专业技术能力承诺书"
+        ],
+        "consequence": "缺少视为无效文件",
+        "pdf_pages": [
+          80
+        ],
+        "quote": "设备和专业技术能力承诺书"
+      },
+      {
+        "category": "资格响应文件",
+        "requirement": "提供社保缴纳证明",
+        "condition": "投标人须提供",
+        "materials": [
+          "社保缴纳证明"
+        ],
+        "consequence": "缺少视为无效文件",
+        "pdf_pages": [
+          80
+        ],
+        "quote": "社保缴纳证明"
+      },
+      {
+        "category": "资格响应文件",
+        "requirement": "提供税收缴纳证明",
+        "condition": "投标人须提供",
+        "materials": [
+          "税收缴纳证明"
+        ],
+        "consequence": "缺少视为无效文件",
+        "pdf_pages": [
+          80
+        ],
+        "quote": "税收缴纳证明"
+      },
+      {
+        "category": "资格响应文件",
+        "requirement": "提供投标人书面声明函及信用查询记录",
+        "condition": "投标人须提供",
+        "materials": [
+          "投标人书面声明函及信用查询记录"
+        ],
+        "consequence": "缺少视为无效文件",
+        "pdf_pages": [
+          80
+        ],
+        "quote": "投标人书面声明函及信用查询记录"
+      },
+      {
+        "category": "资格响应文件",
+        "requirement": "提供法定代表人授权委托书",
+        "condition": "法定代表人未亲自参加开标时须提供",
+        "materials": [
+          "法定代表人授权委托书"
+        ],
+        "consequence": "按无效处理",
+        "pdf_pages": [
+          83
+        ],
+        "quote": "法定代表人授权委托书"
+      },
+      {
+        "category": "资格响应文件",
+        "requirement": "提供投标人企业关系关联承诺书",
+        "condition": "投标人须提供",
+        "materials": [
+          "投标人企业关系关联承诺书"
+        ],
+        "consequence": "按无效处理",
+        "pdf_pages": [
+          86
+        ],
+        "quote": "投标人企业关系关联承诺书"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "提供榆林市政府采购供应商信用承诺书",
+        "condition": "投标人须提供",
+        "materials": [
+          "榆林市政府采购供应商信用承诺书"
+        ],
+        "consequence": "按无效处理",
+        "pdf_pages": [
+          88
+        ],
+        "quote": "榆林市政府采购供应商信用承诺书"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "投标文件须按指定格式编制并逐页电子签章",
+        "condition": "投标人须按要求编制",
+        "materials": [
+          "资格响应文件"
+        ],
+        "consequence": "缺少视为无效文件",
+        "pdf_pages": [
+          82
+        ],
+        "quote": "资格响应文件编制说明"
+      }
+    ],
+    "more_requirements_possible": true
+  },
+  "error": null,
+  "output_tokens": 834,
+  "hit_token_limit": false,
+  "ocr_input_hashes": {
+    "shaanxi-equipment_page_073.json": "e0112771f7e85124cc64d07db1e56098497cbe6c9c24f415687480904b76040a",
+    "shaanxi-equipment_page_074.json": "5af9e7d06a61a494e7365c71c0054a665dc8099f53f5696c3397fda2b0ad97be",
+    "shaanxi-equipment_page_075.json": "ad7301ef32503ff8a8d89927ca0706c189b18169d4182183231545c72b018d2a",
+    "shaanxi-equipment_page_076.json": "05dcf7d9551a8471453e09988ad5dfdb91f97471428ba62ee952b5ad32ee7d5e",
+    "shaanxi-equipment_page_077.json": "4002d677efd49b30e943142ef78e0ab4d61da1f839424060ad4952c93a0cf7a2",
+    "shaanxi-equipment_page_078.json": "478341409983a8dce8a2534d9c46e7d1907973c240fbbc43557a91fbc474be71",
+    "shaanxi-equipment_page_079.json": "698ba478e65233987687fabd432ed1c3268122fb3b32e24180d47b0090a810e6",
+    "shaanxi-equipment_page_080.json": "89ef18bafc5bd6b1fe4434593ae84d7ffe3f06fab2c4ef1d331e6a3b2dcf62cd",
+    "shaanxi-equipment_page_081.json": "e0f9f68df6548b9aaa31592d6ed1d955ad946e22a8414f302bf8fb705465c611",
+    "shaanxi-equipment_page_082.json": "577bf15306352a186152eb58b47f5aa65638b49559163914a51bc5a5108a7fa9",
+    "shaanxi-equipment_page_083.json": "0aad4fc8f9c1348d5558b9c3438a96eed74ba0f59f3291c8de41f7b847b999c1",
+    "shaanxi-equipment_page_084.json": "d6a0af78dcfb751542a4d2446121a9db10b20a2e32810cdfdb1cc137f9283fe4",
+    "shaanxi-equipment_page_085.json": "337d7a3523b7864641439f2701135298431564dfbc9754432c6acb984bf66070",
+    "shaanxi-equipment_page_086.json": "8684c46b1e0197eb70f7eee99be46680f7d28ccc1b2919c93b21933a54a76bc3",
+    "shaanxi-equipment_page_087.json": "f7fd05bc3976f2854f15a8435d091a0e50c148002f66618d2bfe4e3cc96bdd53",
+    "shaanxi-equipment_page_088.json": "e3ff0916742f5bf14170a621f3b8862a0dd9cae432ef88c4cb40762048e2f277",
+    "shaanxi-equipment_page_089.json": "45b08fa747f400443c0b6af85aceddcea38785d7dba812c6e4432000b6abd3f8",
+    "shaanxi-equipment_page_090.json": "f5f32fe5b5aeb8ec9798e2cf34d6fc9153a9c0338f0eea5ef09656ff8ac91600"
+  },
+  "prompt_sha256": "85065ecad2217e99fb563d9debcfd0aa6d80a7eaccfe73a04697a197b40caf27",
+  "status": "unreviewed_model_draft",
+  "scope": "Key business requirements only; detailed product parameters remain in OCR source; no complete-recall claim"
+}

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"result\": \"missing_material\",\n    \"source_pages\": [\n        \"38\",\n        \"70\"\n    ]\n}"
+      }
+    }
+  ],
+  "created": 1793862257,
+  "model": "research/models/minicpm-v4.7-1b-q4/MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+  "system_fingerprint": "b12123-8415bd7bb",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 822,
+    "total_tokens": 857,
+    "prompt_tokens_details": {
+      "cached_tokens": 56
+    }
+  },
+  "id": "chatcmpl-HfOJQG07xqyU6g9nQS4JkdH82gpkc1Ww",
+  "timings": {
+    "cache_n": 56,
+    "prompt_n": 766,
+    "prompt_ms": 363.271,
+    "prompt_per_token_ms": 0.4742441253263708,
+    "prompt_per_second": 2108.618634573087,
+    "predicted_n": 35,
+    "predicted_ms": 420.62,
+    "predicted_per_token_ms": 12.371176470588235,
+    "predicted_per_second": 80.83305596500405
+  }
+}

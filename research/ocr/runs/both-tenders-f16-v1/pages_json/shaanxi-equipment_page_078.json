@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "page_index": 77
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "法人签字：\n\n法人签字：\n\n年 月 日\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          190,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            190,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          161,
+          205,
+          281,
+          236
+        ],
+        "regions": [
+          [
+            161,
+            205,
+            281,
+            236
+          ]
+        ],
+        "content": "法人签字：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          578,
+          205,
+          700,
+          236
+        ],
+        "regions": [
+          [
+            578,
+            205,
+            700,
+            236
+          ]
+        ],
+        "content": "法人签字：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          431,
+          252,
+          589,
+          283
+        ],
+        "regions": [
+          [
+            431,
+            252,
+            589,
+            283
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          873,
+          252,
+          1031,
+          283
+        ],
+        "regions": [
+          [
+            873,
+            252,
+            1031,
+            283
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "number",
+        "bbox": [
+          520,
+          1563,
+          671,
+          1585
+        ],
+        "regions": [
+          [
+            520,
+            1563,
+            671,
+            1585
+          ]
+        ],
+        "content": "第76页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1635,
+    "completion_tokens": 54,
+    "total_tokens": 1689
+  }
+}

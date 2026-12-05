@@ -1,0 +1,353 @@
+{
+  "image_id": "henan-software_page_007",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_007",
+    "original_stem": "henan-software",
+    "page_index": 6
+  },
+  "crop_blocks": [
+    {
+      "label": "doc_title",
+      "order": 0,
+      "bbox": [
+        286,
+        160,
+        898,
+        291
+      ],
+      "crop_filename": "000_doc_title.png",
+      "status": "ok",
+      "content": "第一章 招标公告\n信阳市中心医院医保智能审核监管系统项目\n招标公告",
+      "raw_content": "第一章 招标公告\n信阳市中心医院医保智能审核监管系统项目\n招标公告",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        137,
+        304,
+        243,
+        333
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "项目概况",
+      "raw_content": "项目概况",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        349,
+        1054,
+        512
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "信阳市中心医院医保智能审核监管系统项目潜在投标人登录“全国公共资源交易平台（河南省·信阳市）（https://ggzy.jy.xinyang.gov.cn/）”网站，凭办理的企业身份认证锁（CA数字证书）登录会员系统进行网上投标”，获取招标文件，并于2025年6月26日09时30分（北京时间）前提交投标文件。",
+      "raw_content": "信阳市中心医院医保智能审核监管系统项目潜在投标人登录“全国公共资源交易平台（河南省·信阳市）（https://ggzy.jy.xinyang.gov.cn/）”网站，凭办理的企业身份认证锁（CA数字证书）登录会员系统进行网上投标”，获取招标文件，并于2025年6月26日09时30分（北京时间）前提交投标文件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 86
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        184,
+        524,
+        388,
+        553
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "一、项目基本情况",
+      "raw_content": "一、项目基本情况",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        184,
+        568,
+        599,
+        598
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "1、项目编号：信财公开招标-2025-43；",
+      "raw_content": "1、项目编号：信财公开招标-2025-43；",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        182,
+        612,
+        814,
+        642
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "2、项目名称：信阳市中心医院医保智能审核监管系统项目；",
+      "raw_content": "2、项目名称：信阳市中心医院医保智能审核监管系统项目；",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        183,
+        656,
+        455,
+        685
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "3、采购方式：公开招标；",
+      "raw_content": "3、采购方式：公开招标；",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        184,
+        701,
+        497,
+        729
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "4、预算金额：918000.00元；",
+      "raw_content": "4、预算金额：918000.00元；",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        185,
+        744,
+        460,
+        773
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "最高限价：918000.00元；",
+      "raw_content": "最高限价：918000.00元；",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "table",
+      "order": 9,
+      "bbox": [
+        89,
+        776,
+        1100,
+        917
+      ],
+      "crop_filename": "009_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>序号</td><td>包号</td><td>包名称</td><td>包预算(元)</td><td>包最高限价(元)</td></tr><tr><td>1</td><td>信财公开招标-2025-43-1</td><td>信阳市中心医院医保智能审核监管系统项目</td><td>918000.00</td><td>918000.00</td></tr></table>",
+      "raw_content": "<otsl><fcel>序号<fcel>包号<fcel>包名称<fcel>包预算(元)<fcel>包最高限价(元)<nl><fcel>1<fcel>信财公开招标-2025-43-1<fcel>信阳市中心医院医保智能审核监管系统项目<fcel>918000.00<fcel>918000.00<nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 79
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        135,
+        931,
+        1054,
+        1008
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "5、采购需求：信阳市中心医院采购医保智能审核系统（包括但不限于标的的名称、数量、简要技术需求或服务要求等）：",
+      "raw_content": "5、采购需求：信阳市中心医院采购医保智能审核系统（包括但不限于标的的名称、数量、简要技术需求或服务要求等）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 32
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        136,
+        1026,
+        1053,
+        1102
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "5.1 本次采购共分为一个包，包括相关设备的运输、安装、调试、培训、售后等相关服务（具体内容详见招标文件“第五章”）；",
+      "raw_content": "5.1 本次采购共分为一个包，包括相关设备的运输、安装、调试、培训、售后等相关服务（具体内容详见招标文件“第五章”）；",
+      "inline_formula_mixed": false,
+      "output_token_count": 35
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        182,
+        1119,
+        892,
+        1149
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "5.2 质量要求：达到国家及相关行业合格标准，并通过采购人验收；",
+      "raw_content": "5.2 质量要求：达到国家及相关行业合格标准，并通过采购人验收；",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        184,
+        1167,
+        557,
+        1196
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "5.3 资金来源：自筹资金，已落实；",
+      "raw_content": "5.3 资金来源：自筹资金，已落实；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        136,
+        1213,
+        1037,
+        1290
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "6、合同履行期限：接口完成后6个月内完成软件开发、安装、调试、功能完善，培训工作，并通过最终验收；",
+      "raw_content": "6、合同履行期限：接口完成后6个月内完成软件开发、安装、调试、功能完善，培训工作，并通过最终验收；",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        183,
+        1308,
+        574,
+        1336
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "7、本项目是否接受联合体投标：否；",
+      "raw_content": "7、本项目是否接受联合体投标：否；",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        183,
+        1354,
+        478,
+        1383
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "8、是否接受进口产品：否；",
+      "raw_content": "8、是否接受进口产品：否；",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        183,
+        1401,
+        528,
+        1430
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "9、是否专门面向中小企业：否。",
+      "raw_content": "9、是否专门面向中小企业：否。",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "paragraph_title",
+      "order": 18,
+      "bbox": [
+        185,
+        1447,
+        412,
+        1477
+      ],
+      "crop_filename": "018_paragraph_title.png",
+      "status": "ok",
+      "content": "二、申请人资格要求",
+      "raw_content": "二、申请人资格要求",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 19,
+      "bbox": [
+        184,
+        1495,
+        791,
+        1525
+      ],
+      "crop_filename": "019_text.png",
+      "status": "ok",
+      "content": "1、满足《中华人民共和国政府采购法》第二十二条规定。",
+      "raw_content": "1、满足《中华人民共和国政府采购法》第二十二条规定。",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "number",
+      "order": 20,
+      "bbox": [
+        606,
+        1565,
+        621,
+        1584
+      ],
+      "crop_filename": "020_number.png",
+      "status": "ok",
+      "content": "7",
+      "raw_content": "7",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    }
+  ],
+  "markdown": "# 第一章 招标公告\n信阳市中心医院医保智能审核监管系统项目\n招标公告\n\n## 项目概况\n\n信阳市中心医院医保智能审核监管系统项目潜在投标人登录“全国公共资源交易平台（河南省·信阳市）（https://ggzy.jy.xinyang.gov.cn/）”网站，凭办理的企业身份认证锁（CA数字证书）登录会员系统进行网上投标”，获取招标文件，并于2025年6月26日09时30分（北京时间）前提交投标文件。\n\n## 一、项目基本情况\n\n1、项目编号：信财公开招标-2025-43；\n\n2、项目名称：信阳市中心医院医保智能审核监管系统项目；\n\n3、采购方式：公开招标；\n\n4、预算金额：918000.00元；\n\n最高限价：918000.00元；\n\n<table><tr><td>序号</td><td>包号</td><td>包名称</td><td>包预算(元)</td><td>包最高限价(元)</td></tr><tr><td>1</td><td>信财公开招标-2025-43-1</td><td>信阳市中心医院医保智能审核监管系统项目</td><td>918000.00</td><td>918000.00</td></tr></table>\n\n5、采购需求：信阳市中心医院采购医保智能审核系统（包括但不限于标的的名称、数量、简要技术需求或服务要求等）：\n\n5.1 本次采购共分为一个包，包括相关设备的运输、安装、调试、培训、售后等相关服务（具体内容详见招标文件“第五章”）；\n\n5.2 质量要求：达到国家及相关行业合格标准，并通过采购人验收；\n\n5.3 资金来源：自筹资金，已落实；\n\n6、合同履行期限：接口完成后6个月内完成软件开发、安装、调试、功能完善，培训工作，并通过最终验收；\n\n7、本项目是否接受联合体投标：否；\n\n8、是否接受进口产品：否；\n\n9、是否专门面向中小企业：否。\n\n## 二、申请人资格要求\n\n1、满足《中华人民共和国政府采购法》第二十二条规定。",
+  "result_stage": "infer_final"
+}

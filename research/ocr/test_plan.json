@@ -1,0 +1,32 @@
+{
+  "scope": "Both complete PDFs: 66+115 physical pages; rasterized by SDK at 2x, no native PDF text sent to OCR",
+  "recognition_model": "openbmb/MiniCPM-OCR-1.0-gguf",
+  "revision": "a1f1e1efea7cb7717f5ab16be514aa4b5fd09435",
+  "format": "F16 reference; 4x vision projector; ordinary decoding without DSpark",
+  "layout": "official PP-DocLayoutV3_safetensors through SDK torch provider on CPU",
+  "sdk": "minicpm-ocr==1.0.4",
+  "upright": "disabled because sources are upright rendered PDF pages",
+  "downstream": "MiniCPM5-2B BF16; same frozen 44 cases and expected fields; only source context replaced by OCR blocks",
+  "comparison_baseline": "prior native-PDF-text probes and prior four V4.7 image probes; not an isolated-model comparison",
+  "jev": "not run in this round; OCR quality assessment is distinct from tender-material compliance",
+  "frozen_files": {
+    "data/standard_samples.v0.1.json": "e45aa4574c8d3bc5921841ab53da31c46d425dfa06f202cd4bf71770665cb124",
+    "data/benchmark.v0.1.json": "d4e0f4a42df67250f09e0ac9a745617cc9616dad584a6219f721a7d72bacde49",
+    "scripts/ocr_staged.py": "09e872219a2bc2eb3649ef26fd046604e82edda0927ba351fd468d2ffc5cba99",
+    "scripts/run_ocr_benchmark.py": "f6f972d6ae229735e57913c7ef09c7e355fb6db39e78d62d77b6ef613c0ab472",
+    "scripts/extract_ocr_requirements.py": "eb68dd2589c9e04f3739bb2bb7653aed51e2ce99d5a5b5b1061f6afed9aa479b"
+  },
+  "ocr_concurrency": "4 server slots, 2 pages × 2 region workers; each slot context8192",
+  "request_order": "Four prior vision-probe pages first, then all remaining177 pages; OCR is page-independent",
+  "adapter_revision": "SDK result field verified as crop_blocks; no prompt or expected-field change",
+  "whole_document_draft": {
+    "source": "all181 OCR pages",
+    "model": "same MiniCPM5-2B BF16",
+    "chunks": "18 physical pages per chunk, never cross source files",
+    "max_tokens_per_chunk": 3000,
+    "scope": "key qualification/procedure/commercial/performance/scoring/evidence/response-format requirements; technical inventory by source reference; unreviewed and not complete-recall guarantee",
+    "separate_from_fixed_benchmark": true,
+    "max_key_items_per_chunk": 10,
+    "revision": "Sequential downstream after OCR; prior concurrent attempt stopped before a completed output. Adds explicit per-field length limits and more_requirements_possible flag. Independent fixed benchmark unchanged."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "repo_id": "PaddlePaddle/PP-DocLayoutV3",
+  "revision": "241f8bdfc77a7c7bee915a5057aaee58c235a8d3",
+  "files": [
+    {
+      "type": "file",
+      "oid": "c48a31d8dce80bfbfe392212dc49792e212a6436",
+      "size": 1575,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "3b22ab9b69ed88281455807cc3d7917f7748827b",
+      "size": 12092,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "5fd3ae9d9615dd36cd2134551a3bcc60d222ed21",
+      "size": 1196890,
+      "path": "inference.json"
+    },
+    {
+      "type": "file",
+      "oid": "87ad817138031fb925e57b59f92ff249f7d57c20",
+      "size": 130806572,
+      "lfs": {
+        "oid": "70bd316b0582769ec968829fd1feb1a6a58b7c941b938327e551b6b12b45c137",
+        "size": 130806572,
+        "pointerSize": 134
+      },
+      "xetHash": "73a0940fd25fcc0fceb77a7c193e66ef4e6b3967e605b176d876e35fabe2b1ef",
+      "path": "inference.pdiparams"
+    },
+    {
+      "type": "file",
+      "oid": "ed7472400b398e0e0e032893f7986b32692980e7",
+      "size": 1482,
+      "path": "inference.yml"
+    }
+  ]
+}

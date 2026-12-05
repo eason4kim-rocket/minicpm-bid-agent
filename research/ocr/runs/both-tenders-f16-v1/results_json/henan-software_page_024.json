@@ -1,0 +1,225 @@
+{
+  "image_id": "henan-software_page_024",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_024",
+    "original_stem": "henan-software",
+    "page_index": 23
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        184,
+        154,
+        954,
+        184
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "10.4 本招标技术文件未尽事宜，由甲乙双方在合同技术谈判时协商确定。",
+      "raw_content": "10.4 本招标技术文件未尽事宜，由甲乙双方在合同技术谈判时协商确定。",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        137,
+        194,
+        1039,
+        264
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "10.5 投标人所投产品应符合招标文件要求，且所有部件均应为全新的、未使用过的合格产品；",
+      "raw_content": "10.5 投标人所投产品应符合招标文件要求，且所有部件均应为全新的、未使用过的合格产品；",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        137,
+        274,
+        1040,
+        343
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "10.6 投标人提供的产品所涉及的技术、设计、设备、技术培训和技术服务等，均应来自于合格的原产地；",
+      "raw_content": "10.6 投标人提供的产品所涉及的技术、设计、设备、技术培训和技术服务等，均应来自于合格的原产地；",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        137,
+        354,
+        1039,
+        424
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "10.7 中标人对合同义务全面负责；对货物的质量、使用性能、技术培训及售后服务全面负责；对与采购人所供产品的交接及验收全面负责；",
+      "raw_content": "10.7 中标人对合同义务全面负责；对货物的质量、使用性能、技术培训及售后服务全面负责；对与采购人所供产品的交接及验收全面负责；",
+      "inline_formula_mixed": false,
+      "output_token_count": 38
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        434,
+        1039,
+        504
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "10.8 投标人所提供的产品、软件，如若发生侵犯知识产权的行为时，其侵犯责任与采购人无关，应由投标人承担相应的责任，并不得损害采购人利益；",
+      "raw_content": "10.8 投标人所提供的产品、软件，如若发生侵犯知识产权的行为时，其侵犯责任与采购人无关，应由投标人承担相应的责任，并不得损害采购人利益；",
+      "inline_formula_mixed": false,
+      "output_token_count": 40
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        137,
+        514,
+        1041,
+        583
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "10.9 对需要投标人代表的产品制造厂商做出书面承诺的，由投标人负责请货物制造商作出书面承诺。",
+      "raw_content": "10.9 对需要投标人代表的产品制造厂商做出书面承诺的，由投标人负责请货物制造商作出书面承诺。",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "paragraph_title",
+      "order": 6,
+      "bbox": [
+        185,
+        594,
+        382,
+        623
+      ],
+      "crop_filename": "006_paragraph_title.png",
+      "status": "ok",
+      "content": "10.10 保密和保证",
+      "raw_content": "10.10 保密和保证",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        136,
+        634,
+        1053,
+        704
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "(1) 参与招标投标活动的各方应对招标文件和投标文件中的商业和技术等秘密保密，违者应对由此造成的后果承担法律责任。",
+      "raw_content": "(1) 参与招标投标活动的各方应对招标文件和投标文件中的商业和技术等秘密保密，违者应对由此造成的后果承担法律责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 29
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        188,
+        713,
+        841,
+        744
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "(2) 投标人应保证在投标文件中所提交的资料和数据是真实的。",
+      "raw_content": "(2) 投标人应保证在投标文件中所提交的资料和数据是真实的。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        754,
+        1055,
+        864
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "(3)本项目不接受联合体投标，中标人应当按照合同约定履行义务，完成中标项目。中标人不得向他人转让中标项目，也不得将中标项目肢解后分别向他人转让。否则，取消其中标资格并追究其违约责任。",
+      "raw_content": "(3)本项目不接受联合体投标，中标人应当按照合同约定履行义务，完成中标项目。中标人不得向他人转让中标项目，也不得将中标项目肢解后分别向他人转让。否则，取消其中标资格并追究其违约责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 53
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        183,
+        873,
+        990,
+        904
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "10.11 采购人不承诺最低价中标，而且采购人没有义务解释说明未中标原因。",
+      "raw_content": "10.11 采购人不承诺最低价中标，而且采购人没有义务解释说明未中标原因。",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        185,
+        914,
+        728,
+        943
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "10.12 其它未尽事宜，按国家有关法律、法规执行。",
+      "raw_content": "10.12 其它未尽事宜，按国家有关法律、法规执行。",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "number",
+      "order": 12,
+      "bbox": [
+        602,
+        1565,
+        625,
+        1584
+      ],
+      "crop_filename": "012_number.png",
+      "status": "ok",
+      "content": "24",
+      "raw_content": "24",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "10.4 本招标技术文件未尽事宜，由甲乙双方在合同技术谈判时协商确定。\n\n10.5 投标人所投产品应符合招标文件要求，且所有部件均应为全新的、未使用过的合格产品；\n\n10.6 投标人提供的产品所涉及的技术、设计、设备、技术培训和技术服务等，均应来自于合格的原产地；\n\n10.7 中标人对合同义务全面负责；对货物的质量、使用性能、技术培训及售后服务全面负责；对与采购人所供产品的交接及验收全面负责；\n\n10.8 投标人所提供的产品、软件，如若发生侵犯知识产权的行为时，其侵犯责任与采购人无关，应由投标人承担相应的责任，并不得损害采购人利益；\n\n10.9 对需要投标人代表的产品制造厂商做出书面承诺的，由投标人负责请货物制造商作出书面承诺。\n\n## 10.10 保密和保证\n\n(1) 参与招标投标活动的各方应对招标文件和投标文件中的商业和技术等秘密保密，违者应对由此造成的后果承担法律责任。\n\n(2) 投标人应保证在投标文件中所提交的资料和数据是真实的。\n\n(3)本项目不接受联合体投标，中标人应当按照合同约定履行义务，完成中标项目。中标人不得向他人转让中标项目，也不得将中标项目肢解后分别向他人转让。否则，取消其中标资格并追究其违约责任。\n\n10.11 采购人不承诺最低价中标，而且采购人没有义务解释说明未中标原因。\n\n10.12 其它未尽事宜，按国家有关法律、法规执行。",
+  "result_stage": "infer_final"
+}

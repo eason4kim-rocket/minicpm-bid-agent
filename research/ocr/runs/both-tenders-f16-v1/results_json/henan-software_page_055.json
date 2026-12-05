@@ -1,0 +1,369 @@
+{
+  "image_id": "henan-software_page_055",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_055",
+    "original_stem": "henan-software",
+    "page_index": 54
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        166,
+        168,
+        231,
+        198
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "附件：",
+      "raw_content": "附件：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        409,
+        207,
+        779,
+        239
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "信阳市政府采购供应商信用承诺函",
+      "raw_content": "信阳市政府采购供应商信用承诺函",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        211,
+        288,
+        774,
+        319
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "致（采购人或采购代理机构）：",
+      "raw_content": "致（采购人或采购代理机构）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        213,
+        328,
+        774,
+        360
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "单位名称（自然人姓名）：",
+      "raw_content": "单位名称（自然人姓名）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        213,
+        368,
+        774,
+        400
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "统一社会信用代码（身份证号码）：____",
+      "raw_content": "统一社会信用代码（身份证号码）：____",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        212,
+        408,
+        774,
+        439
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "法定代表人（负责人）：",
+      "raw_content": "法定代表人（负责人）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        212,
+        448,
+        774,
+        479
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "联系地址和电话：",
+      "raw_content": "联系地址和电话：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        164,
+        488,
+        1014,
+        559
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "为维护公平、公正、公开的政府采购市场秩序，树立诚实守信的政府采购供应商形象，我单位（本人）自愿作出以下承诺：",
+      "raw_content": "为维护公平、公正、公开的政府采购市场秩序，树立诚实守信的政府采购供应商形象，我单位（本人）自愿作出以下承诺：",
+      "inline_formula_mixed": false,
+      "output_token_count": 29
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        163,
+        569,
+        1016,
+        719
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "一、我单位（本人）自愿参加本次政府采购活动，严格遵守《中华人民共和国政府采购法》及相关法律法规，依法诚信经营，无条件遵守本次政府采购活动的各项规定。我单位（本人）郑重承诺，我单位（本人）符合《中华人民共和国政府采购法》第二十二条规定和采购文件、本承诺书的条件：",
+      "raw_content": "一、我单位（本人）自愿参加本次政府采购活动，严格遵守《中华人民共和国政府采购法》及相关法律法规，依法诚信经营，无条件遵守本次政府采购活动的各项规定。我单位（本人）郑重承诺，我单位（本人）符合《中华人民共和国政府采购法》第二十二条规定和采购文件、本承诺书的条件：",
+      "inline_formula_mixed": false,
+      "output_token_count": 66
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        223,
+        728,
+        617,
+        758
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "（一）具有独立承担民事责任的能力；",
+      "raw_content": "（一）具有独立承担民事责任的能力；",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        222,
+        768,
+        761,
+        799
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "（二）具有良好的商业信誉和健全的财务会计制度；",
+      "raw_content": "（二）具有良好的商业信誉和健全的财务会计制度；",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        222,
+        807,
+        760,
+        839
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "（三）具有履行合同所必需的设备和专业技术能力；",
+      "raw_content": "（三）具有履行合同所必需的设备和专业技术能力；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        223,
+        848,
+        761,
+        879
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "（四）有依法缴纳税收和社会保障资金的良好记录；",
+      "raw_content": "（四）有依法缴纳税收和社会保障资金的良好记录；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        222,
+        887,
+        952,
+        919
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "（五）参加政府采购活动前三年内，在经营活动中没有重大违法记录；",
+      "raw_content": "（五）参加政府采购活动前三年内，在经营活动中没有重大违法记录；",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        163,
+        928,
+        1014,
+        998
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "（六）未被列入经营异常名录或者严重违法失信名单、失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单；",
+      "raw_content": "（六）未被列入经营异常名录或者严重违法失信名单、失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单；",
+      "inline_formula_mixed": false,
+      "output_token_count": 33
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        224,
+        1008,
+        857,
+        1039
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "（七）未被相关监管部门作出行政处罚且尚在处罚有效期内；",
+      "raw_content": "（七）未被相关监管部门作出行政处罚且尚在处罚有效期内；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        224,
+        1048,
+        544,
+        1079
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "（八）未曾做出虚假采购承诺；",
+      "raw_content": "（八）未曾做出虚假采购承诺；",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        223,
+        1088,
+        689,
+        1119
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "（九）符合法律、行政法规规定的其他条件。",
+      "raw_content": "（九）符合法律、行政法规规定的其他条件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        162,
+        1128,
+        1022,
+        1401
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "二、我单位（本人）保证上述承诺事项的真实性。如有弄虚作假或其他违法违规行为，自愿按照规定将违背承诺行为作为失信行为记录到社会信用信息平台，并视同为“提供虚假材料谋取中标、成交”按照《政府采购法》第七十七、七十九条规定，处以采购金额千分之五以上千分之十以下的罚款，列入不良行为记录名单，在一至三年内禁止参加政府采购活动，有违法所得的，并处没收违法所得，情节严重的，由市场监管部门吊销营业执照；构成犯罪的，依法追究刑事责任；给他人造成损失的，并应依照有关民事法律规定承担民事责任。",
+      "raw_content": "二、我单位（本人）保证上述承诺事项的真实性。如有弄虚作假或其他违法违规行为，自愿按照规定将违背承诺行为作为失信行为记录到社会信用信息平台，并视同为“提供虚假材料谋取中标、成交”按照《政府采购法》第七十七、七十九条规定，处以采购金额千分之五以上千分之十以下的罚款，列入不良行为记录名单，在一至三年内禁止参加政府采购活动，有违法所得的，并处没收违法所得，情节严重的，由市场监管部门吊销营业执照；构成犯罪的，依法追究刑事责任；给他人造成损失的，并应依照有关民事法律规定承担民事责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 124
+    },
+    {
+      "label": "text",
+      "order": 19,
+      "bbox": [
+        164,
+        1448,
+        450,
+        1478
+      ],
+      "crop_filename": "019_text.png",
+      "status": "ok",
+      "content": "供应商（单位电子签章）：",
+      "raw_content": "供应商（单位电子签章）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 20,
+      "bbox": [
+        163,
+        1488,
+        809,
+        1519
+      ],
+      "crop_filename": "020_text.png",
+      "status": "ok",
+      "content": "法定代表人、负责人、本人或授权代表（电子签名或盖章）：",
+      "raw_content": "法定代表人、负责人、本人或授权代表（电子签名或盖章）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "number",
+      "order": 21,
+      "bbox": [
+        601,
+        1579,
+        626,
+        1598
+      ],
+      "crop_filename": "021_number.png",
+      "status": "ok",
+      "content": "55",
+      "raw_content": "55",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 信阳市政府采购供应商信用承诺函\n\n致（采购人或采购代理机构）：\n\n单位名称（自然人姓名）：\n\n统一社会信用代码（身份证号码）：____\n\n法定代表人（负责人）：\n\n联系地址和电话：\n\n为维护公平、公正、公开的政府采购市场秩序，树立诚实守信的政府采购供应商形象，我单位（本人）自愿作出以下承诺：\n\n一、我单位（本人）自愿参加本次政府采购活动，严格遵守《中华人民共和国政府采购法》及相关法律法规，依法诚信经营，无条件遵守本次政府采购活动的各项规定。我单位（本人）郑重承诺，我单位（本人）符合《中华人民共和国政府采购法》第二十二条规定和采购文件、本承诺书的条件：\n\n（一）具有独立承担民事责任的能力；\n\n（二）具有良好的商业信誉和健全的财务会计制度；\n\n（三）具有履行合同所必需的设备和专业技术能力；\n\n（四）有依法缴纳税收和社会保障资金的良好记录；\n\n（五）参加政府采购活动前三年内，在经营活动中没有重大违法记录；\n\n（六）未被列入经营异常名录或者严重违法失信名单、失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单；\n\n（七）未被相关监管部门作出行政处罚且尚在处罚有效期内；\n\n（八）未曾做出虚假采购承诺；\n\n（九）符合法律、行政法规规定的其他条件。\n\n二、我单位（本人）保证上述承诺事项的真实性。如有弄虚作假或其他违法违规行为，自愿按照规定将违背承诺行为作为失信行为记录到社会信用信息平台，并视同为“提供虚假材料谋取中标、成交”按照《政府采购法》第七十七、七十九条规定，处以采购金额千分之五以上千分之十以下的罚款，列入不良行为记录名单，在一至三年内禁止参加政府采购活动，有违法所得的，并处没收违法所得，情节严重的，由市场监管部门吊销营业执照；构成犯罪的，依法追究刑事责任；给他人造成损失的，并应依照有关民事法律规定承担民事责任。\n\n供应商（单位电子签章）：\n\n法定代表人、负责人、本人或授权代表（电子签名或盖章）：",
+  "result_stage": "infer_final"
+}

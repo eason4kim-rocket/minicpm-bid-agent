@@ -1,0 +1,113 @@
+{
+  "image_id": "shaanxi-equipment_page_108",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_108",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 107
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        206,
+        194,
+        428,
+        230
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "（二）供应商性质",
+      "raw_content": "（二）供应商性质",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        135,
+        246,
+        1054,
+        381
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "中小微企业、残疾人福利性单位参与投标时，应提供声明函（按下文给定格式）。未提供或未按给定格式提供声明函的，将不能享受招标文件规定的价格扣除，但不影响投标文件的有效性。",
+      "raw_content": "中小微企业、残疾人福利性单位参与投标时，应提供声明函（按下文给定格式）。未提供或未按给定格式提供声明函的，将不能享受招标文件规定的价格扣除，但不影响投标文件的有效性。",
+      "inline_formula_mixed": false,
+      "output_token_count": 47
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        135,
+        396,
+        1053,
+        580
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "监狱企业谈判时，应当提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件（格式不做要求）复印件加盖公章。未提供证明文件的不能享受招标文件规定的价格扣除，但不影响投标文件的有效性。",
+      "raw_content": "监狱企业谈判时，应当提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件（格式不做要求）复印件加盖公章。未提供证明文件的不能享受招标文件规定的价格扣除，但不影响投标文件的有效性。",
+      "inline_formula_mixed": false,
+      "output_token_count": 53
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        595,
+        1052,
+        681
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "特别提醒：供应商性质（声明函或证明文件）将随成交公告一同公布，接受社会监督。",
+      "raw_content": "特别提醒：供应商性质（声明函或证明文件）将随成交公告一同公布，接受社会监督。",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "number",
+      "order": 5,
+      "bbox": [
+        521,
+        1563,
+        679,
+        1585
+      ],
+      "crop_filename": "005_number.png",
+      "status": "ok",
+      "content": "第106页 共113页",
+      "raw_content": "第106页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    }
+  ],
+  "markdown": "## （二）供应商性质\n\n中小微企业、残疾人福利性单位参与投标时，应提供声明函（按下文给定格式）。未提供或未按给定格式提供声明函的，将不能享受招标文件规定的价格扣除，但不影响投标文件的有效性。\n\n监狱企业谈判时，应当提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件（格式不做要求）复印件加盖公章。未提供证明文件的不能享受招标文件规定的价格扣除，但不影响投标文件的有效性。\n\n特别提醒：供应商性质（声明函或证明文件）将随成交公告一同公布，接受社会监督。",
+  "result_stage": "infer_final"
+}

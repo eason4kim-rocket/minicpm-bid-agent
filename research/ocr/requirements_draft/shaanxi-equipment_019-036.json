@@ -1,0 +1,355 @@
+{
+  "source_id": "shaanxi-equipment",
+  "first_pdf_page": 19,
+  "last_pdf_page": 36,
+  "seconds": 136.31660108291544,
+  "raw_output": "```json\n{\n  \"items\": [\n    {\n      \"category\": \"资格响应文件内容\",\n      \"requirement\": \"提供营业执照等主体资格证明文件\",\n      \"condition\": \"企业法人需提供2023年企业年度报告书\",\n      \"materials\": [\"营业执照副本及2023年企业年度报告书\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [19],\n      \"quote\": \"提供营业执照等主体资格证明文件扫描件加盖企业公章\"\n    },\n    {\n      \"category\": \"资格响应文件内容\",\n      \"requirement\": \"提供财务状况报告\",\n      \"condition\": \"需提供2023年度财务审计报告或银行资信证明\",\n      \"materials\": [\"2023年度财务审计报告或银行出具的开标时间前三个月内资信证明\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [19],\n      \"quote\": \"提供2023年度财务审计报告或银行出具的开标时间前三个月内资信证明\"\n    },\n    {\n      \"category\": \"资格响应文件内容\",\n      \"requirement\": \"提供设备和专业技术能力承诺书\",\n      \"condition\": \"格式自拟\",\n      \"materials\": [\"具有履行合同所必需的设备和专业技术能力的承诺书\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [19],\n      \"quote\": \"提供具有履行合同所必需的设备和专业技术能力的承诺书\"\n    },\n    {\n      \"category\": \"资格响应文件内容\",\n      \"requirement\": \"提供社保缴纳证明\",\n      \"condition\": \"需提供2024年5、6、7月内至少1个月社保缴费证明\",\n      \"materials\": [\"社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [19],\n      \"quote\": \"提供社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明\"\n    },\n    {\n      \"category\": \"资格响应文件内容\",\n      \"requirement\": \"提供税收缴纳证明\",\n      \"condition\": \"需提供2024年1-6月内至少1个季度的纳税证明或完税证明\",\n      \"materials\": [\"2024年1-6月内至少1个季度的纳税证明或完税证明\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [19],\n      \"quote\": \"提供2024年1-6月内至少1个季度的纳税证明或完税证明\"\n    },\n    {\n      \"category\": \"资格响应文件内容\",\n      \"requirement\": \"提供投标人书面声明函及信用查询记录\",\n      \"condition\": \"近三年内无重大违纪及失信记录\",\n      \"materials\": [\"投标人书面声明函及信用查询记录扫描件加盖企业公章\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [19, 20],\n      \"quote\": \"提供投标人书面声明函及信用查询记录扫描件加盖企业公章\"\n    },\n    {\n      \"category\": \"资格响应文件内容\",\n      \"requirement\": \"提供身份证明文件\",\n      \"condition\": \"法定代表人或被授权人需提供身份证及授权委托书\",\n      \"materials\": [\"法定代表人身份证扫描件或被授权人身份证及法定代表人授权委托书\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [19],\n      \"quote\": \"提供法定代表人身份证扫描件加盖公章或法定代表人授权委托书\"\n    },\n    {\n      \"category\": \"资格响应文件内容\",\n      \"requirement\": \"提供信用承诺书\",\n      \"condition\": \"需在信用中国（陕西榆林）网站注册登录并自主上报\",\n      \"materials\": [\"榆林市政府采购供应商信用承诺书及网上上报截图扫描件加盖公章\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [20],\n      \"quote\": \"提供信用承诺书及网上上报截图扫描件加盖公章\"\n    },\n    {\n      \"category\": \"资格响应文件内容\",\n      \"requirement\": \"提供投标人企业关系关联承诺书\",\n      \"condition\": \"单位负责人为同一人或存在直接控股、管理关系的不同单位不得同时投标\",\n      \"materials\": [\"投标人企业关系关联承诺书\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [20],\n      \"quote\": \"提供投标人企业关系关联承诺书\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"制作电子响应文件\",\n      \"condition\": \"需使用指定软件编制\",\n      \"materials\": [\"电子响应文件\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [19],\n      \"quote\": \"电子响应文件同样需要使用上述软件进行编制\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"CA锁购买\",\n      \"condition\": \"需在规定时间内购买\",\n      \"materials\": [\"CA锁\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [19],\n      \"quote\": \"CA锁购买：榆林市市民大厦三楼购买或下载手机 APP\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"投标文件递交\",\n      \"condition\": \"需在截止时间前递交\",\n      \"materials\": [\"电子响应文件及纸质响应文件\"],\n      \"consequence\": \"逾期提交将被拒绝接收\",\n      \"pdf_pages\": [21, 22],\n      \"quote\": \"投标人必须在招标文件规定的递交截止时间之前递交投标文件\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"投标文件补充修改\",\n      \"condition\": \"在截止时间前可进行\",\n      \"materials\": [\"补充修改后的响应文件\"],\n      \"consequence\": \"逾期不得修改\",\n      \"pdf_pages\": [21],\n      \"quote\": \"投标人在递交响应文件后，且在提交响应文件截止时间前，可以对所提交的响应文件进行补充、修改或撤回\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"投标报价\",\n      \"condition\": \"需按要求填写\",\n      \"materials\": [\"分项报价表\"],\n      \"consequence\": \"报价不一致将按规则修正\",\n      \"pdf_pages\": [21],\n      \"quote\": \"投标报价货币：人民币；单位：元，保留小数点后两位\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"投标保证金\",\n      \"condition\": \"本项目信用承诺书代替\",\n      \"materials\": [\"信用承诺书\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [21],\n      \"quote\": \"信用承诺书代替投标保证金\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"投标文件签署\",\n      \"condition\": \"需加盖公章或签字\",\n      \"materials\": [\"加盖公章或签字\"],\n      \"consequence\": \"未签字视为无效\",\n      \"pdf_pages\": [21],\n      \"quote\": \"投标人在投标文件中指定的页面落款处，按招标文件要求加盖公章或签字\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"投标文件密封及标记\",\n      \"condition\": \"需按要求封装\",\n      \"materials\": [\"纸质投标文件及电子响应文件\"],\n      \"consequence\": \"未按要求投递将导致资格审查不通过\",\n      \"pdf_pages\": [22],\n      \"quote\": \"投标文件应按以下要求封装：本次招标需邮寄的纸质投标文件包括3部分\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"开标\",\n      \"condition\": \"需在规定时间地点开标\",\n      \"materials\": [\"电子响应文件\"],\n      \"consequence\": \"未解密视为投标无效\",\n      \"pdf_pages\": [23, 24],\n      \"quote\": \"投标人在投标文件解密后未参加开标会的，视同认可开标结果\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"资格审查\",\n      \"condition\": \"资审小组进行审查\",\n      \"materials\": [\"资格证明文件\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [24],\n      \"quote\": \"投标人的资格由采购人组建的资审小组进行审查\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"评标\",\n      \"condition\": \"采用综合评分法\",\n      \"materials\": [\"评标报告\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [25, 26],\n      \"quote\": \"本次评审采用综合评分法\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"中标及合同签订\",\n      \"condition\": \"评标结束后\",\n      \"materials\": [\"中标通知书及政府采购合同\"],\n      \"consequence\": \"不得违法改变中标结果\",\n      \"pdf_pages\": [28, 29],\n      \"quote\": \"中标通知书发出后，采购人不得违法改变中标结果\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"综合评分法\",\n      \"condition\": \"满足全部实质性要求\",\n      \"materials\": [\"评审报告\"],\n      \"consequence\": \"不满足视为无效投标\",\n      \"pdf_pages\": [27],\n      \"quote\": \"采用综合评分法的，评标委员会按评审要素及分值一览表规定的评标标准进行商务和技术评估\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"价格扣除\",\n      \"condition\": \"符合中小企业划分标准\",\n      \"materials\": [\"中小企业声明函\"],\n      \"consequence\": \"不提供声明函不享受价格扣除\",\n      \"pdf_pages\": [26],\n      \"quote\": \"未提供《中小企业声明函》的不享受价格扣除\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"废标情形\",\n      \"condition\": \"出现特定情形\",\n      \"materials\": [\"废标公告\"],\n      \"consequence\": \"投标无效\",\n      \"pdf_pages\": [30],\n      \"quote\": \"出现影响采购公正的违法、违规行为的；投标人的报价均超过了采购预算\"\n    }\n  ],\n  \"more_requirements_possible\": true\n}\n```",
+  "parsed": {
+    "items": [
+      {
+        "category": "资格响应文件内容",
+        "requirement": "提供营业执照等主体资格证明文件",
+        "condition": "企业法人需提供2023年企业年度报告书",
+        "materials": [
+          "营业执照副本及2023年企业年度报告书"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "提供营业执照等主体资格证明文件扫描件加盖企业公章"
+      },
+      {
+        "category": "资格响应文件内容",
+        "requirement": "提供财务状况报告",
+        "condition": "需提供2023年度财务审计报告或银行资信证明",
+        "materials": [
+          "2023年度财务审计报告或银行出具的开标时间前三个月内资信证明"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "提供2023年度财务审计报告或银行出具的开标时间前三个月内资信证明"
+      },
+      {
+        "category": "资格响应文件内容",
+        "requirement": "提供设备和专业技术能力承诺书",
+        "condition": "格式自拟",
+        "materials": [
+          "具有履行合同所必需的设备和专业技术能力的承诺书"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "提供具有履行合同所必需的设备和专业技术能力的承诺书"
+      },
+      {
+        "category": "资格响应文件内容",
+        "requirement": "提供社保缴纳证明",
+        "condition": "需提供2024年5、6、7月内至少1个月社保缴费证明",
+        "materials": [
+          "社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "提供社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明"
+      },
+      {
+        "category": "资格响应文件内容",
+        "requirement": "提供税收缴纳证明",
+        "condition": "需提供2024年1-6月内至少1个季度的纳税证明或完税证明",
+        "materials": [
+          "2024年1-6月内至少1个季度的纳税证明或完税证明"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "提供2024年1-6月内至少1个季度的纳税证明或完税证明"
+      },
+      {
+        "category": "资格响应文件内容",
+        "requirement": "提供投标人书面声明函及信用查询记录",
+        "condition": "近三年内无重大违纪及失信记录",
+        "materials": [
+          "投标人书面声明函及信用查询记录扫描件加盖企业公章"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          19,
+          20
+        ],
+        "quote": "提供投标人书面声明函及信用查询记录扫描件加盖企业公章"
+      },
+      {
+        "category": "资格响应文件内容",
+        "requirement": "提供身份证明文件",
+        "condition": "法定代表人或被授权人需提供身份证及授权委托书",
+        "materials": [
+          "法定代表人身份证扫描件或被授权人身份证及法定代表人授权委托书"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "提供法定代表人身份证扫描件加盖公章或法定代表人授权委托书"
+      },
+      {
+        "category": "资格响应文件内容",
+        "requirement": "提供信用承诺书",
+        "condition": "需在信用中国（陕西榆林）网站注册登录并自主上报",
+        "materials": [
+          "榆林市政府采购供应商信用承诺书及网上上报截图扫描件加盖公章"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          20
+        ],
+        "quote": "提供信用承诺书及网上上报截图扫描件加盖公章"
+      },
+      {
+        "category": "资格响应文件内容",
+        "requirement": "提供投标人企业关系关联承诺书",
+        "condition": "单位负责人为同一人或存在直接控股、管理关系的不同单位不得同时投标",
+        "materials": [
+          "投标人企业关系关联承诺书"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          20
+        ],
+        "quote": "提供投标人企业关系关联承诺书"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "制作电子响应文件",
+        "condition": "需使用指定软件编制",
+        "materials": [
+          "电子响应文件"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "电子响应文件同样需要使用上述软件进行编制"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "CA锁购买",
+        "condition": "需在规定时间内购买",
+        "materials": [
+          "CA锁"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "CA锁购买：榆林市市民大厦三楼购买或下载手机 APP"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "投标文件递交",
+        "condition": "需在截止时间前递交",
+        "materials": [
+          "电子响应文件及纸质响应文件"
+        ],
+        "consequence": "逾期提交将被拒绝接收",
+        "pdf_pages": [
+          21,
+          22
+        ],
+        "quote": "投标人必须在招标文件规定的递交截止时间之前递交投标文件"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "投标文件补充修改",
+        "condition": "在截止时间前可进行",
+        "materials": [
+          "补充修改后的响应文件"
+        ],
+        "consequence": "逾期不得修改",
+        "pdf_pages": [
+          21
+        ],
+        "quote": "投标人在递交响应文件后，且在提交响应文件截止时间前，可以对所提交的响应文件进行补充、修改或撤回"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "投标报价",
+        "condition": "需按要求填写",
+        "materials": [
+          "分项报价表"
+        ],
+        "consequence": "报价不一致将按规则修正",
+        "pdf_pages": [
+          21
+        ],
+        "quote": "投标报价货币：人民币；单位：元，保留小数点后两位"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "投标保证金",
+        "condition": "本项目信用承诺书代替",
+        "materials": [
+          "信用承诺书"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          21
+        ],
+        "quote": "信用承诺书代替投标保证金"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "投标文件签署",
+        "condition": "需加盖公章或签字",
+        "materials": [
+          "加盖公章或签字"
+        ],
+        "consequence": "未签字视为无效",
+        "pdf_pages": [
+          21
+        ],
+        "quote": "投标人在投标文件中指定的页面落款处，按招标文件要求加盖公章或签字"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "投标文件密封及标记",
+        "condition": "需按要求封装",
+        "materials": [
+          "纸质投标文件及电子响应文件"
+        ],
+        "consequence": "未按要求投递将导致资格审查不通过",
+        "pdf_pages": [
+          22
+        ],
+        "quote": "投标文件应按以下要求封装：本次招标需邮寄的纸质投标文件包括3部分"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "开标",
+        "condition": "需在规定时间地点开标",
+        "materials": [
+          "电子响应文件"
+        ],
+        "consequence": "未解密视为投标无效",
+        "pdf_pages": [
+          23,
+          24
+        ],
+        "quote": "投标人在投标文件解密后未参加开标会的，视同认可开标结果"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "资格审查",
+        "condition": "资审小组进行审查",
+        "materials": [
+          "资格证明文件"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          24
+        ],
+        "quote": "投标人的资格由采购人组建的资审小组进行审查"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "评标",
+        "condition": "采用综合评分法",
+        "materials": [
+          "评标报告"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          25,
+          26
+        ],
+        "quote": "本次评审采用综合评分法"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "中标及合同签订",
+        "condition": "评标结束后",
+        "materials": [
+          "中标通知书及政府采购合同"
+        ],
+        "consequence": "不得违法改变中标结果",
+        "pdf_pages": [
+          28,
+          29
+        ],
+        "quote": "中标通知书发出后，采购人不得违法改变中标结果"
+      },
+      {
+        "category": "评分",
+        "requirement": "综合评分法",
+        "condition": "满足全部实质性要求",
+        "materials": [
+          "评审报告"
+        ],
+        "consequence": "不满足视为无效投标",
+        "pdf_pages": [
+          27
+        ],
+        "quote": "采用综合评分法的，评标委员会按评审要素及分值一览表规定的评标标准进行商务和技术评估"
+      },
+      {
+        "category": "评分",
+        "requirement": "价格扣除",
+        "condition": "符合中小企业划分标准",
+        "materials": [
+          "中小企业声明函"
+        ],
+        "consequence": "不提供声明函不享受价格扣除",
+        "pdf_pages": [
+          26
+        ],
+        "quote": "未提供《中小企业声明函》的不享受价格扣除"
+      },
+      {
+        "category": "评分",
+        "requirement": "废标情形",
+        "condition": "出现特定情形",
+        "materials": [
+          "废标公告"
+        ],
+        "consequence": "投标无效",
+        "pdf_pages": [
+          30
+        ],
+        "quote": "出现影响采购公正的违法、违规行为的；投标人的报价均超过了采购预算"
+      }
+    ],
+    "more_requirements_possible": true
+  },
+  "error": null,
+  "output_tokens": 2352,
+  "hit_token_limit": false,
+  "ocr_input_hashes": {
+    "shaanxi-equipment_page_019.json": "41b53d6b3b3b2cf95c8c45e7490c7a38d3a251261a0e9b9be52703b7dee08cb7",
+    "shaanxi-equipment_page_020.json": "95731e2eb52d4e7690a4d9bcfc17268ad877aa7c07853578e3ccc466de5d97f7",
+    "shaanxi-equipment_page_021.json": "d6f2fa879e2d7cdf34704d4af72fcba20e1482586565aa9ae71bdf98dc08f2f5",
+    "shaanxi-equipment_page_022.json": "4f57e9556102bf7b1aba1e9b45fadf817a86e542863cf99e75a1ee2b376778f7",
+    "shaanxi-equipment_page_023.json": "6e23a7a361d8493d1bec86032fc8536ff3b960bcaa67047013010eecb5ff6bb3",
+    "shaanxi-equipment_page_024.json": "017bd65ab349e82f778db874ae7875d7bdcf69a79921f8cb9a6597cc24fc803e",
+    "shaanxi-equipment_page_025.json": "a0d0f70b15b7a3ae278340c3a67f42c49e2faec0076d04dd256b54dcdc4c8b0b",
+    "shaanxi-equipment_page_026.json": "a2f8bac3e57997ca4e0144fb7534a6ad7c4ad72f4afa7625505ac4c6a10f64b2",
+    "shaanxi-equipment_page_027.json": "c777cc52d927a47d8bc2f6bde46996483d6ec382b0d37c4245ac00c75113d997",
+    "shaanxi-equipment_page_028.json": "8359c14c67e6fd83c7cccfdd2127713acc0ed44df77edcad17231ef926cdb5c9",
+    "shaanxi-equipment_page_029.json": "7b199064344ccad463e50c93fa3582b74f7781e3af7e9e1062a27fdee15df275",
+    "shaanxi-equipment_page_030.json": "4010cf77ae68ae0ddad581d5238eb59d9470e1f2e18bb63ef761caf4aec7099d",
+    "shaanxi-equipment_page_031.json": "8f11a5a2cd73aa292f4b42b51bc51ede914478ede083af1a4995a5f5e75a70dc",
+    "shaanxi-equipment_page_032.json": "5bb44cfe425e0d0d8c94d8c8fc03a997e72a1692b62f103d688977527eae3689",
+    "shaanxi-equipment_page_033.json": "e3f80d34d243f421c1ec26f436d91a8f5c5ae2366a96d3410d7db66bab6cb3a9",
+    "shaanxi-equipment_page_034.json": "0a0938f4e016c303f79ae30e5f02679055f14c7be2e25dbae80a8743bef1e6f6",
+    "shaanxi-equipment_page_035.json": "229a6e43e1327bce213fe98152efbf2cda351853a4ac7d1f1846c63c2db1f8a6",
+    "shaanxi-equipment_page_036.json": "157798faf23903fd5b73bbce5dbacde9bc51d9c24dd1e88b002bb062e9599f9f"
+  },
+  "prompt_sha256": "61705844e0ec6c2789e23a038d156baec0dfd22806a273dd5217ba7293d1d5c6",
+  "status": "unreviewed_model_draft",
+  "scope": "Key business requirements only; detailed product parameters remain in OCR source; no complete-recall claim"
+}

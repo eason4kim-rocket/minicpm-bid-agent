@@ -1,0 +1,519 @@
+{
+  "metadata": {
+    "page_index": 16
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "参与招标投标活动的各方应对招标文件和投标文件中的商业和技术等秘密保密，违者应对由此造成的后果承担法律责任。\n\n## 1.8 语言文字\n\n除专用术语外，与招标投标有关的语言均使用中文。必要时专用术语应附有中文注释。\n\n## 1.9 计量单位\n\n所有计量均采用中华人民共和国法定计量单位。\n\n## 2. 招标文件\n\n## 2.1 招标文件的组成\n\n本招标文件包括:\n\n(1) 招标公告;\n\n(2) 投标人须知;\n\n（3）评标办法；\n\n（4）合同主要条款及格式；\n\n（5）采购项目产品技术标准与要求；\n\n（6）投标文件格式；\n\n根据本章第 2.2 款和第 2.3 款对招标文件所做的澄清、修改，构成招标文件的组成部分。\n\n## 2.2 招标文件的澄清\n\n2.2.1 投标人应仔细阅读和检查招标文件的全部内容。如发现缺页或附件不全，应及时向采购人提出，以便补齐。如有疑问，应在投标须知前附表规定的时间前以书面形式(包括信函、电报、传真等可以有形地表现所载内容的形式，下同)，要求采购人对招标文件予以澄清。\n\n2.2.2 招标文件的澄清将在投标须知前附表规定的投标截止时间 15 天前在信阳市公共资源交易系统 “变更公告” 或 “答疑文件” 将澄清内容予以发布，但不指明澄清问题的来源。如果澄清发出的时间距投标截止时间不足 15 天的，并且澄清的内容可能影响投标文件编制的，将相应延长投标截止时间。\n\n2.2.3 投标人应在投标文件递交截止时间前及时查看澄清内容，因投标人未及时查看而造成的后果自负。\n\n2.2.4 除非采购人认为确有必要答复，否则，采购人有权拒绝回复投标人在本章第2.2.1项规定的时间后的任何澄清要求。\n\n## 2.3 招标文件的修改\n\n2.3.1 在投标截止时间 15 天前，采购人可以修改招标文件。如有修改，应在信阳市公共资源交易系统 “变更公告” 或 “答疑文件” 将修改内容予以发布。如果修改的"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          136,
+          153,
+          1019,
+          224
+        ],
+        "regions": [
+          [
+            136,
+            153,
+            1019,
+            224
+          ]
+        ],
+        "content": "参与招标投标活动的各方应对招标文件和投标文件中的商业和技术等秘密保密，违者应对由此造成的后果承担法律责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          179,
+          233,
+          329,
+          263
+        ],
+        "regions": [
+          [
+            179,
+            233,
+            329,
+            263
+          ]
+        ],
+        "content": "1.8 语言文字",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          136,
+          273,
+          1034,
+          343
+        ],
+        "regions": [
+          [
+            136,
+            273,
+            1034,
+            343
+          ]
+        ],
+        "content": "除专用术语外，与招标投标有关的语言均使用中文。必要时专用术语应附有中文注释。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "paragraph_title",
+        "bbox": [
+          179,
+          353,
+          327,
+          382
+        ],
+        "regions": [
+          [
+            179,
+            353,
+            327,
+            382
+          ]
+        ],
+        "content": "1.9 计量单位",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          183,
+          393,
+          684,
+          423
+        ],
+        "regions": [
+          [
+            183,
+            393,
+            684,
+            423
+          ]
+        ],
+        "content": "所有计量均采用中华人民共和国法定计量单位。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          433,
+          328,
+          463
+        ],
+        "regions": [
+          [
+            184,
+            433,
+            328,
+            463
+          ]
+        ],
+        "content": "2. 招标文件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          473,
+          406,
+          503
+        ],
+        "regions": [
+          [
+            184,
+            473,
+            406,
+            503
+          ]
+        ],
+        "content": "2.1 招标文件的组成",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          185,
+          514,
+          372,
+          543
+        ],
+        "regions": [
+          [
+            185,
+            514,
+            372,
+            543
+          ]
+        ],
+        "content": "本招标文件包括:",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          190,
+          554,
+          354,
+          583
+        ],
+        "regions": [
+          [
+            190,
+            554,
+            354,
+            583
+          ]
+        ],
+        "content": "(1) 招标公告;",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          191,
+          593,
+          376,
+          623
+        ],
+        "regions": [
+          [
+            191,
+            593,
+            376,
+            623
+          ]
+        ],
+        "content": "(2) 投标人须知;",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          191,
+          633,
+          353,
+          662
+        ],
+        "regions": [
+          [
+            191,
+            633,
+            353,
+            662
+          ]
+        ],
+        "content": "（3）评标办法；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          191,
+          673,
+          471,
+          703
+        ],
+        "regions": [
+          [
+            191,
+            673,
+            471,
+            703
+          ]
+        ],
+        "content": "（4）合同主要条款及格式；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          191,
+          713,
+          568,
+          743
+        ],
+        "regions": [
+          [
+            191,
+            713,
+            568,
+            743
+          ]
+        ],
+        "content": "（5）采购项目产品技术标准与要求；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          190,
+          753,
+          400,
+          783
+        ],
+        "regions": [
+          [
+            190,
+            753,
+            400,
+            783
+          ]
+        ],
+        "content": "（6）投标文件格式；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          136,
+          793,
+          1040,
+          862
+        ],
+        "regions": [
+          [
+            136,
+            793,
+            1040,
+            862
+          ]
+        ],
+        "content": "根据本章第 2.2 款和第 2.3 款对招标文件所做的澄清、修改，构成招标文件的组成部分。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "paragraph_title",
+        "bbox": [
+          183,
+          872,
+          412,
+          903
+        ],
+        "regions": [
+          [
+            183,
+            872,
+            412,
+            903
+          ]
+        ],
+        "content": "2.2 招标文件的澄清",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          134,
+          914,
+          1053,
+          1064
+        ],
+        "regions": [
+          [
+            134,
+            914,
+            1053,
+            1064
+          ]
+        ],
+        "content": "2.2.1 投标人应仔细阅读和检查招标文件的全部内容。如发现缺页或附件不全，应及时向采购人提出，以便补齐。如有疑问，应在投标须知前附表规定的时间前以书面形式(包括信函、电报、传真等可以有形地表现所载内容的形式，下同)，要求采购人对招标文件予以澄清。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          136,
+          1073,
+          1053,
+          1224
+        ],
+        "regions": [
+          [
+            136,
+            1073,
+            1053,
+            1224
+          ]
+        ],
+        "content": "2.2.2 招标文件的澄清将在投标须知前附表规定的投标截止时间 15 天前在信阳市公共资源交易系统 “变更公告” 或 “答疑文件” 将澄清内容予以发布，但不指明澄清问题的来源。如果澄清发出的时间距投标截止时间不足 15 天的，并且澄清的内容可能影响投标文件编制的，将相应延长投标截止时间。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          136,
+          1233,
+          1051,
+          1304
+        ],
+        "regions": [
+          [
+            136,
+            1233,
+            1051,
+            1304
+          ]
+        ],
+        "content": "2.2.3 投标人应在投标文件递交截止时间前及时查看澄清内容，因投标人未及时查看而造成的后果自负。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "text",
+        "bbox": [
+          136,
+          1313,
+          1052,
+          1384
+        ],
+        "regions": [
+          [
+            136,
+            1313,
+            1052,
+            1384
+          ]
+        ],
+        "content": "2.2.4 除非采购人认为确有必要答复，否则，采购人有权拒绝回复投标人在本章第2.2.1项规定的时间后的任何澄清要求。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 20,
+        "label": "paragraph_title",
+        "bbox": [
+          183,
+          1393,
+          413,
+          1424
+        ],
+        "regions": [
+          [
+            183,
+            1393,
+            413,
+            1424
+          ]
+        ],
+        "content": "2.3 招标文件的修改",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 21,
+        "label": "text",
+        "bbox": [
+          136,
+          1433,
+          1053,
+          1505
+        ],
+        "regions": [
+          [
+            136,
+            1433,
+            1053,
+            1505
+          ]
+        ],
+        "content": "2.3.1 在投标截止时间 15 天前，采购人可以修改招标文件。如有修改，应在信阳市公共资源交易系统 “变更公告” 或 “答疑文件” 将修改内容予以发布。如果修改的",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 22,
+        "label": "number",
+        "bbox": [
+          602,
+          1565,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            602,
+            1565,
+            625,
+            1584
+          ]
+        ],
+        "content": "17",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 6142,
+    "completion_tokens": 462,
+    "total_tokens": 6604
+  }
+}

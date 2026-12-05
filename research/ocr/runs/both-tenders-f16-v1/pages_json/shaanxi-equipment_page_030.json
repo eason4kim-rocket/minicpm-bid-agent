@@ -1,0 +1,456 @@
+{
+  "metadata": {
+    "page_index": 29
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "评标结果汇总完成后，除下列情形外，任何人不得修改评标结果：\n\n(1) 分值汇总计算错误的；\n\n(2) 分项评分超出评分标准范围的；\n\n(3) 评标委员会成员对客观评审因素评分不一致的；\n\n（4）经评标委员会认定评分畸高、畸低的。\n\n评标报告签署前，经复核发现存在以上情形之一的，评标委员会应当当场修改评标结果，并在评标报告中记载；评标报告签署后，采购人或者采购代理机构发现存在以上情形之一的，应当组织原评标委员会进行重新评审，重新评审改变评标结果的，书面报告本级财政部门。\n\n7.7 有下列情形之一的，视为投标人串通投标，其投标无效：\n\n(1) 不同投标人的投标文件由同一单位或者个人编制；\n\n(2) 不同投标人的投标文件由同一台电脑编制；\n\n(3) 不同投标人委托同一单位或者个人办理投标事宜；\n\n（4）不同投标人的投标文件载明的项目管理成员或者联系人员为同一人；\n\n(5) 不同投标人的投标文件异常一致或者投标报价呈规律性差异；\n\n(6) 不同投标人的投标文件相互混装；\n\n(7) 政府采购法律法规及招标文件规定的其他情形。\n\n## 八、中标\n\n8.1 府谷县政府投资和采购服务中心在评标工作结束后 2 个工作日内将评标报告送采购人。\n\n8.2 采购人在收到评标报告之日起 5 个工作日内，在评标报告确定的中标候选人名单中按顺序确定中标人。采购人在收到评标报告 5 个工作日内未按评标报告推荐的中标候选人顺序确定中标人，又不能说明合法理由的，视同按评标报告推荐的顺序确定排名第一的中标候选人为中标人。\n\n8.3 府谷县政府投资和采购服务中心将在中标人确定之日起2个工作日内，在【陕西省政府采购网（www.ccgp-shaanxi.gov.cn）】、【全国公共资源交易平台（陕西省）（http://www.sxggzyjy.cn/）】上公告中标结果。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          86,
+          995,
+          116
+        ],
+        "regions": [
+          [
+            191,
+            86,
+            995,
+            116
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          191,
+          158,
+          1009,
+          195
+        ],
+        "regions": [
+          [
+            191,
+            158,
+            1009,
+            195
+          ]
+        ],
+        "content": "评标结果汇总完成后，除下列情形外，任何人不得修改评标结果：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          206,
+          208,
+          544,
+          244
+        ],
+        "regions": [
+          [
+            206,
+            208,
+            544,
+            244
+          ]
+        ],
+        "content": "(1) 分值汇总计算错误的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          205,
+          258,
+          657,
+          294
+        ],
+        "regions": [
+          [
+            205,
+            258,
+            657,
+            294
+          ]
+        ],
+        "content": "(2) 分项评分超出评分标准范围的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          206,
+          308,
+          855,
+          345
+        ],
+        "regions": [
+          [
+            206,
+            308,
+            855,
+            345
+          ]
+        ],
+        "content": "(3) 评标委员会成员对客观评审因素评分不一致的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          207,
+          358,
+          742,
+          394
+        ],
+        "regions": [
+          [
+            207,
+            358,
+            742,
+            394
+          ]
+        ],
+        "content": "（4）经评标委员会认定评分畸高、畸低的。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          134,
+          409,
+          1053,
+          595
+        ],
+        "regions": [
+          [
+            134,
+            409,
+            1053,
+            595
+          ]
+        ],
+        "content": "评标报告签署前，经复核发现存在以上情形之一的，评标委员会应当当场修改评标结果，并在评标报告中记载；评标报告签署后，采购人或者采购代理机构发现存在以上情形之一的，应当组织原评标委员会进行重新评审，重新评审改变评标结果的，书面报告本级财政部门。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          190,
+          608,
+          940,
+          645
+        ],
+        "regions": [
+          [
+            190,
+            608,
+            940,
+            645
+          ]
+        ],
+        "content": "7.7 有下列情形之一的，视为投标人串通投标，其投标无效：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          204,
+          658,
+          885,
+          694
+        ],
+        "regions": [
+          [
+            204,
+            658,
+            885,
+            694
+          ]
+        ],
+        "content": "(1) 不同投标人的投标文件由同一单位或者个人编制；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          205,
+          708,
+          800,
+          744
+        ],
+        "regions": [
+          [
+            205,
+            708,
+            800,
+            744
+          ]
+        ],
+        "content": "(2) 不同投标人的投标文件由同一台电脑编制；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          206,
+          758,
+          884,
+          794
+        ],
+        "regions": [
+          [
+            206,
+            758,
+            884,
+            794
+          ]
+        ],
+        "content": "(3) 不同投标人委托同一单位或者个人办理投标事宜；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          135,
+          808,
+          1051,
+          894
+        ],
+        "regions": [
+          [
+            135,
+            808,
+            1051,
+            894
+          ]
+        ],
+        "content": "（4）不同投标人的投标文件载明的项目管理成员或者联系人员为同一人；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          204,
+          908,
+          1025,
+          945
+        ],
+        "regions": [
+          [
+            204,
+            908,
+            1025,
+            945
+          ]
+        ],
+        "content": "(5) 不同投标人的投标文件异常一致或者投标报价呈规律性差异；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          205,
+          951,
+          685,
+          985
+        ],
+        "regions": [
+          [
+            205,
+            951,
+            685,
+            985
+          ]
+        ],
+        "content": "(6) 不同投标人的投标文件相互混装；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          205,
+          991,
+          853,
+          1026
+        ],
+        "regions": [
+          [
+            205,
+            991,
+            853,
+            1026
+          ]
+        ],
+        "content": "(7) 政府采购法律法规及招标文件规定的其他情形。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "paragraph_title",
+        "bbox": [
+          558,
+          1036,
+          695,
+          1072
+        ],
+        "regions": [
+          [
+            558,
+            1036,
+            695,
+            1072
+          ]
+        ],
+        "content": "八、中标",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          136,
+          1089,
+          1049,
+          1175
+        ],
+        "regions": [
+          [
+            136,
+            1089,
+            1049,
+            1175
+          ]
+        ],
+        "content": "8.1 府谷县政府投资和采购服务中心在评标工作结束后 2 个工作日内将评标报告送采购人。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          137,
+          1190,
+          1051,
+          1376
+        ],
+        "regions": [
+          [
+            137,
+            1190,
+            1051,
+            1376
+          ]
+        ],
+        "content": "8.2 采购人在收到评标报告之日起 5 个工作日内，在评标报告确定的中标候选人名单中按顺序确定中标人。采购人在收到评标报告 5 个工作日内未按评标报告推荐的中标候选人顺序确定中标人，又不能说明合法理由的，视同按评标报告推荐的顺序确定排名第一的中标候选人为中标人。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          137,
+          1390,
+          1052,
+          1526
+        ],
+        "regions": [
+          [
+            137,
+            1390,
+            1052,
+            1526
+          ]
+        ],
+        "content": "8.3 府谷县政府投资和采购服务中心将在中标人确定之日起2个工作日内，在【陕西省政府采购网（www.ccgp-shaanxi.gov.cn）】、【全国公共资源交易平台（陕西省）（http://www.sxggzyjy.cn/）】上公告中标结果。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "number",
+        "bbox": [
+          520,
+          1562,
+          670,
+          1586
+        ],
+        "regions": [
+          [
+            520,
+            1562,
+            670,
+            1586
+          ]
+        ],
+        "content": "第28页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5441,
+    "completion_tokens": 467,
+    "total_tokens": 5908
+  }
+}

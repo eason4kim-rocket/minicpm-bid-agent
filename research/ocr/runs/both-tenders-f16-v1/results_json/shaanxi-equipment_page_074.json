@@ -1,0 +1,337 @@
+{
+  "image_id": "shaanxi-equipment_page_074",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_074",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 73
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        495,
+        145,
+        673,
+        176
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "合同文本",
+      "raw_content": "合同文本",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        477,
+        246,
+        682,
+        277
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "( 合同编号: )",
+      "raw_content": "( 合同编号: )",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        139,
+        295,
+        328,
+        325
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "甲方（采购方）：",
+      "raw_content": "甲方（采购方）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        138,
+        343,
+        329,
+        373
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "乙方（供货方）：",
+      "raw_content": "乙方（供货方）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        138,
+        390,
+        1034,
+        470
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "府谷县教育和体育局（以下简称“甲方”）和____（以下简称“乙方”）同意按下述条款和条件签署本合同。",
+      "raw_content": "府谷县教育和体育局（以下简称“甲方”）和____（以下简称“乙方”）同意按下述条款和条件签署本合同。",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        184,
+        487,
+        882,
+        518
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "1. 合同文件：本合同及所附下列文件构成本合同不可分割的部分",
+      "raw_content": "1. 合同文件：本合同及所附下列文件构成本合同不可分割的部分",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        186,
+        535,
+        344,
+        566
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "1.1 招标文件",
+      "raw_content": "1.1 招标文件",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        186,
+        582,
+        459,
+        614
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "1.2 乙方提供的投标文件",
+      "raw_content": "1.2 乙方提供的投标文件",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        186,
+        631,
+        394,
+        660
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "1.3《中标通知书》",
+      "raw_content": "1.3《中标通知书》",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        185,
+        678,
+        522,
+        709
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "1.4 中华人民共和国《民法典》",
+      "raw_content": "1.4 中华人民共和国《民法典》",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        184,
+        727,
+        452,
+        757
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "2. 项目内容及合同金额：",
+      "raw_content": "2. 项目内容及合同金额：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        136,
+        776,
+        1021,
+        854
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "2.1 完成本项目《招标文件》和《投标文件》规定的全部供货及配送、安装、调试任务。",
+      "raw_content": "2.1 完成本项目《招标文件》和《投标文件》规定的全部供货及配送、安装、调试任务。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        137,
+        872,
+        1032,
+        950
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "2.2 合同金额：根据上述合同文件要求，合同总价为元，人民币大写为____元整。",
+      "raw_content": "2.2 合同金额：根据上述合同文件要求，合同总价为元，人民币大写为____元整。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        136,
+        967,
+        1030,
+        1094
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "合同总价包括所有器材设备的总价、运杂费（含存储费、运输费）、施工费、保险费、安装调试费、人员培训费、检测验收费、税费及未列出的其它必须物资及劳务的一切费用。",
+      "raw_content": "合同总价包括所有器材设备的总价、运杂费（含存储费、运输费）、施工费、保险费、安装调试费、人员培训费、检测验收费、税费及未列出的其它必须物资及劳务的一切费用。",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        184,
+        1112,
+        451,
+        1141
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "3. 交货安装地点及期限：",
+      "raw_content": "3. 交货安装地点及期限：",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        184,
+        1159,
+        599,
+        1190
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "3.1 交货安装地点：采购人指定地点。",
+      "raw_content": "3.1 交货安装地点：采购人指定地点。",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        136,
+        1207,
+        1032,
+        1383
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "3.2 从合同签订后的 30 日内，将设备运送到指定地点，由学校组织人员对设备进行初验，初验合格后，乙方进行安装、调试。设备安装调试完成之后，可以正常使用的，由学校签署初验安装调试完成单，作为乙方完成设备安装调试义务及初验合格的凭据。",
+      "raw_content": "3.2 从合同签订后的 30 日内，将设备运送到指定地点，由学校组织人员对设备进行初验，初验合格后，乙方进行安装、调试。设备安装调试完成之后，可以正常使用的，由学校签署初验安装调试完成单，作为乙方完成设备安装调试义务及初验合格的凭据。",
+      "inline_formula_mixed": false,
+      "output_token_count": 72
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        184,
+        1399,
+        963,
+        1430
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "3.3 中标单位未征得采购单位同意单方面延迟服务，将按违约终止合同。",
+      "raw_content": "3.3 中标单位未征得采购单位同意单方面延迟服务，将按违约终止合同。",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "number",
+      "order": 19,
+      "bbox": [
+        520,
+        1562,
+        670,
+        1585
+      ],
+      "crop_filename": "019_number.png",
+      "status": "ok",
+      "content": "第72页 共113页",
+      "raw_content": "第72页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 合同文本\n\n( 合同编号: )\n\n甲方（采购方）：\n\n乙方（供货方）：\n\n府谷县教育和体育局（以下简称“甲方”）和____（以下简称“乙方”）同意按下述条款和条件签署本合同。\n\n1. 合同文件：本合同及所附下列文件构成本合同不可分割的部分\n\n1.1 招标文件\n\n1.2 乙方提供的投标文件\n\n1.3《中标通知书》\n\n1.4 中华人民共和国《民法典》\n\n2. 项目内容及合同金额：\n\n2.1 完成本项目《招标文件》和《投标文件》规定的全部供货及配送、安装、调试任务。\n\n2.2 合同金额：根据上述合同文件要求，合同总价为元，人民币大写为____元整。\n\n合同总价包括所有器材设备的总价、运杂费（含存储费、运输费）、施工费、保险费、安装调试费、人员培训费、检测验收费、税费及未列出的其它必须物资及劳务的一切费用。\n\n3. 交货安装地点及期限：\n\n3.1 交货安装地点：采购人指定地点。\n\n3.2 从合同签订后的 30 日内，将设备运送到指定地点，由学校组织人员对设备进行初验，初验合格后，乙方进行安装、调试。设备安装调试完成之后，可以正常使用的，由学校签署初验安装调试完成单，作为乙方完成设备安装调试义务及初验合格的凭据。\n\n3.3 中标单位未征得采购单位同意单方面延迟服务，将按违约终止合同。",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,273 @@
+{
+  "image_id": "shaanxi-equipment_page_028",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_028",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 27
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        205,
+        157,
+        1023,
+        194
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "(1) 谈判报价的大写金额和小写金额不一致的，以大写金额为准；",
+      "raw_content": "(1) 谈判报价的大写金额和小写金额不一致的，以大写金额为准；",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        205,
+        207,
+        1049,
+        243
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "(2) 总价金额与按单价汇总金额不一致的, 以单价金额计算结果为准;",
+      "raw_content": "(2) 总价金额与按单价汇总金额不一致的, 以单价金额计算结果为准;",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        207,
+        258,
+        655,
+        294
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "(3) 文字与图表不符时以文字为准；",
+      "raw_content": "(3) 文字与图表不符时以文字为准；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        206,
+        309,
+        910,
+        344
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "(4) 多处内容交叉不符时，以评标委员会评审结果为准；",
+      "raw_content": "(4) 多处内容交叉不符时，以评标委员会评审结果为准；",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        137,
+        359,
+        1052,
+        495
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "按上述修正错误的原则及方法调整或修正的投标文件，投标人同意后签字确认，调整后的投标文件对投标人起约束作用。如果投标人不接受修正后的投标文件，则其投标活动将被拒绝。",
+      "raw_content": "按上述修正错误的原则及方法调整或修正的投标文件，投标人同意后签字确认，调整后的投标文件对投标人起约束作用。如果投标人不接受修正后的投标文件，则其投标活动将被拒绝。",
+      "inline_formula_mixed": false,
+      "output_token_count": 43
+    },
+    {
+      "label": "paragraph_title",
+      "order": 6,
+      "bbox": [
+        192,
+        509,
+        475,
+        544
+      ],
+      "crop_filename": "006_paragraph_title.png",
+      "status": "ok",
+      "content": "7.6.4 投标文件的澄清",
+      "raw_content": "7.6.4 投标文件的澄清",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        136,
+        559,
+        1052,
+        695
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "（1）评标委员会在对投标文件的有效性、完整性和响应性进行审查时，可以要求投标人对投标文件中含义不明确、同类问题表述不一致或者有明显文字和计算错误的内容等做出必要的澄清、说明或者补正。",
+      "raw_content": "（1）评标委员会在对投标文件的有效性、完整性和响应性进行审查时，可以要求投标人对投标文件中含义不明确、同类问题表述不一致或者有明显文字和计算错误的内容等做出必要的澄清、说明或者补正。",
+      "inline_formula_mixed": false,
+      "output_token_count": 48
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        137,
+        709,
+        1053,
+        795
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "(2）依照《中华人民共和国民法典》中的过失责任原则，澄清、说明或补正前评标委员会将按最不利于投标人的原则对投标文件做出评判。",
+      "raw_content": "(2）依照《中华人民共和国民法典》中的过失责任原则，澄清、说明或补正前评标委员会将按最不利于投标人的原则对投标文件做出评判。",
+      "inline_formula_mixed": false,
+      "output_token_count": 35
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        135,
+        809,
+        1052,
+        996
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "（3）评标委员会要求投标人澄清、说明或者补正投标文件应当以书面形式做出。投标人应当在规定的澄清时限内按评标委员会要求的方式，以书面形式提交。投标人的澄清、说明或者补正应当由法定代表人或其授权代表签字或者加盖公章。投标人为自然人的，应由本人签字。",
+      "raw_content": "（3）评标委员会要求投标人澄清、说明或者补正投标文件应当以书面形式做出。投标人应当在规定的澄清时限内按评标委员会要求的方式，以书面形式提交。投标人的澄清、说明或者补正应当由法定代表人或其授权代表签字或者加盖公章。投标人为自然人的，应由本人签字。",
+      "inline_formula_mixed": false,
+      "output_token_count": 66
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        134,
+        1009,
+        1052,
+        1144
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "（4）投标人的澄清、说明或者补正不得超出投标文件的范围或者改变投标文件的实质性内容。澄清、说明或者补正的内容将作为合同履行的重要依据。",
+      "raw_content": "（4）投标人的澄清、说明或者补正不得超出投标文件的范围或者改变投标文件的实质性内容。澄清、说明或者补正的内容将作为合同履行的重要依据。",
+      "inline_formula_mixed": false,
+      "output_token_count": 36
+    },
+    {
+      "label": "paragraph_title",
+      "order": 11,
+      "bbox": [
+        192,
+        1159,
+        474,
+        1194
+      ],
+      "crop_filename": "011_paragraph_title.png",
+      "status": "ok",
+      "content": "7.6.5 综合比较与评价",
+      "raw_content": "7.6.5 综合比较与评价",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        136,
+        1209,
+        1053,
+        1344
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "采用综合评分法的，评标委员会按“评审要素及分值一览表”中规定的评标标准，对通过符合性审查的投标文件进行商务和技术评估，综合比较与评价。",
+      "raw_content": "采用综合评分法的，评标委员会按“评审要素及分值一览表”中规定的评标标准，对通过符合性审查的投标文件进行商务和技术评估，综合比较与评价。",
+      "inline_formula_mixed": false,
+      "output_token_count": 39
+    },
+    {
+      "label": "paragraph_title",
+      "order": 13,
+      "bbox": [
+        192,
+        1359,
+        578,
+        1394
+      ],
+      "crop_filename": "013_paragraph_title.png",
+      "status": "ok",
+      "content": "7.6.6 评审价格的价格扣除原则",
+      "raw_content": "7.6.6 评审价格的价格扣除原则",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        137,
+        1409,
+        1053,
+        1496
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "本项目采购标的对应的中小企业划分标准所属行业为工业。对于非专门面向中小企业的采购项目，对符合价格扣除条件的小型和微型企业(定",
+      "raw_content": "本项目采购标的对应的中小企业划分标准所属行业为工业。对于非专门面向中小企业的采购项目，对符合价格扣除条件的小型和微型企业(定",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "number",
+      "order": 15,
+      "bbox": [
+        520,
+        1561,
+        670,
+        1586
+      ],
+      "crop_filename": "015_number.png",
+      "status": "ok",
+      "content": "第26页 共113页",
+      "raw_content": "第26页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "(1) 谈判报价的大写金额和小写金额不一致的，以大写金额为准；\n\n(2) 总价金额与按单价汇总金额不一致的, 以单价金额计算结果为准;\n\n(3) 文字与图表不符时以文字为准；\n\n(4) 多处内容交叉不符时，以评标委员会评审结果为准；\n\n按上述修正错误的原则及方法调整或修正的投标文件，投标人同意后签字确认，调整后的投标文件对投标人起约束作用。如果投标人不接受修正后的投标文件，则其投标活动将被拒绝。\n\n## 7.6.4 投标文件的澄清\n\n（1）评标委员会在对投标文件的有效性、完整性和响应性进行审查时，可以要求投标人对投标文件中含义不明确、同类问题表述不一致或者有明显文字和计算错误的内容等做出必要的澄清、说明或者补正。\n\n(2）依照《中华人民共和国民法典》中的过失责任原则，澄清、说明或补正前评标委员会将按最不利于投标人的原则对投标文件做出评判。\n\n（3）评标委员会要求投标人澄清、说明或者补正投标文件应当以书面形式做出。投标人应当在规定的澄清时限内按评标委员会要求的方式，以书面形式提交。投标人的澄清、说明或者补正应当由法定代表人或其授权代表签字或者加盖公章。投标人为自然人的，应由本人签字。\n\n（4）投标人的澄清、说明或者补正不得超出投标文件的范围或者改变投标文件的实质性内容。澄清、说明或者补正的内容将作为合同履行的重要依据。\n\n## 7.6.5 综合比较与评价\n\n采用综合评分法的，评标委员会按“评审要素及分值一览表”中规定的评标标准，对通过符合性审查的投标文件进行商务和技术评估，综合比较与评价。\n\n## 7.6.6 评审价格的价格扣除原则\n\n本项目采购标的对应的中小企业划分标准所属行业为工业。对于非专门面向中小企业的采购项目，对符合价格扣除条件的小型和微型企业(定",
+  "result_stage": "infer_final"
+}

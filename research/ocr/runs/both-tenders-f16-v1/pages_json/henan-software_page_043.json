@@ -1,0 +1,393 @@
+{
+  "metadata": {
+    "page_index": 42
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 目录\n\n一、投标函及投标函附录\n\n二、法定代表人（单位负责人）身份证明（适用于无委托代理人的情况）\n\n三、授权委托书（适用于有委托代理人的情况）\n\n## 四、分项报价表\n\n（一）分项报价一览表\n\n（二）小型、微型（监狱、残疾人福利性单位）企业产品明细表（非专门面向中小企业适用）\n\n五、商务及技术偏差表\n\n六、技术部分\n\n七、综合部分\n\n八、资格审查资料\n\n九、中小企业声明函（如有）\n\n十、残疾人福利性单位声明函（如有）（非专门面向中小企业适用）\n\n十二、反商业贿赂承诺书\n\n十一、监狱企业证明文件（如有）（非专门面向中小企业适用）\n\n十三、其他材料"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          525,
+          146,
+          650,
+          187
+        ],
+        "regions": [
+          [
+            525,
+            146,
+            650,
+            187
+          ]
+        ],
+        "content": "目录",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          180,
+          249,
+          463,
+          286
+        ],
+        "regions": [
+          [
+            180,
+            249,
+            463,
+            286
+          ]
+        ],
+        "content": "一、投标函及投标函附录",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          180,
+          306,
+          954,
+          347
+        ],
+        "regions": [
+          [
+            180,
+            306,
+            954,
+            347
+          ]
+        ],
+        "content": "二、法定代表人（单位负责人）身份证明（适用于无委托代理人的情况）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          180,
+          367,
+          692,
+          406
+        ],
+        "regions": [
+          [
+            180,
+            367,
+            692,
+            406
+          ]
+        ],
+        "content": "三、授权委托书（适用于有委托代理人的情况）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "paragraph_title",
+        "bbox": [
+          182,
+          428,
+          368,
+          465
+        ],
+        "regions": [
+          [
+            182,
+            428,
+            368,
+            465
+          ]
+        ],
+        "content": "四、分项报价表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          192,
+          488,
+          439,
+          526
+        ],
+        "regions": [
+          [
+            192,
+            488,
+            439,
+            526
+          ]
+        ],
+        "content": "（一）分项报价一览表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          133,
+          548,
+          1054,
+          644
+        ],
+        "regions": [
+          [
+            133,
+            548,
+            1054,
+            644
+          ]
+        ],
+        "content": "（二）小型、微型（监狱、残疾人福利性单位）企业产品明细表（非专门面向中小企业适用）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          180,
+          668,
+          440,
+          707
+        ],
+        "regions": [
+          [
+            180,
+            668,
+            440,
+            707
+          ]
+        ],
+        "content": "五、商务及技术偏差表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          180,
+          728,
+          345,
+          767
+        ],
+        "regions": [
+          [
+            180,
+            728,
+            345,
+            767
+          ]
+        ],
+        "content": "六、技术部分",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          180,
+          788,
+          347,
+          827
+        ],
+        "regions": [
+          [
+            180,
+            788,
+            347,
+            827
+          ]
+        ],
+        "content": "七、综合部分",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          181,
+          847,
+          391,
+          887
+        ],
+        "regions": [
+          [
+            181,
+            847,
+            391,
+            887
+          ]
+        ],
+        "content": "八、资格审查资料",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          181,
+          907,
+          498,
+          947
+        ],
+        "regions": [
+          [
+            181,
+            907,
+            498,
+            947
+          ]
+        ],
+        "content": "九、中小企业声明函（如有）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          180,
+          967,
+          904,
+          1007
+        ],
+        "regions": [
+          [
+            180,
+            967,
+            904,
+            1007
+          ]
+        ],
+        "content": "十、残疾人福利性单位声明函（如有）（非专门面向中小企业适用）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          181,
+          1088,
+          464,
+          1127
+        ],
+        "regions": [
+          [
+            181,
+            1088,
+            464,
+            1127
+          ]
+        ],
+        "content": "十二、反商业贿赂承诺书",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          180,
+          1027,
+          860,
+          1066
+        ],
+        "regions": [
+          [
+            180,
+            1027,
+            860,
+            1066
+          ]
+        ],
+        "content": "十一、监狱企业证明文件（如有）（非专门面向中小企业适用）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          181,
+          1147,
+          368,
+          1185
+        ],
+        "regions": [
+          [
+            181,
+            1147,
+            368,
+            1185
+          ]
+        ],
+        "content": "十三、其他材料",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          625,
+          1585
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            625,
+            1585
+          ]
+        ],
+        "content": "43",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 4708,
+    "completion_tokens": 163,
+    "total_tokens": 4871
+  }
+}

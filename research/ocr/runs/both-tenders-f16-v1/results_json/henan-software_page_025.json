@@ -1,0 +1,81 @@
+{
+  "image_id": "henan-software_page_025",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_025",
+    "original_stem": "henan-software",
+    "page_index": 24
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        490,
+        142,
+        770,
+        184
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "第三章 评标办法",
+      "raw_content": "第三章 评标办法",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "figure_title",
+      "order": 1,
+      "bbox": [
+        521,
+        190,
+        725,
+        222
+      ],
+      "crop_filename": "001_figure_title.png",
+      "status": "ok",
+      "content": "评分办法前附表",
+      "raw_content": "评分办法前附表",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "table",
+      "order": 2,
+      "bbox": [
+        105,
+        219,
+        1066,
+        1372
+      ],
+      "crop_filename": "002_table.png",
+      "status": "ok",
+      "content": "<table><tr><td colspan=\"2\">条款号</td><td>评审因素</td><td>评审标准</td></tr><tr><td rowspan=\"4\">2.1.1</td><td rowspan=\"4\">资格评审标准</td><td>符合《中华人民共和国政府采购法》第22条规定</td><td>符合第二章“投标人须知”第1.4.1项规定</td></tr><tr><td>落实政府采购政策</td><td>符合第二章“投标人须知”第1.4.1项规定</td></tr><tr><td>其他要求</td><td>符合第二章“投标人须知”及招标文件要求</td></tr><tr><td colspan=\"2\">注:投标文件中附相关证件影印件,资料不全或不合格者视为未通过资格审查。</td></tr><tr><td rowspan=\"9\">2.1.2</td><td rowspan=\"9\">符合性评审标准</td><td>投标人名称</td><td>与营业执照一致</td></tr><tr><td>投标内容</td><td>符合第二章“投标人须知”第1.3.1项规定</td></tr><tr><td>投标文件签字盖章</td><td>符合第二章“投标人须知”第3.5.8项规定</td></tr><tr><td>投标文件格式</td><td>符合第六章“投标文件格式”的要求</td></tr><tr><td>报价唯一</td><td>只有一个有效报价</td></tr><tr><td>投标报价</td><td>报价均不超过预算价(最高限价)</td></tr><tr><td>质量要求</td><td>符合第二章“投标人须知”第1.3.2项规定</td></tr><tr><td>合同履行期限</td><td>符合第二章“投标人须知”第1.3.3项规定</td></tr><tr><td>投标有效期</td><td>符合第二章“投标人须知”第3.4.1项规定</td></tr></table>",
+      "raw_content": "<otsl><fcel>条款号<lcel><fcel>评审因素<fcel>评审标准<nl><fcel>2.1.1<fcel>资格评审标准<fcel>符合《中华人民共和国政府采购法》第22条规定<fcel>符合第二章“投标人须知”第1.4.1项规定<nl><ucel><ucel><fcel>落实政府采购政策<fcel>符合第二章“投标人须知”第1.4.1项规定<nl><ucel><ucel><fcel>其他要求<fcel>符合第二章“投标人须知”及招标文件要求<nl><ucel><ucel><fcel>注:投标文件中附相关证件影印件,资料不全或不合格者视为未通过资格审查。<lcel><nl><fcel>2.1.2<fcel>符合性评审标准<fcel>投标人名称<fcel>与营业执照一致<nl><ucel><ucel><fcel>投标内容<fcel>符合第二章“投标人须知”第1.3.1项规定<nl><ucel><ucel><fcel>投标文件签字盖章<fcel>符合第二章“投标人须知”第3.5.8项规定<nl><ucel><ucel><fcel>投标文件格式<fcel>符合第六章“投标文件格式”的要求<nl><ucel><ucel><fcel>报价唯一<fcel>只有一个有效报价<nl><ucel><ucel><fcel>投标报价<fcel>报价均不超过预算价(最高限价)<nl><ucel><ucel><fcel>质量要求<fcel>符合第二章“投标人须知”第1.3.2项规定<nl><ucel><ucel><fcel>合同履行期限<fcel>符合第二章“投标人须知”第1.3.3项规定<nl><ucel><ucel><fcel>投标有效期<fcel>符合第二章“投标人须知”第3.4.1项规定<nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 282
+    },
+    {
+      "label": "number",
+      "order": 3,
+      "bbox": [
+        602,
+        1565,
+        626,
+        1585
+      ],
+      "crop_filename": "003_number.png",
+      "status": "ok",
+      "content": "25",
+      "raw_content": "25",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 第三章 评标办法\n\n*评分办法前附表*\n\n<table><tr><td colspan=\"2\">条款号</td><td>评审因素</td><td>评审标准</td></tr><tr><td rowspan=\"4\">2.1.1</td><td rowspan=\"4\">资格评审标准</td><td>符合《中华人民共和国政府采购法》第22条规定</td><td>符合第二章“投标人须知”第1.4.1项规定</td></tr><tr><td>落实政府采购政策</td><td>符合第二章“投标人须知”第1.4.1项规定</td></tr><tr><td>其他要求</td><td>符合第二章“投标人须知”及招标文件要求</td></tr><tr><td colspan=\"2\">注:投标文件中附相关证件影印件,资料不全或不合格者视为未通过资格审查。</td></tr><tr><td rowspan=\"9\">2.1.2</td><td rowspan=\"9\">符合性评审标准</td><td>投标人名称</td><td>与营业执照一致</td></tr><tr><td>投标内容</td><td>符合第二章“投标人须知”第1.3.1项规定</td></tr><tr><td>投标文件签字盖章</td><td>符合第二章“投标人须知”第3.5.8项规定</td></tr><tr><td>投标文件格式</td><td>符合第六章“投标文件格式”的要求</td></tr><tr><td>报价唯一</td><td>只有一个有效报价</td></tr><tr><td>投标报价</td><td>报价均不超过预算价(最高限价)</td></tr><tr><td>质量要求</td><td>符合第二章“投标人须知”第1.3.2项规定</td></tr><tr><td>合同履行期限</td><td>符合第二章“投标人须知”第1.3.3项规定</td></tr><tr><td>投标有效期</td><td>符合第二章“投标人须知”第3.4.1项规定</td></tr></table>",
+  "result_stage": "infer_final"
+}

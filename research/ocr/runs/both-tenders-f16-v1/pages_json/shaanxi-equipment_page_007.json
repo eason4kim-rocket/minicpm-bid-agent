@@ -1,0 +1,372 @@
+{
+  "metadata": {
+    "page_index": 6
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "1、供应商下载招标文件后，按照陕西省财政厅《关于政府采购投标人注册登记有关事项的通知》要求，通过陕西省政府采购网注册登记加入陕西省政府采购供应商库。\n\n2、供应商初次使用交易平台，须先完成诚信入库登记、数字认证证书（CA 锁）认证及企业信息绑定。\n\n3、特别提醒：本项目采用电子化不见面开标方式，投标人使用数字认证证书（CA锁）对投标文件进行签章、加密、上传、签到、解密。不见面开标系统的签到和投标文件解密事宜请登录全国公共资源交易平台（陕西省·榆林市）（http://yl.sxggzyjy.cn/），选择“服务指南”，点击“下载专区”，点击榆林不见面开标系统操作手册（投标人）、榆林不见面开标大厅投标人询标操作手册V1.0，请投标人仔细阅读操作手册，了解操作流程，熟练掌握不见面开标、不见面询标操作相关事宜。如遇困难，请拨打系统平台技术支持电话：400-998-0000。若无法正常投标，投标人自行承担责任。\n\n4、未办理陕西省公共资源交易中心 CA 锁的供应商可到榆林市市民中心三楼或西安市高新三路信息港大厦一楼办事大厅办理，咨询电话 0912-3515031、029-88661241 或 4006-369-888（陕西 CA 联系电话）。\n\n5、为了保证远程不见面开标顺利进行，投标人需使用带有麦克风和摄像头的笔记本电脑提前1小时登录网络开标大厅进行调试，并完成签到等程序等待开标。\n\n## 七、对本次采购提出询问，请按以下方式联系\n\n1、采购人信息\n\n名称：府谷县教育和体育局\n\n地址：府谷县府谷镇张家塔教育综合大楼\n\n联系人：杨主任\n\n联系电话：13629122945\n\n2、采购代理机构信息\n\n名称：府谷县政府投资和采购服务中心\n\n地址：府谷县财税中心11楼"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          190,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            190,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          136,
+          160,
+          1052,
+          293
+        ],
+        "regions": [
+          [
+            136,
+            160,
+            1052,
+            293
+          ]
+        ],
+        "content": "1、供应商下载招标文件后，按照陕西省财政厅《关于政府采购投标人注册登记有关事项的通知》要求，通过陕西省政府采购网注册登记加入陕西省政府采购供应商库。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          138,
+          310,
+          1051,
+          393
+        ],
+        "regions": [
+          [
+            138,
+            310,
+            1051,
+            393
+          ]
+        ],
+        "content": "2、供应商初次使用交易平台，须先完成诚信入库登记、数字认证证书（CA 锁）认证及企业信息绑定。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          133,
+          411,
+          1053,
+          845
+        ],
+        "regions": [
+          [
+            133,
+            411,
+            1053,
+            845
+          ]
+        ],
+        "content": "3、特别提醒：本项目采用电子化不见面开标方式，投标人使用数字认证证书（CA锁）对投标文件进行签章、加密、上传、签到、解密。不见面开标系统的签到和投标文件解密事宜请登录全国公共资源交易平台（陕西省·榆林市）（http://yl.sxggzyjy.cn/），选择“服务指南”，点击“下载专区”，点击榆林不见面开标系统操作手册（投标人）、榆林不见面开标大厅投标人询标操作手册V1.0，请投标人仔细阅读操作手册，了解操作流程，熟练掌握不见面开标、不见面询标操作相关事宜。如遇困难，请拨打系统平台技术支持电话：400-998-0000。若无法正常投标，投标人自行承担责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          134,
+          860,
+          1052,
+          993
+        ],
+        "regions": [
+          [
+            134,
+            860,
+            1052,
+            993
+          ]
+        ],
+        "content": "4、未办理陕西省公共资源交易中心 CA 锁的供应商可到榆林市市民中心三楼或西安市高新三路信息港大厦一楼办事大厅办理，咨询电话 0912-3515031、029-88661241 或 4006-369-888（陕西 CA 联系电话）。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          134,
+          1010,
+          1052,
+          1142
+        ],
+        "regions": [
+          [
+            134,
+            1010,
+            1052,
+            1142
+          ]
+        ],
+        "content": "5、为了保证远程不见面开标顺利进行，投标人需使用带有麦克风和摄像头的笔记本电脑提前1小时登录网络开标大厅进行调试，并完成签到等程序等待开标。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "paragraph_title",
+        "bbox": [
+          182,
+          1153,
+          682,
+          1183
+        ],
+        "regions": [
+          [
+            182,
+            1153,
+            682,
+            1183
+          ]
+        ],
+        "content": "七、对本次采购提出询问，请按以下方式联系",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          206,
+          1193,
+          399,
+          1223
+        ],
+        "regions": [
+          [
+            206,
+            1193,
+            399,
+            1223
+          ]
+        ],
+        "content": "1、采购人信息",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          209,
+          1233,
+          554,
+          1263
+        ],
+        "regions": [
+          [
+            209,
+            1233,
+            554,
+            1263
+          ]
+        ],
+        "content": "名称：府谷县教育和体育局",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          208,
+          1273,
+          725,
+          1304
+        ],
+        "regions": [
+          [
+            208,
+            1273,
+            725,
+            1304
+          ]
+        ],
+        "content": "地址：府谷县府谷镇张家塔教育综合大楼",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          208,
+          1313,
+          414,
+          1343
+        ],
+        "regions": [
+          [
+            208,
+            1313,
+            414,
+            1343
+          ]
+        ],
+        "content": "联系人：杨主任",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          208,
+          1353,
+          516,
+          1383
+        ],
+        "regions": [
+          [
+            208,
+            1353,
+            516,
+            1383
+          ]
+        ],
+        "content": "联系电话：13629122945",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          206,
+          1393,
+          485,
+          1424
+        ],
+        "regions": [
+          [
+            206,
+            1393,
+            485,
+            1424
+          ]
+        ],
+        "content": "2、采购代理机构信息",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          208,
+          1440,
+          697,
+          1472
+        ],
+        "regions": [
+          [
+            208,
+            1440,
+            697,
+            1472
+          ]
+        ],
+        "content": "名称：府谷县政府投资和采购服务中心",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          208,
+          1490,
+          568,
+          1522
+        ],
+        "regions": [
+          [
+            208,
+            1490,
+            568,
+            1522
+          ]
+        ],
+        "content": "地址：府谷县财税中心11楼",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "number",
+        "bbox": [
+          521,
+          1563,
+          660,
+          1584
+        ],
+        "regions": [
+          [
+            521,
+            1563,
+            660,
+            1584
+          ]
+        ],
+        "content": "第5页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 4901,
+    "completion_tokens": 454,
+    "total_tokens": 5355
+  }
+}

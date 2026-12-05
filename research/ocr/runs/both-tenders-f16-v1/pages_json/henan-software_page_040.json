@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "page_index": 39
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "<table><tr><td>5.</td><td>适应症提醒</td><td>药品项目，对医保类型进行提醒</td></tr><tr><td>6.</td><td>按性别限制</td><td>按性别对药品项目、诊疗项目的控制</td></tr><tr><td>7.</td><td>限制科室使用</td><td>按科室对药品项目、诊疗项目的控制</td></tr><tr><td>8.</td><td>疗程天数控制</td><td>对药品的疗程进行限制</td></tr><tr><td>9.</td><td>疗程用量控制</td><td>对药品的疗程，每天用量进行监控</td></tr><tr><td>10.</td><td>给药途径控制</td><td>对给药途径的监控</td></tr><tr><td>11.</td><td>重复用药限制</td><td>根据设置的监控值，对重复用药的限制</td></tr><tr><td>12.</td><td>化验组套重复</td><td>对于开化验组套中重复的项目进行监控</td></tr><tr><td>13.</td><td>中药保健方提示</td><td>根据设置的监控值，对中药处方中有明显问题的处方进行提醒</td></tr><tr><td>14.</td><td>用药天数限制</td><td>对药品天数控制</td></tr><tr><td>15.</td><td>提前取药</td><td>判断是否该药品剩余</td></tr><tr><td>16.</td><td>诊断关键字限制</td><td>对于孕检，外伤等不予报销的疾病，进行限制</td></tr><tr><td>17.</td><td>联合项目</td><td>针对两个或N个项目必须同时收取的监控</td></tr><tr><td>18.</td><td>排斥项目</td><td>不同项目在一定时期内不能同时收取的监控</td></tr><tr><td>19.</td><td>诊断限制</td><td>对体检、或者孕期等诊断进行监控</td></tr><tr><td>20.</td><td>贵重材料提示</td><td>对贵重材料使用的提示</td></tr><tr><td>21.</td><td>出院带药天数</td><td>对出院带药的用药天数的限制</td></tr><tr><td>22.</td><td>出院带药剂型</td><td>对出院带药药品剂型的限制</td></tr><tr><td>23.</td><td>首次住院收取项目</td><td>对首次住院的患者，需要收取的项目，例如病例建档费</td></tr><tr><td>24.</td><td>医嘱数量限制项目</td><td>针对某些医嘱在一段期间内进行数量的限制</td></tr><tr><td>25.</td><td>住院天数与数量关联</td><td>对与住院天数相关的费用，进行监控</td></tr><tr><td>26.</td><td>医嘱与费用不符</td><td>对医嘱与费用数量不相符的数据进行提醒</td></tr><tr><td>27.</td><td>限手术中使用</td><td>对手术中使用的药品项目、诊疗项目、材料项目的控制</td></tr><tr><td>28.</td><td>说明书适应症</td><td>说明书的药品适应症，可根据医院需求，设置针对某些药品启用该规则</td></tr><tr><td>29.</td><td>自费协议书</td><td>对于需要签自费协议书的项目进行提醒</td></tr></table>\n\n## 二. 实施要求及接口改造\n\n1）实施工期:接口完成后6个月内完成软件开发、安装、调试、功能完善，完成培训工作，并通过最终验收。\n\n2）要求实现与医院现有平台、HIS 系统、电子病历系统（EMR）数据对接，并与医护工作站系统完成嵌入式接口开发工作。要求与医院现有 HIS 系统数据对接成功经验，以项目验收报告文件为准。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "table",
+        "bbox": [
+          145,
+          144,
+          1045,
+          1250
+        ],
+        "regions": [
+          [
+            145,
+            144,
+            1045,
+            1250
+          ]
+        ],
+        "content": "<table><tr><td>5.</td><td>适应症提醒</td><td>药品项目，对医保类型进行提醒</td></tr><tr><td>6.</td><td>按性别限制</td><td>按性别对药品项目、诊疗项目的控制</td></tr><tr><td>7.</td><td>限制科室使用</td><td>按科室对药品项目、诊疗项目的控制</td></tr><tr><td>8.</td><td>疗程天数控制</td><td>对药品的疗程进行限制</td></tr><tr><td>9.</td><td>疗程用量控制</td><td>对药品的疗程，每天用量进行监控</td></tr><tr><td>10.</td><td>给药途径控制</td><td>对给药途径的监控</td></tr><tr><td>11.</td><td>重复用药限制</td><td>根据设置的监控值，对重复用药的限制</td></tr><tr><td>12.</td><td>化验组套重复</td><td>对于开化验组套中重复的项目进行监控</td></tr><tr><td>13.</td><td>中药保健方提示</td><td>根据设置的监控值，对中药处方中有明显问题的处方进行提醒</td></tr><tr><td>14.</td><td>用药天数限制</td><td>对药品天数控制</td></tr><tr><td>15.</td><td>提前取药</td><td>判断是否该药品剩余</td></tr><tr><td>16.</td><td>诊断关键字限制</td><td>对于孕检，外伤等不予报销的疾病，进行限制</td></tr><tr><td>17.</td><td>联合项目</td><td>针对两个或N个项目必须同时收取的监控</td></tr><tr><td>18.</td><td>排斥项目</td><td>不同项目在一定时期内不能同时收取的监控</td></tr><tr><td>19.</td><td>诊断限制</td><td>对体检、或者孕期等诊断进行监控</td></tr><tr><td>20.</td><td>贵重材料提示</td><td>对贵重材料使用的提示</td></tr><tr><td>21.</td><td>出院带药天数</td><td>对出院带药的用药天数的限制</td></tr><tr><td>22.</td><td>出院带药剂型</td><td>对出院带药药品剂型的限制</td></tr><tr><td>23.</td><td>首次住院收取项目</td><td>对首次住院的患者，需要收取的项目，例如病例建档费</td></tr><tr><td>24.</td><td>医嘱数量限制项目</td><td>针对某些医嘱在一段期间内进行数量的限制</td></tr><tr><td>25.</td><td>住院天数与数量关联</td><td>对与住院天数相关的费用，进行监控</td></tr><tr><td>26.</td><td>医嘱与费用不符</td><td>对医嘱与费用数量不相符的数据进行提醒</td></tr><tr><td>27.</td><td>限手术中使用</td><td>对手术中使用的药品项目、诊疗项目、材料项目的控制</td></tr><tr><td>28.</td><td>说明书适应症</td><td>说明书的药品适应症，可根据医院需求，设置针对某些药品启用该规则</td></tr><tr><td>29.</td><td>自费协议书</td><td>对于需要签自费协议书的项目进行提醒</td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          186,
+          1259,
+          447,
+          1289
+        ],
+        "regions": [
+          [
+            186,
+            1259,
+            447,
+            1289
+          ]
+        ],
+        "content": "二. 实施要求及接口改造",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          137,
+          1308,
+          1053,
+          1386
+        ],
+        "regions": [
+          [
+            137,
+            1308,
+            1053,
+            1386
+          ]
+        ],
+        "content": "1）实施工期:接口完成后6个月内完成软件开发、安装、调试、功能完善，完成培训工作，并通过最终验收。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          136,
+          1402,
+          1052,
+          1529
+        ],
+        "regions": [
+          [
+            136,
+            1402,
+            1052,
+            1529
+          ]
+        ],
+        "content": "2）要求实现与医院现有平台、HIS 系统、电子病历系统（EMR）数据对接，并与医护工作站系统完成嵌入式接口开发工作。要求与医院现有 HIS 系统数据对接成功经验，以项目验收报告文件为准。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          626,
+          1584
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            626,
+            1584
+          ]
+        ],
+        "content": "40",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2893,
+    "completion_tokens": 581,
+    "total_tokens": 3474
+  }
+}

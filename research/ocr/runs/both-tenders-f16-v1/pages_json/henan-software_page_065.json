@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "page_index": 64
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 2、供应商认为需要的其他资料"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          427,
+          182,
+          760,
+          211
+        ],
+        "regions": [
+          [
+            427,
+            182,
+            760,
+            211
+          ]
+        ],
+        "content": "2、供应商认为需要的其他资料",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "number",
+        "bbox": [
+          602,
+          1566,
+          624,
+          1583
+        ],
+        "regions": [
+          [
+            602,
+            1566,
+            624,
+            1583
+          ]
+        ],
+        "content": "65",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 562,
+    "completion_tokens": 11,
+    "total_tokens": 573
+  }
+}

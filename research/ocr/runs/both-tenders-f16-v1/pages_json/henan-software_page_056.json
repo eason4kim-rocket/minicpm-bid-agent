@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "page_index": 55
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "日期：年月日\n\n注：1、投标人须在投标文件中按此模板提供承诺函，未提供视为未实质性响应招标文件要求，按无效投标处理。\n\n2、投标人的法定代表人或者授权代表的签字或盖章应真实、有效，如由授权代表签字或盖章的，应提供“法定代表人授权书”。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          166,
+          168,
+          414,
+          198
+        ],
+        "regions": [
+          [
+            166,
+            168,
+            414,
+            198
+          ]
+        ],
+        "content": "日期：年月日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          164,
+          209,
+          1014,
+          278
+        ],
+        "regions": [
+          [
+            164,
+            209,
+            1014,
+            278
+          ]
+        ],
+        "content": "注：1、投标人须在投标文件中按此模板提供承诺函，未提供视为未实质性响应招标文件要求，按无效投标处理。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          163,
+          289,
+          1003,
+          360
+        ],
+        "regions": [
+          [
+            163,
+            289,
+            1003,
+            360
+          ]
+        ],
+        "content": "2、投标人的法定代表人或者授权代表的签字或盖章应真实、有效，如由授权代表签字或盖章的，应提供“法定代表人授权书”。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "number",
+        "bbox": [
+          601,
+          1579,
+          626,
+          1598
+        ],
+        "regions": [
+          [
+            601,
+            1579,
+            626,
+            1598
+          ]
+        ],
+        "content": "56",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1163,
+    "completion_tokens": 71,
+    "total_tokens": 1234
+  }
+}

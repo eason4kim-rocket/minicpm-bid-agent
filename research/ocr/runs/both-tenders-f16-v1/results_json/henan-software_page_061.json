@@ -1,0 +1,81 @@
+{
+  "image_id": "henan-software_page_061",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_061",
+    "original_stem": "henan-software",
+    "page_index": 60
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        380,
+        181,
+        797,
+        214
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "十一、监狱企业证明文件（如有）",
+      "raw_content": "十一、监狱企业证明文件（如有）",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        277,
+        1054,
+        499
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "根据财政部、司法部联合印发《关于政府采购支持监狱企业发展有关问题的通知》（财库【2014】68号）文件规定，凡监狱企业参加政府采购活动视同小型、微型企业，享受评审价格扣除的政府采购优惠政策。此次若有监狱企业参加投标的其报价享受 $20\\%$ 的价格扣除，但必须提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件，否则评审时不予价格扣除优惠。",
+      "raw_content": "根据财政部、司法部联合印发《关于政府采购支持监狱企业发展有关问题的通知》（财库【2014】68号）文件规定，凡监狱企业参加政府采购活动视同小型、微型企业，享受评审价格扣除的政府采购优惠政策。此次若有监狱企业参加投标的其报价享受 \\(20\\%\\) 的价格扣除，但必须提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件，否则评审时不予价格扣除优惠。",
+      "inline_formula_mixed": false,
+      "output_token_count": 105
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        184,
+        610,
+        491,
+        639
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "注：在投标文件中附扫描件。",
+      "raw_content": "注：在投标文件中附扫描件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "number",
+      "order": 3,
+      "bbox": [
+        602,
+        1565,
+        625,
+        1584
+      ],
+      "crop_filename": "003_number.png",
+      "status": "ok",
+      "content": "61",
+      "raw_content": "61",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 十一、监狱企业证明文件（如有）\n\n根据财政部、司法部联合印发《关于政府采购支持监狱企业发展有关问题的通知》（财库【2014】68号）文件规定，凡监狱企业参加政府采购活动视同小型、微型企业，享受评审价格扣除的政府采购优惠政策。此次若有监狱企业参加投标的其报价享受 $20\\%$ 的价格扣除，但必须提供由省级以上监狱管理局、戒毒管理局（含新疆生产建设兵团）出具的属于监狱企业的证明文件，否则评审时不予价格扣除优惠。\n\n注：在投标文件中附扫描件。",
+  "result_stage": "infer_final"
+}

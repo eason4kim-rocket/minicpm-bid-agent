@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-05",
+  "requirements": 492,
+  "materials": 144,
+  "source_tables": 5,
+  "open_issues": 8,
+  "sheets": 11,
+  "formal_inferences": 84,
+  "validated": [
+    "source anchors and page mapping",
+    "frozen input hashes",
+    "blank supplier fields",
+    "xlsx integrity and row counts",
+    "11 sheet previews",
+    "HTML desktop and mobile layouts",
+    "local report links"
+  ],
+  "files": {
+    "outputs/01a1aa44-9102-79b0-9f1a-f4a2b2d978cb/投标标准样本与模型评测.xlsx": {
+      "bytes": 175446,
+      "sha256": "27f4e46d02d99e0c38bee7abbc6b3e27ae52cdc25f0419e659545cdcfd67abde"
+    },
+    "outputs/01a1aa44-9102-79b0-9f1a-f4a2b2d978cb/MiniCPM实测报告.html": {
+      "bytes": 97864,
+      "sha256": "f252fff09b01aef8e2a808e244929fd33e407103d1f124279b2a4fafd036fcca"
+    },
+    "research/data/standard_samples.v0.1.json": {
+      "bytes": 682135,
+      "sha256": "e45aa4574c8d3bc5921841ab53da31c46d425dfa06f202cd4bf71770665cb124"
+    },
+    "research/data/benchmark.v0.1.json": {
+      "bytes": 125330,
+      "sha256": "d4e0f4a42df67250f09e0ac9a745617cc9616dad584a6219f721a7d72bacde49"
+    },
+    "research/data/evaluation_summary.json": {
+      "bytes": 141779,
+      "sha256": "254d1105590d990534879bd72753055bb5c4312390e7e67e00345f3db29e22f7"
+    },
+    "research/data/evaluation_method.json": {
+      "bytes": 2022,
+      "sha256": "043444dc30db6b296f368ce4a58c54b0908a190b8911e4d7c6a8453764e0cb9d"
+    }
+  }
+}

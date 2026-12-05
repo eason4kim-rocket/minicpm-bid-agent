@@ -1,0 +1,369 @@
+{
+  "image_id": "shaanxi-equipment_page_003",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_003",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 2
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        461,
+        164,
+        728,
+        202
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "第一章 招标公告",
+      "raw_content": "第一章 招标公告",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        135,
+        235,
+        1052,
+        420
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目的潜在投标人可在全国公共资源交易平台（陕西省·榆林市）使用数字认证证书（CA 锁）报名后自行下载获取招标文件，并于 2024 年 7 月 17 日上午 9 点 30 分前递交投标文件。",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目的潜在投标人可在全国公共资源交易平台（陕西省·榆林市）使用数字认证证书（CA 锁）报名后自行下载获取招标文件，并于 2024 年 7 月 17 日上午 9 点 30 分前递交投标文件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 81
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        193,
+        437,
+        403,
+        467
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "一、项目基本情况",
+      "raw_content": "一、项目基本情况",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        191,
+        478,
+        675,
+        509
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "1、项目编号：： FGCG-GKZB-2024-005",
+      "raw_content": "1、项目编号：： FGCG-GKZB-2024-005",
+      "inline_formula_mixed": false,
+      "output_token_count": 22
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        135,
+        517,
+        1052,
+        591
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "2、项目名称：2024年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2、项目名称：2024年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        191,
+        598,
+        500,
+        629
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "3、采购方式：公开招标",
+      "raw_content": "3、采购方式：公开招标",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        189,
+        638,
+        833,
+        749
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "4、预算金额：N1标段智慧黑板：4064000.00元\n\nN2标段电子白板：651000.00元\n\nN3标段触控一体机：2667000.00元",
+      "raw_content": "4、预算金额：N1标段智慧黑板：4064000.00元\nN2标段电子白板：651000.00元\nN3标段触控一体机：2667000.00元",
+      "inline_formula_mixed": false,
+      "output_token_count": 61
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        189,
+        757,
+        837,
+        870
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "5、最高限价： N1 标段智慧黑板：4064000.00 元\n\nN2 标段电子白板：651000.00 元\n\nN3 标段触控一体机：2667000.00 元",
+      "raw_content": "5、最高限价： N1 标段智慧黑板：4064000.00 元\nN2 标段电子白板：651000.00 元\nN3 标段触控一体机：2667000.00 元",
+      "inline_formula_mixed": false,
+      "output_token_count": 67
+    },
+    {
+      "label": "paragraph_title",
+      "order": 9,
+      "bbox": [
+        192,
+        878,
+        371,
+        909
+      ],
+      "crop_filename": "009_paragraph_title.png",
+      "status": "ok",
+      "content": "6、采购需求：",
+      "raw_content": "6、采购需求：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        135,
+        919,
+        1052,
+        1070
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "全县中小学幼儿园现有智慧黑板、电子白板、触控一体机为2012年配备，设备陈旧，维修费用昂贵，按照固定资产管理办法，均已达到报废年限。为了改善办学条件，提高教育教学质量，需要对全县中小学幼儿园智慧黑板、电子白板、触控一体机设备进行更换。",
+      "raw_content": "全县中小学幼儿园现有智慧黑板、电子白板、触控一体机为2012年配备，设备陈旧，维修费用昂贵，按照固定资产管理办法，均已达到报废年限。为了改善办学条件，提高教育教学质量，需要对全县中小学幼儿园智慧黑板、电子白板、触控一体机设备进行更换。",
+      "inline_formula_mixed": false,
+      "output_token_count": 61
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        192,
+        1078,
+        554,
+        1110
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "本项目共设三个采购包其中：",
+      "raw_content": "本项目共设三个采购包其中：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        193,
+        1118,
+        666,
+        1150
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "N1标段的采购内容为：电子白板一批",
+      "raw_content": "N1标段的采购内容为：电子白板一批",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        192,
+        1158,
+        666,
+        1190
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "N2 标段的采购内容为：智慧黑板一批",
+      "raw_content": "N2 标段的采购内容为：智慧黑板一批",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        193,
+        1198,
+        694,
+        1229
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "N3 标段的采购内容为：触控一体机一批",
+      "raw_content": "N3 标段的采购内容为：触控一体机一批",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        193,
+        1238,
+        866,
+        1270
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "具体情况详见招标文件第四章〈采购内容及采购要求〉",
+      "raw_content": "具体情况详见招标文件第四章〈采购内容及采购要求〉",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        192,
+        1277,
+        1050,
+        1350
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "7、合同履行期限：自合同签订之日起30日内完成供货、安装及调试\n\n8、本项目不接受联合体投标。",
+      "raw_content": "7、合同履行期限：自合同签订之日起30日内完成供货、安装及调试  \n8、本项目不接受联合体投标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 29
+    },
+    {
+      "label": "paragraph_title",
+      "order": 17,
+      "bbox": [
+        195,
+        1366,
+        452,
+        1398
+      ],
+      "crop_filename": "017_paragraph_title.png",
+      "status": "ok",
+      "content": "二、申请人的资格要求",
+      "raw_content": "二、申请人的资格要求",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        205,
+        1408,
+        922,
+        1440
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "1、满足《中华人民共和国政府采购法》第二十二条规定；",
+      "raw_content": "1、满足《中华人民共和国政府采购法》第二十二条规定；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 19,
+      "bbox": [
+        207,
+        1448,
+        769,
+        1479
+      ],
+      "crop_filename": "019_text.png",
+      "status": "ok",
+      "content": "2、落实政府采购政策需满足的资格要求：无",
+      "raw_content": "2、落实政府采购政策需满足的资格要求：无",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 20,
+      "bbox": [
+        207,
+        1488,
+        539,
+        1520
+      ],
+      "crop_filename": "020_text.png",
+      "status": "ok",
+      "content": "执行的其他政府采购政策：",
+      "raw_content": "执行的其他政府采购政策：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 21,
+      "bbox": [
+        521,
+        1562,
+        660,
+        1585
+      ],
+      "crop_filename": "021_number.png",
+      "status": "ok",
+      "content": "第1页 共113页",
+      "raw_content": "第1页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    }
+  ],
+  "markdown": "## 第一章 招标公告\n\n2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目的潜在投标人可在全国公共资源交易平台（陕西省·榆林市）使用数字认证证书（CA 锁）报名后自行下载获取招标文件，并于 2024 年 7 月 17 日上午 9 点 30 分前递交投标文件。\n\n## 一、项目基本情况\n\n1、项目编号：： FGCG-GKZB-2024-005\n\n2、项目名称：2024年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目\n\n3、采购方式：公开招标\n\n4、预算金额：N1标段智慧黑板：4064000.00元\n\nN2标段电子白板：651000.00元\n\nN3标段触控一体机：2667000.00元\n\n5、最高限价： N1 标段智慧黑板：4064000.00 元\n\nN2 标段电子白板：651000.00 元\n\nN3 标段触控一体机：2667000.00 元\n\n## 6、采购需求：\n\n全县中小学幼儿园现有智慧黑板、电子白板、触控一体机为2012年配备，设备陈旧，维修费用昂贵，按照固定资产管理办法，均已达到报废年限。为了改善办学条件，提高教育教学质量，需要对全县中小学幼儿园智慧黑板、电子白板、触控一体机设备进行更换。\n\n本项目共设三个采购包其中：\n\nN1标段的采购内容为：电子白板一批\n\nN2 标段的采购内容为：智慧黑板一批\n\nN3 标段的采购内容为：触控一体机一批\n\n具体情况详见招标文件第四章〈采购内容及采购要求〉\n\n7、合同履行期限：自合同签订之日起30日内完成供货、安装及调试\n\n8、本项目不接受联合体投标。\n\n## 二、申请人的资格要求\n\n1、满足《中华人民共和国政府采购法》第二十二条规定；\n\n2、落实政府采购政策需满足的资格要求：无\n\n执行的其他政府采购政策：",
+  "result_stage": "infer_final"
+}

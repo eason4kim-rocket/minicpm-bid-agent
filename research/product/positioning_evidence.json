@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-05",
+  "scope": "Focused product-positioning desk research:7 products,9 source groups; official features/manuals plus2 vendor-published named customer cases; compared with own two-tender model tests. Not exhaustive market research.",
+  "method": [
+    "只以官方文档确认公开功能范围",
+    "厂商案例单独标注，不把宣传ROI当作实测",
+    "没有注册、付费、上传文件、联系销售或访谈用户",
+    "未检查用户Claim代码，重叠判断只基于对话中描述的主张与证据核对结构"
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "product": "Loopio",
+      "region": "海外",
+      "type": "官方帮助文档",
+      "url": "https://support.loopio.com/hc/en-us/articles/45716358909715-What-Are-the-Proposal-Summary-and-Proposal-Checklist",
+      "observed": "摘要、关键日期、必答要求、支持材料清单；要求可分派并跟踪状态。",
+      "boundary": "核对的是官方功能说明，未登录验证；未核对中国招标原表保真导出。"
+    },
+    {
+      "id": "S02",
+      "product": "Responsive",
+      "region": "海外",
+      "type": "官方服务范围说明",
+      "url": "https://www.responsive.io/legal/package-overview",
+      "observed": "要求分析形成响应/责任矩阵，并可关联回答；另有内容库、协作和Office集成。",
+      "boundary": "Office集成不等同中国招标原格式保真；未核对实际效果。"
+    },
+    {
+      "id": "S03",
+      "product": "AutogenAI",
+      "region": "海外",
+      "type": "官方功能页",
+      "url": "https://autogenai.com/product-qualify-and-extract/",
+      "observed": "提取要求、结合知识库进行机会评估、映射答案库。",
+      "boundary": "供应商产品说明，非独立测试。",
+      "additional_urls": [
+        "https://autogenai.com/product-write/",
+        "https://autogenai.com/product-review/"
+      ],
+      "additional_observed": "编辑器起草与修改、审核后导出Word。"
+    },
+    {
+      "id": "S04",
+      "product": "DeepRFP",
+      "region": "海外",
+      "type": "官方产品与FAQ",
+      "url": "https://deeprfp.com/",
+      "observed": "将RFP分析、内容复用、起草、复核及Word/Excel输出组织在工作空间中，定位小团队与提案顾问。",
+      "boundary": "小团队为厂商自身定位，不能推出中国中小企业付费需求；不采用其节省时间或ROI宣传作为已验证结果。"
+    },
+    {
+      "id": "S05",
+      "product": "朝云数据投标智能体",
+      "region": "国内",
+      "type": "官方用户手册",
+      "url": "https://bidding.sundatas.com/manual.html",
+      "observed": "招标解析、评分匹配、方案编写、模板章节映射、Word标书生成与去重检测；存在材料库和人工编辑流程。",
+      "boundary": "用户手册能支持功能范围判断，未登录或提交文件测试。"
+    },
+    {
+      "id": "S06",
+      "product": "文星AI标书",
+      "region": "国内",
+      "type": "官方功能与边界说明",
+      "url": "https://wxbid.com/features",
+      "observed": "围绕技术/实施方案的解析、大纲、正文、校验和Word输出；页面明确商务标、报价、资格附件由团队另行制作复核。",
+      "boundary": "技术方案交付与完整投标文件存在范围差别；未验证成稿质量或市场规模。"
+    },
+    {
+      "id": "S07",
+      "product": "启秘QimiBidStudio",
+      "region": "国内",
+      "type": "官方产品页与FAQ",
+      "url": "https://qimibox.com/site/ai/bid.html",
+      "observed": "本机文件处理、OCR、响应矩阵、证据管理、编写、审查、DOCX/PDF导出。",
+      "boundary": "FAQ同时说明可选DeepSeek API/WorkBuddy，不能把本机保存等同所有AI调用均离线；未实机验证。"
+    },
+    {
+      "id": "S08",
+      "product": "Loopio / Cherry Bekaert",
+      "region": "海外",
+      "type": "供应商发布的具名客户案例",
+      "url": "https://loopio.com/case-study/cherry-bekaert/",
+      "observed": "案例描述从旧Word复制答案、内容分散，转向内容库、第一稿、多人审核和按机会定制。",
+      "boundary": "可作为客户工作流线索；供应商筛选发布，不能当独立访谈，也不外推其ROI或中国需求。"
+    },
+    {
+      "id": "S09",
+      "product": "Responsive / JAGGAER",
+      "region": "海外",
+      "type": "供应商发布的具名客户案例",
+      "url": "https://www.responsive.io/customer-stories/jaggaer",
+      "observed": "案例描述售前、产品、法务和安全团队协作；要求分析用于提早识别不适合的机会，再复用内容和审核。",
+      "boundary": "同属厂商案例；不能据此证明我们的小模型可以自动做参与决策。"
+    }
+  ],
+  "observations": [
+    "通用拆标、资料库、编写、审查、导出组合已有多个样本，不能当作独特性证明",
+    "本地文件和证据驱动也已被国内样本公开描述，尚不能独立构成已验证差异化",
+    "厂商具名案例显示内容复用、协作、审核和交付是工作流线索，不只是逐条证据判断"
+  ],
+  "recommendation": {
+    "status": "scope decision for a prototype, not validated market positioning",
+    "name": "投标响应表编制 Agent",
+    "user_hypothesis": "沿用现有软件/信息化标书样本，先验证承担响应表制作的售前或投标编制人员",
+    "promise": "招标文件和企业产品资料输入后，逐条形成可复核的技术响应草稿，按原表字段导出",
+    "first_sample": "河南技术偏差表；原字段6列，辅助出处列只用于工作区",
+    "visible_workflow": [
+      "导入招标文件与企业产品资料",
+      "确认要求及所用原表",
+      "逐条选择真实参数和证据、修改响应草稿",
+      "查看待补充/不一致/待确认项目",
+      "确认后导出原表字段"
+    ],
+    "evidence_based_constraints": [
+      "专用OCR已经全量跑通，技术响应表结构已从原件提取",
+      "当前2B材料判断1/4，全文候选只有59/121在声明页命中短摘，不能作为自动定论",
+      "完整Word编排、真实供应商材料映射与原表导出保真仍未完成验证"
+    ],
+    "not_established": [
+      "竞争空白",
+      "中国目标用户付费意愿",
+      "比现有工具更省时",
+      "降低废标或提高中标率"
+    ]
+  },
+  "validation_gate": {
+    "suggested_participants": "3位实际承担过信息化投标编制的人；建议人数是探索性访谈安排，不代表统计验证",
+    "needs": "一份脱敏真实招标文件、对应企业产品材料、他们实际提交或编制的响应表；当前未取得",
+    "compare": [
+      "手工与原型从资料到可审阅响应表的用时",
+      "漏项、错误承诺、错引和改动次数",
+      "是否愿意把导出文件带回日常Word/Excel继续工作",
+      "最希望保留/删除的步骤以及愿意付费的具体交付物"
+    ],
+    "stop_or_reframe": "若核心工作仍主要是证据判断，优先验证作为Claim场景模块的价值；若实际节省的是原表填制与编排时间，再验证独立产品。"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "image_id": "shaanxi-equipment_page_071",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_071",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 70
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        207,
+        87,
+        1012,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        174,
+        171,
+        1048,
+        257
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "（1）总体要求：质保期内，供应商对所供所有货物免费进行质保和服务。",
+      "raw_content": "（1）总体要求：质保期内，供应商对所供所有货物免费进行质保和服务。",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        173,
+        271,
+        1048,
+        357
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "（2）根据项目实际需求，提供至少包括售后服务承诺、售后服务体系、服务内容、故障处理等在内的售后服务方案。",
+      "raw_content": "（2）根据项目实际需求，提供至少包括售后服务承诺、售后服务体系、服务内容、故障处理等在内的售后服务方案。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        173,
+        371,
+        1048,
+        457
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "(3）供货商免费给使用单位技术管理人员就产品的安装和应用进行培训和辅导。培训内容包括但不限于：基本操作、维护和简单维修等。",
+      "raw_content": "(3）供货商免费给使用单位技术管理人员就产品的安装和应用进行培训和辅导。培训内容包括但不限于：基本操作、维护和简单维修等。",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "paragraph_title",
+      "order": 4,
+      "bbox": [
+        230,
+        471,
+        534,
+        505
+      ],
+      "crop_filename": "004_paragraph_title.png",
+      "status": "ok",
+      "content": "三、采购产品所属行业：",
+      "raw_content": "三、采购产品所属行业：",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        228,
+        521,
+        899,
+        556
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "1、采购产品所属中小企业划型标准行业类别为：工业",
+      "raw_content": "1、采购产品所属中小企业划型标准行业类别为：工业",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        228,
+        572,
+        667,
+        605
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "2、N1标段的核心产品为:智慧黑板",
+      "raw_content": "2、N1标段的核心产品为:智慧黑板",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        269,
+        621,
+        688,
+        655
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "N2 标段的核心产品为：电子白板",
+      "raw_content": "N2 标段的核心产品为：电子白板",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        270,
+        671,
+        716,
+        706
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "N3 标段的核心产品为：触控一体机",
+      "raw_content": "N3 标段的核心产品为：触控一体机",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "number",
+      "order": 9,
+      "bbox": [
+        559,
+        1563,
+        707,
+        1585
+      ],
+      "crop_filename": "009_number.png",
+      "status": "ok",
+      "content": "第69页 共113页",
+      "raw_content": "第69页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "（1）总体要求：质保期内，供应商对所供所有货物免费进行质保和服务。\n\n（2）根据项目实际需求，提供至少包括售后服务承诺、售后服务体系、服务内容、故障处理等在内的售后服务方案。\n\n(3）供货商免费给使用单位技术管理人员就产品的安装和应用进行培训和辅导。培训内容包括但不限于：基本操作、维护和简单维修等。\n\n## 三、采购产品所属行业：\n\n1、采购产品所属中小企业划型标准行业类别为：工业\n\n2、N1标段的核心产品为:智慧黑板\n\nN2 标段的核心产品为：电子白板\n\nN3 标段的核心产品为：触控一体机",
+  "result_stage": "infer_final"
+}

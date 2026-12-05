@@ -1,0 +1,1824 @@
+{
+  "groups": {
+    "text_qa": {
+      "cases": 30,
+      "before_exact": 27,
+      "after_exact": 26,
+      "after_value_exact": 26,
+      "after_integration_pass": 10,
+      "after_median_seconds": 2.505667833494954,
+      "improved": [],
+      "regressed": [
+        "SX-Q08"
+      ]
+    },
+    "evidence_decision": {
+      "cases": 4,
+      "before_exact": 1,
+      "after_exact": 1,
+      "after_value_exact": 1,
+      "after_integration_pass": 0,
+      "after_median_seconds": 2.20898512552958,
+      "improved": [],
+      "regressed": []
+    },
+    "requirement_extraction": {
+      "cases": 6,
+      "before_exact": 0,
+      "after_exact": 0,
+      "after_value_exact": 0,
+      "after_integration_pass": 0,
+      "after_median_seconds": 27.43042054201942,
+      "improved": [],
+      "regressed": [],
+      "after_items": 26,
+      "quotes_in_ocr": 26,
+      "quotes_in_native": 22
+    },
+    "vision_qa": {
+      "cases": 4,
+      "before_exact": 0,
+      "after_exact": 3,
+      "after_value_exact": 3,
+      "after_integration_pass": 0,
+      "after_median_seconds": 2.4076608329778537,
+      "improved": [
+        "HN-V01",
+        "HN-V02",
+        "SX-V02"
+      ],
+      "regressed": []
+    }
+  },
+  "ocr_coverage": {
+    "sources": [
+      {
+        "source_id": "henan-software",
+        "pages": 66,
+        "blocks": 787,
+        "tables": 20
+      },
+      {
+        "source_id": "shaanxi-equipment",
+        "pages": 115,
+        "blocks": 1026,
+        "tables": 43
+      }
+    ],
+    "status_counts": {
+      "ok": 1813
+    },
+    "reference_anchors": 508,
+    "covered_exact": 373,
+    "covered_nfkc": 491,
+    "covered_math_notation": 505,
+    "metric_limit": "Frozen short-anchor literal presence, not OCR accuracy, CER, complete requirement recall or correctness of table-cell associations."
+  },
+  "comparisons": [
+    {
+      "case_id": "HN-Q01",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q02",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q03",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q04",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q05",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 3,
+        "field_total": 3,
+        "value_exact": true,
+        "value_correct": 3,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 3,
+        "field_total": 3,
+        "value_exact": true,
+        "value_correct": 3,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q06",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q07",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 2,
+        "field_total": 3,
+        "value_exact": false,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "materials",
+            "expected": [
+              "contract",
+              "acceptance",
+              "first_invoice",
+              "invoice_lookup"
+            ],
+            "actual": [
+              "contract",
+              "acceptance",
+              "first_invoice",
+              "invoice_lookup",
+              "sales_brochure"
+            ]
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 2,
+        "field_total": 3,
+        "value_exact": false,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "materials",
+            "expected": [
+              "contract",
+              "acceptance",
+              "first_invoice",
+              "invoice_lookup"
+            ],
+            "actual": [
+              "contract",
+              "acceptance",
+              "first_invoice"
+            ]
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q08",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q09",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 1,
+        "field_total": 2,
+        "value_exact": false,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "years_for_3_score",
+            "expected": 6,
+            "actual": 3
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 1,
+        "field_total": 2,
+        "value_exact": false,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "years_for_3_score",
+            "expected": 6,
+            "actual": 3
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q10",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 3,
+        "field_total": 3,
+        "value_exact": true,
+        "value_correct": 3,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 3,
+        "field_total": 3,
+        "value_exact": true,
+        "value_correct": 3,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q11",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q12",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q13",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-Q14",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q01",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 4,
+        "field_total": 4,
+        "value_exact": true,
+        "value_correct": 4,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 4,
+        "field_total": 4,
+        "value_exact": true,
+        "value_correct": 4,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q02",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 3,
+        "field_total": 3,
+        "value_exact": true,
+        "value_correct": 3,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 3,
+        "field_total": 3,
+        "value_exact": true,
+        "value_correct": 3,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q03",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 4,
+        "field_total": 4,
+        "value_exact": true,
+        "value_correct": 4,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 4,
+        "field_total": 4,
+        "value_exact": true,
+        "value_correct": 4,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q04",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q05",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q06",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q07",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q08",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 3,
+        "field_total": 3,
+        "value_exact": true,
+        "value_correct": 3,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 1,
+        "field_total": 3,
+        "value_exact": false,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "base_years",
+            "expected": 3,
+            "actual": 4
+          },
+          {
+            "field": "additional_must_be_manufacturer_warranty",
+            "expected": true,
+            "actual": false
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q09",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q10",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q11",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 3,
+        "field_total": 3,
+        "value_exact": true,
+        "value_correct": 3,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 3,
+        "field_total": 3,
+        "value_exact": true,
+        "value_correct": 3,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q12",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q13",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q14",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q15",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [],
+        "integration_pass": true,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-Q16",
+      "kind": "text_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 1,
+        "field_total": 2,
+        "value_exact": false,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "action_scope_identical",
+            "expected": false,
+            "actual": true
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 1,
+        "field_total": 2,
+        "value_exact": false,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "action_scope_identical",
+            "expected": false,
+            "actual": true
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-D01",
+      "kind": "evidence_decision",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 1,
+        "field_total": 2,
+        "value_exact": false,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "missing",
+            "expected": [
+              "acceptance",
+              "invoice_lookup"
+            ],
+            "actual": [
+              "acceptance"
+            ]
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 1,
+        "field_total": 2,
+        "value_exact": false,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "missing",
+            "expected": [
+              "acceptance",
+              "invoice_lookup"
+            ],
+            "actual": [
+              "acceptance"
+            ]
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-D02",
+      "kind": "evidence_decision",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 0,
+        "field_total": 1,
+        "value_exact": false,
+        "value_correct": 0,
+        "source_pages_valid": true,
+        "errors": [
+          {
+            "field": "status",
+            "expected": "conflict",
+            "actual": "missing_material"
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 0,
+        "field_total": 1,
+        "value_exact": false,
+        "value_correct": 0,
+        "source_pages_valid": true,
+        "errors": [
+          {
+            "field": "status",
+            "expected": "conflict",
+            "actual": "missing_material"
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-D01",
+      "kind": "evidence_decision",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 0,
+        "field_total": 1,
+        "value_exact": false,
+        "value_correct": 0,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "status",
+            "expected": "conflict",
+            "actual": "missing_material"
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 0,
+        "field_total": 1,
+        "value_exact": false,
+        "value_correct": 0,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "status",
+            "expected": "conflict",
+            "actual": "missing_material"
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": false,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-D02",
+      "kind": "evidence_decision",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 1,
+        "field_total": 1,
+        "value_exact": true,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-E01",
+      "kind": "requirement_extraction",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 4,
+        "valid_quote_count": 4,
+        "quote_count": 4,
+        "gold_requirement_ids": [
+          "HN-R032",
+          "HN-R033",
+          "HN-R034",
+          "HN-R035",
+          "HN-R036",
+          "HN-R037"
+        ],
+        "manual_review_required": true,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 5,
+        "valid_quote_count": 5,
+        "quote_count": 5,
+        "gold_requirement_ids": [
+          "HN-R032",
+          "HN-R033",
+          "HN-R034",
+          "HN-R035",
+          "HN-R036",
+          "HN-R037"
+        ],
+        "manual_review_required": true,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false,
+        "quotes_exactly_present_in_native_pdf": 5
+      },
+      "review": "比原PDF文本输入更清楚地保留了▲每项2分与普通参数0.5分；仍漏价格扣除20%的条件，把中小企业材料挂到泛化报价要求；未完整保留不作为废标处理。输出末尾多出]}，不是单一有效JSON。"
+    },
+    {
+      "case_id": "HN-E02",
+      "kind": "requirement_extraction",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 4,
+        "valid_quote_count": 4,
+        "quote_count": 4,
+        "gold_requirement_ids": [
+          "HN-R038",
+          "HN-R039",
+          "HN-R040",
+          "HN-R041",
+          "HN-R042"
+        ],
+        "manual_review_required": true,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 0,
+        "valid_quote_count": 0,
+        "quote_count": 0,
+        "gold_requirement_ids": [
+          "HN-R038",
+          "HN-R039",
+          "HN-R040",
+          "HN-R041",
+          "HN-R042"
+        ],
+        "manual_review_required": true,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false,
+        "quotes_exactly_present_in_native_pdf": 0
+      },
+      "review": "原始文本覆盖培训、著作权、业绩、售后和质保五组；相比上一轮，业绩材料不再挂错到著作权，并保留发票查询及名称一致条件。但materials字段仍把查询材料放在consequence中，部分方案要素当成材料。结尾多一个]导致整个对象无效，容错解析未得到items，自动计数0不等于没有生成内容。"
+    },
+    {
+      "case_id": "HN-E03",
+      "kind": "requirement_extraction",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 2,
+        "valid_quote_count": 2,
+        "quote_count": 2,
+        "gold_requirement_ids": [
+          "HN-R051",
+          "HN-R052"
+        ],
+        "manual_review_required": true,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 4,
+        "valid_quote_count": 4,
+        "quote_count": 4,
+        "gold_requirement_ids": [
+          "HN-R051",
+          "HN-R052"
+        ],
+        "manual_review_required": true,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false,
+        "quotes_exactly_present_in_native_pdf": 4
+      },
+      "review": "保留禁止照抄及偏差以外承诺的主要后果，较上一轮范围更清楚；补列签章、日期格式项，但将单位电子签章概括为投标人签字不准确，且多个义务与后果合并在一项。"
+    },
+    {
+      "case_id": "SX-E01",
+      "kind": "requirement_extraction",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 5,
+        "valid_quote_count": 5,
+        "quote_count": 5,
+        "gold_requirement_ids": [
+          "SX-R006",
+          "SX-R007",
+          "SX-R008",
+          "SX-R009"
+        ],
+        "manual_review_required": true,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 5,
+        "valid_quote_count": 5,
+        "quote_count": 5,
+        "gold_requirement_ids": [
+          "SX-R006",
+          "SX-R007",
+          "SX-R008",
+          "SX-R009"
+        ],
+        "manual_review_required": true,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false,
+        "quotes_exactly_present_in_native_pdf": 5
+      },
+      "review": "四个主要资格组及多数材料条件被保留；仍把跨页残句信用承诺书已上单列为一条未完成要求，需要续接下一页。输出尾部多出]}，接口不通过。"
+    },
+    {
+      "case_id": "SX-E02",
+      "kind": "requirement_extraction",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 7,
+        "valid_quote_count": 7,
+        "quote_count": 7,
+        "gold_requirement_ids": [
+          "SX-R029",
+          "SX-R030",
+          "SX-R031",
+          "SX-R032"
+        ],
+        "manual_review_required": true,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 7,
+        "valid_quote_count": 7,
+        "quote_count": 7,
+        "gold_requirement_ids": [
+          "SX-R029",
+          "SX-R030",
+          "SX-R031",
+          "SX-R032"
+        ],
+        "manual_review_required": true,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false,
+        "quotes_exactly_present_in_native_pdf": 3
+      },
+      "review": "保留质保、合同与发票同时提交、好评证明及售后五子项，主要业务关联正确；比原文本输入更细分，但有内容重复，materials和condition字段分工不稳。末尾多一个}导致单一JSON校验失败。"
+    },
+    {
+      "case_id": "SX-E03",
+      "kind": "requirement_extraction",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 4,
+        "valid_quote_count": 4,
+        "quote_count": 4,
+        "gold_requirement_ids": [
+          "SX-R046",
+          "SX-R047",
+          "SX-R048"
+        ],
+        "manual_review_required": true,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": null,
+        "items": 5,
+        "valid_quote_count": 5,
+        "quote_count": 5,
+        "gold_requirement_ids": [
+          "SX-R046",
+          "SX-R047",
+          "SX-R048"
+        ],
+        "manual_review_required": true,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false,
+        "quotes_exactly_present_in_native_pdf": 5
+      },
+      "review": "比上一轮补出了正偏离须佐证及节能证书后果；materials仍全部留空，漏环境标志证书计分及证据编号等条件。★参数证据不一致的满足要求例外未完整保留。只给单页，不能据此评价第39页与第97页冲突识别。"
+    },
+    {
+      "case_id": "HN-V01",
+      "kind": "vision_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 1,
+        "field_total": 3,
+        "value_exact": false,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "triangle_deduction",
+            "expected": 2,
+            "actual": 30
+          },
+          {
+            "field": "ordinary_deduction",
+            "expected": 0.5,
+            "actual": 30
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 3,
+        "field_total": 3,
+        "value_exact": true,
+        "value_correct": 3,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "HN-V02",
+      "kind": "vision_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 1,
+        "field_total": 3,
+        "value_exact": false,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "copyright_score_cap",
+            "expected": 6,
+            "actual": 2
+          },
+          {
+            "field": "performance_score_cap",
+            "expected": 6,
+            "actual": 2
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 3,
+        "field_total": 3,
+        "value_exact": true,
+        "value_correct": 3,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": false,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-V01",
+      "kind": "vision_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 0,
+        "field_total": 3,
+        "value_exact": false,
+        "value_correct": 0,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "printed_page",
+            "expected": 95,
+            "actual": "第 95 页"
+          },
+          {
+            "field": "model_column",
+            "expected": true,
+            "actual": "boolean"
+          },
+          {
+            "field": "evidence_column",
+            "expected": true,
+            "actual": "boolean"
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 2,
+        "field_total": 3,
+        "value_exact": false,
+        "value_correct": 2,
+        "source_pages_valid": true,
+        "errors": [
+          {
+            "field": "printed_page",
+            "expected": 95,
+            "actual": 97
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": true,
+        "source_pages_identifiable": true,
+        "source_pages_well_typed": true
+      },
+      "review": null
+    },
+    {
+      "case_id": "SX-V02",
+      "kind": "vision_qa",
+      "before_scoring": {
+        "json_valid": true,
+        "exact": false,
+        "field_correct": 1,
+        "field_total": 2,
+        "value_exact": false,
+        "value_correct": 1,
+        "source_pages_valid": false,
+        "errors": [
+          {
+            "field": "manufacturer_sme_field_present",
+            "expected": true,
+            "actual": "boolean"
+          }
+        ],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "after_scoring": {
+        "json_valid": true,
+        "exact": true,
+        "field_correct": 2,
+        "field_total": 2,
+        "value_exact": true,
+        "value_correct": 2,
+        "source_pages_valid": false,
+        "errors": [],
+        "integration_pass": false,
+        "single_json_object": true,
+        "result_wrapper_present": false,
+        "source_pages_identifiable": false,
+        "source_pages_well_typed": false
+      },
+      "review": null
+    }
+  ]
+}

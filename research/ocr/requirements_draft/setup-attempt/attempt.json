@@ -1,0 +1,5 @@
+{
+  "status": "stopped_before_any_completed_output",
+  "reason": "Run downstream sequentially after OCR to avoid competing for unified memory; add explicit bounded key-requirement scope",
+  "fixed_44_case_benchmark_unchanged": true
+}

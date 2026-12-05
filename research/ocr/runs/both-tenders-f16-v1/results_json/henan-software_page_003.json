@@ -1,0 +1,129 @@
+{
+  "image_id": "henan-software_page_003",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_003",
+    "original_stem": "henan-software",
+    "page_index": 2
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        137,
+        155,
+        1052,
+        508
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "付比例可提高至不低于合同金额的 70%；加大政府采购合同融资政策宣传，推进政府采购合同融资，为中标企业开辟融资“绿色通道”。三是设置政府采购项目服务专员，提供全流程服务。信阳市财政局在每个部门预算科室设立一名政府采购项目服务专员，全流程为中标供应商服务。在政府采购项目中，遇到任何问题均可以和服务专员联系，如采购人不按照规定签订合同、不按照合同约定对项目履约验收、不按照合同约定付款等问题。",
+      "raw_content": "付比例可提高至不低于合同金额的 70%；加大政府采购合同融资政策宣传，推进政府采购合同融资，为中标企业开辟融资“绿色通道”。三是设置政府采购项目服务专员，提供全流程服务。信阳市财政局在每个部门预算科室设立一名政府采购项目服务专员，全流程为中标供应商服务。在政府采购项目中，遇到任何问题均可以和服务专员联系，如采购人不按照规定签订合同、不按照合同约定对项目履约验收、不按照合同约定付款等问题。",
+      "inline_formula_mixed": false,
+      "output_token_count": 97
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        137,
+        520,
+        1054,
+        662
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "尽管做了一些工作，但我们深知，离贵公司的期望还有差距。恳请贵公司对我们的工作提出宝贵意见，并持续给予关注、支持和监督！",
+      "raw_content": "尽管做了一些工作，但我们深知，离贵公司的期望还有差距。恳请贵公司对我们的工作提出宝贵意见，并持续给予关注、支持和监督！",
+      "inline_formula_mixed": false,
+      "output_token_count": 33
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        137,
+        677,
+        1051,
+        872
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "凡涉及信阳市政府采购领域营商环境的任何问题，贵公司均可通过专线电话 0376-6699123、电子邮箱 czyszb228@163.com，与信阳市财政局优化营商环境办公室随时沟通交流，我们将竭诚为各位供应商服务，全力解决贵公司遇到的困难。",
+      "raw_content": "凡涉及信阳市政府采购领域营商环境的任何问题，贵公司均可通过专线电话 0376-6699123、电子邮箱 czyszb228@163.com，与信阳市财政局优化营商环境办公室随时沟通交流，我们将竭诚为各位供应商服务，全力解决贵公司遇到的困难。",
+      "inline_formula_mixed": false,
+      "output_token_count": 66
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        137,
+        885,
+        1051,
+        975
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "再次感谢贵公司对信阳市政府采购工作的关心和支持！让我们携起手来为“美好生活看信阳”做出财政贡献！",
+      "raw_content": "再次感谢贵公司对信阳市政府采购工作的关心和支持！让我们携起手来为“美好生活看信阳”做出财政贡献！",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        791,
+        1040,
+        986,
+        1077
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "信阳市财政局",
+      "raw_content": "信阳市财政局",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        807,
+        1094,
+        979,
+        1129
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "2025年3月",
+      "raw_content": "2025年3月",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "number",
+      "order": 6,
+      "bbox": [
+        606,
+        1565,
+        620,
+        1584
+      ],
+      "crop_filename": "006_number.png",
+      "status": "ok",
+      "content": "3",
+      "raw_content": "3",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    }
+  ],
+  "markdown": "付比例可提高至不低于合同金额的 70%；加大政府采购合同融资政策宣传，推进政府采购合同融资，为中标企业开辟融资“绿色通道”。三是设置政府采购项目服务专员，提供全流程服务。信阳市财政局在每个部门预算科室设立一名政府采购项目服务专员，全流程为中标供应商服务。在政府采购项目中，遇到任何问题均可以和服务专员联系，如采购人不按照规定签订合同、不按照合同约定对项目履约验收、不按照合同约定付款等问题。\n\n尽管做了一些工作，但我们深知，离贵公司的期望还有差距。恳请贵公司对我们的工作提出宝贵意见，并持续给予关注、支持和监督！\n\n凡涉及信阳市政府采购领域营商环境的任何问题，贵公司均可通过专线电话 0376-6699123、电子邮箱 czyszb228@163.com，与信阳市财政局优化营商环境办公室随时沟通交流，我们将竭诚为各位供应商服务，全力解决贵公司遇到的困难。\n\n再次感谢贵公司对信阳市政府采购工作的关心和支持！让我们携起手来为“美好生活看信阳”做出财政贡献！\n\n信阳市财政局\n\n2025年3月",
+  "result_stage": "infer_final"
+}

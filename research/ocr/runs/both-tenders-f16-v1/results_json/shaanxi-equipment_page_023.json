@@ -1,0 +1,289 @@
+{
+  "image_id": "shaanxi-equipment_page_023",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_023",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 22
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        87,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        150,
+        1051,
+        224
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "4.9.1 投标人在递交响应文件后，且在提交响应文件截止时间前，可以对所提交的响应文件进行补充、修改或撤回。",
+      "raw_content": "4.9.1 投标人在递交响应文件后，且在提交响应文件截止时间前，可以对所提交的响应文件进行补充、修改或撤回。",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        232,
+        1052,
+        306
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "4.9.2 对电子响应文件进行补充、修改的，应先从电子交易平台上撤回旧版，再重新提交新版。",
+      "raw_content": "4.9.2 对电子响应文件进行补充、修改的，应先从电子交易平台上撤回旧版，再重新提交新版。",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        191,
+        320,
+        1051,
+        353
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "4.9.3 响应文件提交截止时间后，投标人不得对其响应文件做任何修改。",
+      "raw_content": "4.9.3 响应文件提交截止时间后，投标人不得对其响应文件做任何修改。",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        362,
+        1052,
+        435
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "4.10 投标人提交响应文件时，出现下列情况之一的，其响应文件将被拒绝接收：",
+      "raw_content": "4.10 投标人提交响应文件时，出现下列情况之一的，其响应文件将被拒绝接收：",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        207,
+        441,
+        597,
+        474
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "(1) 逾期提交电子响应文件的；",
+      "raw_content": "(1) 逾期提交电子响应文件的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        207,
+        482,
+        710,
+        515
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "(2) 提交的响应文件与本项目不相符的。",
+      "raw_content": "(2) 提交的响应文件与本项目不相符的。",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "paragraph_title",
+      "order": 7,
+      "bbox": [
+        522,
+        535,
+        671,
+        570
+      ],
+      "crop_filename": "007_paragraph_title.png",
+      "status": "ok",
+      "content": "五、开标",
+      "raw_content": "五、开标",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        136,
+        605,
+        1052,
+        690
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "5.1 府谷县政府投资和采购服务中心负责组织开标、评标工作，整个过程受政府采购监管机构的监督、管理。",
+      "raw_content": "5.1 府谷县政府投资和采购服务中心负责组织开标、评标工作，整个过程受政府采购监管机构的监督、管理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        705,
+        1052,
+        840
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "5.2 府谷县政府投资和采购服务中心在招标文件规定的时间和地点组织开标，投标人须派代表在全国公共资源交易平台（陕西省·榆林市）榆林市不见面开标大厅系统签到参与开标。",
+      "raw_content": "5.2 府谷县政府投资和采购服务中心在招标文件规定的时间和地点组织开标，投标人须派代表在全国公共资源交易平台（陕西省·榆林市）榆林市不见面开标大厅系统签到参与开标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 43
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        134,
+        854,
+        1050,
+        990
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "投标人需在开标前至少一个小时在全国公共资源交易平台（陕西省·榆林市）首页选择“不见面开标”登录“榆林市不见面开标大厅”自行调试，并按照工作人员要求进行投标文件解密，远程观看开标直播。",
+      "raw_content": "投标人需在开标前至少一个小时在全国公共资源交易平台（陕西省·榆林市）首页选择“不见面开标”登录“榆林市不见面开标大厅”自行调试，并按照工作人员要求进行投标文件解密，远程观看开标直播。",
+      "inline_formula_mixed": false,
+      "output_token_count": 47
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        192,
+        1004,
+        584,
+        1038
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "投标人不足3家的，不得开标。",
+      "raw_content": "投标人不足3家的，不得开标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        191,
+        1056,
+        745,
+        1089
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "5.3 宣布谈判纪律、公布响应文件递交情况。",
+      "raw_content": "5.3 宣布谈判纪律、公布响应文件递交情况。",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        135,
+        1105,
+        1053,
+        1288
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "5.4 开标时，投标人应在规定时间内，在榆林市不见面开标大厅系统使用电子响应文件加密时所用的数字认证证书（CA 锁）自行解密电子投标文件。未在规定时间内解密的，视为投标无效。（因系统问题或其他原因导致在规定时间内所有投标人均无法解密或解密不足三家的除外）",
+      "raw_content": "5.4 开标时，投标人应在规定时间内，在榆林市不见面开标大厅系统使用电子响应文件加密时所用的数字认证证书（CA 锁）自行解密电子投标文件。未在规定时间内解密的，视为投标无效。（因系统问题或其他原因导致在规定时间内所有投标人均无法解密或解密不足三家的除外）",
+      "inline_formula_mixed": false,
+      "output_token_count": 71
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        190,
+        1306,
+        803,
+        1340
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "5.5 导入已解密的投标文件，并进行开标、唱标。",
+      "raw_content": "5.5 导入已解密的投标文件，并进行开标、唱标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        137,
+        1356,
+        1053,
+        1441
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "5.6 投标人对开标会议过程和开标记录有疑义，以及认为采购人、府谷县政府投资和采购服务中心相关工作人员有需要回避情形的，应当场提",
+      "raw_content": "5.6 投标人对开标会议过程和开标记录有疑义，以及认为采购人、府谷县政府投资和采购服务中心相关工作人员有需要回避情形的，应当场提",
+      "inline_formula_mixed": false,
+      "output_token_count": 36
+    },
+    {
+      "label": "number",
+      "order": 16,
+      "bbox": [
+        520,
+        1562,
+        670,
+        1585
+      ],
+      "crop_filename": "016_number.png",
+      "status": "ok",
+      "content": "第21页 共113页",
+      "raw_content": "第21页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "4.9.1 投标人在递交响应文件后，且在提交响应文件截止时间前，可以对所提交的响应文件进行补充、修改或撤回。\n\n4.9.2 对电子响应文件进行补充、修改的，应先从电子交易平台上撤回旧版，再重新提交新版。\n\n4.9.3 响应文件提交截止时间后，投标人不得对其响应文件做任何修改。\n\n4.10 投标人提交响应文件时，出现下列情况之一的，其响应文件将被拒绝接收：\n\n(1) 逾期提交电子响应文件的；\n\n(2) 提交的响应文件与本项目不相符的。\n\n## 五、开标\n\n5.1 府谷县政府投资和采购服务中心负责组织开标、评标工作，整个过程受政府采购监管机构的监督、管理。\n\n5.2 府谷县政府投资和采购服务中心在招标文件规定的时间和地点组织开标，投标人须派代表在全国公共资源交易平台（陕西省·榆林市）榆林市不见面开标大厅系统签到参与开标。\n\n投标人需在开标前至少一个小时在全国公共资源交易平台（陕西省·榆林市）首页选择“不见面开标”登录“榆林市不见面开标大厅”自行调试，并按照工作人员要求进行投标文件解密，远程观看开标直播。\n\n投标人不足3家的，不得开标。\n\n5.3 宣布谈判纪律、公布响应文件递交情况。\n\n5.4 开标时，投标人应在规定时间内，在榆林市不见面开标大厅系统使用电子响应文件加密时所用的数字认证证书（CA 锁）自行解密电子投标文件。未在规定时间内解密的，视为投标无效。（因系统问题或其他原因导致在规定时间内所有投标人均无法解密或解密不足三家的除外）\n\n5.5 导入已解密的投标文件，并进行开标、唱标。\n\n5.6 投标人对开标会议过程和开标记录有疑义，以及认为采购人、府谷县政府投资和采购服务中心相关工作人员有需要回避情形的，应当场提",
+  "result_stage": "infer_final"
+}

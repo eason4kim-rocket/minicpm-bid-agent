@@ -1,0 +1,113 @@
+{
+  "image_id": "shaanxi-equipment_page_078",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_078",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 77
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        161,
+        205,
+        281,
+        236
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "法人签字：",
+      "raw_content": "法人签字：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        578,
+        205,
+        700,
+        236
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "法人签字：",
+      "raw_content": "法人签字：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        431,
+        252,
+        589,
+        283
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        873,
+        252,
+        1031,
+        283
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 5,
+      "bbox": [
+        520,
+        1563,
+        671,
+        1585
+      ],
+      "crop_filename": "005_number.png",
+      "status": "ok",
+      "content": "第76页 共113页",
+      "raw_content": "第76页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "法人签字：\n\n法人签字：\n\n年 月 日\n\n年 月 日",
+  "result_stage": "infer_final"
+}

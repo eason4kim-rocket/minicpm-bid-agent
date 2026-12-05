@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-05",
+  "status": "complete",
+  "ocr_pages": 181,
+  "ocr_regions": 1813,
+  "ocr_tables": 63,
+  "new_fixed_cases": 44,
+  "all_fixed_run_cases": 128,
+  "whole_document_key_requirement_chunks": 11,
+  "automatic_requirement_candidates": 121,
+  "automatic_material_records": 81,
+  "source_grounded_standard_requirements": 492,
+  "limitations": [
+    "Fixed probe still uses preselected relevant OCR pages; no full-document retrieval evaluation",
+    "Automatic draft requests priority key requirements only, not all atomic product parameters",
+    "Material cases are synthetic; no real supplier qualification verification",
+    "No independent tender expert review"
+  ],
+  "validated": [
+    "181 page and1813 region outputs",
+    "unchanged frozen standard and44 expected answers",
+    "fixed probe uniqueness and expected aggregate counts",
+    "supplier-response fields left unverified",
+    "11 workbook sheets and128 model rows",
+    "all local HTML links",
+    "desktop and mobile report layouts",
+    "OCR table reconstruction previews"
+  ],
+  "files": {
+    "outputs/01a1aa44-9102-79b0-9f1a-f4a2b2d978cb/陕西标书-MiniCPM-OCR全文.html": {
+      "bytes": 287299,
+      "sha256": "208449d12aea81bbc541670f851dfa0a7429523b2abc4c98916c24c620e05714"
+    },
+    "outputs/01a1aa44-9102-79b0-9f1a-f4a2b2d978cb/MiniCPM自动要求与材料草稿.html": {
+      "bytes": 72839,
+      "sha256": "8c4b70f0fe96d0769ad681d5faed29a124ab2dc9a2ea61a18f7fee48f5211d75"
+    },
+    "outputs/01a1aa44-9102-79b0-9f1a-f4a2b2d978cb/MiniCPM实测报告.html": {
+      "bytes": 151289,
+      "sha256": "ea24d44f0636beaf65fb51d27897d8da7d588194a63918ff6b36ae6041d6ac2c"
+    },
+    "outputs/01a1aa44-9102-79b0-9f1a-f4a2b2d978cb/MiniCPM-OCR补测对比报告.html": {
+      "bytes": 74950,
+      "sha256": "d9504c221c204d127874c1eeec479369d8973dc6673d1cdbc7dcee44d86b5c1b"
+    },
+    "outputs/01a1aa44-9102-79b0-9f1a-f4a2b2d978cb/河南标书-MiniCPM-OCR全文.html": {
+      "bytes": 191169,
+      "sha256": "7c60f54258ad084ac85b47cb43eef023f96713386906088e3248217ab6c4ac92"
+    },
+    "outputs/01a1aa44-9102-79b0-9f1a-f4a2b2d978cb/投标标准样本与模型评测.xlsx": {
+      "bytes": 183958,
+      "sha256": "c4927883b36443eefe69f978c51839286a0b172bd7cc6d87bb9a12ed6f2df559"
+    },
+    "research/ocr/comparison.json": {
+      "bytes": 51531,
+      "sha256": "8c76babdc7660c5d8f19de0292ec5e18bb85841c3a81bc7e6f938b6125a113f6"
+    },
+    "research/ocr/automatic_requirements_and_materials.json": {
+      "bytes": 132667,
+      "sha256": "546a145fe0cbfe84afc020e048ca2c141bc701414338b31e59c0da4ad3ed1cf2"
+    },
+    "research/ocr/source_coverage.json": {
+      "bytes": 176576,
+      "sha256": "a64270ab184f5b03e90133dcdde23e3078e974f5fc6f9225d3e8b2b310959552"
+    },
+    "research/ocr/extraction_review.json": {
+      "bytes": 1659,
+      "sha256": "7b51d523b3addb0bcb8d8a2c2d0f685f0e3508aba8ff4174c3f8a31e63e23dce"
+    },
+    "research/ocr/test_plan.json": {
+      "bytes": 2410,
+      "sha256": "7b0f34e68b7da02b901df997e290b6371ee306d6615b6bff6e2453f8a3375130"
+    },
+    "research/ocr/recognition_observations.json": {
+      "bytes": 1466,
+      "sha256": "8ffd6b8f0f4a6e03a5a34faaf9bb744d57704b8a7ede9f3d58affcf16e1b4135"
+    },
+    "research/ocr/documents/henan-software.ocr.json": {
+      "bytes": 671934,
+      "sha256": "be63974bf239d6cdc54a8f4eb451cde49218998b18e842207070ee69b3418e89"
+    },
+    "research/ocr/documents/shaanxi-equipment.ocr.json": {
+      "bytes": 983111,
+      "sha256": "e295b1edb8cc4810e5921b4b01ad23caa837676a3772d64de5debe3fca7c689f"
+    }
+  }
+}

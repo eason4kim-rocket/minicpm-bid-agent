@@ -1,0 +1,177 @@
+{
+  "image_id": "shaanxi-equipment_page_096",
+  "image_width": 1684,
+  "image_height": 1191,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_096",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 95
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        436,
+        86,
+        1243,
+        114
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        577,
+        143,
+        1062,
+        182
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "分项报价表（已标价的采购清单）",
+      "raw_content": "分项报价表（已标价的采购清单）",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        189,
+        274,
+        221
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "项目编号：",
+      "raw_content": "项目编号：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        137,
+        229,
+        359,
+        262
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "项目名称及标段：",
+      "raw_content": "项目名称及标段：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "vision_footnote",
+      "order": 4,
+      "bbox": [
+        1256,
+        263,
+        1459,
+        291
+      ],
+      "crop_filename": "004_vision_footnote.png",
+      "status": "ok",
+      "content": "共 页，第 页",
+      "raw_content": "共 页，第 页",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "table",
+      "order": 5,
+      "bbox": [
+        127,
+        288,
+        1555,
+        767
+      ],
+      "crop_filename": "005_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>序号</td><td>产品名称</td><td>品牌</td><td>型号</td><td>制造厂商</td><td>制造厂商是否为小微企业</td><td>数量</td><td>单价</td><td>合计</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">投标总报价</td><td colspan=\"7\">大写：小写： 单位：元</td></tr><tr><td colspan=\"2\">备注：</td><td colspan=\"7\">1、表内报价内容以元为单位，保留小数点后两位。2、投标人必须按给定格式详细报出投标报价的各个组成部分，否则作无效响应处理。3、本表应对第四章采购内容中的“采购清单”按顺序逐项填写，不得遗漏，包含采购清单全部内容。4、本表中的“投标总报价”需与“开标一览表”中的“投标报价”一致。</td></tr></table>",
+      "raw_content": "<otsl><fcel>序号<fcel>产品名称<fcel>品牌<fcel>型号<fcel>制造厂商<fcel>制造厂商是否为小微企业<fcel>数量<fcel>单价<fcel>合计<nl><fcel>1<ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><fcel>2<ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><fcel>...<ecel><ecel><ecel><ecel><ecel><ecel><ecel><ecel><nl><fcel>投标总报价<lcel><fcel>大写：小写： 单位：元<lcel><lcel><lcel><lcel><lcel><lcel><nl><fcel>备注：<lcel><fcel>1、表内报价内容以元为单位，保留小数点后两位。2、投标人必须按给定格式详细报出投标报价的各个组成部分，否则作无效响应处理。3、本表应对第四章采购内容中的“采购清单”按顺序逐项填写，不得遗漏，包含采购清单全部内容。4、本表中的“投标总报价”需与“开标一览表”中的“投标报价”一致。<lcel><lcel><lcel><lcel><lcel><lcel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 187
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        135,
+        887,
+        419,
+        922
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "投标人全称：（公章）",
+      "raw_content": "投标人全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        134,
+        942,
+        562,
+        978
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "法定代表人或授权代表：（签字）",
+      "raw_content": "法定代表人或授权代表：（签字）",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        1224,
+        944,
+        1500,
+        979
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 9,
+      "bbox": [
+        519,
+        1068,
+        671,
+        1091
+      ],
+      "crop_filename": "009_number.png",
+      "status": "ok",
+      "content": "第94页 共113页",
+      "raw_content": "第94页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 分项报价表（已标价的采购清单）\n\n项目编号：\n\n项目名称及标段：\n\n共 页，第 页\n\n<table><tr><td>序号</td><td>产品名称</td><td>品牌</td><td>型号</td><td>制造厂商</td><td>制造厂商是否为小微企业</td><td>数量</td><td>单价</td><td>合计</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">投标总报价</td><td colspan=\"7\">大写：小写： 单位：元</td></tr><tr><td colspan=\"2\">备注：</td><td colspan=\"7\">1、表内报价内容以元为单位，保留小数点后两位。2、投标人必须按给定格式详细报出投标报价的各个组成部分，否则作无效响应处理。3、本表应对第四章采购内容中的“采购清单”按顺序逐项填写，不得遗漏，包含采购清单全部内容。4、本表中的“投标总报价”需与“开标一览表”中的“投标报价”一致。</td></tr></table>\n\n投标人全称：（公章）\n\n法定代表人或授权代表：（签字）\n\n年 月 日",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"months\": 6,\n  \"start_event\": \"interface_complete\"\n}"
+      }
+    }
+  ],
+  "created": 1793861559,
+  "model": "MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+  "system_fingerprint": "b8500-342d6125b",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 608,
+    "total_tokens": 630,
+    "prompt_tokens_details": {
+      "cached_tokens": 56
+    }
+  },
+  "id": "chatcmpl-O6Dip2cbll4H725zLjYxPya3tTkXLBnz",
+  "timings": {
+    "cache_n": 56,
+    "prompt_n": 552,
+    "prompt_ms": 404.899,
+    "prompt_per_token_ms": 0.7335126811594203,
+    "prompt_per_second": 1363.3029471547225,
+    "predicted_n": 22,
+    "predicted_ms": 215.337,
+    "predicted_per_token_ms": 9.788045454545454,
+    "predicted_per_second": 102.16544300329252
+  }
+}

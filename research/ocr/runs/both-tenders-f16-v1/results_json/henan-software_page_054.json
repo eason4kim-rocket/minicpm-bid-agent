@@ -1,0 +1,113 @@
+{
+  "image_id": "henan-software_page_054",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_054",
+    "original_stem": "henan-software",
+    "page_index": 53
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        479,
+        175,
+        711,
+        208
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "八、资格审查资料",
+      "raw_content": "八、资格审查资料",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "figure_title",
+      "order": 1,
+      "bbox": [
+        477,
+        232,
+        712,
+        260
+      ],
+      "crop_filename": "001_figure_title.png",
+      "status": "ok",
+      "content": "1、投标人基本情况表",
+      "raw_content": "1、投标人基本情况表",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "table",
+      "order": 2,
+      "bbox": [
+        115,
+        257,
+        1075,
+        1201
+      ],
+      "crop_filename": "002_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>投标人名称</td><td colspan=\"6\"></td></tr><tr><td>注册地址</td><td colspan=\"3\"></td><td>邮政编码</td><td colspan=\"2\"></td></tr><tr><td>注册资金</td><td colspan=\"3\"></td><td>成立时间</td><td colspan=\"2\"></td></tr><tr><td rowspan=\"2\">联系方式</td><td>联系人</td><td colspan=\"2\"></td><td>电话</td><td colspan=\"2\"></td></tr><tr><td>传真</td><td colspan=\"2\"></td><td>网址</td><td colspan=\"2\"></td></tr><tr><td>法定代表人</td><td>姓名</td><td></td><td>技术职称</td><td></td><td>电话</td><td></td></tr><tr><td>投标人须知要求投标人需具有的各类资质证书(若有)</td><td colspan=\"6\">类型: 等级: 证书号:</td></tr><tr><td>基本账户开户银行</td><td colspan=\"6\"></td></tr><tr><td>基本账户银行账号</td><td colspan=\"6\"></td></tr><tr><td>近三年营业额</td><td colspan=\"6\"></td></tr><tr><td>投标人关联企业情况(包括但不限于与投标人法定代表人为同一人或者存在控股、管理关系的不同单位)</td><td colspan=\"6\"></td></tr><tr><td>经营范围备注</td><td colspan=\"6\"></td></tr></table>",
+      "raw_content": "<otsl><fcel>投标人名称<ecel><lcel><lcel><lcel><lcel><lcel><nl><fcel>注册地址<ecel><lcel><lcel><fcel>邮政编码<ecel><lcel><nl><fcel>注册资金<ecel><lcel><lcel><fcel>成立时间<ecel><lcel><nl><fcel>联系方式<fcel>联系人<ecel><lcel><fcel>电话<ecel><lcel><nl><ucel><fcel>传真<ecel><lcel><fcel>网址<ecel><lcel><nl><fcel>法定代表人<fcel>姓名<ecel><fcel>技术职称<ecel><fcel>电话<ecel><nl><fcel>投标人须知要求投标人需具有的各类资质证书(若有)<fcel>类型: 等级: 证书号:<lcel><lcel><lcel><lcel><lcel><nl><fcel>基本账户开户银行<ecel><lcel><lcel><lcel><lcel><lcel><nl><fcel>基本账户银行账号<ecel><lcel><lcel><lcel><lcel><lcel><nl><fcel>近三年营业额<ecel><lcel><lcel><lcel><lcel><lcel><nl><fcel>投标人关联企业情况(包括但不限于与投标人法定代表人为同一人或者存在控股、管理关系的不同单位)<ecel><lcel><lcel><lcel><lcel><lcel><nl><fcel>经营范围备注<ecel><lcel><lcel><lcel><lcel><lcel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 175
+    },
+    {
+      "label": "vision_footnote",
+      "order": 3,
+      "bbox": [
+        137,
+        1248,
+        1053,
+        1318
+      ],
+      "crop_filename": "003_vision_footnote.png",
+      "status": "ok",
+      "content": "注：1. 投标人应根据投标人须知 “投标人资格要求” 在本表后附供应商信用承诺函。",
+      "raw_content": "注：1. 投标人应根据投标人须知 “投标人资格要求” 在本表后附供应商信用承诺函。",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        196,
+        1327,
+        844,
+        1359
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "2. 本项目的特定资格要求（如有）：需提供相应的证明材料。",
+      "raw_content": "2. 本项目的特定资格要求（如有）：需提供相应的证明材料。",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "number",
+      "order": 5,
+      "bbox": [
+        601,
+        1564,
+        625,
+        1584
+      ],
+      "crop_filename": "005_number.png",
+      "status": "ok",
+      "content": "54",
+      "raw_content": "54",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 八、资格审查资料\n\n*1、投标人基本情况表*\n\n<table><tr><td>投标人名称</td><td colspan=\"6\"></td></tr><tr><td>注册地址</td><td colspan=\"3\"></td><td>邮政编码</td><td colspan=\"2\"></td></tr><tr><td>注册资金</td><td colspan=\"3\"></td><td>成立时间</td><td colspan=\"2\"></td></tr><tr><td rowspan=\"2\">联系方式</td><td>联系人</td><td colspan=\"2\"></td><td>电话</td><td colspan=\"2\"></td></tr><tr><td>传真</td><td colspan=\"2\"></td><td>网址</td><td colspan=\"2\"></td></tr><tr><td>法定代表人</td><td>姓名</td><td></td><td>技术职称</td><td></td><td>电话</td><td></td></tr><tr><td>投标人须知要求投标人需具有的各类资质证书(若有)</td><td colspan=\"6\">类型: 等级: 证书号:</td></tr><tr><td>基本账户开户银行</td><td colspan=\"6\"></td></tr><tr><td>基本账户银行账号</td><td colspan=\"6\"></td></tr><tr><td>近三年营业额</td><td colspan=\"6\"></td></tr><tr><td>投标人关联企业情况(包括但不限于与投标人法定代表人为同一人或者存在控股、管理关系的不同单位)</td><td colspan=\"6\"></td></tr><tr><td>经营范围备注</td><td colspan=\"6\"></td></tr></table>\n\n注：1. 投标人应根据投标人须知 “投标人资格要求” 在本表后附供应商信用承诺函。\n\n2. 本项目的特定资格要求（如有）：需提供相应的证明材料。",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "page_index": 114
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 格式 C：电子响应文件封袋正面标识式样\n\n<table><tr><td colspan=\"2\">致：府谷县政府投资和采购服务中心</td></tr><tr><td colspan=\"2\">项目编号：</td></tr><tr><td colspan=\"2\">项目名称：</td></tr><tr><td colspan=\"2\">电子响应文件（开标前不得启封）</td></tr><tr><td>投标人全称：</td><td>（公章）</td></tr></table>"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          86,
+          995,
+          116
+        ],
+        "regions": [
+          [
+            191,
+            86,
+            995,
+            116
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          199,
+          236,
+          779,
+          276
+        ],
+        "regions": [
+          [
+            199,
+            236,
+            779,
+            276
+          ]
+        ],
+        "content": "格式 C：电子响应文件封袋正面标识式样",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "table",
+        "bbox": [
+          146,
+          288,
+          1065,
+          702
+        ],
+        "regions": [
+          [
+            146,
+            288,
+            1065,
+            702
+          ]
+        ],
+        "content": "<table><tr><td colspan=\"2\">致：府谷县政府投资和采购服务中心</td></tr><tr><td colspan=\"2\">项目编号：</td></tr><tr><td colspan=\"2\">项目名称：</td></tr><tr><td colspan=\"2\">电子响应文件（开标前不得启封）</td></tr><tr><td>投标人全称：</td><td>（公章）</td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "number",
+        "bbox": [
+          520,
+          1562,
+          680,
+          1586
+        ],
+        "regions": [
+          [
+            520,
+            1562,
+            680,
+            1586
+          ]
+        ],
+        "content": "第113页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1594,
+    "completion_tokens": 101,
+    "total_tokens": 1695
+  }
+}

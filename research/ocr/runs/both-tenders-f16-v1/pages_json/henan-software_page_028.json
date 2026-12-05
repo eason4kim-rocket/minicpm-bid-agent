@@ -1,0 +1,540 @@
+{
+  "metadata": {
+    "page_index": 27
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "（2）技术部分：见评标办法前附表；\n\n（3）综合部分：见评标办法前附表。\n\n## 2.2.2 评分标准\n\n（1）商务部分：见评标办法前附表；\n\n（2）技术部分：见评标办法前附表；\n\n（3）综合部分：见评标办法前附表。\n\n## 3、评标程序\n\n## 3.1 初步评审\n\n3.1.1 只有通过资格审查的投标人才能进入符合性评审。评标委员会依据初步评审表规定的内容和标准对投标文件进行符合性审查。有一项不符合评审标准的，其投标做无效投标处理，不得进入详细评审。\n\n3.1.2 投标报价有算术错误的，评标委员会按以下原则对投标报价进行修正，修正的价格经投标人书面确认后具有约束力。投标人不接受修正价格的，其投标作废标处理。\n\n（1）投标文件中的大写金额与小写金额不一致的，以大写金额为准（但大写金额有明显错误的除外）；\n\n（2）总价金额与依据单价计算出的结果不一致的，以单价金额为准修正总价，但单价金额小数点有明显错误的除外。\n\n## 3.2 详细评审\n\n3.2.1 评标委员会按本章详细评审内容规定的量化因素和分值进行打分，并计算出综合评估得分。\n\n3.2.2 评分分值计算保留小数点后两位，小数点后第三位“四舍五入”。\n\n3.2.3 投标人的最终得分以评委打分的算术平均值为准。\n\n## 3.3 投标文件的澄清和补正\n\n3.3.1 在评标过程中，评标委员会可以书面形式要求投标人对所提交投标文件中不明确的内容进行书面澄清或说明，或者对细微偏差进行补正。评标委员会不接受投标人主动提出的澄清、说明或补正。\n\n3.3.2 澄清、说明和补正不得改变投标文件的实质性内容（算术性错误修正的除外）。投标人的书面澄清、说明和补正属于投标文件的组成部分。\n\n3.3.3 评标委员会对投标人提交的澄清、说明或补正有疑问的，可以要求投标人进一步澄清、说明或补正，直至满足评标委员会的要求。\n\n## 3.4 评标结果\n\n3.4.1 评标委员会完成评标后，应当向采购人提交书面评标报告。\n\n3.4.2 评标结果同时在《河南省政府采购网》、《中国招标投标公共服务平台》、《全国公共资源交易平台（河南省·信阳市）》公示。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          192,
+          153,
+          539,
+          184
+        ],
+        "regions": [
+          [
+            192,
+            153,
+            539,
+            184
+          ]
+        ],
+        "content": "（2）技术部分：见评标办法前附表；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          191,
+          193,
+          540,
+          224
+        ],
+        "regions": [
+          [
+            191,
+            193,
+            540,
+            224
+          ]
+        ],
+        "content": "（3）综合部分：见评标办法前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "paragraph_title",
+        "bbox": [
+          181,
+          234,
+          340,
+          263
+        ],
+        "regions": [
+          [
+            181,
+            234,
+            340,
+            263
+          ]
+        ],
+        "content": "2.2.2 评分标准",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          191,
+          274,
+          540,
+          304
+        ],
+        "regions": [
+          [
+            191,
+            274,
+            540,
+            304
+          ]
+        ],
+        "content": "（1）商务部分：见评标办法前附表；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          191,
+          313,
+          540,
+          344
+        ],
+        "regions": [
+          [
+            191,
+            313,
+            540,
+            344
+          ]
+        ],
+        "content": "（2）技术部分：见评标办法前附表；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          191,
+          353,
+          541,
+          384
+        ],
+        "regions": [
+          [
+            191,
+            353,
+            541,
+            384
+          ]
+        ],
+        "content": "（3）综合部分：见评标办法前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "paragraph_title",
+        "bbox": [
+          181,
+          394,
+          314,
+          423
+        ],
+        "regions": [
+          [
+            181,
+            394,
+            314,
+            423
+          ]
+        ],
+        "content": "3、评标程序",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "paragraph_title",
+        "bbox": [
+          181,
+          434,
+          324,
+          463
+        ],
+        "regions": [
+          [
+            181,
+            434,
+            324,
+            463
+          ]
+        ],
+        "content": "3.1 初步评审",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          135,
+          474,
+          1056,
+          584
+        ],
+        "regions": [
+          [
+            135,
+            474,
+            1056,
+            584
+          ]
+        ],
+        "content": "3.1.1 只有通过资格审查的投标人才能进入符合性评审。评标委员会依据初步评审表规定的内容和标准对投标文件进行符合性审查。有一项不符合评审标准的，其投标做无效投标处理，不得进入详细评审。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          137,
+          594,
+          1052,
+          665
+        ],
+        "regions": [
+          [
+            137,
+            594,
+            1052,
+            665
+          ]
+        ],
+        "content": "3.1.2 投标报价有算术错误的，评标委员会按以下原则对投标报价进行修正，修正的价格经投标人书面确认后具有约束力。投标人不接受修正价格的，其投标作废标处理。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          136,
+          673,
+          1052,
+          744
+        ],
+        "regions": [
+          [
+            136,
+            673,
+            1052,
+            744
+          ]
+        ],
+        "content": "（1）投标文件中的大写金额与小写金额不一致的，以大写金额为准（但大写金额有明显错误的除外）；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          137,
+          753,
+          1053,
+          824
+        ],
+        "regions": [
+          [
+            137,
+            753,
+            1053,
+            824
+          ]
+        ],
+        "content": "（2）总价金额与依据单价计算出的结果不一致的，以单价金额为准修正总价，但单价金额小数点有明显错误的除外。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "paragraph_title",
+        "bbox": [
+          180,
+          834,
+          323,
+          863
+        ],
+        "regions": [
+          [
+            180,
+            834,
+            323,
+            863
+          ]
+        ],
+        "content": "3.2 详细评审",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          137,
+          874,
+          1052,
+          944
+        ],
+        "regions": [
+          [
+            137,
+            874,
+            1052,
+            944
+          ]
+        ],
+        "content": "3.2.1 评标委员会按本章详细评审内容规定的量化因素和分值进行打分，并计算出综合评估得分。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          179,
+          954,
+          882,
+          984
+        ],
+        "regions": [
+          [
+            179,
+            954,
+            882,
+            984
+          ]
+        ],
+        "content": "3.2.2 评分分值计算保留小数点后两位，小数点后第三位“四舍五入”。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          179,
+          994,
+          729,
+          1024
+        ],
+        "regions": [
+          [
+            179,
+            994,
+            729,
+            1024
+          ]
+        ],
+        "content": "3.2.3 投标人的最终得分以评委打分的算术平均值为准。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "paragraph_title",
+        "bbox": [
+          180,
+          1034,
+          457,
+          1064
+        ],
+        "regions": [
+          [
+            180,
+            1034,
+            457,
+            1064
+          ]
+        ],
+        "content": "3.3 投标文件的澄清和补正",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          136,
+          1075,
+          1053,
+          1184
+        ],
+        "regions": [
+          [
+            136,
+            1075,
+            1053,
+            1184
+          ]
+        ],
+        "content": "3.3.1 在评标过程中，评标委员会可以书面形式要求投标人对所提交投标文件中不明确的内容进行书面澄清或说明，或者对细微偏差进行补正。评标委员会不接受投标人主动提出的澄清、说明或补正。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          136,
+          1194,
+          1052,
+          1265
+        ],
+        "regions": [
+          [
+            136,
+            1194,
+            1052,
+            1265
+          ]
+        ],
+        "content": "3.3.2 澄清、说明和补正不得改变投标文件的实质性内容（算术性错误修正的除外）。投标人的书面澄清、说明和补正属于投标文件的组成部分。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "text",
+        "bbox": [
+          137,
+          1274,
+          1053,
+          1345
+        ],
+        "regions": [
+          [
+            137,
+            1274,
+            1053,
+            1345
+          ]
+        ],
+        "content": "3.3.3 评标委员会对投标人提交的澄清、说明或补正有疑问的，可以要求投标人进一步澄清、说明或补正，直至满足评标委员会的要求。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 20,
+        "label": "paragraph_title",
+        "bbox": [
+          180,
+          1355,
+          325,
+          1384
+        ],
+        "regions": [
+          [
+            180,
+            1355,
+            325,
+            1384
+          ]
+        ],
+        "content": "3.4 评标结果",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 21,
+        "label": "text",
+        "bbox": [
+          179,
+          1394,
+          810,
+          1424
+        ],
+        "regions": [
+          [
+            179,
+            1394,
+            810,
+            1424
+          ]
+        ],
+        "content": "3.4.1 评标委员会完成评标后，应当向采购人提交书面评标报告。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 22,
+        "label": "text",
+        "bbox": [
+          138,
+          1435,
+          1053,
+          1504
+        ],
+        "regions": [
+          [
+            138,
+            1435,
+            1053,
+            1504
+          ]
+        ],
+        "content": "3.4.2 评标结果同时在《河南省政府采购网》、《中国招标投标公共服务平台》、《全国公共资源交易平台（河南省·信阳市）》公示。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 23,
+        "label": "number",
+        "bbox": [
+          602,
+          1565,
+          626,
+          1584
+        ],
+        "regions": [
+          [
+            602,
+            1565,
+            626,
+            1584
+          ]
+        ],
+        "content": "28",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 6420,
+    "completion_tokens": 530,
+    "total_tokens": 6950
+  }
+}

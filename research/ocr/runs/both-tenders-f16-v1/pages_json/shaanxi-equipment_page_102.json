@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "page_index": 101
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## （三）技术参数承诺书\n\n府谷县政府投资和采购服务中心：\n\n我方作为《项目名称标段》（项目编号：____）第____标段的投标人，我方已仔细阅读了采购文件第四章采购内容及技术要求中的全部内容，完全明白了采购需求中的各项技术参数，在此郑重声明：\n\n我方所供货物的：\n\n1、★参数 XXX（智慧黑板 10 项、电子白板 12 项、触控一体机 10 项）项无负偏离；\n\n2、除★参数▲参数外，其他技术参数 XXX（智慧黑板 60 项、电子白板 87 项、触控一体机 90 项）项出现负偏离情况 ≤ ____ 项；\n\n如因以上承诺不实，导致的一切后果由我方承担。\n\n供应商全称：（公章）\n\n法定代表人或被授权人（签字）：\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          472,
+          191,
+          714,
+          221
+        ],
+        "regions": [
+          [
+            472,
+            191,
+            714,
+            221
+          ]
+        ],
+        "content": "（三）技术参数承诺书",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          137,
+          288,
+          551,
+          321
+        ],
+        "regions": [
+          [
+            137,
+            288,
+            551,
+            321
+          ]
+        ],
+        "content": "府谷县政府投资和采购服务中心：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          136,
+          338,
+          1053,
+          473
+        ],
+        "regions": [
+          [
+            136,
+            338,
+            1053,
+            473
+          ]
+        ],
+        "content": "我方作为《项目名称标段》（项目编号：____）第____标段的投标人，我方已仔细阅读了采购文件第四章采购内容及技术要求中的全部内容，完全明白了采购需求中的各项技术参数，在此郑重声明：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          198,
+          532,
+          415,
+          563
+        ],
+        "regions": [
+          [
+            198,
+            532,
+            415,
+            563
+          ]
+        ],
+        "content": "我方所供货物的：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          136,
+          572,
+          1052,
+          646
+        ],
+        "regions": [
+          [
+            136,
+            572,
+            1052,
+            646
+          ]
+        ],
+        "content": "1、★参数 XXX（智慧黑板 10 项、电子白板 12 项、触控一体机 10 项）项无负偏离；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          136,
+          666,
+          1045,
+          777
+        ],
+        "regions": [
+          [
+            136,
+            666,
+            1045,
+            777
+          ]
+        ],
+        "content": "2、除★参数▲参数外，其他技术参数 XXX（智慧黑板 60 项、电子白板 87 项、触控一体机 90 项）项出现负偏离情况 ≤ ____ 项；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          191,
+          819,
+          803,
+          852
+        ],
+        "regions": [
+          [
+            191,
+            819,
+            803,
+            852
+          ]
+        ],
+        "content": "如因以上承诺不实，导致的一切后果由我方承担。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          137,
+          940,
+          374,
+          969
+        ],
+        "regions": [
+          [
+            137,
+            940,
+            374,
+            969
+          ]
+        ],
+        "content": "供应商全称：（公章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          136,
+          1030,
+          491,
+          1060
+        ],
+        "regions": [
+          [
+            136,
+            1030,
+            491,
+            1060
+          ]
+        ],
+        "content": "法定代表人或被授权人（签字）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          764,
+          1129,
+          916,
+          1158
+        ],
+        "regions": [
+          [
+            764,
+            1129,
+            916,
+            1158
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "number",
+        "bbox": [
+          521,
+          1563,
+          679,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1563,
+            679,
+            1585
+          ]
+        ],
+        "content": "第100页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3380,
+    "completion_tokens": 221,
+    "total_tokens": 3601
+  }
+}

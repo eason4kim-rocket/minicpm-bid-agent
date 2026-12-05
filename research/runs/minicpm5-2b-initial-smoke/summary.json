@@ -1,0 +1,15 @@
+{
+  "run_name": "minicpm5-2b-bf16",
+  "by_kind": {
+    "text_qa": {
+      "cases": 1,
+      "json_valid": 1,
+      "exact": 1,
+      "errors": 0,
+      "field_correct": 4,
+      "field_total": 4,
+      "seconds_total": 3.8441364590544254
+    }
+  },
+  "limitations": "给定相关原页的局部理解、证据条件判断、要求抽取探针和4页视觉读取；非全标书端到端准确率"
+}

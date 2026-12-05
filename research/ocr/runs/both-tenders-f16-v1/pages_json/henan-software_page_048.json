@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "page_index": 47
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 四、分项报价表\n\n## （一）分项报价一览表\n\n单位：元\n\n<table><tr><td>序号</td><td>名称</td><td>规格/型号</td><td>制造商</td><td>品牌</td><td>单位</td><td>数量</td><td>单价</td><td>合计</td><td>备注</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"8\">合计</td><td></td><td></td></tr></table>\n\n注：该表格仅供参考，投标人可根据需要自行扩展。\n\n投标单位（单位电子签章）：\n\n法定代表人或其委托代理人（电子签名或盖章）：\n\n日期： 年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          493,
+          165,
+          699,
+          198
+        ],
+        "regions": [
+          [
+            493,
+            165,
+            699,
+            198
+          ]
+        ],
+        "content": "四、分项报价表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          482,
+          251,
+          720,
+          281
+        ],
+        "regions": [
+          [
+            482,
+            251,
+            720,
+            281
+          ]
+        ],
+        "content": "（一）分项报价一览表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "vision_footnote",
+        "bbox": [
+          950,
+          319,
+          1052,
+          348
+        ],
+        "regions": [
+          [
+            950,
+            319,
+            1052,
+            348
+          ]
+        ],
+        "content": "单位：元",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "table",
+        "bbox": [
+          66,
+          350,
+          1125,
+          1117
+        ],
+        "regions": [
+          [
+            66,
+            350,
+            1125,
+            1117
+          ]
+        ],
+        "content": "<table><tr><td>序号</td><td>名称</td><td>规格/型号</td><td>制造商</td><td>品牌</td><td>单位</td><td>数量</td><td>单价</td><td>合计</td><td>备注</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>...</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"8\">合计</td><td></td><td></td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "vision_footnote",
+        "bbox": [
+          183,
+          1126,
+          732,
+          1157
+        ],
+        "regions": [
+          [
+            183,
+            1126,
+            732,
+            1157
+          ]
+        ],
+        "content": "注：该表格仅供参考，投标人可根据需要自行扩展。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          730,
+          1213,
+          1040,
+          1243
+        ],
+        "regions": [
+          [
+            730,
+            1213,
+            1040,
+            1243
+          ]
+        ],
+        "content": "投标单位（单位电子签章）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          514,
+          1259,
+          1041,
+          1291
+        ],
+        "regions": [
+          [
+            514,
+            1259,
+            1041,
+            1291
+          ]
+        ],
+        "content": "法定代表人或其委托代理人（电子签名或盖章）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          708,
+          1304,
+          1051,
+          1336
+        ],
+        "regions": [
+          [
+            708,
+            1304,
+            1051,
+            1336
+          ]
+        ],
+        "content": "日期： 年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          626,
+          1584
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            626,
+            1584
+          ]
+        ],
+        "content": "48",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 4034,
+    "completion_tokens": 179,
+    "total_tokens": 4213
+  }
+}

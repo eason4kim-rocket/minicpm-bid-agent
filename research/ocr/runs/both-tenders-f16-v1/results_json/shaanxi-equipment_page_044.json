@@ -1,0 +1,193 @@
+{
+  "image_id": "shaanxi-equipment_page_044",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_044",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 43
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        367,
+        185,
+        800,
+        222
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "第四章 招标内容及采购要求",
+      "raw_content": "第四章 招标内容及采购要求",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "paragraph_title",
+      "order": 2,
+      "bbox": [
+        192,
+        270,
+        434,
+        302
+      ],
+      "crop_filename": "002_paragraph_title.png",
+      "status": "ok",
+      "content": "一、项目基本情况",
+      "raw_content": "一、项目基本情况",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        135,
+        311,
+        1033,
+        462
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "全县中小学幼儿园现有智慧黑板、电子白板、触控一体机为2012年配备，设备陈旧，维修费用昂贵，按照固定资产管理办法，均已达到报废年限。为了改善办学条件，提高教育教学质量，需要对全县中小学幼儿园智慧黑板、电子白板、触控一体机设备进行更换。",
+      "raw_content": "全县中小学幼儿园现有智慧黑板、电子白板、触控一体机为2012年配备，设备陈旧，维修费用昂贵，按照固定资产管理办法，均已达到报废年限。为了改善办学条件，提高教育教学质量，需要对全县中小学幼儿园智慧黑板、电子白板、触控一体机设备进行更换。",
+      "inline_formula_mixed": false,
+      "output_token_count": 61
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        192,
+        470,
+        558,
+        502
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "本项目共设三个采购包其中：",
+      "raw_content": "本项目共设三个采购包其中：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        191,
+        510,
+        699,
+        542
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "N1 标段的采购内容为：智慧黑板 127 台",
+      "raw_content": "N1 标段的采购内容为：智慧黑板 127 台",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        191,
+        551,
+        686,
+        582
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "N2 标段的采购内容为：电子白板 31 台",
+      "raw_content": "N2 标段的采购内容为：电子白板 31 台",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        192,
+        590,
+        726,
+        622
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "N3 标段的采购内容为：触控一体机 105 台",
+      "raw_content": "N3 标段的采购内容为：触控一体机 105 台",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "paragraph_title",
+      "order": 8,
+      "bbox": [
+        196,
+        630,
+        375,
+        661
+      ],
+      "crop_filename": "008_paragraph_title.png",
+      "status": "ok",
+      "content": "二、采购内容",
+      "raw_content": "二、采购内容",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "paragraph_title",
+      "order": 9,
+      "bbox": [
+        195,
+        670,
+        374,
+        703
+      ],
+      "crop_filename": "009_paragraph_title.png",
+      "status": "ok",
+      "content": "(1) 采购清单",
+      "raw_content": "(1) 采购清单",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "number",
+      "order": 10,
+      "bbox": [
+        521,
+        1563,
+        670,
+        1585
+      ],
+      "crop_filename": "010_number.png",
+      "status": "ok",
+      "content": "第42页 共113页",
+      "raw_content": "第42页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 第四章 招标内容及采购要求\n\n## 一、项目基本情况\n\n全县中小学幼儿园现有智慧黑板、电子白板、触控一体机为2012年配备，设备陈旧，维修费用昂贵，按照固定资产管理办法，均已达到报废年限。为了改善办学条件，提高教育教学质量，需要对全县中小学幼儿园智慧黑板、电子白板、触控一体机设备进行更换。\n\n本项目共设三个采购包其中：\n\nN1 标段的采购内容为：智慧黑板 127 台\n\nN2 标段的采购内容为：电子白板 31 台\n\nN3 标段的采购内容为：触控一体机 105 台\n\n## 二、采购内容\n\n## (1) 采购清单",
+  "result_stage": "infer_final"
+}

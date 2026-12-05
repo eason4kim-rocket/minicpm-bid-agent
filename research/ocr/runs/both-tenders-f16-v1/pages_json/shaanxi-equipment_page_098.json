@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "page_index": 97
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "投标人全称：（公章）\n\n法定代表人或被授权人（签字）：\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1684,
+    "image_height": 1191,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          435,
+          86,
+          1245,
+          114
+        ],
+        "regions": [
+          [
+            435,
+            86,
+            1245,
+            114
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          134,
+          156,
+          421,
+          191
+        ],
+        "regions": [
+          [
+            134,
+            156,
+            421,
+            191
+          ]
+        ],
+        "content": "投标人全称：（公章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          133,
+          205,
+          562,
+          240
+        ],
+        "regions": [
+          [
+            133,
+            205,
+            562,
+            240
+          ]
+        ],
+        "content": "法定代表人或被授权人（签字）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          1334,
+          244,
+          1520,
+          278
+        ],
+        "regions": [
+          [
+            1334,
+            244,
+            1520,
+            278
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "number",
+        "bbox": [
+          518,
+          1068,
+          673,
+          1091
+        ],
+        "regions": [
+          [
+            518,
+            1068,
+            673,
+            1091
+          ]
+        ],
+        "content": "第96页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1419,
+    "completion_tokens": 56,
+    "total_tokens": 1475
+  }
+}

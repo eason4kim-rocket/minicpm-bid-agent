@@ -1,0 +1,353 @@
+{
+  "image_id": "henan-software_page_022",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_022",
+    "original_stem": "henan-software",
+    "page_index": 21
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        136,
+        154,
+        1053,
+        224
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "评标委员会按照第三章 “评标办法” 规定的方法和程序对投标文件进行评审。第三章 “评标办法” 没有规定的方法和标准，不作为评标依据。",
+      "raw_content": "评标委员会按照第三章 “评标办法” 规定的方法和程序对投标文件进行评审。第三章 “评标办法” 没有规定的方法和标准，不作为评标依据。",
+      "inline_formula_mixed": false,
+      "output_token_count": 33
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        184,
+        233,
+        329,
+        263
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "7. 合同授予",
+      "raw_content": "7. 合同授予",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "paragraph_title",
+      "order": 2,
+      "bbox": [
+        185,
+        274,
+        342,
+        303
+      ],
+      "crop_filename": "002_paragraph_title.png",
+      "status": "ok",
+      "content": "7.1 定标方式",
+      "raw_content": "7.1 定标方式",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        136,
+        314,
+        1054,
+        504
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "采购人依据评标委员会推荐的中标候选人确定中标人，评标委员会推荐中标候选人的人数见投标人须知前附表。采购人自收到评标报告之日起5个工作日内，采购人将对中标候选人所投产品的功能、技术参数、兼容性等进行实地测试，如发现中标候选人弄虚作假响应招标文件的，则按照国家相关法律法规进行处罚，列入政府采购黑名单，并做经济处罚。",
+      "raw_content": "采购人依据评标委员会推荐的中标候选人确定中标人，评标委员会推荐中标候选人的人数见投标人须知前附表。采购人自收到评标报告之日起5个工作日内，采购人将对中标候选人所投产品的功能、技术参数、兼容性等进行实地测试，如发现中标候选人弄虚作假响应招标文件的，则按照国家相关法律法规进行处罚，列入政府采购黑名单，并做经济处罚。",
+      "inline_formula_mixed": false,
+      "output_token_count": 77
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        135,
+        514,
+        1054,
+        704
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "中标候选人验证通过后，采购人依据评标报告确定的中标候选人名单中按顺序确定中标人，若第一中标候选人放弃成交、因不可抗力不能履行合同、不按照招标文件要求提交履约保证金，或者被查实存在影响中标结果的违法行为等情形，不符合中标条件的，采购人可以按照评标委员会提出的中标候选人名单排序依次确定其他中标候选人为中标人，也可以重新招标。",
+      "raw_content": "中标候选人验证通过后，采购人依据评标报告确定的中标候选人名单中按顺序确定中标人，若第一中标候选人放弃成交、因不可抗力不能履行合同、不按照招标文件要求提交履约保证金，或者被查实存在影响中标结果的违法行为等情形，不符合中标条件的，采购人可以按照评标委员会提出的中标候选人名单排序依次确定其他中标候选人为中标人，也可以重新招标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 79
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        136,
+        713,
+        1044,
+        783
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "评标委员会经评审，认为所有投标均不符合招标文件要求的，可以否决所有投标，所有投标被否决后，采购人可以重新招标。",
+      "raw_content": "评标委员会经评审，认为所有投标均不符合招标文件要求的，可以否决所有投标，所有投标被否决后，采购人可以重新招标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "paragraph_title",
+      "order": 6,
+      "bbox": [
+        184,
+        794,
+        340,
+        822
+      ],
+      "crop_filename": "006_paragraph_title.png",
+      "status": "ok",
+      "content": "7.2 中标通知",
+      "raw_content": "7.2 中标通知",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        136,
+        834,
+        1052,
+        903
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "在本章第 3.4 款规定的投标有效期内，采购人以书面形式向中标人发出中标通知书，同时将中标结果通知未中标的投标人。",
+      "raw_content": "在本章第 3.4 款规定的投标有效期内，采购人以书面形式向中标人发出中标通知书，同时将中标结果通知未中标的投标人。",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "paragraph_title",
+      "order": 8,
+      "bbox": [
+        184,
+        954,
+        364,
+        983
+      ],
+      "crop_filename": "008_paragraph_title.png",
+      "status": "ok",
+      "content": "免收履约保证金",
+      "raw_content": "免收履约保证金",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "paragraph_title",
+      "order": 9,
+      "bbox": [
+        185,
+        994,
+        333,
+        1023
+      ],
+      "crop_filename": "009_paragraph_title.png",
+      "status": "ok",
+      "content": "7.4 签订合同",
+      "raw_content": "7.4 签订合同",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "paragraph_title",
+      "order": 10,
+      "bbox": [
+        185,
+        913,
+        365,
+        943
+      ],
+      "crop_filename": "010_paragraph_title.png",
+      "status": "ok",
+      "content": "7.3 履约保证金",
+      "raw_content": "7.3 履约保证金",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        136,
+        1034,
+        1053,
+        1143
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "7.4.1 采购人和中标人应当自中标通知书发出之日起 1-7 天内，根据招标文件和中标人的投标文件订立书面合同。中标人无正当理由拒签合同的，采购人取消其中标资格。",
+      "raw_content": "7.4.1 采购人和中标人应当自中标通知书发出之日起 1-7 天内，根据招标文件和中标人的投标文件订立书面合同。中标人无正当理由拒签合同的，采购人取消其中标资格。",
+      "inline_formula_mixed": false,
+      "output_token_count": 50
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        137,
+        1154,
+        1042,
+        1222
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "7.4.2 发出中标通知书后，采购人无正当理由拒签合同的，给中标人造成损失的，应当赔偿损失。",
+      "raw_content": "7.4.2 发出中标通知书后，采购人无正当理由拒签合同的，给中标人造成损失的，应当赔偿损失。",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "paragraph_title",
+      "order": 13,
+      "bbox": [
+        184,
+        1233,
+        435,
+        1262
+      ],
+      "crop_filename": "013_paragraph_title.png",
+      "status": "ok",
+      "content": "8. 重新招标和不再招标",
+      "raw_content": "8. 重新招标和不再招标",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "paragraph_title",
+      "order": 14,
+      "bbox": [
+        195,
+        1274,
+        347,
+        1303
+      ],
+      "crop_filename": "014_paragraph_title.png",
+      "status": "ok",
+      "content": "8.1 重新招标",
+      "raw_content": "8.1 重新招标",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        196,
+        1314,
+        622,
+        1343
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "有下列情形之一的，采购人将重新招标：",
+      "raw_content": "有下列情形之一的，采购人将重新招标：",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        196,
+        1354,
+        646,
+        1383
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "（1）投标截止时间止，投标人少于3个的；",
+      "raw_content": "（1）投标截止时间止，投标人少于3个的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        196,
+        1393,
+        623,
+        1423
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "（2）通过资格审查的投标人不足三家的；",
+      "raw_content": "（2）通过资格审查的投标人不足三家的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 18,
+      "bbox": [
+        197,
+        1433,
+        647,
+        1463
+      ],
+      "crop_filename": "018_text.png",
+      "status": "ok",
+      "content": "（3）经评标委员会评审后否决所有投标的。",
+      "raw_content": "（3）经评标委员会评审后否决所有投标的。",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "paragraph_title",
+      "order": 19,
+      "bbox": [
+        184,
+        1474,
+        334,
+        1503
+      ],
+      "crop_filename": "019_paragraph_title.png",
+      "status": "ok",
+      "content": "8.2 不再招标",
+      "raw_content": "8.2 不再招标",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "number",
+      "order": 20,
+      "bbox": [
+        601,
+        1565,
+        626,
+        1585
+      ],
+      "crop_filename": "020_number.png",
+      "status": "ok",
+      "content": "22",
+      "raw_content": "22",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "评标委员会按照第三章 “评标办法” 规定的方法和程序对投标文件进行评审。第三章 “评标办法” 没有规定的方法和标准，不作为评标依据。\n\n## 7. 合同授予\n\n## 7.1 定标方式\n\n采购人依据评标委员会推荐的中标候选人确定中标人，评标委员会推荐中标候选人的人数见投标人须知前附表。采购人自收到评标报告之日起5个工作日内，采购人将对中标候选人所投产品的功能、技术参数、兼容性等进行实地测试，如发现中标候选人弄虚作假响应招标文件的，则按照国家相关法律法规进行处罚，列入政府采购黑名单，并做经济处罚。\n\n中标候选人验证通过后，采购人依据评标报告确定的中标候选人名单中按顺序确定中标人，若第一中标候选人放弃成交、因不可抗力不能履行合同、不按照招标文件要求提交履约保证金，或者被查实存在影响中标结果的违法行为等情形，不符合中标条件的，采购人可以按照评标委员会提出的中标候选人名单排序依次确定其他中标候选人为中标人，也可以重新招标。\n\n评标委员会经评审，认为所有投标均不符合招标文件要求的，可以否决所有投标，所有投标被否决后，采购人可以重新招标。\n\n## 7.2 中标通知\n\n在本章第 3.4 款规定的投标有效期内，采购人以书面形式向中标人发出中标通知书，同时将中标结果通知未中标的投标人。\n\n## 免收履约保证金\n\n## 7.4 签订合同\n\n## 7.3 履约保证金\n\n7.4.1 采购人和中标人应当自中标通知书发出之日起 1-7 天内，根据招标文件和中标人的投标文件订立书面合同。中标人无正当理由拒签合同的，采购人取消其中标资格。\n\n7.4.2 发出中标通知书后，采购人无正当理由拒签合同的，给中标人造成损失的，应当赔偿损失。\n\n## 8. 重新招标和不再招标\n\n## 8.1 重新招标\n\n有下列情形之一的，采购人将重新招标：\n\n（1）投标截止时间止，投标人少于3个的；\n\n（2）通过资格审查的投标人不足三家的；\n\n（3）经评标委员会评审后否决所有投标的。\n\n## 8.2 不再招标",
+  "result_stage": "infer_final"
+}

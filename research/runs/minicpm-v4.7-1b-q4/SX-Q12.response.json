@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sector\": \"industry\",\n  \"source_pages\": [\n    \"70\",\n    \"71\"\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1793862253,
+  "model": "research/models/minicpm-v4.7-1b-q4/MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+  "system_fingerprint": "b12123-8415bd7bb",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 770,
+    "total_tokens": 804,
+    "prompt_tokens_details": {
+      "cached_tokens": 56
+    }
+  },
+  "id": "chatcmpl-VNBXDtr8g3JRCDEJbWBvgq5YYxp2DnIk",
+  "timings": {
+    "cache_n": 56,
+    "prompt_n": 714,
+    "prompt_ms": 339.126,
+    "prompt_per_token_ms": 0.4749663865546218,
+    "prompt_per_second": 2105.412147697316,
+    "predicted_n": 34,
+    "predicted_ms": 290.176,
+    "predicted_per_token_ms": 8.793212121212122,
+    "predicted_per_second": 113.72408469342744
+  }
+}

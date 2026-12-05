@@ -1,0 +1,209 @@
+{
+  "image_id": "shaanxi-equipment_page_031",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_031",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 30
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        159,
+        1049,
+        243
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "中标公告期限为 1 个工作日。同时，府谷县政府投资和采购服务中心向中标人发出中标通知书。",
+      "raw_content": "中标公告期限为 1 个工作日。同时，府谷县政府投资和采购服务中心向中标人发出中标通知书。",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        138,
+        259,
+        1051,
+        343
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "8.4 中标通知书发出后，采购人不得违法改变中标结果，中标人无正当理由不得放弃中标。",
+      "raw_content": "8.4 中标通知书发出后，采购人不得违法改变中标结果，中标人无正当理由不得放弃中标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        466,
+        356,
+        784,
+        392
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "九、签订政府采购合同",
+      "raw_content": "九、签订政府采购合同",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        134,
+        408,
+        1053,
+        645
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "9.1 按照《榆林市财政局关于进一步优化政府采购营商环境有关事项的通知》（榆政财采发【2023】8号）文件要求，自中标通知书发出之日起10日内，采购人与中标人应当按照招标文件和中标人投标文件的规定，签订书面合同。所签订的政府采购合同不得对招标文件和中标人的投标文件内容作出实质性修改。",
+      "raw_content": "9.1 按照《榆林市财政局关于进一步优化政府采购营商环境有关事项的通知》（榆政财采发【2023】8号）文件要求，自中标通知书发出之日起10日内，采购人与中标人应当按照招标文件和中标人投标文件的规定，签订书面合同。所签订的政府采购合同不得对招标文件和中标人的投标文件内容作出实质性修改。",
+      "inline_formula_mixed": false,
+      "output_token_count": 76
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        192,
+        659,
+        1009,
+        694
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "采购人不得向中标人提出任何不合理的要求作为签订合同的条件。",
+      "raw_content": "采购人不得向中标人提出任何不合理的要求作为签订合同的条件。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        134,
+        710,
+        1052,
+        894
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "9.2 中标人拒绝与采购人签订合同的，采购人可以按照评审报告推荐的中标候选人名单排序，确定下一候选人为中标人，也可以重新开展政府采购活动。拒绝签订政府采购合同的中标人不得参加对该项目重新开展的采购活动。",
+      "raw_content": "9.2 中标人拒绝与采购人签订合同的，采购人可以按照评审报告推荐的中标候选人名单排序，确定下一候选人为中标人，也可以重新开展政府采购活动。拒绝签订政府采购合同的中标人不得参加对该项目重新开展的采购活动。",
+      "inline_formula_mixed": false,
+      "output_token_count": 51
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        134,
+        908,
+        1051,
+        994
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "9.3 招标文件、中标人的投标文件、澄清、《中标通知书》及其说明文件、承诺等，均作为签订采购合同的依据，作为采购合同的组成部分。",
+      "raw_content": "9.3 招标文件、中标人的投标文件、澄清、《中标通知书》及其说明文件、承诺等，均作为签订采购合同的依据，作为采购合同的组成部分。",
+      "inline_formula_mixed": false,
+      "output_token_count": 36
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        135,
+        1009,
+        1052,
+        1144
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "9.4 政府采购合同应当包括采购人与中标人的名称和住所、标的、数量、质量、价款或者报酬、履行期限及地点和方式、验收要求、违约责任、解决争议的方法等内容。",
+      "raw_content": "9.4 政府采购合同应当包括采购人与中标人的名称和住所、标的、数量、质量、价款或者报酬、履行期限及地点和方式、验收要求、违约责任、解决争议的方法等内容。",
+      "inline_formula_mixed": false,
+      "output_token_count": 44
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        1158,
+        1052,
+        1292
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "9.5 采购人与中标人应当根据合同的约定依法履行合同义务。政府采购合同的履行、违约责任和解决争议的方法等适用《中华人民共和国民法典》。",
+      "raw_content": "9.5 采购人与中标人应当根据合同的约定依法履行合同义务。政府采购合同的履行、违约责任和解决争议的方法等适用《中华人民共和国民法典》。",
+      "inline_formula_mixed": false,
+      "output_token_count": 33
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        136,
+        1308,
+        1053,
+        1443
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "9.6 采购人应当及时对采购项目进行验收。采购人可以邀请参加本项目的其他投标人或者第三方机构参与验收。参与验收的投标人或者第三方机构的意见作为验收书的参考资料一并存档。",
+      "raw_content": "9.6 采购人应当及时对采购项目进行验收。采购人可以邀请参加本项目的其他投标人或者第三方机构参与验收。参与验收的投标人或者第三方机构的意见作为验收书的参考资料一并存档。",
+      "inline_formula_mixed": false,
+      "output_token_count": 43
+    },
+    {
+      "label": "number",
+      "order": 11,
+      "bbox": [
+        520,
+        1562,
+        670,
+        1585
+      ],
+      "crop_filename": "011_number.png",
+      "status": "ok",
+      "content": "第29页 共113页",
+      "raw_content": "第29页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "中标公告期限为 1 个工作日。同时，府谷县政府投资和采购服务中心向中标人发出中标通知书。\n\n8.4 中标通知书发出后，采购人不得违法改变中标结果，中标人无正当理由不得放弃中标。\n\n## 九、签订政府采购合同\n\n9.1 按照《榆林市财政局关于进一步优化政府采购营商环境有关事项的通知》（榆政财采发【2023】8号）文件要求，自中标通知书发出之日起10日内，采购人与中标人应当按照招标文件和中标人投标文件的规定，签订书面合同。所签订的政府采购合同不得对招标文件和中标人的投标文件内容作出实质性修改。\n\n采购人不得向中标人提出任何不合理的要求作为签订合同的条件。\n\n9.2 中标人拒绝与采购人签订合同的，采购人可以按照评审报告推荐的中标候选人名单排序，确定下一候选人为中标人，也可以重新开展政府采购活动。拒绝签订政府采购合同的中标人不得参加对该项目重新开展的采购活动。\n\n9.3 招标文件、中标人的投标文件、澄清、《中标通知书》及其说明文件、承诺等，均作为签订采购合同的依据，作为采购合同的组成部分。\n\n9.4 政府采购合同应当包括采购人与中标人的名称和住所、标的、数量、质量、价款或者报酬、履行期限及地点和方式、验收要求、违约责任、解决争议的方法等内容。\n\n9.5 采购人与中标人应当根据合同的约定依法履行合同义务。政府采购合同的履行、违约责任和解决争议的方法等适用《中华人民共和国民法典》。\n\n9.6 采购人应当及时对采购项目进行验收。采购人可以邀请参加本项目的其他投标人或者第三方机构参与验收。参与验收的投标人或者第三方机构的意见作为验收书的参考资料一并存档。",
+  "result_stage": "infer_final"
+}

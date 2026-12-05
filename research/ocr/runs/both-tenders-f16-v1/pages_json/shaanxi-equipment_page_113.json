@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "page_index": 112
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## （三）其他\n\n如：经营状况、相关产品、用户评价等。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          190,
+          87,
+          996,
+          115
+        ],
+        "regions": [
+          [
+            190,
+            87,
+            996,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          205,
+          156,
+          346,
+          191
+        ],
+        "regions": [
+          [
+            205,
+            156,
+            346,
+            191
+          ]
+        ],
+        "content": "（三）其他",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          191,
+          208,
+          691,
+          241
+        ],
+        "regions": [
+          [
+            191,
+            208,
+            691,
+            241
+          ]
+        ],
+        "content": "如：经营状况、相关产品、用户评价等。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "number",
+        "bbox": [
+          520,
+          1562,
+          680,
+          1585
+        ],
+        "regions": [
+          [
+            520,
+            1562,
+            680,
+            1585
+          ]
+        ],
+        "content": "第111页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1091,
+    "completion_tokens": 51,
+    "total_tokens": 1142
+  }
+}

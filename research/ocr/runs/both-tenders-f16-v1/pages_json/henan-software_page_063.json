@@ -1,0 +1,477 @@
+{
+  "metadata": {
+    "page_index": 62
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 十三、其他材料\n\n## 1、投标承诺函\n\n致（采购人及采购代理机构）：\n\n我公司作为本次采购项目的供应商，根据招标文件要求，现郑重承诺如下：\n\n一、具备《中华人民共和国政府采购法》第二十二条第一款和本项目规定的条件：\n\n（一）具有独立承担民事责任的能力；\n\n（二）具有良好的商业信誉和健全的财务会计制度；\n\n（三）具有履行合同所必需的设备和专业技术能力；\n\n（四）有依法缴纳税收和社会保障资金的良好记录；\n\n（五）参加政府采购活动前三年内，在经营活动中没有重大违法记录；\n\n（六）法律、行政法规规定的其他条件；\n\n（七）根据采购项目提出的特殊条件。\n\n二、完全接受和满足本项目招标文件中规定的实质性要求，如对招标文件有异议，已经在投标截止时间届满前依法进行维权救济，不存在对招标文件有异议的同时又参加投标以求侥幸中标或者为实现其他非法目的的行为。\n\n三、参加本次招标采购活动，不存在与单位负责人为同一人或者存在直接控股、管理关系的其他供应商参与同一合同项下的政府采购活动的行为。\n\n四、参加本次招标采购活动，不存在为采购项目提供整体设计、规范编制或者项目管理、监理、检测等服务的行为。\n\n五、参加本次招标采购活动，不存在和其他供应商在同一合同项下的采购项目中，同时委托同一个自然人、同一家庭的人员、同一单位的人员作为代理人的行为。\n\n六、供应商参加本次政府采购活动要求在近三年内供应商和其法定代表人没有行贿犯罪行为。\n\n七、参加本次招标采购活动，不存在联合体投标。\n\n八、投标文件中提供的能够给予我公司带来优惠、好处的任何材料资料和技术、服务、商务等相应承诺情况都是真实的、有效的、合法的。\n\n九、如本项目评标过程中需要提供样品，则我公司提供的样品即为中标后将要提供的中标产品，我公司对提供样品的性能和质量负责，因样品存在缺陷或者不符合招"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          517,
+          178,
+          727,
+          217
+        ],
+        "regions": [
+          [
+            517,
+            178,
+            727,
+            217
+          ]
+        ],
+        "content": "十三、其他材料",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          534,
+          227,
+          706,
+          259
+        ],
+        "regions": [
+          [
+            534,
+            227,
+            706,
+            259
+          ]
+        ],
+        "content": "1、投标承诺函",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          181,
+          274,
+          518,
+          308
+        ],
+        "regions": [
+          [
+            181,
+            274,
+            518,
+            308
+          ]
+        ],
+        "content": "致（采购人及采购代理机构）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          183,
+          322,
+          979,
+          357
+        ],
+        "regions": [
+          [
+            183,
+            322,
+            979,
+            357
+          ]
+        ],
+        "content": "我公司作为本次采购项目的供应商，根据招标文件要求，现郑重承诺如下：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          183,
+          368,
+          1044,
+          403
+        ],
+        "regions": [
+          [
+            183,
+            368,
+            1044,
+            403
+          ]
+        ],
+        "content": "一、具备《中华人民共和国政府采购法》第二十二条第一款和本项目规定的条件：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          192,
+          417,
+          590,
+          451
+        ],
+        "regions": [
+          [
+            192,
+            417,
+            590,
+            451
+          ]
+        ],
+        "content": "（一）具有独立承担民事责任的能力；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          192,
+          463,
+          734,
+          499
+        ],
+        "regions": [
+          [
+            192,
+            463,
+            734,
+            499
+          ]
+        ],
+        "content": "（二）具有良好的商业信誉和健全的财务会计制度；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          192,
+          511,
+          735,
+          547
+        ],
+        "regions": [
+          [
+            192,
+            511,
+            735,
+            547
+          ]
+        ],
+        "content": "（三）具有履行合同所必需的设备和专业技术能力；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          193,
+          558,
+          736,
+          594
+        ],
+        "regions": [
+          [
+            193,
+            558,
+            736,
+            594
+          ]
+        ],
+        "content": "（四）有依法缴纳税收和社会保障资金的良好记录；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          192,
+          606,
+          926,
+          642
+        ],
+        "regions": [
+          [
+            192,
+            606,
+            926,
+            642
+          ]
+        ],
+        "content": "（五）参加政府采购活动前三年内，在经营活动中没有重大违法记录；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          192,
+          653,
+          615,
+          689
+        ],
+        "regions": [
+          [
+            192,
+            653,
+            615,
+            689
+          ]
+        ],
+        "content": "（六）法律、行政法规规定的其他条件；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          192,
+          701,
+          591,
+          736
+        ],
+        "regions": [
+          [
+            192,
+            701,
+            591,
+            736
+          ]
+        ],
+        "content": "（七）根据采购项目提出的特殊条件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          133,
+          751,
+          1053,
+          880
+        ],
+        "regions": [
+          [
+            133,
+            751,
+            1053,
+            880
+          ]
+        ],
+        "content": "二、完全接受和满足本项目招标文件中规定的实质性要求，如对招标文件有异议，已经在投标截止时间届满前依法进行维权救济，不存在对招标文件有异议的同时又参加投标以求侥幸中标或者为实现其他非法目的的行为。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          134,
+          893,
+          1045,
+          975
+        ],
+        "regions": [
+          [
+            134,
+            893,
+            1045,
+            975
+          ]
+        ],
+        "content": "三、参加本次招标采购活动，不存在与单位负责人为同一人或者存在直接控股、管理关系的其他供应商参与同一合同项下的政府采购活动的行为。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          137,
+          988,
+          1053,
+          1070
+        ],
+        "regions": [
+          [
+            137,
+            988,
+            1053,
+            1070
+          ]
+        ],
+        "content": "四、参加本次招标采购活动，不存在为采购项目提供整体设计、规范编制或者项目管理、监理、检测等服务的行为。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          135,
+          1083,
+          1045,
+          1166
+        ],
+        "regions": [
+          [
+            135,
+            1083,
+            1045,
+            1166
+          ]
+        ],
+        "content": "五、参加本次招标采购活动，不存在和其他供应商在同一合同项下的采购项目中，同时委托同一个自然人、同一家庭的人员、同一单位的人员作为代理人的行为。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          134,
+          1179,
+          1052,
+          1260
+        ],
+        "regions": [
+          [
+            134,
+            1179,
+            1052,
+            1260
+          ]
+        ],
+        "content": "六、供应商参加本次政府采购活动要求在近三年内供应商和其法定代表人没有行贿犯罪行为。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          180,
+          1273,
+          711,
+          1308
+        ],
+        "regions": [
+          [
+            180,
+            1273,
+            711,
+            1308
+          ]
+        ],
+        "content": "七、参加本次招标采购活动，不存在联合体投标。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          135,
+          1321,
+          1043,
+          1403
+        ],
+        "regions": [
+          [
+            135,
+            1321,
+            1043,
+            1403
+          ]
+        ],
+        "content": "八、投标文件中提供的能够给予我公司带来优惠、好处的任何材料资料和技术、服务、商务等相应承诺情况都是真实的、有效的、合法的。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "text",
+        "bbox": [
+          136,
+          1416,
+          1055,
+          1498
+        ],
+        "regions": [
+          [
+            136,
+            1416,
+            1055,
+            1498
+          ]
+        ],
+        "content": "九、如本项目评标过程中需要提供样品，则我公司提供的样品即为中标后将要提供的中标产品，我公司对提供样品的性能和质量负责，因样品存在缺陷或者不符合招",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 20,
+        "label": "number",
+        "bbox": [
+          600,
+          1564,
+          625,
+          1585
+        ],
+        "regions": [
+          [
+            600,
+            1564,
+            625,
+            1585
+          ]
+        ],
+        "content": "63",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5856,
+    "completion_tokens": 393,
+    "total_tokens": 6249
+  }
+}

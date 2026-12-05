@@ -1,0 +1,289 @@
+{
+  "image_id": "shaanxi-equipment_page_100",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_100",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 99
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        351,
+        214,
+        851,
+        249
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "（二）拒绝政府采购领域商业贿赂承诺书",
+      "raw_content": "（二）拒绝政府采购领域商业贿赂承诺书",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        367,
+        258,
+        808,
+        291
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "(执行陕财办采管[2006]21号文件)",
+      "raw_content": "(执行陕财办采管[2006]21号文件)",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        138,
+        309,
+        1038,
+        392
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "为响应党中央、国务院关于治理政府采购领域商业贿赂行为的号召，我公司在此庄严承诺：",
+      "raw_content": "为响应党中央、国务院关于治理政府采购领域商业贿赂行为的号召，我公司在此庄严承诺：",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        191,
+        409,
+        930,
+        442
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "1、在参与政府采购活动中遵纪守法、诚信经营、公平竞标。",
+      "raw_content": "1、在参与政府采购活动中遵纪守法、诚信经营、公平竞标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        137,
+        459,
+        1052,
+        542
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "2、不向政府采购人、采购代理机构和政府采购评审专家进行任何形式的商业贿赂以谋取交易机会。",
+      "raw_content": "2、不向政府采购人、采购代理机构和政府采购评审专家进行任何形式的商业贿赂以谋取交易机会。",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        559,
+        1053,
+        643
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "3、不向政府采购代理机构和采购人提供虚假资质文件或采用虚假应标方式参与政府采购市场竞争并谋取中标、成交。",
+      "raw_content": "3、不向政府采购代理机构和采购人提供虚假资质文件或采用虚假应标方式参与政府采购市场竞争并谋取中标、成交。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        190,
+        658,
+        957,
+        692
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "4、不采取“围标、陪标”等商业欺诈手段获得政府采购定单。",
+      "raw_content": "4、不采取“围标、陪标”等商业欺诈手段获得政府采购定单。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        190,
+        709,
+        762,
+        741
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "5、不采取不正当手段诋毁、排挤其他投标人。",
+      "raw_content": "5、不采取不正当手段诋毁、排挤其他投标人。",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        136,
+        759,
+        1051,
+        842
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "6、不在提供商品和服务时“偷梁换柱、以次充好”损害采购人的合法权益。",
+      "raw_content": "6、不在提供商品和服务时“偷梁换柱、以次充好”损害采购人的合法权益。",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        136,
+        859,
+        1050,
+        943
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "7、不与采购人、采购代理机构政府采购评审专家或其它投标人恶意串通，进行质疑和投诉，维护政府采购市场秩序。",
+      "raw_content": "7、不与采购人、采购代理机构政府采购评审专家或其它投标人恶意串通，进行质疑和投诉，维护政府采购市场秩序。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        136,
+        959,
+        1053,
+        1043
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "8、尊重和接受政府采购监督管理部门的监督和政府采购代理机构招标采购要求，承担因违约行为给采购人造成的损失。",
+      "raw_content": "8、尊重和接受政府采购监督管理部门的监督和政府采购代理机构招标采购要求，承担因违约行为给采购人造成的损失。",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        188,
+        1059,
+        1042,
+        1093
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "9、不发生其他有悖于政府采购公开、公平、公正和诚信原则的行为。",
+      "raw_content": "9、不发生其他有悖于政府采购公开、公平、公正和诚信原则的行为。",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        136,
+        1197,
+        411,
+        1229
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "投标人全称：（公章）",
+      "raw_content": "投标人全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        136,
+        1245,
+        550,
+        1278
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "法定代表人或授权代表（签字）：",
+      "raw_content": "法定代表人或授权代表（签字）：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        875,
+        1346,
+        1049,
+        1379
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 16,
+      "bbox": [
+        521,
+        1563,
+        669,
+        1585
+      ],
+      "crop_filename": "016_number.png",
+      "status": "ok",
+      "content": "第98页 共113页",
+      "raw_content": "第98页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## （二）拒绝政府采购领域商业贿赂承诺书\n\n(执行陕财办采管[2006]21号文件)\n\n为响应党中央、国务院关于治理政府采购领域商业贿赂行为的号召，我公司在此庄严承诺：\n\n1、在参与政府采购活动中遵纪守法、诚信经营、公平竞标。\n\n2、不向政府采购人、采购代理机构和政府采购评审专家进行任何形式的商业贿赂以谋取交易机会。\n\n3、不向政府采购代理机构和采购人提供虚假资质文件或采用虚假应标方式参与政府采购市场竞争并谋取中标、成交。\n\n4、不采取“围标、陪标”等商业欺诈手段获得政府采购定单。\n\n5、不采取不正当手段诋毁、排挤其他投标人。\n\n6、不在提供商品和服务时“偷梁换柱、以次充好”损害采购人的合法权益。\n\n7、不与采购人、采购代理机构政府采购评审专家或其它投标人恶意串通，进行质疑和投诉，维护政府采购市场秩序。\n\n8、尊重和接受政府采购监督管理部门的监督和政府采购代理机构招标采购要求，承担因违约行为给采购人造成的损失。\n\n9、不发生其他有悖于政府采购公开、公平、公正和诚信原则的行为。\n\n投标人全称：（公章）\n\n法定代表人或授权代表（签字）：\n\n年 月 日",
+  "result_stage": "infer_final"
+}

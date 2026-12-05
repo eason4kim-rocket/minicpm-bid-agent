@@ -1,0 +1,142 @@
+{
+  "source_id": "henan-software",
+  "first_pdf_page": 55,
+  "last_pdf_page": 66,
+  "seconds": 47.209474125062115,
+  "raw_output": "```json\n{\n  \"items\": [\n    {\n      \"category\": \"资格条件\",\n      \"requirement\": \"具有独立承担民事责任的能力\",\n      \"condition\": \"适用条件\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [55],\n      \"quote\": \"具有独立承担民事责任的能力\"\n    },\n    {\n      \"category\": \"资格条件\",\n      \"requirement\": \"良好的商业信誉和健全的财务会计制度\",\n      \"condition\": \"适用条件\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [55],\n      \"quote\": \"具有良好的商业信誉和健全的财务会计制度\"\n    },\n    {\n      \"category\": \"资格条件\",\n      \"requirement\": \"履行合同所必需的设备和专业技术能力\",\n      \"condition\": \"适用条件\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [55],\n      \"quote\": \"具有履行合同所必需的设备和专业技术能力\"\n    },\n    {\n      \"category\": \"资格条件\",\n      \"requirement\": \"依法缴纳税收和社会保障资金的良好记录\",\n      \"condition\": \"适用条件\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [55],\n      \"quote\": \"有依法缴纳税收和社会保障资金的良好记录\"\n    },\n    {\n      \"category\": \"资格条件\",\n      \"requirement\": \"参加政府采购活动前三年内无重大违法记录\",\n      \"condition\": \"适用条件\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [55],\n      \"quote\": \"参加政府采购活动前三年内，在经营活动中没有重大违法记录\"\n    },\n    {\n      \"category\": \"资格条件\",\n      \"requirement\": \"未被列入经营异常名录或严重违法失信名单\",\n      \"condition\": \"适用条件\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [55],\n      \"quote\": \"未被列入经营异常名录或者严重违法失信名单\"\n    },\n    {\n      \"category\": \"资格条件\",\n      \"requirement\": \"未被相关监管部门作出行政处罚且尚在处罚有效期内\",\n      \"condition\": \"适用条件\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [55],\n      \"quote\": \"未被相关监管部门作出行政处罚且尚在处罚有效期内\"\n    },\n    {\n      \"category\": \"资格条件\",\n      \"requirement\": \"未曾做出虚假采购承诺\",\n      \"condition\": \"适用条件\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [55],\n      \"quote\": \"未曾做出虚假采购承诺\"\n    },\n    {\n      \"category\": \"程序要求\",\n      \"requirement\": \"投标人须按模板提供承诺函\",\n      \"condition\": \"适用条件\",\n      \"materials\": [],\n      \"consequence\": \"未提供视为未实质性响应，按无效投标处理\",\n      \"pdf_pages\": [56],\n      \"quote\": \"投标人须在投标文件中按此模板提供承诺函\"\n    },\n    {\n      \"category\": \"程序要求\",\n      \"requirement\": \"法定代表人或授权代表签字或盖章应真实有效\",\n      \"condition\": \"适用条件\",\n      \"materials\": [],\n      \"consequence\": \"不满足后果或评分\",\n      \"pdf_pages\": [56],\n      \"quote\": \"投标人的法定代表人或者授权代表的签字或盖章应真实、有效\"\n    }\n  ],\n  \"more_requirements_possible\": true\n}\n```",
+  "parsed": {
+    "items": [
+      {
+        "category": "资格条件",
+        "requirement": "具有独立承担民事责任的能力",
+        "condition": "适用条件",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          55
+        ],
+        "quote": "具有独立承担民事责任的能力"
+      },
+      {
+        "category": "资格条件",
+        "requirement": "良好的商业信誉和健全的财务会计制度",
+        "condition": "适用条件",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          55
+        ],
+        "quote": "具有良好的商业信誉和健全的财务会计制度"
+      },
+      {
+        "category": "资格条件",
+        "requirement": "履行合同所必需的设备和专业技术能力",
+        "condition": "适用条件",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          55
+        ],
+        "quote": "具有履行合同所必需的设备和专业技术能力"
+      },
+      {
+        "category": "资格条件",
+        "requirement": "依法缴纳税收和社会保障资金的良好记录",
+        "condition": "适用条件",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          55
+        ],
+        "quote": "有依法缴纳税收和社会保障资金的良好记录"
+      },
+      {
+        "category": "资格条件",
+        "requirement": "参加政府采购活动前三年内无重大违法记录",
+        "condition": "适用条件",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          55
+        ],
+        "quote": "参加政府采购活动前三年内，在经营活动中没有重大违法记录"
+      },
+      {
+        "category": "资格条件",
+        "requirement": "未被列入经营异常名录或严重违法失信名单",
+        "condition": "适用条件",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          55
+        ],
+        "quote": "未被列入经营异常名录或者严重违法失信名单"
+      },
+      {
+        "category": "资格条件",
+        "requirement": "未被相关监管部门作出行政处罚且尚在处罚有效期内",
+        "condition": "适用条件",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          55
+        ],
+        "quote": "未被相关监管部门作出行政处罚且尚在处罚有效期内"
+      },
+      {
+        "category": "资格条件",
+        "requirement": "未曾做出虚假采购承诺",
+        "condition": "适用条件",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          55
+        ],
+        "quote": "未曾做出虚假采购承诺"
+      },
+      {
+        "category": "程序要求",
+        "requirement": "投标人须按模板提供承诺函",
+        "condition": "适用条件",
+        "materials": [],
+        "consequence": "未提供视为未实质性响应，按无效投标处理",
+        "pdf_pages": [
+          56
+        ],
+        "quote": "投标人须在投标文件中按此模板提供承诺函"
+      },
+      {
+        "category": "程序要求",
+        "requirement": "法定代表人或授权代表签字或盖章应真实有效",
+        "condition": "适用条件",
+        "materials": [],
+        "consequence": "不满足后果或评分",
+        "pdf_pages": [
+          56
+        ],
+        "quote": "投标人的法定代表人或者授权代表的签字或盖章应真实、有效"
+      }
+    ],
+    "more_requirements_possible": true
+  },
+  "error": null,
+  "output_tokens": 827,
+  "hit_token_limit": false,
+  "ocr_input_hashes": {
+    "henan-software_page_055.json": "6389144d8e93ee894746940ce1fd42bd956464c0c82f6e5d39acc73cb0f5a44b",
+    "henan-software_page_056.json": "1249e72ff8652d0d3a9358058b539aa8f58f17fd4639d2dd131a656646ab5bce",
+    "henan-software_page_057.json": "788308afedf5cd850e7f2637c1fa3d3ee5ab2de2e7c00ca12bf6ecfe452f7f95",
+    "henan-software_page_058.json": "69c21613b9f313b579a27dbae12c0c1ab6348aa1543106154726f826adbd8623",
+    "henan-software_page_059.json": "e7f0f738ab4441bd95a2ff515f907b5473e2aca58641a9f9811fa5c85763f860",
+    "henan-software_page_060.json": "21f120da0eb826706cce6d6c87693d2bb1319df70d9ad70d67b3419b1d6907db",
+    "henan-software_page_061.json": "2988cbdd4169abcf4bb2c90ff306a39555b681bfebb8c5f065779db7bddb3cbd",
+    "henan-software_page_062.json": "28ae8925926e836379f0549aaf787b2ce1f1246b3f5c71daa300559f864d3632",
+    "henan-software_page_063.json": "82586de23115f6cb4ac0e1cd3eec3b171c82a36e234f0b5ac993f5fc402acf1f",
+    "henan-software_page_064.json": "45c4d317be431279720fe19ac208f5d632721661bf4f4b519f30884a688eeea9",
+    "henan-software_page_065.json": "d3fff14316422f432f9ea9e184c026932fddb581916a57deb81a1b32de4ba9c3",
+    "henan-software_page_066.json": "147371cc72fdec97226fa554cb17863b84258cc1c459ae733c7d666311365253"
+  },
+  "prompt_sha256": "813874b1dd4395b59cab90e4e8125da4acea08a766663482a1126615bd1c9fdc",
+  "status": "unreviewed_model_draft",
+  "scope": "Key business requirements only; detailed product parameters remain in OCR source; no complete-recall claim"
+}

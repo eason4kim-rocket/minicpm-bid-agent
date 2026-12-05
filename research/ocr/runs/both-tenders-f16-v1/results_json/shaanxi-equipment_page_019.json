@@ -1,0 +1,289 @@
+{
+  "image_id": "shaanxi-equipment_page_019",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_019",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 18
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        159,
+        1051,
+        294
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "（3）制作电子响应文件。电子响应文件同样需要使用上述软件进行编制。在编制过程中，如有技术性问题，请先翻阅操作手册，或致电软件开发商。技术支持热线：4009280095、4009980000",
+      "raw_content": "（3）制作电子响应文件。电子响应文件同样需要使用上述软件进行编制。在编制过程中，如有技术性问题，请先翻阅操作手册，或致电软件开发商。技术支持热线：4009280095、4009980000",
+      "inline_formula_mixed": false,
+      "output_token_count": 61
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        155,
+        310,
+        1051,
+        394
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "(4) CA 锁购买：榆林市市民大厦三楼购买,或下载手机 APP：陕公共资源交易服务，线上购买。联系电话：0912-3515031",
+      "raw_content": "(4) CA 锁购买：榆林市市民大厦三楼购买,或下载手机 APP：陕公共资源交易服务，线上购买。联系电话：0912-3515031",
+      "inline_formula_mixed": false,
+      "output_token_count": 44
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        191,
+        409,
+        565,
+        442
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "4.2.2 资格响应文件内容包括：",
+      "raw_content": "4.2.2 资格响应文件内容包括：",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        204,
+        451,
+        908,
+        485
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "(1) 营业执照等主体资格证明文件扫描件加盖企业公章；",
+      "raw_content": "(1) 营业执照等主体资格证明文件扫描件加盖企业公章；",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        138,
+        492,
+        1052,
+        565
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "企业法人应提供有效的营业执照副本及2023年企业年度报告书；其他组织应提供合法有效的登记证明文件；自然人参与的提供其身份证。",
+      "raw_content": "企业法人应提供有效的营业执照副本及2023年企业年度报告书；其他组织应提供合法有效的登记证明文件；自然人参与的提供其身份证。",
+      "inline_formula_mixed": false,
+      "output_token_count": 35
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        208,
+        572,
+        709,
+        604
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "(2) 财务状况报告扫描件加盖企业公章；",
+      "raw_content": "(2) 财务状况报告扫描件加盖企业公章；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        135,
+        611,
+        1051,
+        766
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "提供 2023 年度财务审计报告（包括审计报告、资产负债表、利润表、现金流量表，成立时间至提交投标文件截止时间不足一年的可提供成立后任意时段的资产负债表）或银行出具的开标时间前三个月内资信证明。其他组织和自然人提供银行出具的开标时间前三个月内资信证明。",
+      "raw_content": "提供 2023 年度财务审计报告（包括审计报告、资产负债表、利润表、现金流量表，成立时间至提交投标文件截止时间不足一年的可提供成立后任意时段的资产负债表）或银行出具的开标时间前三个月内资信证明。其他组织和自然人提供银行出具的开标时间前三个月内资信证明。",
+      "inline_formula_mixed": false,
+      "output_token_count": 63
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        207,
+        771,
+        624,
+        805
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "(3) 设备和专业技术能力承诺书；",
+      "raw_content": "(3) 设备和专业技术能力承诺书；",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        137,
+        819,
+        1048,
+        901
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "提供具有履行合同所必需的设备和专业技术能力的承诺书。（格式自拟）",
+      "raw_content": "提供具有履行合同所必需的设备和专业技术能力的承诺书。（格式自拟）",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        206,
+        912,
+        709,
+        944
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "(4) 社保缴纳证明扫描件加盖企业公章；",
+      "raw_content": "(4) 社保缴纳证明扫描件加盖企业公章；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        136,
+        953,
+        1052,
+        1066
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "提供社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明材料（五险一金其中一项即可，应可查询），依法不需要缴纳社会保障资金的单位应提供相关证明材料。",
+      "raw_content": "提供社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明材料（五险一金其中一项即可，应可查询），依法不需要缴纳社会保障资金的单位应提供相关证明材料。",
+      "inline_formula_mixed": false,
+      "output_token_count": 46
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        207,
+        1072,
+        709,
+        1105
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "(5) 税收缴纳证明扫描件加盖企业公章；",
+      "raw_content": "(5) 税收缴纳证明扫描件加盖企业公章；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        136,
+        1120,
+        1051,
+        1253
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "提供 2024 年 1-6 月内至少 1 个季度的纳税证明或完税证明，纳税证明或完税证明上应有代收机构或税务机关的公章或业务专用章。依法免税的供应商应提供相关文件证明材料。",
+      "raw_content": "提供 2024 年 1-6 月内至少 1 个季度的纳税证明或完税证明，纳税证明或完税证明上应有代收机构或税务机关的公章或业务专用章。依法免税的供应商应提供相关文件证明材料。",
+      "inline_formula_mixed": false,
+      "output_token_count": 57
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        206,
+        1262,
+        964,
+        1295
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "(6) 投标人书面声明函及信用查询记录扫描件加盖企业公章；",
+      "raw_content": "(6) 投标人书面声明函及信用查询记录扫描件加盖企业公章；",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        136,
+        1303,
+        1053,
+        1497
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "提供投标人参加本次政府采购活动前3年内在经营活动中没有重大违纪，以及未被列入失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单的《投标人书面声明函》（格式见资格响应文件附件二）。投标人、法定代表人在中国裁判文书网（http://wenshu.court.gov.cn/）近三年内没有行贿犯罪行为网站截图；",
+      "raw_content": "提供投标人参加本次政府采购活动前3年内在经营活动中没有重大违纪，以及未被列入失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单的《投标人书面声明函》（格式见资格响应文件附件二）。投标人、法定代表人在中国裁判文书网（http://wenshu.court.gov.cn/）近三年内没有行贿犯罪行为网站截图；",
+      "inline_formula_mixed": false,
+      "output_token_count": 81
+    },
+    {
+      "label": "number",
+      "order": 16,
+      "bbox": [
+        521,
+        1562,
+        670,
+        1585
+      ],
+      "crop_filename": "016_number.png",
+      "status": "ok",
+      "content": "第17页 共113页",
+      "raw_content": "第17页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "（3）制作电子响应文件。电子响应文件同样需要使用上述软件进行编制。在编制过程中，如有技术性问题，请先翻阅操作手册，或致电软件开发商。技术支持热线：4009280095、4009980000\n\n(4) CA 锁购买：榆林市市民大厦三楼购买,或下载手机 APP：陕公共资源交易服务，线上购买。联系电话：0912-3515031\n\n## 4.2.2 资格响应文件内容包括：\n\n(1) 营业执照等主体资格证明文件扫描件加盖企业公章；\n\n企业法人应提供有效的营业执照副本及2023年企业年度报告书；其他组织应提供合法有效的登记证明文件；自然人参与的提供其身份证。\n\n(2) 财务状况报告扫描件加盖企业公章；\n\n提供 2023 年度财务审计报告（包括审计报告、资产负债表、利润表、现金流量表，成立时间至提交投标文件截止时间不足一年的可提供成立后任意时段的资产负债表）或银行出具的开标时间前三个月内资信证明。其他组织和自然人提供银行出具的开标时间前三个月内资信证明。\n\n(3) 设备和专业技术能力承诺书；\n\n提供具有履行合同所必需的设备和专业技术能力的承诺书。（格式自拟）\n\n(4) 社保缴纳证明扫描件加盖企业公章；\n\n提供社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明材料（五险一金其中一项即可，应可查询），依法不需要缴纳社会保障资金的单位应提供相关证明材料。\n\n(5) 税收缴纳证明扫描件加盖企业公章；\n\n提供 2024 年 1-6 月内至少 1 个季度的纳税证明或完税证明，纳税证明或完税证明上应有代收机构或税务机关的公章或业务专用章。依法免税的供应商应提供相关文件证明材料。\n\n(6) 投标人书面声明函及信用查询记录扫描件加盖企业公章；\n\n提供投标人参加本次政府采购活动前3年内在经营活动中没有重大违纪，以及未被列入失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单的《投标人书面声明函》（格式见资格响应文件附件二）。投标人、法定代表人在中国裁判文书网（http://wenshu.court.gov.cn/）近三年内没有行贿犯罪行为网站截图；",
+  "result_stage": "infer_final"
+}

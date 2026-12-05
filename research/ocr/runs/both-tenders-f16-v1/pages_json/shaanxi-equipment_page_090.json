@@ -1,0 +1,204 @@
+{
+  "metadata": {
+    "page_index": 89
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "封面格式\n\n项目编号：____\n\n# 2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目\n\n商务及技术响应文件\n\n投标人全称：____（公章）\n\n时间：____"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          190,
+          86,
+          998,
+          116
+        ],
+        "regions": [
+          [
+            190,
+            86,
+            998,
+            116
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          136,
+          154,
+          269,
+          193
+        ],
+        "regions": [
+          [
+            136,
+            154,
+            269,
+            193
+          ]
+        ],
+        "content": "封面格式",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          136,
+          211,
+          549,
+          253
+        ],
+        "regions": [
+          [
+            136,
+            211,
+            549,
+            253
+          ]
+        ],
+        "content": "项目编号：____",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "doc_title",
+        "bbox": [
+          135,
+          415,
+          1031,
+          523
+        ],
+        "regions": [
+          [
+            135,
+            415,
+            1031,
+            523
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          381,
+          594,
+          788,
+          646
+        ],
+        "regions": [
+          [
+            381,
+            594,
+            788,
+            646
+          ]
+        ],
+        "content": "商务及技术响应文件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          308,
+          1010,
+          864,
+          1057
+        ],
+        "regions": [
+          [
+            308,
+            1010,
+            864,
+            1057
+          ]
+        ],
+        "content": "投标人全称：____（公章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          311,
+          1086,
+          742,
+          1132
+        ],
+        "regions": [
+          [
+            311,
+            1086,
+            742,
+            1132
+          ]
+        ],
+        "content": "时间：____",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "number",
+        "bbox": [
+          520,
+          1562,
+          671,
+          1586
+        ],
+        "regions": [
+          [
+            520,
+            1562,
+            671,
+            1586
+          ]
+        ],
+        "content": "第88页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2226,
+    "completion_tokens": 82,
+    "total_tokens": 2308
+  }
+}

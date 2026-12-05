@@ -1,0 +1,267 @@
+{
+  "metadata": {
+    "page_index": 45
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 二、法定代表人（单位负责人）身份证明\n\n投标人名称：\n\n姓名：\n\n性别：\n\n年龄：____职务：____\n\n系____（投标人名称）的法定代表人。\n\n特此证明。\n\n附：法定代表人身份证复印件。\n\n投标人：（单位电子签章）\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          336,
+          150,
+          850,
+          183
+        ],
+        "regions": [
+          [
+            336,
+            150,
+            850,
+            183
+          ]
+        ],
+        "content": "二、法定代表人（单位负责人）身份证明",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          185,
+          235,
+          321,
+          262
+        ],
+        "regions": [
+          [
+            185,
+            235,
+            321,
+            262
+          ]
+        ],
+        "content": "投标人名称：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          187,
+          275,
+          249,
+          301
+        ],
+        "regions": [
+          [
+            187,
+            275,
+            249,
+            301
+          ]
+        ],
+        "content": "姓名：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          187,
+          315,
+          247,
+          341
+        ],
+        "regions": [
+          [
+            187,
+            315,
+            247,
+            341
+          ]
+        ],
+        "content": "性别：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          186,
+          355,
+          673,
+          382
+        ],
+        "regions": [
+          [
+            186,
+            355,
+            673,
+            382
+          ]
+        ],
+        "content": "年龄：____职务：____",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          187,
+          395,
+          838,
+          422
+        ],
+        "regions": [
+          [
+            187,
+            395,
+            838,
+            422
+          ]
+        ],
+        "content": "系____（投标人名称）的法定代表人。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          234,
+          475,
+          346,
+          501
+        ],
+        "regions": [
+          [
+            234,
+            475,
+            346,
+            501
+          ]
+        ],
+        "content": "特此证明。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          186,
+          554,
+          514,
+          583
+        ],
+        "regions": [
+          [
+            186,
+            554,
+            514,
+            583
+          ]
+        ],
+        "content": "附：法定代表人身份证复印件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          617,
+          674,
+          900,
+          702
+        ],
+        "regions": [
+          [
+            617,
+            674,
+            900,
+            702
+          ]
+        ],
+        "content": "投标人：（单位电子签章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          654,
+          754,
+          790,
+          781
+        ],
+        "regions": [
+          [
+            654,
+            754,
+            790,
+            781
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "number",
+        "bbox": [
+          602,
+          1565,
+          626,
+          1584
+        ],
+        "regions": [
+          [
+            602,
+            1565,
+            626,
+            1584
+          ]
+        ],
+        "content": "46",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3013,
+    "completion_tokens": 66,
+    "total_tokens": 3079
+  }
+}

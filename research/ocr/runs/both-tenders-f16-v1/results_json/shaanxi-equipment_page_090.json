@@ -1,0 +1,145 @@
+{
+  "image_id": "shaanxi-equipment_page_090",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_090",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 89
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        86,
+        998,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        154,
+        269,
+        193
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "封面格式",
+      "raw_content": "封面格式",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        211,
+        549,
+        253
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "项目编号：____",
+      "raw_content": "项目编号：____",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "doc_title",
+      "order": 3,
+      "bbox": [
+        135,
+        415,
+        1031,
+        523
+      ],
+      "crop_filename": "003_doc_title.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        381,
+        594,
+        788,
+        646
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "商务及技术响应文件",
+      "raw_content": "商务及技术响应文件",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        308,
+        1010,
+        864,
+        1057
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "投标人全称：____（公章）",
+      "raw_content": "投标人全称：____（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        311,
+        1086,
+        742,
+        1132
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "时间：____",
+      "raw_content": "时间：____",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "number",
+      "order": 7,
+      "bbox": [
+        520,
+        1562,
+        671,
+        1586
+      ],
+      "crop_filename": "007_number.png",
+      "status": "ok",
+      "content": "第88页 共113页",
+      "raw_content": "第88页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "封面格式\n\n项目编号：____\n\n# 2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目\n\n商务及技术响应文件\n\n投标人全称：____（公章）\n\n时间：____",
+  "result_stage": "infer_final"
+}

@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "page_index": 61
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 十二、反商业贿赂承诺书\n\n我方承诺：\n\n在（项目名称）（项目编号：）投标活动中，我方保证做到：\n\n一、公平竞争参加本次公开采购活动。\n\n二、杜绝任何形式的商业贿赂行为。不向国家工作人员、政府采购代理机构工作人员、评审专家及其亲属提供礼品礼金、有价证券、购物券、回扣、佣金、咨询费、劳务费、赞助费、宣传费、宴请；不为其报销各种消费凭证，不支付其旅游、娱乐等费用。\n\n三、若出现上述行为，我方及参与投标的工作人员愿意接受按照国家法律法规等有关规定给予的处罚。\n\n供应商（单位电子签章）：\n\n法定代表人或授权代表（电子签名或盖章）：\n\n日期： 年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          434,
+          181,
+          753,
+          215
+        ],
+        "regions": [
+          [
+            434,
+            181,
+            753,
+            215
+          ]
+        ],
+        "content": "十二、反商业贿赂承诺书",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          209,
+          289,
+          322,
+          317
+        ],
+        "regions": [
+          [
+            209,
+            289,
+            322,
+            317
+          ]
+        ],
+        "content": "我方承诺：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          208,
+          337,
+          873,
+          365
+        ],
+        "regions": [
+          [
+            208,
+            337,
+            873,
+            365
+          ]
+        ],
+        "content": "在（项目名称）（项目编号：）投标活动中，我方保证做到：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          210,
+          385,
+          611,
+          413
+        ],
+        "regions": [
+          [
+            210,
+            385,
+            611,
+            413
+          ]
+        ],
+        "content": "一、公平竞争参加本次公开采购活动。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          136,
+          432,
+          1042,
+          605
+        ],
+        "regions": [
+          [
+            136,
+            432,
+            1042,
+            605
+          ]
+        ],
+        "content": "二、杜绝任何形式的商业贿赂行为。不向国家工作人员、政府采购代理机构工作人员、评审专家及其亲属提供礼品礼金、有价证券、购物券、回扣、佣金、咨询费、劳务费、赞助费、宣传费、宴请；不为其报销各种消费凭证，不支付其旅游、娱乐等费用。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          136,
+          621,
+          1033,
+          699
+        ],
+        "regions": [
+          [
+            136,
+            621,
+            1033,
+            699
+          ]
+        ],
+        "content": "三、若出现上述行为，我方及参与投标的工作人员愿意接受按照国家法律法规等有关规定给予的处罚。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          250,
+          908,
+          530,
+          936
+        ],
+        "regions": [
+          [
+            250,
+            908,
+            530,
+            936
+          ]
+        ],
+        "content": "供应商（单位电子签章）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          250,
+          1003,
+          723,
+          1031
+        ],
+        "regions": [
+          [
+            250,
+            1003,
+            723,
+            1031
+          ]
+        ],
+        "content": "法定代表人或授权代表（电子签名或盖章）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          252,
+          1097,
+          543,
+          1126
+        ],
+        "regions": [
+          [
+            252,
+            1097,
+            543,
+            1126
+          ]
+        ],
+        "content": "日期： 年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "number",
+        "bbox": [
+          602,
+          1565,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            602,
+            1565,
+            625,
+            1584
+          ]
+        ],
+        "content": "62",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2724,
+    "completion_tokens": 164,
+    "total_tokens": 2888
+  }
+}

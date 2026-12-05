@@ -1,0 +1,5 @@
+## 九、供应商性质及其概况
+
+## （一）供应商基本信息
+
+<table><tr><td colspan="7">单位基本情况</td></tr><tr><td>供应商全称</td><td colspan="6"></td></tr><tr><td>注册地址</td><td colspan="2"></td><td>成立时间</td><td colspan="3"></td></tr><tr><td>登记证号</td><td colspan="2"></td><td>单位性质</td><td colspan="3"></td></tr><tr><td>法定代表人</td><td colspan="2"></td><td>所属行业</td><td colspan="3"></td></tr><tr><td>上年度营业收入</td><td colspan="2"></td><td>资产总额</td><td colspan="3"></td></tr><tr><td>所获得资质及等级(国家行政部门颁发)</td><td colspan="6"></td></tr><tr><td>经营范围</td><td colspan="6"></td></tr><tr><td colspan="7">人员情况</td></tr><tr><td rowspan="2">从业人员总数</td><td rowspan="2"></td><td>管理人员数量</td><td></td><td>专业技术人员数量</td><td colspan="2"></td></tr><tr><td>残疾人人数</td><td></td><td>少数民族人数</td><td colspan="2"></td></tr><tr><td colspan="7">存在直接控股、管理关系的相关供应商</td></tr><tr><td>关系</td><td colspan="6">供应商名称</td></tr><tr><td></td><td colspan="6"></td></tr><tr><td></td><td colspan="6"></td></tr><tr><td></td><td colspan="6"></td></tr><tr><td>说明</td><td colspan="6">1、登记证号指营业执照中的登记号。2、供应商应如实填写上述信息。3、供应商为小微企业、监狱企业、残疾人福利企业的按以下证明材料格式提供相应证明。</td></tr></table>

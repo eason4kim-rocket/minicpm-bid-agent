@@ -1,0 +1,305 @@
+{
+  "image_id": "shaanxi-equipment_page_086",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_086",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 85
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        194,
+        200,
+        316,
+        238
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "附件三：",
+      "raw_content": "附件三：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "paragraph_title",
+      "order": 2,
+      "bbox": [
+        298,
+        276,
+        909,
+        314
+      ],
+      "crop_filename": "002_paragraph_title.png",
+      "status": "ok",
+      "content": "投标人企业关系关联承诺书（格式供参考）",
+      "raw_content": "投标人企业关系关联承诺书（格式供参考）",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        184,
+        339,
+        536,
+        372
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "1、投标人股东及股权证明。",
+      "raw_content": "1、投标人股东及股权证明。",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        137,
+        380,
+        1021,
+        454
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "2、投标人在本项目响应中，不存在与其它投标人负责人为同一人，有控股、管理等关联关系承诺。",
+      "raw_content": "2、投标人在本项目响应中，不存在与其它投标人负责人为同一人，有控股、管理等关联关系承诺。",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        182,
+        460,
+        449,
+        491
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "2-1、管理关系说明：",
+      "raw_content": "2-1、管理关系说明：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        185,
+        500,
+        750,
+        533
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "我单位管理的具有独立法人的下属单位有：。",
+      "raw_content": "我单位管理的具有独立法人的下属单位有：。",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        186,
+        540,
+        537,
+        572
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "我单位的上级管理单位有。",
+      "raw_content": "我单位的上级管理单位有。",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        183,
+        580,
+        450,
+        611
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "2-2、股权关系说明：",
+      "raw_content": "2-2、股权关系说明：",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        186,
+        620,
+        464,
+        652
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "我单位控股的单位有。",
+      "raw_content": "我单位控股的单位有。",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        186,
+        660,
+        436,
+        692
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "我单位被单位控股。",
+      "raw_content": "我单位被单位控股。",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        183,
+        700,
+        421,
+        731
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "2-3、单位负责人：",
+      "raw_content": "2-3、单位负责人：",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        181,
+        739,
+        678,
+        772
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "3、其他与本项目有关的利害关系说明：",
+      "raw_content": "3、其他与本项目有关的利害关系说明：",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        186,
+        820,
+        836,
+        854
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "我单位承诺以上说明真实有效，无虚假内容或隐瞒。",
+      "raw_content": "我单位承诺以上说明真实有效，无虚假内容或隐瞒。",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        185,
+        1019,
+        464,
+        1053
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "投标人全称：（公章）",
+      "raw_content": "投标人全称：（公章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        184,
+        1099,
+        606,
+        1133
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "法定代表人或授权代表：（签字）",
+      "raw_content": "法定代表人或授权代表：（签字）",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        852,
+        1259,
+        1028,
+        1293
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 17,
+      "bbox": [
+        521,
+        1562,
+        670,
+        1585
+      ],
+      "crop_filename": "017_number.png",
+      "status": "ok",
+      "content": "第84页 共113页",
+      "raw_content": "第84页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 附件三：\n\n## 投标人企业关系关联承诺书（格式供参考）\n\n1、投标人股东及股权证明。\n\n2、投标人在本项目响应中，不存在与其它投标人负责人为同一人，有控股、管理等关联关系承诺。\n\n2-1、管理关系说明：\n\n我单位管理的具有独立法人的下属单位有：。\n\n我单位的上级管理单位有。\n\n2-2、股权关系说明：\n\n我单位控股的单位有。\n\n我单位被单位控股。\n\n2-3、单位负责人：\n\n3、其他与本项目有关的利害关系说明：\n\n我单位承诺以上说明真实有效，无虚假内容或隐瞒。\n\n投标人全称：（公章）\n\n法定代表人或授权代表：（签字）\n\n年 月 日",
+  "result_stage": "infer_final"
+}

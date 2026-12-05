@@ -1,0 +1,168 @@
+{
+  "source_id": "henan-software",
+  "first_pdf_page": 1,
+  "last_pdf_page": 18,
+  "seconds": 59.50525791698601,
+  "raw_output": "{\n  \"items\": [\n    {\n      \"category\": \"资格\",\n      \"requirement\": \"满足《政府采购法》第二十二条规定\",\n      \"condition\": \"适用所有投标人\",\n      \"materials\": [],\n      \"consequence\": \"不满足将被否决投标\",\n      \"pdf_pages\": [7, 12, 16],\n      \"quote\": \"满足《中华人民共和国政府采购法》第二十二条规定\"\n    },\n    {\n      \"category\": \"资格\",\n      \"requirement\": \"无特定资格要求\",\n      \"condition\": \"本项目特定资格要求无\",\n      \"materials\": [],\n      \"consequence\": \"适用\",\n      \"pdf_pages\": [7, 12, 16],\n      \"quote\": \"本项目的特定资格要求：无。\"\n    },\n    {\n      \"category\": \"资格\",\n      \"requirement\": \"信用承诺替代部分证明材料\",\n      \"condition\": \"投标人可提供书面承诺书\",\n      \"materials\": [\"信用承诺书\"],\n      \"consequence\": \"不提供将被否决\",\n      \"pdf_pages\": [8, 13, 14],\n      \"quote\": \"供应商只需在资格审查环节提供满足相应条件的书面承诺书\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"通过指定平台获取招标文件\",\n      \"condition\": \"需CA数字证书\",\n      \"materials\": [\"CA数字证书\"],\n      \"consequence\": \"无证书无法投标\",\n      \"pdf_pages\": [5, 9],\n      \"quote\": \"必须办理 CA 数字证书方可在网上办理招投标相关业务\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"投标文件格式及份数要求\",\n      \"condition\": \"加密的电子投标文件\",\n      \"materials\": [\"*.XYTF格式\"],\n      \"consequence\": \"格式不符将被拒收\",\n      \"pdf_pages\": [5, 14],\n      \"quote\": \"加密的电子投标文件壹份（*.XYTF格式，在会员系统指定位置上传）\"\n    },\n    {\n      \"category\": \"投标程序\",\n      \"requirement\": \"投标文件递交截止时间\",\n      \"condition\": \"2025年6月26日09时30分\",\n      \"materials\": [],\n      \"consequence\": \"逾期不予受理\",\n      \"pdf_pages\": [10, 14],\n      \"quote\": \"投标文件递交截止时间：2025年6月26日09时30分\"\n    },\n    {\n      \"category\": \"商务履约\",\n      \"requirement\": \"付款方式为合同总金额分阶段支付\",\n      \"condition\": \"合同签订后\",\n      \"materials\": [],\n      \"consequence\": \"不满足将影响付款\",\n      \"pdf_pages\": [14],\n      \"quote\": \"合同签订之日后甲方付合同总金额的50%作为预付款\"\n    },\n    {\n      \"category\": \"评分\",\n      \"requirement\": \"评标委员会由5人组成\",\n      \"condition\": \"业主评委1人，专家4人\",\n      \"materials\": [],\n      \"consequence\": \"不满足将影响评标\",\n      \"pdf_pages\": [15],\n      \"quote\": \"评标委员会构成：5人，其中业主评委1人，技术、经济类专家4人\"\n    },\n    {\n      \"category\": \"证明材料\",\n      \"requirement\": \"提供信用中国及中国政府采购网查询截图\",\n      \"condition\": \"查询截止至投标截止之日止\",\n      \"materials\": [\"查询网页截图\"],\n      \"consequence\": \"不提供将被否决\",\n      \"pdf_pages\": [8],\n      \"quote\": \"提供查询网页截图，查询截止时点为：从公告发布之日起至投标截止之日止\"\n    },\n    {\n      \"category\": \"响应格式\",\n      \"requirement\": \"投标文件需使用专用工具软件编制\",\n      \"condition\": \"格式为*.XYTF\",\n      \"materials\": [\"*.XYTF格式\"],\n      \"consequence\": \"格式不符将被拒收\",\n      \"pdf_pages\": [5, 14],\n      \"quote\": \"投标（响应）文件格式为 “*.XYTF”。\"\n    }\n  ],\n  \"more_requirements_possible\": true\n}",
+  "parsed": {
+    "items": [
+      {
+        "category": "资格",
+        "requirement": "满足《政府采购法》第二十二条规定",
+        "condition": "适用所有投标人",
+        "materials": [],
+        "consequence": "不满足将被否决投标",
+        "pdf_pages": [
+          7,
+          12,
+          16
+        ],
+        "quote": "满足《中华人民共和国政府采购法》第二十二条规定"
+      },
+      {
+        "category": "资格",
+        "requirement": "无特定资格要求",
+        "condition": "本项目特定资格要求无",
+        "materials": [],
+        "consequence": "适用",
+        "pdf_pages": [
+          7,
+          12,
+          16
+        ],
+        "quote": "本项目的特定资格要求：无。"
+      },
+      {
+        "category": "资格",
+        "requirement": "信用承诺替代部分证明材料",
+        "condition": "投标人可提供书面承诺书",
+        "materials": [
+          "信用承诺书"
+        ],
+        "consequence": "不提供将被否决",
+        "pdf_pages": [
+          8,
+          13,
+          14
+        ],
+        "quote": "供应商只需在资格审查环节提供满足相应条件的书面承诺书"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "通过指定平台获取招标文件",
+        "condition": "需CA数字证书",
+        "materials": [
+          "CA数字证书"
+        ],
+        "consequence": "无证书无法投标",
+        "pdf_pages": [
+          5,
+          9
+        ],
+        "quote": "必须办理 CA 数字证书方可在网上办理招投标相关业务"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "投标文件格式及份数要求",
+        "condition": "加密的电子投标文件",
+        "materials": [
+          "*.XYTF格式"
+        ],
+        "consequence": "格式不符将被拒收",
+        "pdf_pages": [
+          5,
+          14
+        ],
+        "quote": "加密的电子投标文件壹份（*.XYTF格式，在会员系统指定位置上传）"
+      },
+      {
+        "category": "投标程序",
+        "requirement": "投标文件递交截止时间",
+        "condition": "2025年6月26日09时30分",
+        "materials": [],
+        "consequence": "逾期不予受理",
+        "pdf_pages": [
+          10,
+          14
+        ],
+        "quote": "投标文件递交截止时间：2025年6月26日09时30分"
+      },
+      {
+        "category": "商务履约",
+        "requirement": "付款方式为合同总金额分阶段支付",
+        "condition": "合同签订后",
+        "materials": [],
+        "consequence": "不满足将影响付款",
+        "pdf_pages": [
+          14
+        ],
+        "quote": "合同签订之日后甲方付合同总金额的50%作为预付款"
+      },
+      {
+        "category": "评分",
+        "requirement": "评标委员会由5人组成",
+        "condition": "业主评委1人，专家4人",
+        "materials": [],
+        "consequence": "不满足将影响评标",
+        "pdf_pages": [
+          15
+        ],
+        "quote": "评标委员会构成：5人，其中业主评委1人，技术、经济类专家4人"
+      },
+      {
+        "category": "证明材料",
+        "requirement": "提供信用中国及中国政府采购网查询截图",
+        "condition": "查询截止至投标截止之日止",
+        "materials": [
+          "查询网页截图"
+        ],
+        "consequence": "不提供将被否决",
+        "pdf_pages": [
+          8
+        ],
+        "quote": "提供查询网页截图，查询截止时点为：从公告发布之日起至投标截止之日止"
+      },
+      {
+        "category": "响应格式",
+        "requirement": "投标文件需使用专用工具软件编制",
+        "condition": "格式为*.XYTF",
+        "materials": [
+          "*.XYTF格式"
+        ],
+        "consequence": "格式不符将被拒收",
+        "pdf_pages": [
+          5,
+          14
+        ],
+        "quote": "投标（响应）文件格式为 “*.XYTF”。"
+      }
+    ],
+    "more_requirements_possible": true
+  },
+  "error": null,
+  "output_tokens": 928,
+  "hit_token_limit": false,
+  "ocr_input_hashes": {
+    "henan-software_page_001.json": "a075f4ca22fec1e16ccb4bbdd9c7051bc93ba65e3ea45b49b37dd9bd3ca4b97d",
+    "henan-software_page_002.json": "d3f058c36221ad9f0bf5ab3aa0f6f81913bc490478cba3c62bb1f731f1e98f66",
+    "henan-software_page_003.json": "6261fd3ec3e8e2affa0fff811cea9aaa8b1bde61751b653de9309bc4c61d889d",
+    "henan-software_page_004.json": "91b7eb9af00fc861f35aad71baec1ecd46bd05bdafba8517876382e07ad23b30",
+    "henan-software_page_005.json": "a0ea64b7391da2fd82a11b31816cdf236178153805a7a0298f47e10159c15a6f",
+    "henan-software_page_006.json": "9cea04377aecd8317fcb9eb493d2f09ee206cc6fb492cfaede48899b8b8c4b0d",
+    "henan-software_page_007.json": "f62ed09bee4ad731c5a1287c8af941fe4e9fcaeeb833b49283389699dd514ed9",
+    "henan-software_page_008.json": "074c2053a929dbc7fdb16c37cac672726796a256b22d2b01595e803c8c19bb4b",
+    "henan-software_page_009.json": "c5c7e549b3fa4e402d4f4564890cc58a632271da8ae15a94a5fe312023fa244b",
+    "henan-software_page_010.json": "85641f4dc6a7a47cef9e2ce7e34ae0d1f626d3338e291beeff0a8840ebdce524",
+    "henan-software_page_011.json": "2d93985c0c579278b5384a8500d4b25f04477f61e36ca1e0905481213cd72a58",
+    "henan-software_page_012.json": "0eda479397da6d8c38507de3046e6f9e31c73b1d0e273264e8d0bbc8f11521f9",
+    "henan-software_page_013.json": "27461e3ab96d6ea0a1896193acb58668929e4d4236932347f95afbfad9a3d49d",
+    "henan-software_page_014.json": "34fca4df3144597b2ddd5a88f083517cf3c4eaaace163fcc892e632716d12596",
+    "henan-software_page_015.json": "690a6237265e2940e55c4872da174cf8fa864cad74cc86097180ccc8f3c27ebe",
+    "henan-software_page_016.json": "4e6229183913146fd1e8414ffa52e8b56743d5274a1f85f45fffffb5ddac7563",
+    "henan-software_page_017.json": "2691df137f844f37f17e401d89a495e38747c63a8b324c2a5c8a0f612e3ba966",
+    "henan-software_page_018.json": "2fd7957ba8ed5aba0f30a92bf7da643e23257057c452edb4b7da8101ca479209"
+  },
+  "prompt_sha256": "48058a279167d7e1487cecba38f0afbf77398c52dc54d4995960aca3c6903a20",
+  "status": "unreviewed_model_draft",
+  "scope": "Key business requirements only; detailed product parameters remain in OCR source; no complete-recall claim"
+}

@@ -1,0 +1,164 @@
+{
+  "source_id": "henan-software",
+  "first_pdf_page": 19,
+  "last_pdf_page": 36,
+  "seconds": 66.12336650001816,
+  "raw_output": "```json\n{\n  \"items\": [\n    {\n      \"category\": \"资格评审\",\n      \"requirement\": \"符合政府采购法及投标人须知资格要求\",\n      \"condition\": \"未通过资格审查视为未通过\",\n      \"materials\": [\"相关证件影印件\"],\n      \"consequence\": \"视为未通过资格审查\",\n      \"pdf_pages\": [25],\n      \"quote\": \"附相关证件影印件，资料不全或不合格者视为未通过资格审查。\"\n    },\n    {\n      \"category\": \"中小企业政策\",\n      \"requirement\": \"小型微型企业及监狱企业享受价格扣除\",\n      \"condition\": \"需提供相关证明文件\",\n      \"materials\": [\"中小企业声明函\",\"企业产品明细表\",\"省级以上监狱管理局证明\"],\n      \"consequence\": \"未提供证明文件不予价格扣除优惠\",\n      \"pdf_pages\": [19],\n      \"quote\": \"符合要求的投标人应当提供《中小企业声明函》和《企业产品明细表》。\"\n    },\n    {\n      \"category\": \"投标文件制作\",\n      \"requirement\": \"使用指定软件制作加密电子投标文件\",\n      \"condition\": \"必须使用指定工具软件\",\n      \"materials\": [\"信阳市投标文件制作工具软件\"],\n      \"consequence\": \"格式不符存在被拒绝风险\",\n      \"pdf_pages\": [19],\n      \"quote\": \"通过下载中心下载指定软件制作生成加密版和非未加密的电子投标文件。\"\n    },\n    {\n      \"category\": \"投标文件格式\",\n      \"requirement\": \"严格按照招标文件格式如实填写\",\n      \"condition\": \"存在漏项或缺项\",\n      \"materials\": [],\n      \"consequence\": \"存在投标文件被拒绝的风险\",\n      \"pdf_pages\": [19],\n      \"quote\": \"严格按照本项目招标文件所有格式如实填写（不涉及的内容除外），不应存在漏项或缺项。\"\n    },\n    {\n      \"category\": \"投标文件签字盖章\",\n      \"requirement\": \"由法定代表人或委托代理人签字并盖章\",\n      \"condition\": \"委托代理人需附授权委托书\",\n      \"materials\": [\"法定代表人签字\",\"单位公章\",\"授权委托书\"],\n      \"consequence\": \"不符合签字盖章要求\",\n      \"pdf_pages\": [19],\n      \"quote\": \"应由投标人的法定代表人或其委托代理人签字且盖单位公章。\"\n    },\n    {\n      \"category\": \"投标有效期\",\n      \"requirement\": \"在投标有效期内不得撤销或修改投标文件\",\n      \"condition\": \"需在有效期内\",\n      \"materials\": [],\n      \"consequence\": \"投标文件被拒绝\",\n      \"pdf_pages\": [19],\n      \"quote\": \"在投标人须知前附表规定的投标有效期内，投标人不得要求撤销或修改其投标文件。\"\n    },\n    {\n      \"category\": \"投标递交\",\n      \"requirement\": \"使用CA数字证书上传加密电子投标文件\",\n      \"condition\": \"必须使用投标人CA数字证书\",\n      \"materials\": [\"投标人CA数字证书\"],\n      \"consequence\": \"上传不成功\",\n      \"pdf_pages\": [20],\n      \"quote\": \"应使用投标人数字证书认证并加密上传。\"\n    },\n    {\n      \"category\": \"开标程序\",\n      \"requirement\": \"采用不见面开标方式\",\n      \"condition\": \"无需到现场参加开标会议\",\n      \"materials\": [\"不见面开标大厅网址\"],\n      \"consequence\": \"无法按时解密将被退回投标文件\",\n      \"pdf_pages\": [20],\n      \"quote\": \"本项目采用“不见面开标”交易方式，投标人无需到现场参加开标会议。\"\n    },\n    {\n      \"category\": \"评标方法\",\n      \"requirement\": \"采用综合评分法\",\n      \"condition\": \"满足实质性要求的投标文件\",\n      \"materials\": [],\n      \"consequence\": \"不符合评分标准\",\n      \"pdf_pages\": [27],\n      \"quote\": \"本次评标采用综合评分法。\"\n    },\n    {\n      \"category\": \"废标条件\",\n      \"requirement\": \"存在特定情形将导致废标\",\n      \"condition\": \"出现废标条件\",\n      \"materials\": [],\n      \"consequence\": \"投标被否决或重新招标\",\n      \"pdf_pages\": [29],\n      \"quote\": \"未通过资格评审、符合性评审、报价算术错误等情形将导致废标。\"\n    }\n  ],\n  \"more_requirements_possible\": true\n}\n```",
+  "parsed": {
+    "items": [
+      {
+        "category": "资格评审",
+        "requirement": "符合政府采购法及投标人须知资格要求",
+        "condition": "未通过资格审查视为未通过",
+        "materials": [
+          "相关证件影印件"
+        ],
+        "consequence": "视为未通过资格审查",
+        "pdf_pages": [
+          25
+        ],
+        "quote": "附相关证件影印件，资料不全或不合格者视为未通过资格审查。"
+      },
+      {
+        "category": "中小企业政策",
+        "requirement": "小型微型企业及监狱企业享受价格扣除",
+        "condition": "需提供相关证明文件",
+        "materials": [
+          "中小企业声明函",
+          "企业产品明细表",
+          "省级以上监狱管理局证明"
+        ],
+        "consequence": "未提供证明文件不予价格扣除优惠",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "符合要求的投标人应当提供《中小企业声明函》和《企业产品明细表》。"
+      },
+      {
+        "category": "投标文件制作",
+        "requirement": "使用指定软件制作加密电子投标文件",
+        "condition": "必须使用指定工具软件",
+        "materials": [
+          "信阳市投标文件制作工具软件"
+        ],
+        "consequence": "格式不符存在被拒绝风险",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "通过下载中心下载指定软件制作生成加密版和非未加密的电子投标文件。"
+      },
+      {
+        "category": "投标文件格式",
+        "requirement": "严格按照招标文件格式如实填写",
+        "condition": "存在漏项或缺项",
+        "materials": [],
+        "consequence": "存在投标文件被拒绝的风险",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "严格按照本项目招标文件所有格式如实填写（不涉及的内容除外），不应存在漏项或缺项。"
+      },
+      {
+        "category": "投标文件签字盖章",
+        "requirement": "由法定代表人或委托代理人签字并盖章",
+        "condition": "委托代理人需附授权委托书",
+        "materials": [
+          "法定代表人签字",
+          "单位公章",
+          "授权委托书"
+        ],
+        "consequence": "不符合签字盖章要求",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "应由投标人的法定代表人或其委托代理人签字且盖单位公章。"
+      },
+      {
+        "category": "投标有效期",
+        "requirement": "在投标有效期内不得撤销或修改投标文件",
+        "condition": "需在有效期内",
+        "materials": [],
+        "consequence": "投标文件被拒绝",
+        "pdf_pages": [
+          19
+        ],
+        "quote": "在投标人须知前附表规定的投标有效期内，投标人不得要求撤销或修改其投标文件。"
+      },
+      {
+        "category": "投标递交",
+        "requirement": "使用CA数字证书上传加密电子投标文件",
+        "condition": "必须使用投标人CA数字证书",
+        "materials": [
+          "投标人CA数字证书"
+        ],
+        "consequence": "上传不成功",
+        "pdf_pages": [
+          20
+        ],
+        "quote": "应使用投标人数字证书认证并加密上传。"
+      },
+      {
+        "category": "开标程序",
+        "requirement": "采用不见面开标方式",
+        "condition": "无需到现场参加开标会议",
+        "materials": [
+          "不见面开标大厅网址"
+        ],
+        "consequence": "无法按时解密将被退回投标文件",
+        "pdf_pages": [
+          20
+        ],
+        "quote": "本项目采用“不见面开标”交易方式，投标人无需到现场参加开标会议。"
+      },
+      {
+        "category": "评标方法",
+        "requirement": "采用综合评分法",
+        "condition": "满足实质性要求的投标文件",
+        "materials": [],
+        "consequence": "不符合评分标准",
+        "pdf_pages": [
+          27
+        ],
+        "quote": "本次评标采用综合评分法。"
+      },
+      {
+        "category": "废标条件",
+        "requirement": "存在特定情形将导致废标",
+        "condition": "出现废标条件",
+        "materials": [],
+        "consequence": "投标被否决或重新招标",
+        "pdf_pages": [
+          29
+        ],
+        "quote": "未通过资格评审、符合性评审、报价算术错误等情形将导致废标。"
+      }
+    ],
+    "more_requirements_possible": true
+  },
+  "error": null,
+  "output_tokens": 979,
+  "hit_token_limit": false,
+  "ocr_input_hashes": {
+    "henan-software_page_019.json": "0f9f8a9c86ceab06ef452dbba9caa34cb58cbd4e3cbab9e584d4da532d7aa524",
+    "henan-software_page_020.json": "ea35f03ec5b88613b3ca81261012f84976639ae9f343bb32cc457fbadce17870",
+    "henan-software_page_021.json": "96585a890c47f417b38e062d696a01ee508984193aafc86a22a037579df5ec72",
+    "henan-software_page_022.json": "06ce0bc7119fcaa69913de43aa18663a2325fb47bc7b72478bc1df6b42e55c29",
+    "henan-software_page_023.json": "11209a00d3aa1d2cc3d8d14b4d586273ee40d57dc3d83f9785fa516842371c5f",
+    "henan-software_page_024.json": "6cd2d120e83cb8c076820194add312cbb72b129aaa82714f0e031845de1f7b02",
+    "henan-software_page_025.json": "f48c9ecb7343714e3e6477986020eb231601d83514eb2a298e93d57dd3779c8e",
+    "henan-software_page_026.json": "f0f6dae5f8363e4da6e0341d98bb5fa0c50cac703096050e8bec3b74f4d917cf",
+    "henan-software_page_027.json": "720c543ab224981ae10f2500200c3026c7493660406742e16d462e52884bd32b",
+    "henan-software_page_028.json": "7a92996401c5d576513d4f62cb449e23af90da598bc27f25aeaebafefd37569a",
+    "henan-software_page_029.json": "4d810ae119144984f583fa7586b2e11e054ae81eaf4ba0ec06fc0af76d2e2d13",
+    "henan-software_page_030.json": "b29c51da3c4f980ae1de8d622019d0e335a0b7eb38cc17d43b2df398757de8cd",
+    "henan-software_page_031.json": "2db46886da5f8be2f30c75c7c7daff3a93f0788f59bb674b0f4127942b6756d0",
+    "henan-software_page_032.json": "91bfb1c82261e2f2242ba824a52c0e495626c0a71242d44669120513fc67a109",
+    "henan-software_page_033.json": "d3f8792f81eb97fe32017d68055feba2ffdcd93891d7f49875e86c529ef609da",
+    "henan-software_page_034.json": "066c028297d9cbb016f4d2d663aab5ebb7721fee896f3551927faeeae21b8351",
+    "henan-software_page_035.json": "d60b3718accbaef4ef713f9ee262602603c0553ea39f66a443509f96a0a8facc",
+    "henan-software_page_036.json": "f921814c9d38b9e909847022dcad04bb9cddd4607b357d26658f0521af2ad4c5"
+  },
+  "prompt_sha256": "767d6b69b8807fc3dca27fc9c250012f574ba9f699941d8f9c28dd500d8eed1a",
+  "status": "unreviewed_model_draft",
+  "scope": "Key business requirements only; detailed product parameters remain in OCR source; no complete-recall claim"
+}

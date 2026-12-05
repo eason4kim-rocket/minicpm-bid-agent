@@ -1,0 +1,393 @@
+{
+  "metadata": {
+    "page_index": 99
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## （二）拒绝政府采购领域商业贿赂承诺书\n\n(执行陕财办采管[2006]21号文件)\n\n为响应党中央、国务院关于治理政府采购领域商业贿赂行为的号召，我公司在此庄严承诺：\n\n1、在参与政府采购活动中遵纪守法、诚信经营、公平竞标。\n\n2、不向政府采购人、采购代理机构和政府采购评审专家进行任何形式的商业贿赂以谋取交易机会。\n\n3、不向政府采购代理机构和采购人提供虚假资质文件或采用虚假应标方式参与政府采购市场竞争并谋取中标、成交。\n\n4、不采取“围标、陪标”等商业欺诈手段获得政府采购定单。\n\n5、不采取不正当手段诋毁、排挤其他投标人。\n\n6、不在提供商品和服务时“偷梁换柱、以次充好”损害采购人的合法权益。\n\n7、不与采购人、采购代理机构政府采购评审专家或其它投标人恶意串通，进行质疑和投诉，维护政府采购市场秩序。\n\n8、尊重和接受政府采购监督管理部门的监督和政府采购代理机构招标采购要求，承担因违约行为给采购人造成的损失。\n\n9、不发生其他有悖于政府采购公开、公平、公正和诚信原则的行为。\n\n投标人全称：（公章）\n\n法定代表人或授权代表（签字）：\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          190,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            190,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          351,
+          214,
+          851,
+          249
+        ],
+        "regions": [
+          [
+            351,
+            214,
+            851,
+            249
+          ]
+        ],
+        "content": "（二）拒绝政府采购领域商业贿赂承诺书",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          367,
+          258,
+          808,
+          291
+        ],
+        "regions": [
+          [
+            367,
+            258,
+            808,
+            291
+          ]
+        ],
+        "content": "(执行陕财办采管[2006]21号文件)",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          138,
+          309,
+          1038,
+          392
+        ],
+        "regions": [
+          [
+            138,
+            309,
+            1038,
+            392
+          ]
+        ],
+        "content": "为响应党中央、国务院关于治理政府采购领域商业贿赂行为的号召，我公司在此庄严承诺：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          191,
+          409,
+          930,
+          442
+        ],
+        "regions": [
+          [
+            191,
+            409,
+            930,
+            442
+          ]
+        ],
+        "content": "1、在参与政府采购活动中遵纪守法、诚信经营、公平竞标。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          137,
+          459,
+          1052,
+          542
+        ],
+        "regions": [
+          [
+            137,
+            459,
+            1052,
+            542
+          ]
+        ],
+        "content": "2、不向政府采购人、采购代理机构和政府采购评审专家进行任何形式的商业贿赂以谋取交易机会。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          136,
+          559,
+          1053,
+          643
+        ],
+        "regions": [
+          [
+            136,
+            559,
+            1053,
+            643
+          ]
+        ],
+        "content": "3、不向政府采购代理机构和采购人提供虚假资质文件或采用虚假应标方式参与政府采购市场竞争并谋取中标、成交。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          190,
+          658,
+          957,
+          692
+        ],
+        "regions": [
+          [
+            190,
+            658,
+            957,
+            692
+          ]
+        ],
+        "content": "4、不采取“围标、陪标”等商业欺诈手段获得政府采购定单。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          190,
+          709,
+          762,
+          741
+        ],
+        "regions": [
+          [
+            190,
+            709,
+            762,
+            741
+          ]
+        ],
+        "content": "5、不采取不正当手段诋毁、排挤其他投标人。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          136,
+          759,
+          1051,
+          842
+        ],
+        "regions": [
+          [
+            136,
+            759,
+            1051,
+            842
+          ]
+        ],
+        "content": "6、不在提供商品和服务时“偷梁换柱、以次充好”损害采购人的合法权益。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          136,
+          859,
+          1050,
+          943
+        ],
+        "regions": [
+          [
+            136,
+            859,
+            1050,
+            943
+          ]
+        ],
+        "content": "7、不与采购人、采购代理机构政府采购评审专家或其它投标人恶意串通，进行质疑和投诉，维护政府采购市场秩序。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          136,
+          959,
+          1053,
+          1043
+        ],
+        "regions": [
+          [
+            136,
+            959,
+            1053,
+            1043
+          ]
+        ],
+        "content": "8、尊重和接受政府采购监督管理部门的监督和政府采购代理机构招标采购要求，承担因违约行为给采购人造成的损失。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          188,
+          1059,
+          1042,
+          1093
+        ],
+        "regions": [
+          [
+            188,
+            1059,
+            1042,
+            1093
+          ]
+        ],
+        "content": "9、不发生其他有悖于政府采购公开、公平、公正和诚信原则的行为。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          136,
+          1197,
+          411,
+          1229
+        ],
+        "regions": [
+          [
+            136,
+            1197,
+            411,
+            1229
+          ]
+        ],
+        "content": "投标人全称：（公章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          136,
+          1245,
+          550,
+          1278
+        ],
+        "regions": [
+          [
+            136,
+            1245,
+            550,
+            1278
+          ]
+        ],
+        "content": "法定代表人或授权代表（签字）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          875,
+          1346,
+          1049,
+          1379
+        ],
+        "regions": [
+          [
+            875,
+            1346,
+            1049,
+            1379
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "number",
+        "bbox": [
+          521,
+          1563,
+          669,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1563,
+            669,
+            1585
+          ]
+        ],
+        "content": "第98页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 4577,
+    "completion_tokens": 304,
+    "total_tokens": 4881
+  }
+}

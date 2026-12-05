@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "page_index": 59
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "*2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目*\n\n<table><tr><td></td><td></td><td>13、重量:≤7.6公斤</td><td rowspan=\"2\"></td></tr><tr><td>5</td><td>系统集成</td><td>1、含施工辅材、设备安装、调试等;2、设备的固定安装符合施工要求,安装美观,整体走线符合施工工艺要求;3、线材管材、设备间连接线、转接头、电源插座板等均采用经质检合格的产品;4、电源插排、吊架等辅材5、如安装位置是填充材料,须进行加固处理。</td></tr><tr><td></td><td>合计</td><td></td><td>31</td></tr></table>\n\n备注：所有★标12项技术参数不接受负偏离；▲标8项为重要技术参数需在偏离表中逐项响应，正偏离须提供佐证材料方可加分。\n\n以上参数如涉及或指定到某品牌参数的为描述性能参考，所投产品功能不低于该参数即可。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1684,
+    "image_height": 1191,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "figure_title",
+        "bbox": [
+          436,
+          86,
+          1243,
+          115
+        ],
+        "regions": [
+          [
+            436,
+            86,
+            1243,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "table",
+        "bbox": [
+          76,
+          135,
+          1608,
+          426
+        ],
+        "regions": [
+          [
+            76,
+            135,
+            1608,
+            426
+          ]
+        ],
+        "content": "<table><tr><td></td><td></td><td>13、重量:≤7.6公斤</td><td rowspan=\"2\"></td></tr><tr><td>5</td><td>系统集成</td><td>1、含施工辅材、设备安装、调试等;2、设备的固定安装符合施工要求,安装美观,整体走线符合施工工艺要求;3、线材管材、设备间连接线、转接头、电源插座板等均采用经质检合格的产品;4、电源插排、吊架等辅材5、如安装位置是填充材料,须进行加固处理。</td></tr><tr><td></td><td>合计</td><td></td><td>31</td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "vision_footnote",
+        "bbox": [
+          133,
+          433,
+          1522,
+          505
+        ],
+        "regions": [
+          [
+            133,
+            433,
+            1522,
+            505
+          ]
+        ],
+        "content": "备注：所有★标12项技术参数不接受负偏离；▲标8项为重要技术参数需在偏离表中逐项响应，正偏离须提供佐证材料方可加分。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "vision_footnote",
+        "bbox": [
+          173,
+          513,
+          1163,
+          546
+        ],
+        "regions": [
+          [
+            173,
+            513,
+            1163,
+            546
+          ]
+        ],
+        "content": "以上参数如涉及或指定到某品牌参数的为描述性能参考，所投产品功能不低于该参数即可。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "number",
+        "bbox": [
+          519,
+          1068,
+          671,
+          1091
+        ],
+        "regions": [
+          [
+            519,
+            1068,
+            671,
+            1091
+          ]
+        ],
+        "content": "第58页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2411,
+    "completion_tokens": 212,
+    "total_tokens": 2623
+  }
+}

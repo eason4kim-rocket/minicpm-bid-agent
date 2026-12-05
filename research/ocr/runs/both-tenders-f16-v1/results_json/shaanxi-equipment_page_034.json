@@ -1,0 +1,177 @@
+{
+  "image_id": "shaanxi-equipment_page_034",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_034",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 33
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        399,
+        161,
+        768,
+        199
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "第三章 评审办法及标准",
+      "raw_content": "第三章 评审办法及标准",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "paragraph_title",
+      "order": 2,
+      "bbox": [
+        193,
+        240,
+        375,
+        273
+      ],
+      "crop_filename": "002_paragraph_title.png",
+      "status": "ok",
+      "content": "一、评审办法",
+      "raw_content": "一、评审办法",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        135,
+        310,
+        1033,
+        545
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "按照《中华人民共和国政府采购法》和《中华人民共和国政府采购法实施条例》及《政府采购货物和服务招标投标管理办法》（财政部令第87号）等相关法律法规，本次评审采用综合评分法，是指投标文件满足招标文件全部实质性要求，且按照评审因素的量化指标评审得分最高的投标人为中标候选人的评标方法。",
+      "raw_content": "按照《中华人民共和国政府采购法》和《中华人民共和国政府采购法实施条例》及《政府采购货物和服务招标投标管理办法》（财政部令第87号）等相关法律法规，本次评审采用综合评分法，是指投标文件满足招标文件全部实质性要求，且按照评审因素的量化指标评审得分最高的投标人为中标候选人的评标方法。",
+      "inline_formula_mixed": false,
+      "output_token_count": 67
+    },
+    {
+      "label": "paragraph_title",
+      "order": 4,
+      "bbox": [
+        193,
+        559,
+        376,
+        593
+      ],
+      "crop_filename": "004_paragraph_title.png",
+      "status": "ok",
+      "content": "二、评标程序",
+      "raw_content": "二、评标程序",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        135,
+        609,
+        1032,
+        745
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "开标（签到、解密）后，按照资格性审查、符合性审查、综合评估打分、推荐中标候选人名单的工作程序进行评审。在上一步评审中投标人被按无效投标处理的投标人，不进入下一步的评审。",
+      "raw_content": "开标（签到、解密）后，按照资格性审查、符合性审查、综合评估打分、推荐中标候选人名单的工作程序进行评审。在上一步评审中投标人被按无效投标处理的投标人，不进入下一步的评审。",
+      "inline_formula_mixed": false,
+      "output_token_count": 49
+    },
+    {
+      "label": "paragraph_title",
+      "order": 6,
+      "bbox": [
+        522,
+        757,
+        720,
+        791
+      ],
+      "crop_filename": "006_paragraph_title.png",
+      "status": "ok",
+      "content": "（一）资格审查",
+      "raw_content": "（一）资格审查",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "paragraph_title",
+      "order": 7,
+      "bbox": [
+        138,
+        815,
+        317,
+        851
+      ],
+      "crop_filename": "007_paragraph_title.png",
+      "status": "ok",
+      "content": "资格审查标准",
+      "raw_content": "资格审查标准",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "table",
+      "order": 8,
+      "bbox": [
+        133,
+        868,
+        1058,
+        1504
+      ],
+      "crop_filename": "008_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>序号</td><td>资格审查项</td><td>通过条件</td><td>评审依据</td><td>备注</td></tr><tr><td>1</td><td>营业执照等主体资格证明文件</td><td>具有独立承担民事责任能力的法人、其他组织或自然人</td><td>企业法人应提供有效的营业执照副本及2023年企业年度报告书;其他组织应提供合法有效的登记证明文件;自然人参与的提供其身份证。(扫描件加盖企业公章)</td><td></td></tr><tr><td>2</td><td>财务状况报告</td><td>财务状况良好</td><td>提供2023年度财务审计报告(包括审计报告、资产负债表、利润表、现金流量表,成立时间至提交投标文件截止时间不足一年的可提供成立后任意时段的资产负债表)或银行出具的开标时间前三个月内资信证明。其他组织和自然人提供银行出具的开标时间前三个月内资信证明。(扫描件加盖企业公章)</td><td></td></tr><tr><td>3</td><td>设备和专业技术能力</td><td>具有履行合同所需的设备和专业技术能力</td><td>提供具有履行合同所必需的设备和专业技术能力的承诺(格式自拟)。</td><td></td></tr></table>",
+      "raw_content": "<otsl><fcel>序号<fcel>资格审查项<fcel>通过条件<fcel>评审依据<fcel>备注<nl><fcel>1<fcel>营业执照等主体资格证明文件<fcel>具有独立承担民事责任能力的法人、其他组织或自然人<fcel>企业法人应提供有效的营业执照副本及2023年企业年度报告书;其他组织应提供合法有效的登记证明文件;自然人参与的提供其身份证。(扫描件加盖企业公章)<ecel><nl><fcel>2<fcel>财务状况报告<fcel>财务状况良好<fcel>提供2023年度财务审计报告(包括审计报告、资产负债表、利润表、现金流量表,成立时间至提交投标文件截止时间不足一年的可提供成立后任意时段的资产负债表)或银行出具的开标时间前三个月内资信证明。其他组织和自然人提供银行出具的开标时间前三个月内资信证明。(扫描件加盖企业公章)<ecel><nl><fcel>3<fcel>设备和专业技术能力<fcel>具有履行合同所需的设备和专业技术能力<fcel>提供具有履行合同所必需的设备和专业技术能力的承诺(格式自拟)。<ecel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 195
+    },
+    {
+      "label": "number",
+      "order": 9,
+      "bbox": [
+        520,
+        1563,
+        670,
+        1585
+      ],
+      "crop_filename": "009_number.png",
+      "status": "ok",
+      "content": "第32页 共113页",
+      "raw_content": "第32页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "## 第三章 评审办法及标准\n\n## 一、评审办法\n\n按照《中华人民共和国政府采购法》和《中华人民共和国政府采购法实施条例》及《政府采购货物和服务招标投标管理办法》（财政部令第87号）等相关法律法规，本次评审采用综合评分法，是指投标文件满足招标文件全部实质性要求，且按照评审因素的量化指标评审得分最高的投标人为中标候选人的评标方法。\n\n## 二、评标程序\n\n开标（签到、解密）后，按照资格性审查、符合性审查、综合评估打分、推荐中标候选人名单的工作程序进行评审。在上一步评审中投标人被按无效投标处理的投标人，不进入下一步的评审。\n\n## （一）资格审查\n\n## 资格审查标准\n\n<table><tr><td>序号</td><td>资格审查项</td><td>通过条件</td><td>评审依据</td><td>备注</td></tr><tr><td>1</td><td>营业执照等主体资格证明文件</td><td>具有独立承担民事责任能力的法人、其他组织或自然人</td><td>企业法人应提供有效的营业执照副本及2023年企业年度报告书;其他组织应提供合法有效的登记证明文件;自然人参与的提供其身份证。(扫描件加盖企业公章)</td><td></td></tr><tr><td>2</td><td>财务状况报告</td><td>财务状况良好</td><td>提供2023年度财务审计报告(包括审计报告、资产负债表、利润表、现金流量表,成立时间至提交投标文件截止时间不足一年的可提供成立后任意时段的资产负债表)或银行出具的开标时间前三个月内资信证明。其他组织和自然人提供银行出具的开标时间前三个月内资信证明。(扫描件加盖企业公章)</td><td></td></tr><tr><td>3</td><td>设备和专业技术能力</td><td>具有履行合同所需的设备和专业技术能力</td><td>提供具有履行合同所必需的设备和专业技术能力的承诺(格式自拟)。</td><td></td></tr></table>",
+  "result_stage": "infer_final"
+}

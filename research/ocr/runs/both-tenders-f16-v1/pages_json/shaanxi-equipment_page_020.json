@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "page_index": 19
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "同时提供【“信用中国”网站(www.creditchina.gov.cn)】、【“中国政府采购网”(www.ccgp.gov.cn)】查询的相关信用记录的企业信用报告或完整截图加盖公章（查询时段为本项目招标公告发布之日起至提交投标文件截止之日至）。\n\n## (7) 身份证明文件；\n\n法定代表人参加投标的，须提供本人身份证扫描件加盖公章；法定代表人授权他人参加投标的，被授权人必须在投标人提供的社保机构出具的社保缴纳名单中，并提供法定代表人授权委托书（格式见资格响应文件附件一）；自然人参加投标的，提供身份证扫描件。\n\n## (8) 信用承诺书；\n\n投标人应在“信用中国（陕西榆林）”（网址：https://credit.yl.gov.cn/）网站进行注册、登录，自主上报《榆林市政府采购供应商信用承诺书》（格式见附件四），提供信用承诺书及网上上报截图。\n\n(9) 投标人企业关系关联承诺书；（格式见资格响应文件附件三）\n\n（10）邮寄纸质版响应文件回执单（邮件寄出证明材料）扫描件加盖企业公章\n\n备注：《法定代表人授权委托书》、《投标人书面声明函》、《投标人企业关系关联承诺书》、《榆林市政府采购供应商信用承诺书》格式见资格响应文件附件。以上资格响应文件需逐页电子签章。\n\n## 4.2.3 商务及技术响应文件内容包括\n\n1、投标函\n\n2、开标一览表\n\n分项报价表\n\n3、技术指标偏离表\n\n4、投标人承诺书\n\n5、商务及合同主要条款响应\n\n6、供货服务方案\n\n7、投标人完成的类似项目情况表\n\n8、投标人认为有利于中标的其他情况说明\n\n9、供应商性质及其概况"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          116
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            116
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          135,
+          151,
+          1052,
+          305
+        ],
+        "regions": [
+          [
+            135,
+            151,
+            1052,
+            305
+          ]
+        ],
+        "content": "同时提供【“信用中国”网站(www.creditchina.gov.cn)】、【“中国政府采购网”(www.ccgp.gov.cn)】查询的相关信用记录的企业信用报告或完整截图加盖公章（查询时段为本项目招标公告发布之日起至提交投标文件截止之日至）。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "paragraph_title",
+        "bbox": [
+          206,
+          312,
+          455,
+          345
+        ],
+        "regions": [
+          [
+            206,
+            312,
+            455,
+            345
+          ]
+        ],
+        "content": "(7) 身份证明文件；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          135,
+          360,
+          1052,
+          544
+        ],
+        "regions": [
+          [
+            135,
+            360,
+            1052,
+            544
+          ]
+        ],
+        "content": "法定代表人参加投标的，须提供本人身份证扫描件加盖公章；法定代表人授权他人参加投标的，被授权人必须在投标人提供的社保机构出具的社保缴纳名单中，并提供法定代表人授权委托书（格式见资格响应文件附件一）；自然人参加投标的，提供身份证扫描件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "paragraph_title",
+        "bbox": [
+          208,
+          552,
+          427,
+          584
+        ],
+        "regions": [
+          [
+            208,
+            552,
+            427,
+            584
+          ]
+        ],
+        "content": "(8) 信用承诺书；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          136,
+          592,
+          1051,
+          705
+        ],
+        "regions": [
+          [
+            136,
+            592,
+            1051,
+            705
+          ]
+        ],
+        "content": "投标人应在“信用中国（陕西榆林）”（网址：https://credit.yl.gov.cn/）网站进行注册、登录，自主上报《榆林市政府采购供应商信用承诺书》（格式见附件四），提供信用承诺书及网上上报截图。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          206,
+          711,
+          1024,
+          745
+        ],
+        "regions": [
+          [
+            206,
+            711,
+            1024,
+            745
+          ]
+        ],
+        "content": "(9) 投标人企业关系关联承诺书；（格式见资格响应文件附件三）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          134,
+          752,
+          1052,
+          826
+        ],
+        "regions": [
+          [
+            134,
+            752,
+            1052,
+            826
+          ]
+        ],
+        "content": "（10）邮寄纸质版响应文件回执单（邮件寄出证明材料）扫描件加盖企业公章",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          134,
+          840,
+          1052,
+          974
+        ],
+        "regions": [
+          [
+            134,
+            840,
+            1052,
+            974
+          ]
+        ],
+        "content": "备注：《法定代表人授权委托书》、《投标人书面声明函》、《投标人企业关系关联承诺书》、《榆林市政府采购供应商信用承诺书》格式见资格响应文件附件。以上资格响应文件需逐页电子签章。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "paragraph_title",
+        "bbox": [
+          191,
+          989,
+          638,
+          1024
+        ],
+        "regions": [
+          [
+            191,
+            989,
+            638,
+            1024
+          ]
+        ],
+        "content": "4.2.3 商务及技术响应文件内容包括",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          193,
+          1040,
+          328,
+          1074
+        ],
+        "regions": [
+          [
+            193,
+            1040,
+            328,
+            1074
+          ]
+        ],
+        "content": "1、投标函",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          190,
+          1092,
+          723,
+          1509
+        ],
+        "regions": [
+          [
+            190,
+            1092,
+            723,
+            1509
+          ]
+        ],
+        "content": "2、开标一览表\n\n分项报价表\n\n3、技术指标偏离表\n\n4、投标人承诺书\n\n5、商务及合同主要条款响应\n\n6、供货服务方案\n\n7、投标人完成的类似项目情况表\n\n8、投标人认为有利于中标的其他情况说明\n\n9、供应商性质及其概况",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          669,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            669,
+            1585
+          ]
+        ],
+        "content": "第18页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 4089,
+    "completion_tokens": 392,
+    "total_tokens": 4481
+  }
+}

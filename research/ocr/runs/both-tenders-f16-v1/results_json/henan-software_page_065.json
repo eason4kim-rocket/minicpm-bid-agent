@@ -1,0 +1,49 @@
+{
+  "image_id": "henan-software_page_065",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_065",
+    "original_stem": "henan-software",
+    "page_index": 64
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        427,
+        182,
+        760,
+        211
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "2、供应商认为需要的其他资料",
+      "raw_content": "2、供应商认为需要的其他资料",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "number",
+      "order": 1,
+      "bbox": [
+        602,
+        1566,
+        624,
+        1583
+      ],
+      "crop_filename": "001_number.png",
+      "status": "ok",
+      "content": "65",
+      "raw_content": "65",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 2、供应商认为需要的其他资料",
+  "result_stage": "infer_final"
+}

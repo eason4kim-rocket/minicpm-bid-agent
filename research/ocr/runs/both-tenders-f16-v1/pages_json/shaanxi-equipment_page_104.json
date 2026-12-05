@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "page_index": 103
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 六、供货服务方案\n\n按照第三章第（三）项《综合评估打分》评审条款的要求，结合第四章《招标内容及采购要求》、第五章《商务响应及合同主要条款》编制，编制内容应全面、完整。（格式自拟）包括但不限于\n\n1、质量保证\n\n2、供货实施方案\n\n3、培训及售后服务等内容\n\n投标人全称：（公章）\n\n法定代表人或授权代表（签字）：\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          459,
+          239,
+          730,
+          276
+        ],
+        "regions": [
+          [
+            459,
+            239,
+            730,
+            276
+          ]
+        ],
+        "content": "六、供货服务方案",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          136,
+          310,
+          1039,
+          444
+        ],
+        "regions": [
+          [
+            136,
+            310,
+            1039,
+            444
+          ]
+        ],
+        "content": "按照第三章第（三）项《综合评估打分》评审条款的要求，结合第四章《招标内容及采购要求》、第五章《商务响应及合同主要条款》编制，编制内容应全面、完整。（格式自拟）包括但不限于",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          193,
+          460,
+          357,
+          491
+        ],
+        "regions": [
+          [
+            193,
+            460,
+            357,
+            491
+          ]
+        ],
+        "content": "1、质量保证",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          192,
+          510,
+          412,
+          542
+        ],
+        "regions": [
+          [
+            192,
+            510,
+            412,
+            542
+          ]
+        ],
+        "content": "2、供货实施方案",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          191,
+          559,
+          523,
+          592
+        ],
+        "regions": [
+          [
+            191,
+            559,
+            523,
+            592
+          ]
+        ],
+        "content": "3、培训及售后服务等内容",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          136,
+          1249,
+          411,
+          1282
+        ],
+        "regions": [
+          [
+            136,
+            1249,
+            411,
+            1282
+          ]
+        ],
+        "content": "投标人全称：（公章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          137,
+          1298,
+          549,
+          1331
+        ],
+        "regions": [
+          [
+            137,
+            1298,
+            549,
+            1331
+          ]
+        ],
+        "content": "法定代表人或授权代表（签字）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          875,
+          1399,
+          1048,
+          1432
+        ],
+        "regions": [
+          [
+            875,
+            1399,
+            1048,
+            1432
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          679,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            679,
+            1585
+          ]
+        ],
+        "content": "第102页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2729,
+    "completion_tokens": 130,
+    "total_tokens": 2859
+  }
+}

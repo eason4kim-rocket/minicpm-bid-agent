@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"items\": [\n        {\n            \"requirement\": \"社保缴纳\",\n            \"condition\": \"依法缴纳社保记录\",\n            \"materials\": [\n                \"2024 年 5、6、7 月内至少 1 个月的社会保障资金缴费证明材料\",\n                \"扫描件 加盖企业公章\"\n            ],\n            \"consequence\": \"依法不需要缴纳社保资金的单位应提供相关证明材料\",\n            \"quote\": \"依法不需要缴纳社会保障资金的单位应提供相关证明材料。\",\n            \"pdf_page\": 33\n        },\n        {\n            \"requirement\": \"税收缴纳\",\n            \"condition\": \"依法缴纳税收记录\",\n            \"materials\": [\n                \"2024 年 1-6 月内至少 1 个季度的纳税证明或完税证明\",\n                \"代收机构或税务机关的公章或业务专用章\"\n            ],\n            \"consequence\": \"依法免税的供应商应提供相关文件证明材料\",\n            \"quote\": \"依法免税的供应商应提供相关文件证明材料。\",\n            \"pdf_page\": 33\n        },\n        {\n            \"requirement\": \"信用记录\",\n            \"condition\": \"商业信誉良好\",\n            \"materials\": [\n                \"参加本次政府采购活动前 3 年内在经营活动中没有重大违纪\",\n                \"未被列入失信被执行人和重大税收违法案件当事人名单\",\n                \"《投标人书面声明函》\",\n                \"“信用中国”网站、《中国政府采购网》查询的相关信用记录\",\n                \"中国裁判文书网近三年内没有行贿犯罪行为网站截图\",\n                \"扫描件 加盖企业公章\"\n            ],\n            \"consequence\": \"不满足后果\",\n            \"quote\": \"同时提供【‘信用中国’网站、‘中国政府采购网’查询的相关信用记录的企业信用报告或完整截图加盖公章；投标人、法定代表人在中国裁判文书网近三年内没有行贿犯罪行为网站截图。\",\n            \"pdf_page\": 35\n        }\n    ]\n}"
+      }
+    }
+  ],
+  "created": 1793861604,
+  "model": "MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+  "system_fingerprint": "b8500-342d6125b",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 438,
+    "prompt_tokens": 644,
+    "total_tokens": 1082,
+    "prompt_tokens_details": {
+      "cached_tokens": 56
+    }
+  },
+  "id": "chatcmpl-qeIEE3gSmh3ROXaDY6VHITCaS5nsllJV",
+  "timings": {
+    "cache_n": 56,
+    "prompt_n": 588,
+    "prompt_ms": 322.554,
+    "prompt_per_token_ms": 0.5485612244897958,
+    "prompt_per_second": 1822.9505757175543,
+    "predicted_n": 438,
+    "predicted_ms": 5269.008,
+    "predicted_per_token_ms": 12.029698630136986,
+    "predicted_per_second": 83.12760200781628
+  }
+}

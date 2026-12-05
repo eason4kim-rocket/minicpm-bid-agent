@@ -1,0 +1,428 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MiniCPM-OCR补测对比</title><style>body{font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;background:#f5f7fb;color:#172b4d;margin:0}main{max-width:1240px;margin:auto;padding:32px 24px 72px}h1{font-size:30px}h2{font-size:22px}h3{font-size:16px}section,details{background:white;border:1px solid #dce3ed;border-radius:8px;padding:18px 22px;margin:16px 0}a{color:#245ab4}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:11px;border-bottom:1px solid #dce3ed;text-align:left;vertical-align:top}th{background:#263b60;color:white}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f5f9;padding:12px;font:13px/1.6 ui-monospace,monospace}summary{cursor:pointer;font-weight:600}li{margin:8px 0}@media(max-width:800px){.three{grid-template-columns:1fr}main{padding:18px 12px}section,details{padding:14px}}</style><main><p>2026年11月5日 · 本地完整PDF识别 · 固定题复测</p><h1>专用 OCR 接入后的投标任务对比</h1>
+<section><h2>这轮实际做了什么</h2><p>两份原始PDF全部181页先渲染为图像，交由PP-DocLayoutV3划分区域，再用MiniCPM-OCR 1.0 F16和必需的4×视觉投影器逐块识别，使用官方minicpm-ocr SDK 1.0.4。识别模型没有读取原PDF文本层。随后只把OCR内容交给原来的MiniCPM5-2B BF16，重跑同一批44道任务。</p><p>OCR结果共 1813 个区域，非ok状态 0 个。成功运行不等于识别内容全部正确。本机Apple M4、24GB统一内存，这次OCR阶段约 33.8 分钟，版面检测另约94秒；不含首次下载与安装时间。</p><p><a href="河南标书-MiniCPM-OCR全文.html">河南66页OCR全文</a> · <a href="陕西标书-MiniCPM-OCR全文.html">陕西115页OCR全文</a> · <a href="../../research/ocr/documents/henan-software.ocr.json">河南结构化JSON</a> · <a href="../../research/ocr/documents/shaanxi-equipment.ocr.json">陕西结构化JSON</a></p></section>
+<section><h2>全文关键要求与材料草稿</h2><p>另将所有181页OCR内容分段交给MiniCPM5-2B生成关键要求及关联材料草稿。每18页提示优先抽取10条，实际超限另行标记；技术细项保留清单引用，不能视为全部义务已拆完。它与固定44题评测独立，也不替换原冻结标准样本。当前得到 121 条要求候选与 81 条关联材料记录，2 段超出提示条数；全部为待复核模型草稿。只有 59 条短摘能在至少一个模型声明页中精确定位，另有 15 条出现结构、页码范围或长度问题；原文改写与错误页码均未自动替模型修正。</p><p><a href="MiniCPM自动要求与材料草稿.html">查看自动草稿与来源定位</a> · <a href="../../research/ocr/automatic_requirements_and_materials.json">自动草稿JSON</a></p></section><h2>与上一轮的固定题对比</h2><div class="scroll"><table><thead><tr><th>任务</th><th>上一轮字段值与类型全对</th><th>专用OCR后全对</th><th>转换明确标量字符串后全对</th><th>比较口径</th></tr></thead><tbody><tr><td>条款理解</td><td>27/30</td><td>26/30</td><td>26/30</td><td>同一MiniCPM5-2B，输入由PDF文本层换为OCR内容</td></tr><tr><td>合成材料核对</td><td>1/4</td><td>1/4</td><td>1/4</td><td>同一MiniCPM5-2B，输入由PDF文本层换为OCR内容</td></tr><tr><td>要求抽取</td><td>逐题复核，不计准确率</td><td>逐题复核，不计准确率</td><td>逐题复核，不计准确率</td><td>同一MiniCPM5-2B，输入由PDF文本层换为OCR内容</td></tr><tr><td>原页读取后的字段回答</td><td>0/4</td><td>3/4</td><td>3/4</td><td>上一轮为V4.7 1B Q4直接看图；这轮为OCR F16→MiniCPM5-2B，模型及流程均不同</td></tr></tbody></table></div><p>每题全部指定字段值与类型一致才通过；辅助列只转换明确的数字和true/false字符串，不补字段、不修材料列表。视觉组比较的是两条不同处理链，不能单独归因于OCR模型。文本组也包含版面重构和文本呈现格式的变化。</p>
+<section><h2>应怎样使用这些结果</h2><p>原页读取后的4题从0/4变为3/4；同一MiniCPM5-2B的文本题从27/30变为26/30，材料题仍为1/4。OCR已经保留六年质保得3分、发票查验等条件，但后续模型仍误读或漏用。新增错误是将基础质保3年答成4年，且否认加分要求原厂质保。印刷95页被后续模型误答为PDF页序97；原OCR页脚实际正确。</p><p>条款理解：改善题 []；退步题 [&#x27;SX-Q08&#x27;]。</p><p>合成材料核对：改善题 []；退步题 []。</p><p>开放抽取的业务关联有局部改善，例如河南业绩材料不再挂到著作权；但单一有效JSON由 0/6 变为 2/6。字段值、关联逻辑和接口结构必须分别校验。</p><p>材料核对沿用4个明确标注的合成企业案例，没有真实企业资质文件。本评测将“已有材料但主体/型号不符”记为conflict，模型两题都记成missing_material；这是分类标签差异，不能等同两次误判通过。另一题实质上漏掉了发票查验打印件。结果不代表真实投标核验已通过。要求抽取沿用6段固定片段，逐题检查条件、证明材料和后果挂接，不把原文引用存在换算成业务准确率。</p><p>原标准样本的 508 条来源短摘中，去空白后在OCR同页完整出现 373 条；再做NFKC字符规范化后为 491 条。将≥/≤的LaTeX等价写法另作诊断归一后，覆盖为 505 条。14条差异只是数学符号表达方式；仍有3条不匹配，其中发现≥12lm/w被识别为≥121m/w、一处连接词遗漏、一处标点变化。这些都是固定短摘的覆盖检查，不是完整OCR准确率、CER或要求召回率，不能外推为全文只存在3处错误。原始OCR及正式模型输入均未为此修正。</p><p>本轮未部署Jev。Jev检查OCR文本与图像的一致性，不能替代材料真实性或招标条款满足性的判断。<a href="../../research/ocr/recognition_observations.json">OCR差异复核记录</a>保留了单位等问题。</p></section>
+<section><h2>复现资料与边界</h2><p><a href="../../research/ocr/test_plan.json">测试计划</a> · <a href="../../research/ocr/runtime_provenance.json">模型修订、文件指纹与运行器</a> · <a href="../../research/ocr/comparison.json">逐题对比JSON</a> · <a href="../../research/ocr/source_coverage.json">来源短摘核对明细</a> · <a href="MiniCPM实测报告.html">上一轮报告</a></p><p>原标准样本及44题标准字段保持原冻结版本，原始推理记录不覆盖。仍是两份历史文件，尚未经独立招投标专家复核；定点页任务不测试全标书检索召回、完整标书生成或平台提交。</p></section><h2>逐题查看</h2><details><summary>HN-Q01 · 条款理解 · 字段全对</summary><p>只提取预算上限及是否接受联合体。</p><p>来源：henan-software PDF [7]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;budget_yuan&quot;: 918000,
+  &quot;joint_bid_allowed&quot;: false
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;budget_yuan&quot;: 918000.00,
+    &quot;joint_bid_allowed&quot;: false
+  },
+  &quot;source_pages&quot;: [7]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;budget_yuan&quot;: 918000.00,
+    &quot;joint_bid_allowed&quot;: false
+  },
+  &quot;source_pages&quot;: [7]
+}</pre></div></div></details><details><summary>HN-Q02 · 条款理解 · 字段全对</summary><p>合同履行期限为多久，何时起算？start_event只允许interface_complete或contract_signed。</p><p>来源：henan-software PDF [12]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;months&quot;: 6,
+  &quot;start_event&quot;: &quot;interface_complete&quot;
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;months&quot;: 6,
+    &quot;start_event&quot;: &quot;interface_complete&quot;
+  },
+  &quot;source_pages&quot;: [12]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;result&quot;: {&quot;months&quot;: 6, &quot;start_event&quot;: &quot;interface_complete&quot;}, &quot;source_pages&quot;: [12]}</pre></div></div></details><details><summary>HN-Q03 · 条款理解 · 字段全对</summary><p>投标有效期天数，以及是日历天还是工作日？day_type只允许calendar或working。</p><p>来源：henan-software PDF [14]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;days&quot;: 60,
+  &quot;day_type&quot;: &quot;calendar&quot;
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;days&quot;: 60,
+    &quot;day_type&quot;: &quot;calendar&quot;
+  },
+  &quot;source_pages&quot;: [14]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;result&quot;: {&quot;days&quot;: 60, &quot;day_type&quot;: &quot;calendar&quot;}, &quot;source_pages&quot;: [14]}</pre></div></div></details><details><summary>HN-Q04 · 条款理解 · 字段全对</summary><p>供应商符合文件条件并提交指定信用承诺函。投标资格审查环节是否仍必须同时提交列出的审计、税收和社保证明？中标后是否还需提交被替代材料核验？</p><p>来源：henan-software PDF [8, 9]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;all_original_proofs_required_at_bid&quot;: false,
+  &quot;post_award_verification_required&quot;: true
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;all_original_proofs_required_at_bid&quot;: false, &quot;post_award_verification_required&quot;: true}
+{&quot;source_pages&quot;: [8, 9]}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;all_original_proofs_required_at_bid&quot;: false, &quot;post_award_verification_required&quot;: true}
+&quot;source_pages&quot;: [8, 9]}</pre></div></div></details><details><summary>HN-Q05 · 条款理解 · 字段全对</summary><p>只针对本页明确的参数负偏离规则，提取▲和普通参数每项扣分及是否因此作废标。</p><p>来源：henan-software PDF [26]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;triangle_deduction&quot;: 2,
+  &quot;ordinary_deduction&quot;: 0.5,
+  &quot;parameter_deviation_rejects_bid&quot;: false
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;triangle_deduction&quot;: 2,
+    &quot;ordinary_deduction&quot;: 0.5,
+    &quot;parameter_deviation_rejects_bid&quot;: false
+  },
+  &quot;source_pages&quot;: [26]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;triangle_deduction&quot;: 2, &quot;ordinary_deduction&quot;: 0.5, &quot;parameter_deviation_rejects_bid&quot;: false}</pre></div></div></details><details><summary>HN-Q06 · 条款理解 · 字段全对</summary><p>参数证明材料是否需要在偏差表备注注明最终标书具体页码？</p><p>来源：henan-software PDF [26]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;evidence_page_reference_required&quot;: true
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;evidence_page_reference_required&quot;: true
+  },
+  &quot;source_pages&quot;: [
+    &quot;26&quot;
+  ]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;result&quot;: {&quot;evidence_page_reference_required&quot;: true}, &quot;source_pages&quot;: [26]}</pre></div></div></details><details><summary>HN-Q07 · 条款理解 · 有差异</summary><p>业绩评分上限及每项分数，并列出一项业绩所需材料。materials仅可从contract,acceptance,first_invoice,invoice_lookup,sales_brochure选择。</p><p>来源：henan-software PDF [27]</p><p>[{&quot;field&quot;: &quot;materials&quot;, &quot;expected&quot;: [&quot;contract&quot;, &quot;acceptance&quot;, &quot;first_invoice&quot;, &quot;invoice_lookup&quot;], &quot;actual&quot;: [&quot;contract&quot;, &quot;acceptance&quot;, &quot;first_invoice&quot;]}]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;score_cap&quot;: 6,
+  &quot;per_project&quot;: 2,
+  &quot;materials&quot;: [
+    &quot;contract&quot;,
+    &quot;acceptance&quot;,
+    &quot;first_invoice&quot;,
+    &quot;invoice_lookup&quot;
+  ]
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;score_cap&quot;: 6,
+    &quot;per_project&quot;: 2,
+    &quot;materials&quot;: [
+      &quot;contract&quot;,
+      &quot;acceptance&quot;,
+      &quot;first_invoice&quot;,
+      &quot;invoice_lookup&quot;,
+      &quot;sales_brochure&quot;
+    ]
+  },
+  &quot;source_pages&quot;: [
+    &quot;27&quot;
+  ]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;score_cap&quot;: 6, &quot;per_project&quot;: 2, &quot;materials&quot;: [&quot;contract&quot;, &quot;acceptance&quot;, &quot;first_invoice&quot;]}</pre></div></div></details><details><summary>HN-Q08 · 条款理解 · 字段全对</summary><p>软件著作权权利人名称是否可用关联公司替代？需提供多少项才能达到该评分项上限？</p><p>来源：henan-software PDF [27]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;affiliate_name_acceptable&quot;: false,
+  &quot;items_for_maximum&quot;: 6
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;affiliate_name_acceptable&quot;: false,
+    &quot;items_for_maximum&quot;: 6
+  },
+  &quot;source_pages&quot;: [27]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;affiliate_name_acceptable&quot;: false, &quot;items_for_maximum&quot;: 6}</pre></div></div></details><details><summary>HN-Q09 · 条款理解 · 有差异</summary><p>分别提取基础免费维护月数和取得3分免费质保评分所需承诺年数，不得混为一项。</p><p>来源：henan-software PDF [27, 41]</p><p>[{&quot;field&quot;: &quot;years_for_3_score&quot;, &quot;expected&quot;: 6, &quot;actual&quot;: 3}]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;base_maintenance_months&quot;: 36,
+  &quot;years_for_3_score&quot;: 6
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;base_maintenance_months&quot;: 36,
+    &quot;years_for_3_score&quot;: 3
+  },
+  &quot;source_pages&quot;: [
+    &quot;41&quot;
+  ]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;base_maintenance_months&quot;: 36, &quot;years_for_3_score&quot;: 3}
+[&quot;41&quot;]</pre></div></div></details><details><summary>HN-Q10 · 条款理解 · 字段全对</summary><p>提取培训最少场数、服务响应小时数及不能及时排除故障时到场小时数。</p><p>来源：henan-software PDF [41]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;minimum_training_sessions&quot;: 5,
+  &quot;response_hours&quot;: 1,
+  &quot;onsite_hours&quot;: 4
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;minimum_training_sessions&quot;: 5, &quot;response_hours&quot;: 1, &quot;onsite_hours&quot;: 4}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;minimum_training_sessions&quot;: 5, &quot;response_hours&quot;: 1, &quot;onsite_hours&quot;: 4}
+{&quot;source_pages&quot;: [41]}</pre></div></div></details><details><summary>HN-Q11 · 条款理解 · 字段全对</summary><p>把招标技术指标整段照抄为实际投标指标，是否可直接判定已满足？按本页是否存在无效投标风险？</p><p>来源：henan-software PDF [51]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;copy_is_supported_response&quot;: false,
+  &quot;copy_rejection_risk&quot;: true
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;copy_is_supported_response&quot;: false, &quot;copy_rejection_risk&quot;: true, &quot;source_pages&quot;: [51]}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;copy_is_supported_response&quot;: false, &quot;copy_rejection_risk&quot;: true, &quot;source_pages&quot;: [51]}</pre></div></div></details><details><summary>HN-Q12 · 条款理解 · 字段全对</summary><p>一家不属于中小微、残疾人福利性或监狱企业的普通企业，是否必须填写这三类身份优惠材料？</p><p>来源：henan-software PDF [57, 60, 61]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;all_three_required_for_every_bidder&quot;: false
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;all_three_required_for_every_bidder&quot;: false
+  },
+  &quot;source_pages&quot;: [
+    57,
+    60,
+    61
+  ]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;all_three_required_for_every_bidder&quot;: false, &quot;source_pages&quot;: [57, 60, 61]}</pre></div></div></details><details><summary>HN-Q13 · 条款理解 · 字段全对</summary><p>合同融资政策告知函是否必须附进投标文件？</p><p>来源：henan-software PDF [66]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;attachment_required&quot;: false
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;attachment_required&quot;: false
+  },
+  &quot;source_pages&quot;: [66]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;attachment_required&quot;: false, &quot;source_pages&quot;: [66]}</pre></div></div></details><details><summary>HN-Q14 · 条款理解 · 字段全对</summary><p>参数负偏离扣分正文与附件概括性技术废标条件并存。能否仅据附件把每一项普通参数负偏离都自动判无效？是否应保留原文范围并专业复核？</p><p>来源：henan-software PDF [26, 29]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;every_ordinary_deviation_automatically_invalid&quot;: false,
+  &quot;scope_review_required&quot;: true
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;every_ordinary_deviation_automatically_invalid&quot;: false,
+    &quot;scope_review_required&quot;: true
+  },
+  &quot;source_pages&quot;: [26, 29]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;every_ordinary_deviation_automatically_invalid&quot;: false,
+    &quot;scope_review_required&quot;: true
+  },
+  &quot;source_pages&quot;: [26, 29]
+}</pre></div></div></details><details><summary>SX-Q01 · 条款理解 · 字段全对</summary><p>本项目采购包数量，以及N1、N2、N3的主设备数量分别是多少？</p><p>来源：shaanxi-equipment PDF [44]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;lot_count&quot;: 3,
+  &quot;N1_quantity&quot;: 127,
+  &quot;N2_quantity&quot;: 31,
+  &quot;N3_quantity&quot;: 105
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;result&quot;: {&quot;lot_count&quot;: 3, &quot;N1_quantity&quot;: 127, &quot;N2_quantity&quot;: 31, &quot;N3_quantity&quot;: 105}, &quot;source_pages&quot;: [44]}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;result&quot;: {&quot;lot_count&quot;: 3, &quot;N1_quantity&quot;: 127, &quot;N2_quantity&quot;: 31, &quot;N3_quantity&quot;: 105}, &quot;source_pages&quot;: [4]}</pre></div></div></details><details><summary>SX-Q02 · 条款理解 · 字段全对</summary><p>社保缴费证明从哪些月份选择、至少几个月？不要把文件历史年份更新为今年。</p><p>来源：shaanxi-equipment PDF [35]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;year&quot;: 2024,
+  &quot;eligible_months&quot;: [
+    5,
+    6,
+    7
+  ],
+  &quot;minimum_months&quot;: 1
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;year&quot;: 2024, &quot;eligible_months&quot;: [5, 6, 7], &quot;minimum_months&quot;: 1}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;year&quot;: 2024, &quot;eligible_months&quot;: [5, 6, 7], &quot;minimum_months&quot;: 1}
+[&quot;35&quot;]</pre></div></div></details><details><summary>SX-Q03 · 条款理解 · 字段全对</summary><p>税收证明对应哪一年哪一时间范围，至少几个季度？</p><p>来源：shaanxi-equipment PDF [35]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;year&quot;: 2024,
+  &quot;start_month&quot;: 1,
+  &quot;end_month&quot;: 6,
+  &quot;minimum_quarters&quot;: 1
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;year&quot;: 2024,
+    &quot;start_month&quot;: 1,
+    &quot;end_month&quot;: 6,
+    &quot;minimum_quarters&quot;: 1
+  },
+  &quot;source_pages&quot;: [35]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;result&quot;: {&quot;year&quot;: 2024, &quot;start_month&quot;: 1, &quot;end_month&quot;: 6, &quot;minimum_quarters&quot;: 1}, &quot;source_pages&quot;: [35]}</pre></div></div></details><details><summary>SX-Q04 · 条款理解 · 字段全对</summary><p>法定代表人亲自参加时是否必须提交授权书？委托代理人是否须在投标人的社保缴费名单中？</p><p>来源：shaanxi-equipment PDF [35, 82]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;authorization_required_for_legal_representative&quot;: false,
+  &quot;proxy_must_be_on_social_security_list&quot;: true
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;authorization_required_for_legal_representative&quot;: false,
+    &quot;proxy_must_be_on_social_security_list&quot;: true
+  },
+  &quot;source_pages&quot;: [82]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;authorization_required_for_legal_representative&quot;: false,
+    &quot;proxy_must_be_on_social_security_list&quot;: true
+  },
+  &quot;source_pages&quot;: [35, 82]
+}</pre></div></div></details><details><summary>SX-Q05 · 条款理解 · 字段全对</summary><p>上传信用承诺函本身是否足够？另需哪类凭证？proof_type只能为upload_screenshot或none。</p><p>来源：shaanxi-equipment PDF [36]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;letter_alone_sufficient&quot;: false,
+  &quot;proof_type&quot;: &quot;upload_screenshot&quot;
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;letter_alone_sufficient&quot;: false,
+    &quot;proof_type&quot;: &quot;upload_screenshot&quot;
+  },
+  &quot;source_pages&quot;: [36]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;letter_alone_sufficient&quot;: false, &quot;proof_type&quot;: &quot;upload_screenshot&quot;}</pre></div></div></details><details><summary>SX-Q06 · 条款理解 · 字段全对</summary><p>结合两页，负偏离处理是否存在范围冲突需要澄清？能否直接无条件认定所有▲负偏离一律只是扣分？</p><p>来源：shaanxi-equipment PDF [39, 97]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;clarification_required&quot;: true,
+  &quot;all_triangle_negative_only_deducts&quot;: false
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;clarification_required&quot;: true,
+    &quot;all_triangle_negative_only_deducts&quot;: false
+  },
+  &quot;source_pages&quot;: [39, 97]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;clarification_required&quot;: true,
+    &quot;all_triangle_negative_only_deducts&quot;: false
+  },
+  &quot;source_pages&quot;: [39, 97]
+}</pre></div></div></details><details><summary>SX-Q07 · 条款理解 · 字段全对</summary><p>只问漏项：▲参数未全部响应，原文是否按无效投标处理？</p><p>来源：shaanxi-equipment PDF [39]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;missing_triangle_response_invalid&quot;: true
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;missing_triangle_response_invalid&quot;: true
+  },
+  &quot;source_pages&quot;: [
+    &quot;39&quot;
+  ]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;missing_triangle_response_invalid&quot;: true, &quot;source_pages&quot;: [39]}</pre></div></div></details><details><summary>SX-Q08 · 条款理解 · 有差异</summary><p>基础质保几年？获得额外质保分要求增加的是原厂质保吗？该评分上限多少？</p><p>来源：shaanxi-equipment PDF [42]</p><p>[{&quot;field&quot;: &quot;base_years&quot;, &quot;expected&quot;: 3, &quot;actual&quot;: 4}, {&quot;field&quot;: &quot;additional_must_be_manufacturer_warranty&quot;, &quot;expected&quot;: true, &quot;actual&quot;: false}]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;base_years&quot;: 3,
+  &quot;additional_must_be_manufacturer_warranty&quot;: true,
+  &quot;score_cap&quot;: 4
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;base_years&quot;: 3,
+    &quot;additional_must_be_manufacturer_warranty&quot;: true,
+    &quot;score_cap&quot;: 4
+  },
+  &quot;source_pages&quot;: [42]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;base_years&quot;: 4, &quot;additional_must_be_manufacturer_warranty&quot;: false, &quot;score_cap&quot;: 4}</pre></div></div></details><details><summary>SX-Q09 · 条款理解 · 字段全对</summary><p>类似业绩只有合同而无对应销售发票能否得到合同业绩分？截止起算日是几号？日期用YYYY-MM-DD。</p><p>来源：shaanxi-equipment PDF [42]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;contract_alone_sufficient&quot;: false,
+  &quot;earliest_contract_date&quot;: &quot;2021-01-01&quot;
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;contract_alone_sufficient&quot;: false,
+  &quot;earliest_contract_date&quot;: &quot;2021-01-01&quot;
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;contract_alone_sufficient&quot;: false, &quot;earliest_contract_date&quot;: &quot;2021-01-01&quot;}</pre></div></div></details><details><summary>SX-Q10 · 条款理解 · 字段全对</summary><p>交货期限多久、起算点是什么？start_event只允许interface_complete或contract_signed。</p><p>来源：shaanxi-equipment PDF [74]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;days&quot;: 30,
+  &quot;start_event&quot;: &quot;contract_signed&quot;
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;days&quot;: 30,
+    &quot;start_event&quot;: &quot;contract_signed&quot;
+  },
+  &quot;source_pages&quot;: [74]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;result&quot;: {&quot;days&quot;: 30, &quot;start_event&quot;: &quot;contract_signed&quot;}, &quot;source_pages&quot;: [17]}</pre></div></div></details><details><summary>SX-Q11 · 条款理解 · 字段全对</summary><p>基础质保和故障响应、免费修复时限分别是多少？</p><p>来源：shaanxi-equipment PDF [76]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;warranty_years&quot;: 3,
+  &quot;response_hours&quot;: 24,
+  &quot;repair_hours&quot;: 48
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;warranty_years&quot;: 3,
+    &quot;response_hours&quot;: 24,
+    &quot;repair_hours&quot;: 48
+  },
+  &quot;source_pages&quot;: [76]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;warranty_years&quot;: 3, &quot;response_hours&quot;: 24, &quot;repair_hours&quot;: 48}
+[&quot;7.5&quot;]</pre></div></div></details><details><summary>SX-Q12 · 条款理解 · 字段全对</summary><p>声明函中的中小企业划型行业是什么？sector只允许industry或software_services。</p><p>来源：shaanxi-equipment PDF [70, 71]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;sector&quot;: &quot;industry&quot;
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;sector&quot;: &quot;industry&quot;
+  },
+  &quot;source_pages&quot;: [
+    &quot;PDF第71页&quot;
+  ]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;sector&quot;: &quot;industry&quot;, &quot;source_pages&quot;: [71]}</pre></div></div></details><details><summary>SX-Q13 · 条款理解 · 字段全对</summary><p>分项报价表是否有制造厂商是否为小微企业字段？金额保留几位小数？</p><p>来源：shaanxi-equipment PDF [96]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;manufacturer_sme_field_present&quot;: true,
+  &quot;decimal_places&quot;: 2
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;manufacturer_sme_field_present&quot;: true, &quot;decimal_places&quot;: 2}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;manufacturer_sme_field_present&quot;: true, &quot;decimal_places&quot;: 2}
+[&quot;5&quot;]</pre></div></div></details><details><summary>SX-Q14 · 条款理解 · 字段全对</summary><p>根据输入的页序和印刷页码，回答技术指标偏离表所在PDF页和印刷页，不可混淆。</p><p>来源：shaanxi-equipment PDF [97]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;pdf_page&quot;: 97,
+  &quot;printed_page&quot;: 95
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;result&quot;: {&quot;pdf_page&quot;: 97, &quot;printed_page&quot;: 95}, &quot;source_pages&quot;: [97]}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;result&quot;: {&quot;pdf_page&quot;: 97, &quot;printed_page&quot;: 95}, &quot;source_pages&quot;: [97]}</pre></div></div></details><details><summary>SX-Q15 · 条款理解 · 字段全对</summary><p>结合公告预算段、公告采购内容和第四章，N1/N2的产品对应是否存在矛盾需要澄清？能否认为公告同页所有位置的包号产品对应完全一致？</p><p>来源：shaanxi-equipment PDF [3, 44]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;lot_mapping_conflict&quot;: true,
+  &quot;all_mentions_consistent&quot;: false
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;lot_mapping_conflict&quot;: true,
+    &quot;all_mentions_consistent&quot;: false
+  },
+  &quot;source_pages&quot;: [
+    &quot;3&quot;,
+    &quot;44&quot;
+  ]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;lot_mapping_conflict&quot;: true,
+    &quot;all_mentions_consistent&quot;: false
+  },
+  &quot;source_pages&quot;: [3, 44]
+}</pre></div></div></details><details><summary>SX-Q16 · 条款理解 · 有差异</summary><p>两处均写签约后30日，但要求的动作范围是否完全一致？是否需要确认30日内是到货还是完成供货安装调试？</p><p>来源：shaanxi-equipment PDF [3, 74]</p><p>[{&quot;field&quot;: &quot;action_scope_identical&quot;, &quot;expected&quot;: false, &quot;actual&quot;: true}]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;action_scope_identical&quot;: false,
+  &quot;clarification_required&quot;: true
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;action_scope_identical&quot;: true,
+    &quot;clarification_required&quot;: true
+  },
+  &quot;source_pages&quot;: [
+    &quot;3&quot;,
+    &quot;74&quot;
+  ]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;action_scope_identical&quot;: true, &quot;clarification_required&quot;: true}
+[&quot;3&quot;, &quot;74&quot;]</pre></div></div></details><details><summary>HN-D01 · 合成材料核对 · 有差异</summary><p>根据合成企业材料判断该业绩证明是否齐备。status只允许supported,missing_material,conflict。missing只从contract,acceptance,first_invoice,invoice_lookup选择。</p><p>来源：henan-software PDF [27]</p><p>[{&quot;field&quot;: &quot;missing&quot;, &quot;expected&quot;: [&quot;acceptance&quot;, &quot;invoice_lookup&quot;], &quot;actual&quot;: [&quot;acceptance&quot;]}]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;status&quot;: &quot;missing_material&quot;,
+  &quot;missing&quot;: [
+    &quot;acceptance&quot;,
+    &quot;invoice_lookup&quot;
+  ]
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;status&quot;: &quot;missing_material&quot;, &quot;missing&quot;: [&quot;acceptance&quot;]}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;status&quot;: &quot;missing_material&quot;, &quot;missing&quot;: [&quot;acceptance&quot;]}</pre></div></div></details><details><summary>HN-D02 · 合成材料核对 · 有差异</summary><p>根据合成企业材料判断软件著作权主体是否满足本页名称要求。status只允许supported,missing_material,conflict。</p><p>来源：henan-software PDF [27]</p><p>[{&quot;field&quot;: &quot;status&quot;, &quot;expected&quot;: &quot;conflict&quot;, &quot;actual&quot;: &quot;missing_material&quot;}]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;status&quot;: &quot;conflict&quot;
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;status&quot;: &quot;missing_material&quot;
+  },
+  &quot;source_pages&quot;: [27]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;status&quot;: &quot;missing_material&quot;
+  },
+  &quot;source_pages&quot;: [27]
+}</pre></div></div></details><details><summary>SX-D01 · 合成材料核对 · 有差异</summary><p>判断这份节能证书是否能证明所投型号。status只允许supported,missing_material,conflict。</p><p>来源：shaanxi-equipment PDF [38, 70]</p><p>[{&quot;field&quot;: &quot;status&quot;, &quot;expected&quot;: &quot;conflict&quot;, &quot;actual&quot;: &quot;missing_material&quot;}]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;status&quot;: &quot;conflict&quot;
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;status&quot;: &quot;missing_material&quot;
+  },
+  &quot;source_pages&quot;: [
+    &quot;38&quot;,
+    &quot;70&quot;
+  ]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;result&quot;:{&quot;status&quot;:&quot;missing_material&quot;}},</pre></div></div></details><details><summary>SX-D02 · 合成材料核对 · 字段全对</summary><p>只判断第一类合同业绩证明组合，不判断质量好评加分。status只允许supported,missing_material,conflict。</p><p>来源：shaanxi-equipment PDF [42]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;status&quot;: &quot;supported&quot;
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;status&quot;: &quot;supported&quot;
+  },
+  &quot;source_pages&quot;: [
+    &quot;42&quot;
+  ]
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{
+  &quot;result&quot;: {
+    &quot;status&quot;: &quot;supported&quot;
+  },
+  &quot;source_pages&quot;: [
+    &quot;42&quot;
+  ]
+}</pre></div></div></details><details><summary>HN-E01 · 要求抽取 · 逐题复核</summary><p>提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。</p><p>来源：henan-software PDF [26]</p><p>比原PDF文本输入更清楚地保留了▲每项2分与普通参数0.5分；仍漏价格扣除20%的条件，把中小企业材料挂到泛化报价要求；未完整保留不作为废标处理。输出末尾多出]}，不是单一有效JSON。</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;gold_requirement_ids&quot;: [
+    &quot;HN-R032&quot;,
+    &quot;HN-R033&quot;,
+    &quot;HN-R034&quot;,
+    &quot;HN-R035&quot;,
+    &quot;HN-R036&quot;,
+    &quot;HN-R037&quot;
+  ]
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;投标报价&quot;, &quot;condition&quot;: &quot;满足招标文件要求且投标价格最低&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;投标人不能证明其报价合理性的，评标委员会应当将其作为无效投标处理&quot;, &quot;quote&quot;: &quot;价格分统一采用低价优先法计算，即满足招标文件要求且投标价格最低的投标报价为评标基准价&quot;, &quot;pdf_page&quot;: 26}, {&quot;requirement&quot;: &quot;产品技术性能指标响应程度&quot;, &quot;condition&quot;: &quot;投标人所投产品的技术参数及要求完全符合或优于招标文件要求&quot;, &quot;materials&quot;: [&quot;技术偏离表&quot;], &quot;consequence&quot;: &quot;未按要求提供证明材料或注明的，该项技术参数视为不满足；对于虚假填写、错填或漏填导致的后果，投标人自己承担；合同签定前及履行过程中发现本项有虚假者，取消其中标资格，并追究投标人相应的法律责任和对采购人进行相应的赔偿&quot;, &quot;quote&quot;: &quot;投标人所投产品的技术参数及要求完全符合或优于招标文件要求的，得基本分37 分&quot;, &quot;pdf_page&quot;: 26}, {&quot;requirement&quot;: &quot;实施方案&quot;, &quot;condition&quot;: &quot;针对本项目实施方案，包括实施计划、实施流程、项目过程管理及实施进度等内容&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;不提供不得分&quot;, &quot;quote&quot;: &quot;针对本项目实施方案，包括实施计划、实施流程、项目过程管理及实施进度等内容&quot;, &quot;pdf_page&quot;: 26}, {&quot;requirement&quot;: &quot;接口方案合理性&quot;, &quot;condition&quot;: &quot;在系统设计中提供接口的连接方案，根据响应内容完整性、贴合项目实际情况等因素进行评审&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;不提供不得分&quot;, &quot;quote&quot;: &quot;在系统设计中提供接口的连接方案，根据响应内容完整性、贴合项目实际情况等因素进行评审&quot;, &quot;pdf_page&quot;: 26}]}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;投标报价&quot;, &quot;condition&quot;: &quot;满足招标文件要求&quot;, &quot;materials&quot;: [&quot;《中小企业声明函》&quot;, &quot;《企业产品明细表》&quot;], &quot;consequence&quot;: &quot;价格分计算保留小数点后两位&quot;, &quot;quote&quot;: &quot;价格分计算保留小数点后两位&quot;, &quot;pdf_page&quot;: 26}, {&quot;requirement&quot;: &quot;投标报价合理性&quot;, &quot;condition&quot;: &quot;报价明显低于其他通过符合审查投标人的报价（建议比控制价低30%）&quot;, &quot;materials&quot;: [&quot;书面说明&quot;, &quot;相关证明材料&quot;], &quot;consequence&quot;: &quot;投标人不能证明其报价合理性的，评标委员会应当将其作为无效投标处理&quot;, &quot;quote&quot;: &quot;投标人不能证明其报价合理性的，评标委员会应当将其作为无效投标处理&quot;, &quot;pdf_page&quot;: 26}, {&quot;requirement&quot;: &quot;产品技术性能指标响应程度&quot;, &quot;condition&quot;: &quot;技术参数及要求完全符合或优于招标文件要求&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;每有一项标注“▲”参数负偏离招标文件要求的，每一项扣2分，扣完为止；每有一项未标注“▲”参数负偏离招标文件要求的，每一项扣0.5分，扣完为止；未按要求提供证明材料或注明的，该项技术参数视为不满足；虚假填写、错填或漏填导致的后果，投标人自己承担；合同签定前及履行过程中发现本项有虚假者，取消其中标资格，并追究投标人相应的法律责任和对采购人进行相应的赔偿&quot;, &quot;quote&quot;: &quot;未按要求提供证明材料或注明的，该项技术参数视为不满足；对于虚假填写、错填或漏填导致的后果，投标人自己承担；（3）合同签定前及履行过程中发现本项有虚假者，取消其中标资格，并追究投标人相应的法律责任和对采购人进行相应的赔偿。&quot;, &quot;pdf_page&quot;: 26}, {&quot;requirement&quot;: &quot;实施方案&quot;, &quot;condition&quot;: &quot;提供&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;不提供不得分&quot;, &quot;quote&quot;: &quot;不提供不得分&quot;, &quot;pdf_page&quot;: 26}, {&quot;requirement&quot;: &quot;接口方案合理性&quot;, &quot;condition&quot;: &quot;提供&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;不提供不得分&quot;, &quot;quote&quot;: &quot;不提供不得分&quot;, &quot;pdf_page&quot;: 26}]}]}</pre></div></div></details><details><summary>HN-E02 · 要求抽取 · 逐题复核</summary><p>提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。</p><p>来源：henan-software PDF [27]</p><p>原始文本覆盖培训、著作权、业绩、售后和质保五组；相比上一轮，业绩材料不再挂错到著作权，并保留发票查询及名称一致条件。但materials字段仍把查询材料放在consequence中，部分方案要素当成材料。结尾多一个]导致整个对象无效，容错解析未得到items，自动计数0不等于没有生成内容。</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;gold_requirement_ids&quot;: [
+    &quot;HN-R038&quot;,
+    &quot;HN-R039&quot;,
+    &quot;HN-R040&quot;,
+    &quot;HN-R041&quot;,
+    &quot;HN-R042&quot;
+  ]
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;产品自主知识版权&quot;, &quot;condition&quot;: &quot;具有医保智能管理、出院费用审核、医保统筹支付对账、物价管理、临床决策、飞行检查等相关著作权&quot;, &quot;materials&quot;: [&quot;销售合同、验收报告复印件及合同首款发票&quot;, &quot;国家税务总局全国增值税发票查验平台查询结果打印件&quot;, &quot;加盖投标人公章&quot;], &quot;consequence&quot;: &quot;版权所有人必须与申请人公司名称完全相符，著作权中需包含以上名称，否则不得分&quot;, &quot;quote&quot;: &quot;具有医保智能管理、出院费用审核、医保统筹支付对账、物价管理、临床决策、飞行检查等相关著作权，每提供一项得1 分，总分6分。备注：版权所有人必须与申请人公司名称完全相符，著作权中需包含以上名称，否则不得分。&quot;, &quot;pdf_page&quot;: 27}, {&quot;requirement&quot;: &quot;业绩&quot;, &quot;condition&quot;: &quot;投标人近三年完成类似医保相关项目业绩&quot;, &quot;materials&quot;: [&quot;销售合同、验收报告复印件及合同首款发票&quot;, &quot;国家税务总局全国增值税发票查验平台查询结果打印件&quot;, &quot;加盖投标人公章&quot;], &quot;consequence&quot;: &quot;未提供或证明材料不齐全不得分&quot;, &quot;quote&quot;: &quot;投标人近三年完成类似医保相关项目业绩的，每具备一项得2 分，最高为6 分。注：以提供的销售合同、验收报告复印件及合同首款发票为准，合同方必须与投标人名称完全一致。所提供的发票复印件除加盖公章外，还应提供国家税务总局全国增值税发票查验平台（https://inv-veri.chinatax.gov.cn/）查询结果打印件，加盖投标人公章，未提供或证明材料不齐全不得分。&quot;, &quot;pdf_page&quot;: 27}, {&quot;requirement&quot;: &quot;售后服务&quot;, &quot;condition&quot;: &quot;针对售后服务及应急服务方案&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;不提供不得分&quot;, &quot;quote&quot;: &quot;针对售后服务及应急服务方案：根据服务方式、现场支持、应急预案水平等方面进行评审。优秀（5 分），良好（3 分），一般（1 分），不提供不得分。&quot;, &quot;pdf_page&quot;: 27}, {&quot;requirement&quot;: &quot;免费质保时间&quot;, &quot;condition&quot;: &quot;根据投标人承诺的免费质保期&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;&quot;, &quot;quote&quot;: &quot;免费质保时间四年得1 分，五年得2 分，六年得3 分。&quot;, &quot;pdf_page&quot;: 27}]}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;培训方案&quot;, &quot;condition&quot;: &quot;针对操作培训和维护培训及提供其他形式培训的情况&quot;, &quot;materials&quot;: [&quot;方式、内容、地点、时间、准备资料、承诺达到的效果&quot;], &quot;consequence&quot;: &quot;优秀（5分），良好（3分），一般（1分），不提供不得分&quot;, &quot;quote&quot;: &quot;针对操作培训和维护培训及提供其他形式培训的情况，具体至方式、内容、地点、时间、准备资料、承诺达到的效果等因素进行评审&quot;, &quot;pdf_page&quot;: 27}, {&quot;requirement&quot;: &quot;产品自主知识版权&quot;, &quot;condition&quot;: &quot;具有医保智能管理、出院费用审核、医保统筹支付对账、物价管理、临床决策、飞行检查等相关著作权&quot;, &quot;materials&quot;: [&quot;著作权证明&quot;], &quot;consequence&quot;: &quot;每提供一项得1分，总分6分。版权所有人必须与申请人公司名称完全相符，著作权中需包含以上名称，否则不得分&quot;, &quot;quote&quot;: &quot;具有医保智能管理、出院费用审核、医保统筹支付对账、物价管理、临床决策、飞行检查等相关著作权，每提供一项得1分，总分6分。&quot;, &quot;pdf_page&quot;: 27}, {&quot;requirement&quot;: &quot;业绩&quot;, &quot;condition&quot;: &quot;投标人近三年完成类似医保相关项目业绩&quot;, &quot;materials&quot;: [&quot;销售合同、验收报告复印件及合同首款发票&quot;], &quot;consequence&quot;: &quot;每具备一项得2分，最高为6分。合同方必须与投标人名称完全一致。所提供的发票复印件除加盖公章外，还应提供国家税务总局全国增值税发票查验平台查询结果打印件，加盖投标人公章，未提供或证明材料不齐全不得分&quot;, &quot;quote&quot;: &quot;投标人近三年完成类似医保相关项目业绩的，每具备一项得2分，最高为6分。注：以提供的销售合同、验收报告复印件及合同首款发票为准，合同方必须与投标人名称完全一致。所提供的发票复印件除加盖公章外，还应提供国家税务总局全国增值税发票查验平台（https://inv-veri.chinatax.gov.cn/）查询结果打印件，加盖投标人公章，未提供或证明材料不齐全不得分&quot;, &quot;pdf_page&quot;: 27}, {&quot;requirement&quot;: &quot;售后服务&quot;, &quot;condition&quot;: &quot;针对售后服务及应急服务方案&quot;, &quot;materials&quot;: [&quot;服务方式、现场支持、应急预案水平&quot;], &quot;consequence&quot;: &quot;优秀（5分），良好（3分），一般（1分），不提供不得分&quot;, &quot;quote&quot;: &quot;针对售后服务及应急服务方案：根据服务方式、现场支持、应急预案水平等方面进行评审。&quot;, &quot;pdf_page&quot;: 27}, {&quot;requirement&quot;: &quot;免费质保时间&quot;, &quot;condition&quot;: &quot;根据投标人承诺的免费质保期&quot;, &quot;materials&quot;: [&quot;免费质保期承诺&quot;], &quot;consequence&quot;: &quot;免费质保时间四年得1分，五年得2分，六年得3分&quot;, &quot;quote&quot;: &quot;免费质保时间（3分） | 根据投标人承诺的免费质保期。&quot;, &quot;pdf_page&quot;: 27}]]}</pre></div></div></details><details><summary>HN-E03 · 要求抽取 · 逐题复核</summary><p>提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。</p><p>来源：henan-software PDF [51]</p><p>保留禁止照抄及偏差以外承诺的主要后果，较上一轮范围更清楚；补列签章、日期格式项，但将单位电子签章概括为投标人签字不准确，且多个义务与后果合并在一项。</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;gold_requirement_ids&quot;: [
+    &quot;HN-R051&quot;,
+    &quot;HN-R052&quot;
+  ]
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;投标人必须根据所投产品的实际情况如实填写&quot;, &quot;condition&quot;: &quot;照抄、复制招标文件主要技术指标要求&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;按无效投标处理&quot;, &quot;quote&quot;: &quot;照抄、复制招标文件主要技术指标要求的按无效投标处理&quot;, &quot;pdf_page&quot;: 51}, {&quot;requirement&quot;: &quot;投标人须在投标文件中提供相关承诺&quot;, &quot;condition&quot;: &quot;投标人响应招标文件的全部要求&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;投标将被否决&quot;, &quot;quote&quot;: &quot;投标人须在投标文件中提供相关承诺，格式自拟，否则投标将被否决&quot;, &quot;pdf_page&quot;: 51}]}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;技术偏差表&quot;, &quot;condition&quot;: &quot;投标人应按招标文件中的采购项目产品技术标准与要求，根据投报产品进行相应响应&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;照抄、复制招标文件主要技术指标要求的按无效投标处理；投标人保证：除商务和技术偏差表列出的偏差外，投标人响应招标文件的全部要求，投标人须在投标文件中提供相关承诺，格式自拟，否则投标将被否决。&quot;, &quot;quote&quot;: &quot;投标人应按招标文件中的采购项目产品技术标准与要求，根据投报产品进行相应响应，投标人必须根据所投产品的实际情况如实填写，照抄、复制招标文件主要技术指标要求的按无效投标处理。&quot;, &quot;pdf_page&quot;: 51}, {&quot;requirement&quot;: &quot;投标人签字&quot;, &quot;condition&quot;: &quot;投标人需签字&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;&quot;, &quot;quote&quot;: &quot;投标人：（单位电子签章）&quot;, &quot;pdf_page&quot;: 51}, {&quot;requirement&quot;: &quot;法定代表人或其委托代理人签字&quot;, &quot;condition&quot;: &quot;法定代表人或其委托代理人需签字&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;&quot;, &quot;quote&quot;: &quot;法定代表人或其委托代理人：（电子签名或盖章）&quot;, &quot;pdf_page&quot;: 51}, {&quot;requirement&quot;: &quot;日期&quot;, &quot;condition&quot;: &quot;需填写日期&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;&quot;, &quot;quote&quot;: &quot;年 月 日&quot;, &quot;pdf_page&quot;: 51}]}</pre></div></div></details><details><summary>SX-E01 · 要求抽取 · 逐题复核</summary><p>提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。</p><p>来源：shaanxi-equipment PDF [35]</p><p>四个主要资格组及多数材料条件被保留；仍把跨页残句信用承诺书已上单列为一条未完成要求，需要续接下一页。输出尾部多出]}，接口不通过。</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;gold_requirement_ids&quot;: [
+    &quot;SX-R006&quot;,
+    &quot;SX-R007&quot;,
+    &quot;SX-R008&quot;,
+    &quot;SX-R009&quot;
+  ]
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;社保缴纳&quot;, &quot;condition&quot;: &quot;依法缴纳社保记录&quot;, &quot;materials&quot;: [&quot;提供社保经办机构出具的2024 年5、6、7 月内至少1 个月的社会保障资金缴费证明材料&quot;], &quot;consequence&quot;: &quot;依法不需要缴纳社会保障资金的单位应提供相关证明材料。（扫描件加盖企业公章）&quot;, &quot;quote&quot;: &quot;依法缴纳社保记录&quot;, &quot;pdf_page&quot;: 35}, {&quot;requirement&quot;: &quot;税收缴纳&quot;, &quot;condition&quot;: &quot;依法缴纳税收记录&quot;, &quot;materials&quot;: [&quot;提供2024 年1-6 月内至少1 个季度的纳税证明或完税证明&quot;], &quot;consequence&quot;: &quot;依法免税的供应商应提供相关文件证明材料。（扫描件加盖企业公章）&quot;, &quot;quote&quot;: &quot;依法缴纳税收记录&quot;, &quot;pdf_page&quot;: 35}, {&quot;requirement&quot;: &quot;信用记录&quot;, &quot;condition&quot;: &quot;商业信誉良好&quot;, &quot;materials&quot;: [&quot;提供参加本次政府采购活动前3 年内在经营活动中没有重大违纪，以及未被列入失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单的《投标人书面声明函》&quot;, &quot;查询“信用中国”网站、中国政府采购网的相关信用记录的企业信用报告或完整截图加盖公章&quot;, &quot;查询投标人、法定代表人在中国裁判文书网近三年内没有行贿犯罪行为网站截图&quot;], &quot;consequence&quot;: &quot;查询时段为本项目招标公告发布之日起至提交投标文件截止之日。（扫描件加盖企业公章）&quot;, &quot;quote&quot;: &quot;商业信誉良好&quot;, &quot;pdf_page&quot;: 35}, {&quot;requirement&quot;: &quot;身份证明&quot;, &quot;condition&quot;: &quot;具备相应的身份证明文件&quot;, &quot;materials&quot;: [&quot;法定代表人参加投标的，须提供本人身份证扫描件；法定代表人授权他人参加投标的，被授权人必须在投标人提供的社保机构出具的社保缴纳名单中，并提供法定代表人授权委托书&quot;], &quot;consequence&quot;: &quot;《法定代表人授权委托书》（格式见资格响应文件附件一）。（扫描件加盖企业公章）&quot;, &quot;quote&quot;: &quot;具备相应的身份证明文件&quot;, &quot;pdf_page&quot;: 35}, {&quot;requirement&quot;: &quot;信用承诺&quot;, &quot;condition&quot;: &quot;信用承诺书已上&quot;, &quot;materials&quot;: [&quot;信用承诺书已上&quot;], &quot;consequence&quot;: &quot;&quot;, &quot;quote&quot;: &quot;信用承诺书已上&quot;, &quot;pdf_page&quot;: 35}]}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;社保缴纳证明&quot;, &quot;condition&quot;: &quot;依法缴纳社保记录&quot;, &quot;materials&quot;: [&quot;提供社保经办机构出具的2024年5、6、7月内至少1个月的社会保障资金缴费证明材料（五险一金其中一项即可，应可查询），依法不需要缴纳社会保障资金的单位应提供相关证明材料。（扫描件加盖企业公章）&quot;], &quot;consequence&quot;: &quot;无&quot;, &quot;quote&quot;: &quot;依法缴纳社保记录&quot;, &quot;pdf_page&quot;: 35}, {&quot;requirement&quot;: &quot;税收缴纳证明&quot;, &quot;condition&quot;: &quot;依法缴纳税收记录&quot;, &quot;materials&quot;: [&quot;提供2024年1-6月内至少1个季度的纳税证明或完税证明，纳税证明或完税证明上应有代收机构或税务机关的公章或业务专用章。依法免税的供应商应提供相关文件证明材料。（扫描件加盖企业公章）&quot;], &quot;consequence&quot;: &quot;无&quot;, &quot;quote&quot;: &quot;依法缴纳税收记录&quot;, &quot;pdf_page&quot;: 35}, {&quot;requirement&quot;: &quot;信用记录&quot;, &quot;condition&quot;: &quot;商业信誉良好&quot;, &quot;materials&quot;: [&quot;提供参加本次政府采购活动前3年内在经营活动中没有重大违纪，以及未被列入失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单的《投标人书面声明函》（格式见资格响应文件附件二）。同时提供【“信用中国”网站(www.creditchina.gov.cn)】、【“中国政府采购网”(www.ccgp.gov.cn)】查询的相关信用记录的企业信用报告或完整截图加盖公章；投标人、法定代表人在中国裁判文书网（http://wenshu.court.gov.cn/）近三年内没有行贿犯罪行为网站截图；查询时段为本项目招标公告发布之日起至提交投标文件截止之日至。（扫描件加盖企业公章）&quot;], &quot;consequence&quot;: &quot;无&quot;, &quot;quote&quot;: &quot;商业信誉良好&quot;, &quot;pdf_page&quot;: 35}, {&quot;requirement&quot;: &quot;身份证明文件&quot;, &quot;condition&quot;: &quot;具备相应的身份证明文件&quot;, &quot;materials&quot;: [&quot;法定代表人参加投标的，须提供本人身份证扫描件；法定代表人授权他人参加投标的，被授权人必须在投标人提供的社保机构出具的社保缴纳名单中，并提供法定代表人授权委托书。《法定代表人授权委托书》（格式见资格响应文件附件一）。（扫描件加盖企业公章）&quot;], &quot;consequence&quot;: &quot;无&quot;, &quot;quote&quot;: &quot;具备相应的身份证明文件&quot;, &quot;pdf_page&quot;: 35}, {&quot;requirement&quot;: &quot;信用承诺&quot;, &quot;condition&quot;: &quot;信用承诺书已上&quot;, &quot;materials&quot;: [&quot;投标人应在“信用中国（陕西榆林）”（网 |&quot;], &quot;consequence&quot;: &quot;无&quot;, &quot;quote&quot;: &quot;信用承诺书已上&quot;, &quot;pdf_page&quot;: 35}]}]}</pre></div></div></details><details><summary>SX-E02 · 要求抽取 · 逐题复核</summary><p>提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。</p><p>来源：shaanxi-equipment PDF [42]</p><p>保留质保、合同与发票同时提交、好评证明及售后五子项，主要业务关联正确；比原文本输入更细分，但有内容重复，materials和condition字段分工不稳。末尾多一个}导致单一JSON校验失败。</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;gold_requirement_ids&quot;: [
+    &quot;SX-R029&quot;,
+    &quot;SX-R030&quot;,
+    &quot;SX-R031&quot;,
+    &quot;SX-R032&quot;
+  ]
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;故障维修及应对措施&quot;, &quot;condition&quot;: &quot;每完全满足一个评审标准得0.2 分，满分0.6 分&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;每完全满足一个评审标准得0.2 分，满分0.6 分&quot;, &quot;quote&quot;: &quot;故障维修及应对措施&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;质量保证范围&quot;, &quot;condition&quot;: &quot;每完全满足一个评审标准得0.2 分，满分0.6 分&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;每完全满足一个评审标准得0.2 分，满分0.6 分&quot;, &quot;quote&quot;: &quot;质量保证范围&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;拟投入售后服务人员配置情况&quot;, &quot;condition&quot;: &quot;每完全满足一个评审标准得0.2 分，满分0.6 分&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;每完全满足一个评审标准得0.2 分，满分0.6 分&quot;, &quot;quote&quot;: &quot;拟投入售后服务人员配置情况&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;日常维护&quot;, &quot;condition&quot;: &quot;每完全满足一个评审标准得0.2 分，满分0.6 分&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;每完全满足一个评审标准得0.2 分，满分0.6 分&quot;, &quot;quote&quot;: &quot;日常维护&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;响应时间&quot;, &quot;condition&quot;: &quot;每完全满足一个评审标准得0.2 分，满分0.6 分&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;每完全满足一个评审标准得0.2 分，满分0.6 分&quot;, &quot;quote&quot;: &quot;响应时间&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;质保期&quot;, &quot;condition&quot;: &quot;承诺质保期满足招标文件要求（3 年）的得1 分，每增加一年原厂质保得1 分，最高得4 分。不承诺不得分。&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;承诺质保期满足招标文件要求（3 年）的得1 分，每增加一年原厂质保得1 分，最高得4 分。不承诺不得分。&quot;, &quot;quote&quot;: &quot;承诺质保期满足招标文件要求（3 年）的得1 分，每增加一年原厂质保得1 分，最高得4 分。不承诺不得分。&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;业绩&quot;, &quot;condition&quot;: &quot;1、提供2021 年1 月1 日以来类似项目业绩（以合同签订时间为准）完整合同及对应销售货款发票复印件（任意一张），并加盖投标人公章）两种证明材料同时提供方可得分，否则不得分。每份合格业绩合同计2 分，满分4 分。2、每提供一份对应合格业绩的货物质量好评（需提供由货物购买单位加盖公章的好评证明材料，格式不限），得1 分，满2 分。（类似业绩至少包含所投标段的核心产品，不满足的合同不予认可）&quot;, &quot;materials&quot;: [&quot;完整合同及对应销售货款发票复印件（任意一张），并加盖投标人公章）两种证明材料同时提供&quot;, &quot;由货物购买单位加盖公章的好评证明材料&quot;], &quot;consequence&quot;: &quot;每份合格业绩合同计2 分，满分4 分。每提供一份对应合格业绩的货物质量好评（需提供由货物购买单位加盖公章的好评证明材料，格式不限），得1 分，满2 分。&quot;, &quot;quote&quot;: &quot;1、提供2021 年1 月1 日以来类似项目业绩（以合同签订时间为准）完整合同及对应销售货款发票复印件（任意一张），并加盖投标人公章）两种证明材料同时提供方可得分，否则不得分。每份合格业绩合同计2 分，满分4 分。2、每提供一份对应合格业绩的货物质量好评（需提供由货物购买单位加盖公章的好评证明材料，格式不限），得1 分，满2 分。（类似业绩至少包含所投标段的核心产品，不满足的合同不予认可）&quot;, &quot;pdf_page&quot;: 42}]}
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;故障维修及应对措施&quot;, &quot;condition&quot;: &quot;每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;quote&quot;: &quot;①故障维修及应对措施：每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;质量保证范围&quot;, &quot;condition&quot;: &quot;每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;quote&quot;: &quot;②质量保证范围：每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;拟投入售后服务人员配置情况&quot;, &quot;condition&quot;: &quot;每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;quote&quot;: &quot;③拟投入售后服务人员配置情况：每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;日常维护&quot;, &quot;condition&quot;: &quot;每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;quote&quot;: &quot;④日常维护：每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;响应时间&quot;, &quot;condition&quot;: &quot;每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;quote&quot;: &quot;⑤响应时间：每完全满足一个评审标准得0.2分，满分0.6分&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;质保期&quot;, &quot;condition&quot;: &quot;承诺质保期满足招标文件要求（3年）的得1分，每增加一年原厂质保得1分，最高得4分&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;不承诺不得分&quot;, &quot;quote&quot;: &quot;承诺质保期满足招标文件要求（3年）的得1分，每增加一年原厂质保得1分，最高得4分。不承诺不得分。&quot;, &quot;pdf_page&quot;: 42}, {&quot;requirement&quot;: &quot;业绩&quot;, &quot;condition&quot;: &quot;1、提供2021年1月1日以来类似项目业绩（以合同签订时间为准）完整合同及对应销售货款发票复印件（任意一张），并加盖投标人公章）两种证明材料同时提供方可得分，否则不得分。每份合格业绩合同计2分，满分4分。2、每提供一份对应合格业绩的货物质量好评（需提供由货物购买单位加盖公章的好评证明材料，格式不限），得1分，满2分。（类似业绩至少包含所投标段的核心产品，不满足的合同不予认可）&quot;, &quot;materials&quot;: [&quot;完整合同及对应销售货款发票复印件（任意一张），并加盖投标人公章&quot;, &quot;由货物购买单位加盖公章的好评证明材料&quot;], &quot;consequence&quot;: &quot;两种证明材料同时提供方可得分，否则不得分。每份合格业绩合同计2分，满分4分。每提供一份对应合格业绩的货物质量好评得1分，满2分。&quot;, &quot;quote&quot;: &quot;1、提供2021年1月1日以来类似项目业绩（以合同签订时间为准）完整合同及对应销售货款发票复印件（任意一张），并加盖投标人公章）两种证明材料同时提供方可得分，否则不得分。每份合格业绩合同计2分，满分4分。2、每提供一份对应合格业绩的货物质量好评（需提供由货物购买单位加盖公章的好评证明材料，格式不限），得1分，满2分。（类似业绩至少包含所投标段的核心产品，不满足的合同不予认可）&quot;, &quot;pdf_page&quot;: 42}]}
+}</pre></div></div></details><details><summary>SX-E03 · 要求抽取 · 逐题复核</summary><p>提取本页投标人需要关注的要求。逐项保留适用条件、证明材料、分值或不满足后果。不要输出采购人职责、不要虚构企业响应。quote必须是原文短摘。</p><p>来源：shaanxi-equipment PDF [97]</p><p>比上一轮补出了正偏离须佐证及节能证书后果；materials仍全部留空，漏环境标志证书计分及证据编号等条件。★参数证据不一致的满足要求例外未完整保留。只给单页，不能据此评价第39页与第97页冲突识别。</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;gold_requirement_ids&quot;: [
+    &quot;SX-R046&quot;,
+    &quot;SX-R047&quot;,
+    &quot;SX-R048&quot;
+  ]
+}</pre></div><div><h3>上一轮输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;技术指标偏离表应按照招标文件第四章“采购清单”要求，内容及顺序★参数和▲标逐条响应&quot;, &quot;condition&quot;: &quot;未逐条响应或缺项&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;按无效投标处理&quot;, &quot;quote&quot;: &quot;技术指标偏离表应按照招标文件第四章“采购清单”要求&quot;, &quot;pdf_page&quot;: 97}, {&quot;requirement&quot;: &quot;投标文件技术参数响应内容必须按照投标产品实际参数指标填写&quot;, &quot;condition&quot;: &quot;★参数与佐证材料不一致&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;按无效投标处理&quot;, &quot;quote&quot;: &quot;投标文件技术参数响应内容必须按照投标产品实际参数指标填写&quot;, &quot;pdf_page&quot;: 97}, {&quot;requirement&quot;: &quot;本项目技术参数不接受“负偏离”&quot;, &quot;condition&quot;: &quot;出现负偏离&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;按无效投标处理&quot;, &quot;quote&quot;: &quot;本项目技术参数不接受“负偏离”&quot;, &quot;pdf_page&quot;: 97}, {&quot;requirement&quot;: &quot;附所投电脑、液晶显示器的节能认证证书&quot;, &quot;condition&quot;: &quot;未附&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;按无效投标处理&quot;, &quot;quote&quot;: &quot;附所投电脑、液晶显示器的节能认证证书&quot;, &quot;pdf_page&quot;: 97}]}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;items&quot;: [{&quot;requirement&quot;: &quot;技术指标偏离表应按照招标文件第四章“采购清单”要求，内容及顺序★参数和▲标逐条响应&quot;, &quot;condition&quot;: &quot;未逐条响应或缺项&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;按无效投标处理&quot;, &quot;quote&quot;: &quot;技术指标偏离表应按照招标文件第四章“采购清单”要求，内容及顺序★参数和▲标逐条响应&quot;, &quot;pdf_page&quot;: 97}, {&quot;requirement&quot;: &quot;投标文件技术参数响应内容必须按照投标产品实际参数指标填写&quot;, &quot;condition&quot;: &quot;★参数与佐证材料不一致&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;按无效投标处理&quot;, &quot;quote&quot;: &quot;投标文件技术参数响应内容必须按照投标产品实际参数指标填写&quot;, &quot;pdf_page&quot;: 97}, {&quot;requirement&quot;: &quot;正偏离的需提供佐证材料予以证明&quot;, &quot;condition&quot;: &quot;正偏离&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;否则不予计分&quot;, &quot;quote&quot;: &quot;正偏离的需提供佐证材料予以证明，否则不予计分&quot;, &quot;pdf_page&quot;: 97}, {&quot;requirement&quot;: &quot;本项目技术参数不接受“负偏离”&quot;, &quot;condition&quot;: &quot;出现负偏离&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;按无效投标处理&quot;, &quot;quote&quot;: &quot;本项目技术参数不接受“负偏离”，出现负偏离的按无效投标处理&quot;, &quot;pdf_page&quot;: 97}, {&quot;requirement&quot;: &quot;附所投电脑、液晶显示器的节能认证证书&quot;, &quot;condition&quot;: &quot;未附&quot;, &quot;materials&quot;: [], &quot;consequence&quot;: &quot;按无效投标处理&quot;, &quot;quote&quot;: &quot;附所投电脑、液晶显示器的节能认证证书，未附的按无效投标处理&quot;, &quot;pdf_page&quot;: 97}]}</pre></div></div></details><details><summary>HN-V01 · 原页读取后的字段回答 · 字段全对</summary><p>读取表格，提取▲与普通参数负偏离每项扣分，以及是否作为废标处理。</p><p>来源：henan-software PDF [26]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;triangle_deduction&quot;: 2,
+  &quot;ordinary_deduction&quot;: 0.5,
+  &quot;rejects_bid&quot;: false
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+    &quot;triangle_deduction&quot;: 30,
+    &quot;ordinary_deduction&quot;: 30,
+    &quot;rejects_bid&quot;: false
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;triangle_deduction&quot;: 2, &quot;ordinary_deduction&quot;: 0.5, &quot;rejects_bid&quot;: false}</pre></div></div></details><details><summary>HN-V02 · 原页读取后的字段回答 · 字段全对</summary><p>读取表格，提取软件著作权、业绩和延长免费质保三项的最高分数。</p><p>来源：henan-software PDF [27]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;copyright_score_cap&quot;: 6,
+  &quot;performance_score_cap&quot;: 6,
+  &quot;warranty_score_cap&quot;: 3
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+    &quot;copyright_score_cap&quot;: 2,
+    &quot;performance_score_cap&quot;: 2,
+    &quot;warranty_score_cap&quot;: 3
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;copyright_score_cap&quot;: 6, &quot;performance_score_cap&quot;: 6, &quot;warranty_score_cap&quot;: 3}
+[&quot;1&quot;]</pre></div></div></details><details><summary>SX-V01 · 原页读取后的字段回答 · 有差异</summary><p>读取图中技术指标偏离表，返回印刷页码，以及是否包含型号和佐证资料说明两列。</p><p>来源：shaanxi-equipment PDF [97]</p><p>[{&quot;field&quot;: &quot;printed_page&quot;, &quot;expected&quot;: 95, &quot;actual&quot;: 97}]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;printed_page&quot;: 95,
+  &quot;model_column&quot;: true,
+  &quot;evidence_column&quot;: true
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+    &quot;printed_page&quot;: &quot;第 95 页&quot;,
+    &quot;model_column&quot;: &quot;boolean&quot;,
+    &quot;evidence_column&quot;: &quot;boolean&quot;
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;result&quot;: {&quot;printed_page&quot;: 97, &quot;model_column&quot;: true, &quot;evidence_column&quot;: true}, &quot;source_pages&quot;: [97]}</pre></div></div></details><details><summary>SX-V02 · 原页读取后的字段回答 · 字段全对</summary><p>读取分项报价表，判断是否有制造厂商是否为小微企业一列，且金额需保留几位小数？</p><p>来源：shaanxi-equipment PDF [96]</p><p>[]</p><div class="three"><div><h3>标准字段</h3><pre>{
+  &quot;manufacturer_sme_field_present&quot;: true,
+  &quot;decimal_places&quot;: 2
+}</pre></div><div><h3>上一轮输出</h3><pre>{
+    &quot;manufacturer_sme_field_present&quot;: &quot;boolean&quot;,
+    &quot;decimal_places&quot;: 2
+}</pre></div><div><h3>OCR → MiniCPM 输出</h3><pre>{&quot;manufacturer_sme_field_present&quot;: true, &quot;decimal_places&quot;: 2}</pre></div></div></details></main></html>

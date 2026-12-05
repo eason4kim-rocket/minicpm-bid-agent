@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "page_index": 100
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## （三）电子投标文件与纸质投标文件一致的承诺书\n\n我方在此声明：我方在《项目名称》（项目编号：）第____标段的采购活动中在榆林市公共资源交易平台所递交的电子投标文件与邮寄的纸质投标文件完全一致（纸质文件邮寄回执单除外）。\n\n如因以上资料不一致，导致的一切后果由我方承担。\n\n特此承诺\n\n供应商全称：（公章）\n\n法定代表人或被授权人（签字）：\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          359,
+          229,
+          889,
+          257
+        ],
+        "regions": [
+          [
+            359,
+            229,
+            889,
+            257
+          ]
+        ],
+        "content": "（三）电子投标文件与纸质投标文件一致的承诺书",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          136,
+          318,
+          1054,
+          446
+        ],
+        "regions": [
+          [
+            136,
+            318,
+            1054,
+            446
+          ]
+        ],
+        "content": "我方在此声明：我方在《项目名称》（项目编号：）第____标段的采购活动中在榆林市公共资源交易平台所递交的电子投标文件与邮寄的纸质投标文件完全一致（纸质文件邮寄回执单除外）。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          184,
+          467,
+          732,
+          494
+        ],
+        "regions": [
+          [
+            184,
+            467,
+            732,
+            494
+          ]
+        ],
+        "content": "如因以上资料不一致，导致的一切后果由我方承担。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          186,
+          505,
+          290,
+          532
+        ],
+        "regions": [
+          [
+            186,
+            505,
+            290,
+            532
+          ]
+        ],
+        "content": "特此承诺",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          138,
+          747,
+          373,
+          773
+        ],
+        "regions": [
+          [
+            138,
+            747,
+            373,
+            773
+          ]
+        ],
+        "content": "供应商全称：（公章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          137,
+          836,
+          490,
+          864
+        ],
+        "regions": [
+          [
+            137,
+            836,
+            490,
+            864
+          ]
+        ],
+        "content": "法定代表人或被授权人（签字）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          765,
+          936,
+          914,
+          963
+        ],
+        "regions": [
+          [
+            765,
+            936,
+            914,
+            963
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "number",
+        "bbox": [
+          521,
+          1564,
+          669,
+          1584
+        ],
+        "regions": [
+          [
+            521,
+            1564,
+            669,
+            1584
+          ]
+        ],
+        "content": "第99页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2490,
+    "completion_tokens": 130,
+    "total_tokens": 2620
+  }
+}

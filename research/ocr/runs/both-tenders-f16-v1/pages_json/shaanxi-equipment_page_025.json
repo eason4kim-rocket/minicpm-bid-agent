@@ -1,0 +1,414 @@
+{
+  "metadata": {
+    "page_index": 24
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "6.2.3 资审小组认为投标人的资格证明文件存在疑点，要求投标人现场提供证明文件，投标人不能在规定时限内提供符合招标文件要求的证明文件的。\n\n6.3 资格审查结束后，资审小组成员应当对审查结果进行签字确认，并告知有关投标人资格审查未通过的原因。\n\n6.4 资格审查结束后，资审小组成员应当对审查结果进行系统确认。并对资格审查未通过的供应商的响应文件进行无效确认。\n\n6.5 投标人对资格审查结果有疑问的，可以向采购人提出询问，采购人将及时答复。投标人认为资格审查结果使自己的权益受到损害的，可以在7个工作日内，以书面形式向采购人提出质疑。\n\n6.6 资格审查合格投标人不足 3 家的，不得进行评标。\n\n## 七、组织评标\n\n7.1 采购代理机构负责组织评标工作，并履行下列职责：\n\n（1）核对评审专家身份和采购人代表授权函，对评审专家在政府采购活动中的职责履行情况予以记录，并及时将有关违法违规行为向财政部门报告；\n\n(2) 宣布评审纪律;\n\n(3) 公布投标人名单，告知评审专家应当回避的情形；\n\n（4）组织评标委员会推选评审组长，采购人代表不得担任组长；\n\n(5) 在评审期间采取必要的通讯管理措施, 保证评审活动不受外界干扰;\n\n(6) 根据评标委员会的要求介绍政府采购相关政策法规、招标文件;\n\n（7）维护评审秩序，监督评标委员会依照招标文件规定的评标程序、方法和标准进行独立评审，及时制止和纠正采购人代表、评审专家的倾向性言论或者违法违规行为；\n\n(8) 核对评审结果;\n\n(9) 评审工作完成后，按照规定要求采购人向评审专家支付劳务报酬和异地评审差旅费，不得向评审专家以外的其他人员支付评审劳务报酬；"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          190,
+          86,
+          995,
+          116
+        ],
+        "regions": [
+          [
+            190,
+            86,
+            995,
+            116
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          134,
+          159,
+          1053,
+          294
+        ],
+        "regions": [
+          [
+            134,
+            159,
+            1053,
+            294
+          ]
+        ],
+        "content": "6.2.3 资审小组认为投标人的资格证明文件存在疑点，要求投标人现场提供证明文件，投标人不能在规定时限内提供符合招标文件要求的证明文件的。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          135,
+          309,
+          1038,
+          395
+        ],
+        "regions": [
+          [
+            135,
+            309,
+            1038,
+            395
+          ]
+        ],
+        "content": "6.3 资格审查结束后，资审小组成员应当对审查结果进行签字确认，并告知有关投标人资格审查未通过的原因。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          136,
+          407,
+          1040,
+          493
+        ],
+        "regions": [
+          [
+            136,
+            407,
+            1040,
+            493
+          ]
+        ],
+        "content": "6.4 资格审查结束后，资审小组成员应当对审查结果进行系统确认。并对资格审查未通过的供应商的响应文件进行无效确认。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          133,
+          501,
+          1053,
+          616
+        ],
+        "regions": [
+          [
+            133,
+            501,
+            1053,
+            616
+          ]
+        ],
+        "content": "6.5 投标人对资格审查结果有疑问的，可以向采购人提出询问，采购人将及时答复。投标人认为资格审查结果使自己的权益受到损害的，可以在7个工作日内，以书面形式向采购人提出质疑。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          187,
+          621,
+          862,
+          656
+        ],
+        "regions": [
+          [
+            187,
+            621,
+            862,
+            656
+          ]
+        ],
+        "content": "6.6 资格审查合格投标人不足 3 家的，不得进行评标。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "paragraph_title",
+        "bbox": [
+          526,
+          697,
+          723,
+          733
+        ],
+        "regions": [
+          [
+            526,
+            697,
+            723,
+            733
+          ]
+        ],
+        "content": "七、组织评标",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          190,
+          748,
+          889,
+          784
+        ],
+        "regions": [
+          [
+            190,
+            748,
+            889,
+            784
+          ]
+        ],
+        "content": "7.1 采购代理机构负责组织评标工作，并履行下列职责：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          134,
+          799,
+          1052,
+          933
+        ],
+        "regions": [
+          [
+            134,
+            799,
+            1052,
+            933
+          ]
+        ],
+        "content": "（1）核对评审专家身份和采购人代表授权函，对评审专家在政府采购活动中的职责履行情况予以记录，并及时将有关违法违规行为向财政部门报告；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          206,
+          948,
+          452,
+          984
+        ],
+        "regions": [
+          [
+            206,
+            948,
+            452,
+            984
+          ]
+        ],
+        "content": "(2) 宣布评审纪律;",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          205,
+          998,
+          878,
+          1034
+        ],
+        "regions": [
+          [
+            205,
+            998,
+            878,
+            1034
+          ]
+        ],
+        "content": "(3) 公布投标人名单，告知评审专家应当回避的情形；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          206,
+          1049,
+          991,
+          1085
+        ],
+        "regions": [
+          [
+            206,
+            1049,
+            991,
+            1085
+          ]
+        ],
+        "content": "（4）组织评标委员会推选评审组长，采购人代表不得担任组长；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          135,
+          1099,
+          1052,
+          1184
+        ],
+        "regions": [
+          [
+            135,
+            1099,
+            1052,
+            1184
+          ]
+        ],
+        "content": "(5) 在评审期间采取必要的通讯管理措施, 保证评审活动不受外界干扰;",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          206,
+          1198,
+          1047,
+          1235
+        ],
+        "regions": [
+          [
+            206,
+            1198,
+            1047,
+            1235
+          ]
+        ],
+        "content": "(6) 根据评标委员会的要求介绍政府采购相关政策法规、招标文件;",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          135,
+          1248,
+          1051,
+          1385
+        ],
+        "regions": [
+          [
+            135,
+            1248,
+            1051,
+            1385
+          ]
+        ],
+        "content": "（7）维护评审秩序，监督评标委员会依照招标文件规定的评标程序、方法和标准进行独立评审，及时制止和纠正采购人代表、评审专家的倾向性言论或者违法违规行为；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          207,
+          1398,
+          453,
+          1434
+        ],
+        "regions": [
+          [
+            207,
+            1398,
+            453,
+            1434
+          ]
+        ],
+        "content": "(8) 核对评审结果;",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          134,
+          1448,
+          1050,
+          1535
+        ],
+        "regions": [
+          [
+            134,
+            1448,
+            1050,
+            1535
+          ]
+        ],
+        "content": "(9) 评审工作完成后，按照规定要求采购人向评审专家支付劳务报酬和异地评审差旅费，不得向评审专家以外的其他人员支付评审劳务报酬；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "number",
+        "bbox": [
+          520,
+          1561,
+          670,
+          1586
+        ],
+        "regions": [
+          [
+            520,
+            1561,
+            670,
+            1586
+          ]
+        ],
+        "content": "第23页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 4946,
+    "completion_tokens": 428,
+    "total_tokens": 5374
+  }
+}

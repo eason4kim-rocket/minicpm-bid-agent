@@ -1,0 +1,129 @@
+{
+  "image_id": "shaanxi-equipment_page_073",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_073",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 72
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        207,
+        87,
+        1012,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "doc_title",
+      "order": 1,
+      "bbox": [
+        173,
+        347,
+        1045,
+        465
+      ],
+      "crop_filename": "001_doc_title.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "doc_title",
+      "order": 2,
+      "bbox": [
+        317,
+        674,
+        902,
+        750
+      ],
+      "crop_filename": "002_doc_title.png",
+      "status": "ok",
+      "content": "采购合同",
+      "raw_content": "采购合同",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        359,
+        1228,
+        451,
+        1270
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "甲方：",
+      "raw_content": "甲方：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        359,
+        1291,
+        450,
+        1331
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "乙方：",
+      "raw_content": "乙方：",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        357,
+        1415,
+        702,
+        1456
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "时间： 年 月 日",
+      "raw_content": "时间： 年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "number",
+      "order": 6,
+      "bbox": [
+        558,
+        1563,
+        708,
+        1585
+      ],
+      "crop_filename": "006_number.png",
+      "status": "ok",
+      "content": "第71页 共113页",
+      "raw_content": "第71页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "# 2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目\n\n# 采购合同\n\n甲方：\n\n乙方：\n\n时间： 年 月 日",
+  "result_stage": "infer_final"
+}

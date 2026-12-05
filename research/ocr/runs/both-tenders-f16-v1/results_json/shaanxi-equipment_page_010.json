@@ -1,0 +1,241 @@
+{
+  "image_id": "shaanxi-equipment_page_010",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_010",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 9
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        86,
+        996,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        133,
+        158,
+        1054,
+        496
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "2.3.1 投标人如果认为招标文件中涉及的采购需求（包括投标人资格条件、评审要素及分值设置、采购内容和要求、合同条款等）使自身的合法权益受到损害，可以在获取招标文件之日起7个工作日内，以书面形式向采购人或府谷县政府投资和采购服务中心提出质疑；投标人如果认为采购程序、采购过程（不含公开/邀请招标资格审查结果）或中标结果使自身的合法权益受到损害，可以在知道或者应知其权益受到损害之日起7个工作日内，以书面形式向采购人或府谷县政府投资和采购服务中心提出质疑。",
+      "raw_content": "2.3.1 投标人如果认为招标文件中涉及的采购需求（包括投标人资格条件、评审要素及分值设置、采购内容和要求、合同条款等）使自身的合法权益受到损害，可以在获取招标文件之日起7个工作日内，以书面形式向采购人或府谷县政府投资和采购服务中心提出质疑；投标人如果认为采购程序、采购过程（不含公开/邀请招标资格审查结果）或中标结果使自身的合法权益受到损害，可以在知道或者应知其权益受到损害之日起7个工作日内，以书面形式向采购人或府谷县政府投资和采购服务中心提出质疑。",
+      "inline_formula_mixed": false,
+      "output_token_count": 116
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        134,
+        509,
+        1052,
+        795
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "2.3.2 投标人提出质疑的应当按照《政府采购质疑和投诉办法》提交质疑函和必要的证明材料。质疑人为自然人的，应当由本人签字；质疑人为法人或者其他组织的，应当由法定代表人，或者其授权代表签字，并加盖公章。授权代表办理质疑事项时，除提交上述材料外，还应当提交授权委托书及授权代表的有效身份证明，授权委托书应当载明委托代理的具体权限和事项。",
+      "raw_content": "2.3.2 投标人提出质疑的应当按照《政府采购质疑和投诉办法》提交质疑函和必要的证明材料。质疑人为自然人的，应当由本人签字；质疑人为法人或者其他组织的，应当由法定代表人，或者其授权代表签字，并加盖公章。授权代表办理质疑事项时，除提交上述材料外，还应当提交授权委托书及授权代表的有效身份证明，授权委托书应当载明委托代理的具体权限和事项。",
+      "inline_formula_mixed": false,
+      "output_token_count": 93
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        135,
+        809,
+        1052,
+        946
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "2.3.3 在法定质疑期内，针对同一采购程序环节的质疑应当一次性提出。采购人或府谷县政府投资和采购服务中心将在收到书面质疑后 7 个工作日内做出答复，并以书面形式通知质疑人和其他有关投标人。",
+      "raw_content": "2.3.3 在法定质疑期内，针对同一采购程序环节的质疑应当一次性提出。采购人或府谷县政府投资和采购服务中心将在收到书面质疑后 7 个工作日内做出答复，并以书面形式通知质疑人和其他有关投标人。",
+      "inline_formula_mixed": false,
+      "output_token_count": 52
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        136,
+        959,
+        1053,
+        1045
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "2.3.4 有下列情形之一的，属于无效质疑，采购人和府谷县政府投资和采购服务中心不予受理：",
+      "raw_content": "2.3.4 有下列情形之一的，属于无效质疑，采购人和府谷县政府投资和采购服务中心不予受理：",
+      "inline_formula_mixed": false,
+      "output_token_count": 26
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        204,
+        1059,
+        984,
+        1095
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "(1)质疑人不是参与本次政府采购项目的投标人或潜在投标人；",
+      "raw_content": "(1)质疑人不是参与本次政府采购项目的投标人或潜在投标人；",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        205,
+        1109,
+        742,
+        1144
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "(2) 质疑人与质疑事项不存在利害关系的；",
+      "raw_content": "(2) 质疑人与质疑事项不存在利害关系的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        206,
+        1158,
+        627,
+        1194
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "(3) 未在法定期限内提出质疑的；",
+      "raw_content": "(3) 未在法定期限内提出质疑的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        134,
+        1209,
+        1053,
+        1294
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "（4）质疑未以书面形式提出，或质疑函主要内容构成不完整的，或缺乏必要的证明材料及证明材料不完整的；",
+      "raw_content": "（4）质疑未以书面形式提出，或质疑函主要内容构成不完整的，或缺乏必要的证明材料及证明材料不完整的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 29
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        205,
+        1309,
+        825,
+        1344
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "(5) 质疑函没有合法有效的签字、盖章或授权的；",
+      "raw_content": "(5) 质疑函没有合法有效的签字、盖章或授权的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        205,
+        1359,
+        656,
+        1394
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "(6) 以非法手段取得证据、材料的；",
+      "raw_content": "(6) 以非法手段取得证据、材料的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        205,
+        1408,
+        939,
+        1444
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "(7) 质疑答复后，同一质疑人就同一事项再次提出质疑的；",
+      "raw_content": "(7) 质疑答复后，同一质疑人就同一事项再次提出质疑的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        205,
+        1458,
+        1053,
+        1494
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "(8) 不符合法律、法规、规章和政府采购监管机构规定的其他条件的。",
+      "raw_content": "(8) 不符合法律、法规、规章和政府采购监管机构规定的其他条件的。",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "number",
+      "order": 13,
+      "bbox": [
+        520,
+        1561,
+        661,
+        1586
+      ],
+      "crop_filename": "013_number.png",
+      "status": "ok",
+      "content": "第8页 共113页",
+      "raw_content": "第8页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    }
+  ],
+  "markdown": "2.3.1 投标人如果认为招标文件中涉及的采购需求（包括投标人资格条件、评审要素及分值设置、采购内容和要求、合同条款等）使自身的合法权益受到损害，可以在获取招标文件之日起7个工作日内，以书面形式向采购人或府谷县政府投资和采购服务中心提出质疑；投标人如果认为采购程序、采购过程（不含公开/邀请招标资格审查结果）或中标结果使自身的合法权益受到损害，可以在知道或者应知其权益受到损害之日起7个工作日内，以书面形式向采购人或府谷县政府投资和采购服务中心提出质疑。\n\n2.3.2 投标人提出质疑的应当按照《政府采购质疑和投诉办法》提交质疑函和必要的证明材料。质疑人为自然人的，应当由本人签字；质疑人为法人或者其他组织的，应当由法定代表人，或者其授权代表签字，并加盖公章。授权代表办理质疑事项时，除提交上述材料外，还应当提交授权委托书及授权代表的有效身份证明，授权委托书应当载明委托代理的具体权限和事项。\n\n2.3.3 在法定质疑期内，针对同一采购程序环节的质疑应当一次性提出。采购人或府谷县政府投资和采购服务中心将在收到书面质疑后 7 个工作日内做出答复，并以书面形式通知质疑人和其他有关投标人。\n\n2.3.4 有下列情形之一的，属于无效质疑，采购人和府谷县政府投资和采购服务中心不予受理：\n\n(1)质疑人不是参与本次政府采购项目的投标人或潜在投标人；\n\n(2) 质疑人与质疑事项不存在利害关系的；\n\n(3) 未在法定期限内提出质疑的；\n\n（4）质疑未以书面形式提出，或质疑函主要内容构成不完整的，或缺乏必要的证明材料及证明材料不完整的；\n\n(5) 质疑函没有合法有效的签字、盖章或授权的；\n\n(6) 以非法手段取得证据、材料的；\n\n(7) 质疑答复后，同一质疑人就同一事项再次提出质疑的；\n\n(8) 不符合法律、法规、规章和政府采购监管机构规定的其他条件的。",
+  "result_stage": "infer_final"
+}

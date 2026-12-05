@@ -1,0 +1,414 @@
+{
+  "metadata": {
+    "page_index": 85
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 附件三：\n\n## 投标人企业关系关联承诺书（格式供参考）\n\n1、投标人股东及股权证明。\n\n2、投标人在本项目响应中，不存在与其它投标人负责人为同一人，有控股、管理等关联关系承诺。\n\n2-1、管理关系说明：\n\n我单位管理的具有独立法人的下属单位有：。\n\n我单位的上级管理单位有。\n\n2-2、股权关系说明：\n\n我单位控股的单位有。\n\n我单位被单位控股。\n\n2-3、单位负责人：\n\n3、其他与本项目有关的利害关系说明：\n\n我单位承诺以上说明真实有效，无虚假内容或隐瞒。\n\n投标人全称：（公章）\n\n法定代表人或授权代表：（签字）\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          86,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            86,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          194,
+          200,
+          316,
+          238
+        ],
+        "regions": [
+          [
+            194,
+            200,
+            316,
+            238
+          ]
+        ],
+        "content": "附件三：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "paragraph_title",
+        "bbox": [
+          298,
+          276,
+          909,
+          314
+        ],
+        "regions": [
+          [
+            298,
+            276,
+            909,
+            314
+          ]
+        ],
+        "content": "投标人企业关系关联承诺书（格式供参考）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          184,
+          339,
+          536,
+          372
+        ],
+        "regions": [
+          [
+            184,
+            339,
+            536,
+            372
+          ]
+        ],
+        "content": "1、投标人股东及股权证明。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          137,
+          380,
+          1021,
+          454
+        ],
+        "regions": [
+          [
+            137,
+            380,
+            1021,
+            454
+          ]
+        ],
+        "content": "2、投标人在本项目响应中，不存在与其它投标人负责人为同一人，有控股、管理等关联关系承诺。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          182,
+          460,
+          449,
+          491
+        ],
+        "regions": [
+          [
+            182,
+            460,
+            449,
+            491
+          ]
+        ],
+        "content": "2-1、管理关系说明：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          185,
+          500,
+          750,
+          533
+        ],
+        "regions": [
+          [
+            185,
+            500,
+            750,
+            533
+          ]
+        ],
+        "content": "我单位管理的具有独立法人的下属单位有：。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          186,
+          540,
+          537,
+          572
+        ],
+        "regions": [
+          [
+            186,
+            540,
+            537,
+            572
+          ]
+        ],
+        "content": "我单位的上级管理单位有。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          183,
+          580,
+          450,
+          611
+        ],
+        "regions": [
+          [
+            183,
+            580,
+            450,
+            611
+          ]
+        ],
+        "content": "2-2、股权关系说明：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          186,
+          620,
+          464,
+          652
+        ],
+        "regions": [
+          [
+            186,
+            620,
+            464,
+            652
+          ]
+        ],
+        "content": "我单位控股的单位有。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          186,
+          660,
+          436,
+          692
+        ],
+        "regions": [
+          [
+            186,
+            660,
+            436,
+            692
+          ]
+        ],
+        "content": "我单位被单位控股。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          183,
+          700,
+          421,
+          731
+        ],
+        "regions": [
+          [
+            183,
+            700,
+            421,
+            731
+          ]
+        ],
+        "content": "2-3、单位负责人：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          181,
+          739,
+          678,
+          772
+        ],
+        "regions": [
+          [
+            181,
+            739,
+            678,
+            772
+          ]
+        ],
+        "content": "3、其他与本项目有关的利害关系说明：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          186,
+          820,
+          836,
+          854
+        ],
+        "regions": [
+          [
+            186,
+            820,
+            836,
+            854
+          ]
+        ],
+        "content": "我单位承诺以上说明真实有效，无虚假内容或隐瞒。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          185,
+          1019,
+          464,
+          1053
+        ],
+        "regions": [
+          [
+            185,
+            1019,
+            464,
+            1053
+          ]
+        ],
+        "content": "投标人全称：（公章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          184,
+          1099,
+          606,
+          1133
+        ],
+        "regions": [
+          [
+            184,
+            1099,
+            606,
+            1133
+          ]
+        ],
+        "content": "法定代表人或授权代表：（签字）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          852,
+          1259,
+          1028,
+          1293
+        ],
+        "regions": [
+          [
+            852,
+            1259,
+            1028,
+            1293
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          670,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            670,
+            1585
+          ]
+        ],
+        "content": "第84页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5014,
+    "completion_tokens": 188,
+    "total_tokens": 5202
+  }
+}

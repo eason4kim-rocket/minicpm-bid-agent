@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "page_index": 113
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 第七章 封袋正面标识式样\n（仅用于纸质投标文件密封）\n\n## 格式 A：资格证明文件封袋正面标识式样\n\n致：府谷县政府投资和采购服务中心\n\n项目编号：\n\n项目名称：\n\n资格证明文件\n\n（开标前不得启封）\n\n投标人全称：（公章）\n\n## 格式 B：商务及技术响应文件封袋正面标识式样\n\n<table><tr><td colspan=\"2\">致：府谷县政府投资和采购服务中心</td></tr><tr><td colspan=\"2\">项目编号：</td></tr><tr><td>项目名称：</td><td>商务及技术响应文件（开标前不得启封）</td></tr><tr><td>投标人全称：</td><td>（公章）</td></tr></table>"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          86,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            86,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          401,
+          199,
+          792,
+          316
+        ],
+        "regions": [
+          [
+            401,
+            199,
+            792,
+            316
+          ]
+        ],
+        "content": "第七章 封袋正面标识式样\n（仅用于纸质投标文件密封）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "paragraph_title",
+        "bbox": [
+          201,
+          351,
+          779,
+          391
+        ],
+        "regions": [
+          [
+            201,
+            351,
+            779,
+            391
+          ]
+        ],
+        "content": "格式 A：资格证明文件封袋正面标识式样",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "algorithm",
+        "bbox": [
+          143,
+          402,
+          1063,
+          885
+        ],
+        "regions": [
+          [
+            143,
+            402,
+            1063,
+            885
+          ]
+        ],
+        "content": "致：府谷县政府投资和采购服务中心\n\n项目编号：\n\n项目名称：\n\n资格证明文件\n\n（开标前不得启封）\n\n投标人全称：（公章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "paragraph_title",
+        "bbox": [
+          199,
+          961,
+          874,
+          1001
+        ],
+        "regions": [
+          [
+            199,
+            961,
+            874,
+            1001
+          ]
+        ],
+        "content": "格式 B：商务及技术响应文件封袋正面标识式样",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "table",
+        "bbox": [
+          139,
+          1013,
+          1066,
+          1497
+        ],
+        "regions": [
+          [
+            139,
+            1013,
+            1066,
+            1497
+          ]
+        ],
+        "content": "<table><tr><td colspan=\"2\">致：府谷县政府投资和采购服务中心</td></tr><tr><td colspan=\"2\">项目编号：</td></tr><tr><td>项目名称：</td><td>商务及技术响应文件（开标前不得启封）</td></tr><tr><td>投标人全称：</td><td>（公章）</td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "number",
+        "bbox": [
+          521,
+          1562,
+          679,
+          1585
+        ],
+        "regions": [
+          [
+            521,
+            1562,
+            679,
+            1585
+          ]
+        ],
+        "content": "第112页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2969,
+    "completion_tokens": 165,
+    "total_tokens": 3134
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "image_id": "henan-software_page_005",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_005",
+    "original_stem": "henan-software",
+    "page_index": 4
+  },
+  "crop_blocks": [
+    {
+      "label": "doc_title",
+      "order": 0,
+      "bbox": [
+        382,
+        150,
+        808,
+        201
+      ],
+      "crop_filename": "000_doc_title.png",
+      "status": "ok",
+      "content": "电子招投标特别提示",
+      "raw_content": "电子招投标特别提示",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "paragraph_title",
+      "order": 1,
+      "bbox": [
+        183,
+        255,
+        486,
+        287
+      ],
+      "crop_filename": "001_paragraph_title.png",
+      "status": "ok",
+      "content": "一、投标人（供应商）注册",
+      "raw_content": "一、投标人（供应商）注册",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        134,
+        298,
+        1053,
+        487
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "凡有意参加本项目的投标人（供应商），请登录“全国公共资源交易平台（河南省·信阳市）（https://ggzyjy.xinyang.gov.cn/）”网站进行交易主体自主注册，按网站公告通知有关要求填报企业信息并上传有关原件扫描件至诚信库，不需携带原件到信阳市公共资源交易中心进行审核。投标人（供应商）应对所上传材料的真实性、合法性、有效性负责，其上传的信息将全部对外公示，接受社会监督。",
+      "raw_content": "凡有意参加本项目的投标人（供应商），请登录“全国公共资源交易平台（河南省·信阳市）（https://ggzyjy.xinyang.gov.cn/）”网站进行交易主体自主注册，按网站公告通知有关要求填报企业信息并上传有关原件扫描件至诚信库，不需携带原件到信阳市公共资源交易中心进行审核。投标人（供应商）应对所上传材料的真实性、合法性、有效性负责，其上传的信息将全部对外公示，接受社会监督。",
+      "inline_formula_mixed": false,
+      "output_token_count": 100
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        183,
+        495,
+        427,
+        527
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "二、办理 CA 数字证书",
+      "raw_content": "二、办理 CA 数字证书",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        134,
+        537,
+        1053,
+        687
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "完成企业诚信库注册后，必须办理 CA 数字证书方可在网上办理招投标相关业务。供应商根据信阳市公共资源交易网通知公告栏目中《关于信阳市公共资源交易平台数字证书（CA）互认系统正式上线运行的通知》要求，自行选择 CA 数字证书服务商，线上、线下办理 CA 数字证书。",
+      "raw_content": "完成企业诚信库注册后，必须办理 CA 数字证书方可在网上办理招投标相关业务。供应商根据信阳市公共资源交易网通知公告栏目中《关于信阳市公共资源交易平台数字证书（CA）互认系统正式上线运行的通知》要求，自行选择 CA 数字证书服务商，线上、线下办理 CA 数字证书。",
+      "inline_formula_mixed": false,
+      "output_token_count": 69
+    },
+    {
+      "label": "paragraph_title",
+      "order": 5,
+      "bbox": [
+        182,
+        695,
+        534,
+        727
+      ],
+      "crop_filename": "005_paragraph_title.png",
+      "status": "ok",
+      "content": "三、招标（采购）文件获取方式",
+      "raw_content": "三、招标（采购）文件获取方式",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        133,
+        736,
+        1054,
+        968
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "投标人（供应商）凭CA数字证书登录会员系统后，即可按网上提示免费下载招标（采购）文件及资料（操作程序详见信阳市公共资源交易中心网站下载中心栏目里投标人操作手册）。招标文件（*.XYZF格式）下载后需使用“信阳市投标文件制作工具软件”打开（该工具软件可在“全国公共资源交易平台（河南省·信阳市）（https://ggzyjy.xinyang.gov.cn/）”网站下载中心栏目内下载或在招标文件领取页面下载）。",
+      "raw_content": "投标人（供应商）凭CA数字证书登录会员系统后，即可按网上提示免费下载招标（采购）文件及资料（操作程序详见信阳市公共资源交易中心网站下载中心栏目里投标人操作手册）。招标文件（*.XYZF格式）下载后需使用“信阳市投标文件制作工具软件”打开（该工具软件可在“全国公共资源交易平台（河南省·信阳市）（https://ggzyjy.xinyang.gov.cn/）”网站下载中心栏目内下载或在招标文件领取页面下载）。",
+      "inline_formula_mixed": false,
+      "output_token_count": 107
+    },
+    {
+      "label": "paragraph_title",
+      "order": 7,
+      "bbox": [
+        183,
+        975,
+        485,
+        1007
+      ],
+      "crop_filename": "007_paragraph_title.png",
+      "status": "ok",
+      "content": "四、投标（响应）文件制作",
+      "raw_content": "四、投标（响应）文件制作",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        135,
+        1017,
+        1051,
+        1088
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "投标（响应）文件应使用信阳市公共资源交易系统投标文件制作专用工具软件编制，投标（响应）文件格式为 “*.XYTF”。",
+      "raw_content": "投标（响应）文件应使用信阳市公共资源交易系统投标文件制作专用工具软件编制，投标（响应）文件格式为 “*.XYTF”。",
+      "inline_formula_mixed": false,
+      "output_token_count": 33
+    },
+    {
+      "label": "paragraph_title",
+      "order": 9,
+      "bbox": [
+        183,
+        1137,
+        630,
+        1166
+      ],
+      "crop_filename": "009_paragraph_title.png",
+      "status": "ok",
+      "content": "五、投标（响应）文件的签字和盖章要求",
+      "raw_content": "五、投标（响应）文件的签字和盖章要求",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        182,
+        1096,
+        924,
+        1127
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "投标人（供应商）须在投标（响应）文件递交截止时间前制作并提交。",
+      "raw_content": "投标人（供应商）须在投标（响应）文件递交截止时间前制作并提交。",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        134,
+        1176,
+        1043,
+        1247
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "1、投标文件（响应）格式中所有要求投标人（供应商）加盖公章的地方都须加盖投标人（供应商）的 CA 印章。",
+      "raw_content": "1、投标文件（响应）格式中所有要求投标人（供应商）加盖公章的地方都须加盖投标人（供应商）的 CA 印章。",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        134,
+        1257,
+        1034,
+        1326
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "2、投标文件（响应）格式中所有要求法定代表人或其委托代理人签字或盖章的地方（不含授权委托书委托人签字）都须加盖法定代表人 CA 印章。",
+      "raw_content": "2、投标文件（响应）格式中所有要求法定代表人或其委托代理人签字或盖章的地方（不含授权委托书委托人签字）都须加盖法定代表人 CA 印章。",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "paragraph_title",
+      "order": 13,
+      "bbox": [
+        182,
+        1336,
+        390,
+        1367
+      ],
+      "crop_filename": "013_paragraph_title.png",
+      "status": "ok",
+      "content": "六、投标文件份数",
+      "raw_content": "六、投标文件份数",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        183,
+        1377,
+        1032,
+        1407
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "加密的电子投标（响应）文件壹份（*.XYTF 格式，在会员系统指定位置上传）。",
+      "raw_content": "加密的电子投标（响应）文件壹份（*.XYTF 格式，在会员系统指定位置上传）。",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "paragraph_title",
+      "order": 15,
+      "bbox": [
+        183,
+        1415,
+        512,
+        1447
+      ],
+      "crop_filename": "015_paragraph_title.png",
+      "status": "ok",
+      "content": "七、投标（响应）文件的递交",
+      "raw_content": "七、投标（响应）文件的递交",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        185,
+        1456,
+        543,
+        1486
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "1、电子投标（响应）文件的递交",
+      "raw_content": "1、电子投标（响应）文件的递交",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        184,
+        1496,
+        986,
+        1527
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "各投标（供应商）人应在投标截止时间前上传加密的电子投标（响应）文件",
+      "raw_content": "各投标（供应商）人应在投标截止时间前上传加密的电子投标（响应）文件",
+      "inline_formula_mixed": false,
+      "output_token_count": 20
+    },
+    {
+      "label": "number",
+      "order": 18,
+      "bbox": [
+        606,
+        1565,
+        621,
+        1584
+      ],
+      "crop_filename": "018_number.png",
+      "status": "ok",
+      "content": "5",
+      "raw_content": "5",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    }
+  ],
+  "markdown": "# 电子招投标特别提示\n\n## 一、投标人（供应商）注册\n\n凡有意参加本项目的投标人（供应商），请登录“全国公共资源交易平台（河南省·信阳市）（https://ggzyjy.xinyang.gov.cn/）”网站进行交易主体自主注册，按网站公告通知有关要求填报企业信息并上传有关原件扫描件至诚信库，不需携带原件到信阳市公共资源交易中心进行审核。投标人（供应商）应对所上传材料的真实性、合法性、有效性负责，其上传的信息将全部对外公示，接受社会监督。\n\n## 二、办理 CA 数字证书\n\n完成企业诚信库注册后，必须办理 CA 数字证书方可在网上办理招投标相关业务。供应商根据信阳市公共资源交易网通知公告栏目中《关于信阳市公共资源交易平台数字证书（CA）互认系统正式上线运行的通知》要求，自行选择 CA 数字证书服务商，线上、线下办理 CA 数字证书。\n\n## 三、招标（采购）文件获取方式\n\n投标人（供应商）凭CA数字证书登录会员系统后，即可按网上提示免费下载招标（采购）文件及资料（操作程序详见信阳市公共资源交易中心网站下载中心栏目里投标人操作手册）。招标文件（*.XYZF格式）下载后需使用“信阳市投标文件制作工具软件”打开（该工具软件可在“全国公共资源交易平台（河南省·信阳市）（https://ggzyjy.xinyang.gov.cn/）”网站下载中心栏目内下载或在招标文件领取页面下载）。\n\n## 四、投标（响应）文件制作\n\n投标（响应）文件应使用信阳市公共资源交易系统投标文件制作专用工具软件编制，投标（响应）文件格式为 “*.XYTF”。\n\n## 五、投标（响应）文件的签字和盖章要求\n\n投标人（供应商）须在投标（响应）文件递交截止时间前制作并提交。\n\n1、投标文件（响应）格式中所有要求投标人（供应商）加盖公章的地方都须加盖投标人（供应商）的 CA 印章。\n\n2、投标文件（响应）格式中所有要求法定代表人或其委托代理人签字或盖章的地方（不含授权委托书委托人签字）都须加盖法定代表人 CA 印章。\n\n## 六、投标文件份数\n\n加密的电子投标（响应）文件壹份（*.XYTF 格式，在会员系统指定位置上传）。\n\n## 七、投标（响应）文件的递交\n\n1、电子投标（响应）文件的递交\n\n各投标（供应商）人应在投标截止时间前上传加密的电子投标（响应）文件",
+  "result_stage": "infer_final"
+}

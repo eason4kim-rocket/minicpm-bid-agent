@@ -1,0 +1,456 @@
+{
+  "metadata": {
+    "page_index": 87
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "附件四：\n\n# 榆林市政府采购□工程类☑货物类□服务类项目\n供应商信用承诺书\n\n市场主体名称：\n\n证件类型：统一社会信用代码\n\n证件号码：\n\n法人代表：\n\n承诺有效期限： 年 月 日— 年 月 日\n\n承诺内容:\n\n为维护公开、公平、公正的政府采购市场秩序，树立诚实守信的政府采购供应商形象，本单位自愿做出以下承诺：\n\n一、承诺本单位严格遵守国家法律、法规和规章，全面履行应尽的责任和义务，全面做到履约守信，具备《政府采购法》第二十二条第一款规定的条件；\n\n二、承诺本单位提供给注册登记部门、行业管理部门、司法部门、行业组织以及在政府采购活动中提交的所有资料均合法、真实、有效，无任何伪造、修改、虚假成份，并对所提供资料的真实性负责；\n\n三、承诺本单位严格依法开展生产经营活动，主动接受行业监管，自愿接受依法开展的日常检查；违法失信经营后将自愿接受约束和惩戒，并依法承担相应责任；\n\n四、承诺本单位自觉接受行政管理部门、行业组织、社会公众、新闻舆论的监督；\n\n五、承诺本单位自我约束、自我管理，重合同、守信用，不制假售假、商标侵权、虚假宣传、违约毁约、恶意逃债、偷税漏税、价格欺诈、垄断和不正当竞争，维护经营者、消费者的合法权益；\n\n六、承诺本单位提出政府采购质疑和投诉坚持依法依规、诚实信用原则，在全国范围12个月内没有三次以上查无实据的政府采购投诉；\n\n七、根据政府采购相关法律法规的规定需要作出的其他承诺：____；\n\n八、按照信用信息管理有关要求，本单位同意将以上承诺在各级信用信息共享平台公示，接受社会监督。若违背以上承诺，同意依据相关规定记入企业信用档案和在各级信用信息共享平台公示；性质严重的，同意承担相应法律后果和责任，并依法依规列入严重失信名单。\n\n承诺单位（公章）："
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          86,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            86,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          180,
+          184,
+          289,
+          218
+        ],
+        "regions": [
+          [
+            180,
+            184,
+            289,
+            218
+          ]
+        ],
+        "content": "附件四：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "doc_title",
+        "bbox": [
+          269,
+          223,
+          944,
+          301
+        ],
+        "regions": [
+          [
+            269,
+            223,
+            944,
+            301
+          ]
+        ],
+        "content": "榆林市政府采购□工程类☑货物类□服务类项目\n供应商信用承诺书",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          186,
+          307,
+          378,
+          339
+        ],
+        "regions": [
+          [
+            186,
+            307,
+            378,
+            339
+          ]
+        ],
+        "content": "市场主体名称：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          185,
+          347,
+          564,
+          381
+        ],
+        "regions": [
+          [
+            185,
+            347,
+            564,
+            381
+          ]
+        ],
+        "content": "证件类型：统一社会信用代码",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          186,
+          388,
+          320,
+          419
+        ],
+        "regions": [
+          [
+            186,
+            388,
+            320,
+            419
+          ]
+        ],
+        "content": "证件号码：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          185,
+          428,
+          320,
+          459
+        ],
+        "regions": [
+          [
+            185,
+            428,
+            320,
+            459
+          ]
+        ],
+        "content": "法人代表：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          183,
+          467,
+          761,
+          500
+        ],
+        "regions": [
+          [
+            183,
+            467,
+            761,
+            500
+          ]
+        ],
+        "content": "承诺有效期限： 年 月 日— 年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          184,
+          508,
+          320,
+          539
+        ],
+        "regions": [
+          [
+            184,
+            508,
+            320,
+            539
+          ]
+        ],
+        "content": "承诺内容:",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          136,
+          548,
+          1029,
+          621
+        ],
+        "regions": [
+          [
+            136,
+            548,
+            1029,
+            621
+          ]
+        ],
+        "content": "为维护公开、公平、公正的政府采购市场秩序，树立诚实守信的政府采购供应商形象，本单位自愿做出以下承诺：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          137,
+          628,
+          1030,
+          741
+        ],
+        "regions": [
+          [
+            137,
+            628,
+            1030,
+            741
+          ]
+        ],
+        "content": "一、承诺本单位严格遵守国家法律、法规和规章，全面履行应尽的责任和义务，全面做到履约守信，具备《政府采购法》第二十二条第一款规定的条件；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          135,
+          748,
+          1017,
+          861
+        ],
+        "regions": [
+          [
+            135,
+            748,
+            1017,
+            861
+          ]
+        ],
+        "content": "二、承诺本单位提供给注册登记部门、行业管理部门、司法部门、行业组织以及在政府采购活动中提交的所有资料均合法、真实、有效，无任何伪造、修改、虚假成份，并对所提供资料的真实性负责；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          137,
+          868,
+          1029,
+          981
+        ],
+        "regions": [
+          [
+            137,
+            868,
+            1029,
+            981
+          ]
+        ],
+        "content": "三、承诺本单位严格依法开展生产经营活动，主动接受行业监管，自愿接受依法开展的日常检查；违法失信经营后将自愿接受约束和惩戒，并依法承担相应责任；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          137,
+          988,
+          1030,
+          1060
+        ],
+        "regions": [
+          [
+            137,
+            988,
+            1030,
+            1060
+          ]
+        ],
+        "content": "四、承诺本单位自觉接受行政管理部门、行业组织、社会公众、新闻舆论的监督；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          136,
+          1068,
+          1029,
+          1181
+        ],
+        "regions": [
+          [
+            136,
+            1068,
+            1029,
+            1181
+          ]
+        ],
+        "content": "五、承诺本单位自我约束、自我管理，重合同、守信用，不制假售假、商标侵权、虚假宣传、违约毁约、恶意逃债、偷税漏税、价格欺诈、垄断和不正当竞争，维护经营者、消费者的合法权益；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          137,
+          1188,
+          1028,
+          1261
+        ],
+        "regions": [
+          [
+            137,
+            1188,
+            1028,
+            1261
+          ]
+        ],
+        "content": "六、承诺本单位提出政府采购质疑和投诉坚持依法依规、诚实信用原则，在全国范围12个月内没有三次以上查无实据的政府采购投诉；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          137,
+          1269,
+          1030,
+          1341
+        ],
+        "regions": [
+          [
+            137,
+            1269,
+            1030,
+            1341
+          ]
+        ],
+        "content": "七、根据政府采购相关法律法规的规定需要作出的其他承诺：____；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          137,
+          1348,
+          1028,
+          1501
+        ],
+        "regions": [
+          [
+            137,
+            1348,
+            1028,
+            1501
+          ]
+        ],
+        "content": "八、按照信用信息管理有关要求，本单位同意将以上承诺在各级信用信息共享平台公示，接受社会监督。若违背以上承诺，同意依据相关规定记入企业信用档案和在各级信用信息共享平台公示；性质严重的，同意承担相应法律后果和责任，并依法依规列入严重失信名单。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          184,
+          1508,
+          435,
+          1540
+        ],
+        "regions": [
+          [
+            184,
+            1508,
+            435,
+            1540
+          ]
+        ],
+        "content": "承诺单位（公章）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "number",
+        "bbox": [
+          520,
+          1563,
+          670,
+          1585
+        ],
+        "regions": [
+          [
+            520,
+            1563,
+            670,
+            1585
+          ]
+        ],
+        "content": "第86页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5695,
+    "completion_tokens": 433,
+    "total_tokens": 6128
+  }
+}

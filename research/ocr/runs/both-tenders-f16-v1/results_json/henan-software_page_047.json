@@ -1,0 +1,225 @@
+{
+  "image_id": "henan-software_page_047",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_047",
+    "original_stem": "henan-software",
+    "page_index": 46
+  },
+  "crop_blocks": [
+    {
+      "label": "paragraph_title",
+      "order": 0,
+      "bbox": [
+        491,
+        165,
+        697,
+        198
+      ],
+      "crop_filename": "000_paragraph_title.png",
+      "status": "ok",
+      "content": "三、授权委托书",
+      "raw_content": "三、授权委托书",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        249,
+        1054,
+        399
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "本人____（姓名）____系（投标人名称）的法定代表人，现委托____（姓名）为我方代理人。代理人根据授权，以我方名义签署、澄清、说明、补正、递交、撤回、修改____（项目名称）投标文件、签订合同和处理有关事宜，其法律后果由我方承担。",
+      "raw_content": "本人____（姓名）____系（投标人名称）的法定代表人，现委托____（姓名）为我方代理人。代理人根据授权，以我方名义签署、澄清、说明、补正、递交、撤回、修改____（项目名称）投标文件、签订合同和处理有关事宜，其法律后果由我方承担。",
+      "inline_formula_mixed": false,
+      "output_token_count": 64
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        185,
+        410,
+        396,
+        437
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "代理人无转委托权。",
+      "raw_content": "代理人无转委托权。",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        183,
+        509,
+        734,
+        537
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "委托期限：本授权书至投标有效期结束前始终有效。",
+      "raw_content": "委托期限：本授权书至投标有效期结束前始终有效。",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        184,
+        589,
+        793,
+        617
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "附：法定代表人身份证复印件及委托代理人身份证复印件",
+      "raw_content": "附：法定代表人身份证复印件及委托代理人身份证复印件",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        184,
+        669,
+        1018,
+        697
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "注：本授权委托书需由投标人加盖单位公章并由法定代表人和委托代理人签字。",
+      "raw_content": "注：本授权委托书需由投标人加盖单位公章并由法定代表人和委托代理人签字。",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        677,
+        749,
+        960,
+        776
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "投标人：（单位电子签章）",
+      "raw_content": "投标人：（单位电子签章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        677,
+        829,
+        1031,
+        856
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "法定代表人：（电子签名或盖章）",
+      "raw_content": "法定代表人：（电子签名或盖章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        679,
+        909,
+        812,
+        937
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "身份证号码：",
+      "raw_content": "身份证号码：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        678,
+        989,
+        1032,
+        1016
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "委托代理人：（电子签名或盖章）",
+      "raw_content": "委托代理人：（电子签名或盖章）",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        679,
+        1069,
+        813,
+        1096
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "身份证号码：",
+      "raw_content": "身份证号码：",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        857,
+        1189,
+        1007,
+        1216
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "年 月 日",
+      "raw_content": "年 月 日",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "number",
+      "order": 12,
+      "bbox": [
+        601,
+        1565,
+        625,
+        1584
+      ],
+      "crop_filename": "012_number.png",
+      "status": "ok",
+      "content": "47",
+      "raw_content": "47",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "## 三、授权委托书\n\n本人____（姓名）____系（投标人名称）的法定代表人，现委托____（姓名）为我方代理人。代理人根据授权，以我方名义签署、澄清、说明、补正、递交、撤回、修改____（项目名称）投标文件、签订合同和处理有关事宜，其法律后果由我方承担。\n\n代理人无转委托权。\n\n委托期限：本授权书至投标有效期结束前始终有效。\n\n附：法定代表人身份证复印件及委托代理人身份证复印件\n\n注：本授权委托书需由投标人加盖单位公章并由法定代表人和委托代理人签字。\n\n投标人：（单位电子签章）\n\n法定代表人：（电子签名或盖章）\n\n身份证号码：\n\n委托代理人：（电子签名或盖章）\n\n身份证号码：\n\n年 月 日",
+  "result_stage": "infer_final"
+}

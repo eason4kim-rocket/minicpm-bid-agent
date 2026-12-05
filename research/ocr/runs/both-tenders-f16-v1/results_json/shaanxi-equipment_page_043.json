@@ -1,0 +1,65 @@
+{
+  "image_id": "shaanxi-equipment_page_043",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_043",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 42
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "table",
+      "order": 1,
+      "bbox": [
+        132,
+        143,
+        1059,
+        294
+      ],
+      "crop_filename": "001_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>4、对小型和微型企业提供的本项服务的货物价格给予20%的价格扣除,用扣除后的价格参与评审,除此之外的其他情形均不适用本款规定;未提供小微企业声明函的不享受价格折扣。</td><td></td></tr><tr><td>评标委员会签字:</td><td></td></tr></table>",
+      "raw_content": "<otsl><fcel>4、对小型和微型企业提供的本项服务的货物价格给予20%的价格扣除,用扣除后的价格参与评审,除此之外的其他情形均不适用本款规定;未提供小微企业声明函的不享受价格折扣。<ecel><nl><fcel>评标委员会签字:<ecel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 66
+    },
+    {
+      "label": "number",
+      "order": 2,
+      "bbox": [
+        520,
+        1562,
+        670,
+        1586
+      ],
+      "crop_filename": "002_number.png",
+      "status": "ok",
+      "content": "第41页 共113页",
+      "raw_content": "第41页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "<table><tr><td>4、对小型和微型企业提供的本项服务的货物价格给予20%的价格扣除,用扣除后的价格参与评审,除此之外的其他情形均不适用本款规定;未提供小微企业声明函的不享受价格折扣。</td><td></td></tr><tr><td>评标委员会签字:</td><td></td></tr></table>",
+  "result_stage": "infer_final"
+}

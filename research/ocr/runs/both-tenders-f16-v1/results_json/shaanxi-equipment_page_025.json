@@ -1,0 +1,305 @@
+{
+  "image_id": "shaanxi-equipment_page_025",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_025",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 24
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        134,
+        159,
+        1053,
+        294
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "6.2.3 资审小组认为投标人的资格证明文件存在疑点，要求投标人现场提供证明文件，投标人不能在规定时限内提供符合招标文件要求的证明文件的。",
+      "raw_content": "6.2.3 资审小组认为投标人的资格证明文件存在疑点，要求投标人现场提供证明文件，投标人不能在规定时限内提供符合招标文件要求的证明文件的。",
+      "inline_formula_mixed": false,
+      "output_token_count": 37
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        135,
+        309,
+        1038,
+        395
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "6.3 资格审查结束后，资审小组成员应当对审查结果进行签字确认，并告知有关投标人资格审查未通过的原因。",
+      "raw_content": "6.3 资格审查结束后，资审小组成员应当对审查结果进行签字确认，并告知有关投标人资格审查未通过的原因。",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        136,
+        407,
+        1040,
+        493
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "6.4 资格审查结束后，资审小组成员应当对审查结果进行系统确认。并对资格审查未通过的供应商的响应文件进行无效确认。",
+      "raw_content": "6.4 资格审查结束后，资审小组成员应当对审查结果进行系统确认。并对资格审查未通过的供应商的响应文件进行无效确认。",
+      "inline_formula_mixed": false,
+      "output_token_count": 34
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        133,
+        501,
+        1053,
+        616
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "6.5 投标人对资格审查结果有疑问的，可以向采购人提出询问，采购人将及时答复。投标人认为资格审查结果使自己的权益受到损害的，可以在7个工作日内，以书面形式向采购人提出质疑。",
+      "raw_content": "6.5 投标人对资格审查结果有疑问的，可以向采购人提出询问，采购人将及时答复。投标人认为资格审查结果使自己的权益受到损害的，可以在7个工作日内，以书面形式向采购人提出质疑。",
+      "inline_formula_mixed": false,
+      "output_token_count": 48
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        187,
+        621,
+        862,
+        656
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "6.6 资格审查合格投标人不足 3 家的，不得进行评标。",
+      "raw_content": "6.6 资格审查合格投标人不足 3 家的，不得进行评标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 19
+    },
+    {
+      "label": "paragraph_title",
+      "order": 6,
+      "bbox": [
+        526,
+        697,
+        723,
+        733
+      ],
+      "crop_filename": "006_paragraph_title.png",
+      "status": "ok",
+      "content": "七、组织评标",
+      "raw_content": "七、组织评标",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        190,
+        748,
+        889,
+        784
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "7.1 采购代理机构负责组织评标工作，并履行下列职责：",
+      "raw_content": "7.1 采购代理机构负责组织评标工作，并履行下列职责：",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        134,
+        799,
+        1052,
+        933
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "（1）核对评审专家身份和采购人代表授权函，对评审专家在政府采购活动中的职责履行情况予以记录，并及时将有关违法违规行为向财政部门报告；",
+      "raw_content": "（1）核对评审专家身份和采购人代表授权函，对评审专家在政府采购活动中的职责履行情况予以记录，并及时将有关违法违规行为向财政部门报告；",
+      "inline_formula_mixed": false,
+      "output_token_count": 37
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        206,
+        948,
+        452,
+        984
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "(2) 宣布评审纪律;",
+      "raw_content": "(2) 宣布评审纪律;",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        205,
+        998,
+        878,
+        1034
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "(3) 公布投标人名单，告知评审专家应当回避的情形；",
+      "raw_content": "(3) 公布投标人名单，告知评审专家应当回避的情形；",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        206,
+        1049,
+        991,
+        1085
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "（4）组织评标委员会推选评审组长，采购人代表不得担任组长；",
+      "raw_content": "（4）组织评标委员会推选评审组长，采购人代表不得担任组长；",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        135,
+        1099,
+        1052,
+        1184
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "(5) 在评审期间采取必要的通讯管理措施, 保证评审活动不受外界干扰;",
+      "raw_content": "(5) 在评审期间采取必要的通讯管理措施, 保证评审活动不受外界干扰;",
+      "inline_formula_mixed": false,
+      "output_token_count": 22
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        206,
+        1198,
+        1047,
+        1235
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "(6) 根据评标委员会的要求介绍政府采购相关政策法规、招标文件;",
+      "raw_content": "(6) 根据评标委员会的要求介绍政府采购相关政策法规、招标文件;",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        135,
+        1248,
+        1051,
+        1385
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "（7）维护评审秩序，监督评标委员会依照招标文件规定的评标程序、方法和标准进行独立评审，及时制止和纠正采购人代表、评审专家的倾向性言论或者违法违规行为；",
+      "raw_content": "（7）维护评审秩序，监督评标委员会依照招标文件规定的评标程序、方法和标准进行独立评审，及时制止和纠正采购人代表、评审专家的倾向性言论或者违法违规行为；",
+      "inline_formula_mixed": false,
+      "output_token_count": 40
+    },
+    {
+      "label": "text",
+      "order": 15,
+      "bbox": [
+        207,
+        1398,
+        453,
+        1434
+      ],
+      "crop_filename": "015_text.png",
+      "status": "ok",
+      "content": "(8) 核对评审结果;",
+      "raw_content": "(8) 核对评审结果;",
+      "inline_formula_mixed": false,
+      "output_token_count": 9
+    },
+    {
+      "label": "text",
+      "order": 16,
+      "bbox": [
+        134,
+        1448,
+        1050,
+        1535
+      ],
+      "crop_filename": "016_text.png",
+      "status": "ok",
+      "content": "(9) 评审工作完成后，按照规定要求采购人向评审专家支付劳务报酬和异地评审差旅费，不得向评审专家以外的其他人员支付评审劳务报酬；",
+      "raw_content": "(9) 评审工作完成后，按照规定要求采购人向评审专家支付劳务报酬和异地评审差旅费，不得向评审专家以外的其他人员支付评审劳务报酬；",
+      "inline_formula_mixed": false,
+      "output_token_count": 37
+    },
+    {
+      "label": "number",
+      "order": 17,
+      "bbox": [
+        520,
+        1561,
+        670,
+        1586
+      ],
+      "crop_filename": "017_number.png",
+      "status": "ok",
+      "content": "第23页 共113页",
+      "raw_content": "第23页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "6.2.3 资审小组认为投标人的资格证明文件存在疑点，要求投标人现场提供证明文件，投标人不能在规定时限内提供符合招标文件要求的证明文件的。\n\n6.3 资格审查结束后，资审小组成员应当对审查结果进行签字确认，并告知有关投标人资格审查未通过的原因。\n\n6.4 资格审查结束后，资审小组成员应当对审查结果进行系统确认。并对资格审查未通过的供应商的响应文件进行无效确认。\n\n6.5 投标人对资格审查结果有疑问的，可以向采购人提出询问，采购人将及时答复。投标人认为资格审查结果使自己的权益受到损害的，可以在7个工作日内，以书面形式向采购人提出质疑。\n\n6.6 资格审查合格投标人不足 3 家的，不得进行评标。\n\n## 七、组织评标\n\n7.1 采购代理机构负责组织评标工作，并履行下列职责：\n\n（1）核对评审专家身份和采购人代表授权函，对评审专家在政府采购活动中的职责履行情况予以记录，并及时将有关违法违规行为向财政部门报告；\n\n(2) 宣布评审纪律;\n\n(3) 公布投标人名单，告知评审专家应当回避的情形；\n\n（4）组织评标委员会推选评审组长，采购人代表不得担任组长；\n\n(5) 在评审期间采取必要的通讯管理措施, 保证评审活动不受外界干扰;\n\n(6) 根据评标委员会的要求介绍政府采购相关政策法规、招标文件;\n\n（7）维护评审秩序，监督评标委员会依照招标文件规定的评标程序、方法和标准进行独立评审，及时制止和纠正采购人代表、评审专家的倾向性言论或者违法违规行为；\n\n(8) 核对评审结果;\n\n(9) 评审工作完成后，按照规定要求采购人向评审专家支付劳务报酬和异地评审差旅费，不得向评审专家以外的其他人员支付评审劳务报酬；",
+  "result_stage": "infer_final"
+}

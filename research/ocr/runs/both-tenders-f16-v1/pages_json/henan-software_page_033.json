@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "page_index": 32
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "<table><tr><td rowspan=\"9\"></td><td rowspan=\"9\"></td><td>医保大数据挖掘分析系统</td><td></td></tr><tr><td>慢特病患者管理模块</td><td></td></tr><tr><td>门诊慢特病事中监控审核模块</td><td></td></tr><tr><td>住院医生事中监控审核模块</td><td></td></tr><tr><td>住院护士事中监控审核模块</td><td></td></tr><tr><td>出院合规审核模块</td><td></td></tr><tr><td>事后合规追溯模块</td><td></td></tr><tr><td>飞检医保自查模块</td><td></td></tr><tr><td>拒付答辩模块</td><td></td></tr><tr><td>2</td><td>支撑体系</td><td>知识库、规则库</td><td></td></tr><tr><td>3</td><td>相关接口</td><td>实现与医院现有平台、HIS系统、电子病历系统（EMR）等相关系统做数据对接，并与医护工作站系统完成嵌入式接口开发工作</td><td>中标方负责所有接口费用</td></tr></table>\n\n## 一. 本项目建设的具体需求如下：\n\n## 1. 数据统计报表\n\n1）门诊费用统计：支持对门诊各项费用情况进行统计分析，可按险种类别、统计方式、科室等多种筛选条件，统计各科室门诊的费用情况。同时可按险种、机构、科室、医生、日期等不同的汇总过滤条件进行分析。支持柱形图方式直观显示科室的统计情况。\n\n2）住院费用统计：支持对住院的各项费用情况进行统计分析，可按险种类别、统计方式、统计口径（出院结算、住院发生）、科室等多种筛选条件，统计住院的各项费用情况。同时可按险种、机构、科室、三级医师组、医生、各科室的总金额、基金支付量及占比、自费金额及占比、就诊人次、就诊人数、平均床日、占床日、人均费用、次均费用、日均用、药占比、诊疗占比、耗材占比、检查费、治疗费等各指标的费用数据展示。\n\n3）科室次均费用：按门诊结算、出院结算等不同的统计口径对科室次均用情况进行统计分析。同时支持按照险种类别、统计月份、科室、汇总条件等多种筛选条件，"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "table",
+        "bbox": [
+          156,
+          140,
+          1035,
+          811
+        ],
+        "regions": [
+          [
+            156,
+            140,
+            1035,
+            811
+          ]
+        ],
+        "content": "<table><tr><td rowspan=\"9\"></td><td rowspan=\"9\"></td><td>医保大数据挖掘分析系统</td><td></td></tr><tr><td>慢特病患者管理模块</td><td></td></tr><tr><td>门诊慢特病事中监控审核模块</td><td></td></tr><tr><td>住院医生事中监控审核模块</td><td></td></tr><tr><td>住院护士事中监控审核模块</td><td></td></tr><tr><td>出院合规审核模块</td><td></td></tr><tr><td>事后合规追溯模块</td><td></td></tr><tr><td>飞检医保自查模块</td><td></td></tr><tr><td>拒付答辩模块</td><td></td></tr><tr><td>2</td><td>支撑体系</td><td>知识库、规则库</td><td></td></tr><tr><td>3</td><td>相关接口</td><td>实现与医院现有平台、HIS系统、电子病历系统（EMR）等相关系统做数据对接，并与医护工作站系统完成嵌入式接口开发工作</td><td>中标方负责所有接口费用</td></tr></table>",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          866,
+          529,
+          896
+        ],
+        "regions": [
+          [
+            184,
+            866,
+            529,
+            896
+          ]
+        ],
+        "content": "一. 本项目建设的具体需求如下：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "paragraph_title",
+        "bbox": [
+          186,
+          914,
+          364,
+          944
+        ],
+        "regions": [
+          [
+            186,
+            914,
+            364,
+            944
+          ]
+        ],
+        "content": "1. 数据统计报表",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          135,
+          963,
+          1054,
+          1136
+        ],
+        "regions": [
+          [
+            135,
+            963,
+            1054,
+            1136
+          ]
+        ],
+        "content": "1）门诊费用统计：支持对门诊各项费用情况进行统计分析，可按险种类别、统计方式、科室等多种筛选条件，统计各科室门诊的费用情况。同时可按险种、机构、科室、医生、日期等不同的汇总过滤条件进行分析。支持柱形图方式直观显示科室的统计情况。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          136,
+          1153,
+          1053,
+          1421
+        ],
+        "regions": [
+          [
+            136,
+            1153,
+            1053,
+            1421
+          ]
+        ],
+        "content": "2）住院费用统计：支持对住院的各项费用情况进行统计分析，可按险种类别、统计方式、统计口径（出院结算、住院发生）、科室等多种筛选条件，统计住院的各项费用情况。同时可按险种、机构、科室、三级医师组、医生、各科室的总金额、基金支付量及占比、自费金额及占比、就诊人次、就诊人数、平均床日、占床日、人均费用、次均费用、日均用、药占比、诊疗占比、耗材占比、检查费、治疗费等各指标的费用数据展示。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          137,
+          1438,
+          1053,
+          1516
+        ],
+        "regions": [
+          [
+            137,
+            1438,
+            1053,
+            1516
+          ]
+        ],
+        "content": "3）科室次均费用：按门诊结算、出院结算等不同的统计口径对科室次均用情况进行统计分析。同时支持按照险种类别、统计月份、科室、汇总条件等多种筛选条件，",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          625,
+          1585
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            625,
+            1585
+          ]
+        ],
+        "content": "33",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3777,
+    "completion_tokens": 410,
+    "total_tokens": 4187
+  }
+}

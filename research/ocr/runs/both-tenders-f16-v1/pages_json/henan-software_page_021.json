@@ -1,0 +1,498 @@
+{
+  "metadata": {
+    "page_index": 20
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "https://ggzyjy.xinyang.gov.cn/BidOpening，投标人无需寄送和递交非加密的电子投标文件，无需到现场参加开标会议，无需到达现场提交原件资料。\n\n投标人应当在投标截止时间前，使用投标人 CA 数字证书登录不见面开标大厅，在线签到并准时参加开标活动，并在规定时间内完成投标文件解密、答疑澄清等。\n\n投标人需在解密开始后 10 分钟内完成解密（当投标人过多时，解密时间可以适当延长）。在投标文件解密过程中，因投标人原因（如投标人准备不到位、电脑网络问题等），造成无法及时解密的，将被退回投标文件。\n\n不见面开标服务的具体事宜，请查阅信阳市公共资源交易中心网站首页—下载中心—信阳市不见面开标大厅系统操作手册。\n\n开标过程中，投标人如有异议，须在开标结束前通过系统提出，否则视同认可开标记录。开标结束后，对开标记录的任何异议不再接受。\n\n## 5.2.2 资格审查\n\n开标结束后，由采购人代表和采购代理机构成立资格审查小组，按照“投标人须知前附表1.4.1投标人资格要求”对投标人进行资格审查。\n\n通过资格审查的投标人不足三家的，按废标处理，采购人应依法重新招标。\n\n## 6. 评标\n\n## 6.1 评标委员会\n\n6.1.1 评标由采购人依法组建的评标委员会负责。评标委员会由采购人熟悉相关业务的代表，以及有关技术、经济等方面的专家组成。评标委员会成员人数以及技术、经济等方面专家的确定方式见投标人须知前附表。\n\n6.1.2 评标委员会成员有下列情形之一的，应当回避：\n\n（1）投标人或投标人的主要负责人的近亲属；\n\n（2）项目主管部门或者行政监督部门的人员；\n\n（3）与投标人有经济利益关系，可能影响对投标公正评审的；\n\n（4）曾因在招标、评标以及其他与招标投标有关活动中从事违法行为而受过行政处罚或刑事处罚的。\n\n## 6.2 评标原则\n\n评标活动遵循公平、公正、科学和择优的原则。\n\n## 6.3 评标过程的保密\n\n公开开标后，直到授予中标人合同为止，凡属于对投标文件的审查、澄清、评价和比较的有关资料以及中标候选人的推荐情况、与评标有关的其他任何情况均应严格保密。\n\n## 6.4 评标"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          134,
+          156,
+          1052,
+          232
+        ],
+        "regions": [
+          [
+            134,
+            156,
+            1052,
+            232
+          ]
+        ],
+        "content": "https://ggzyjy.xinyang.gov.cn/BidOpening，投标人无需寄送和递交非加密的电子投标文件，无需到现场参加开标会议，无需到达现场提交原件资料。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          136,
+          244,
+          1053,
+          320
+        ],
+        "regions": [
+          [
+            136,
+            244,
+            1053,
+            320
+          ]
+        ],
+        "content": "投标人应当在投标截止时间前，使用投标人 CA 数字证书登录不见面开标大厅，在线签到并准时参加开标活动，并在规定时间内完成投标文件解密、答疑澄清等。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          134,
+          332,
+          1053,
+          451
+        ],
+        "regions": [
+          [
+            134,
+            332,
+            1053,
+            451
+          ]
+        ],
+        "content": "投标人需在解密开始后 10 分钟内完成解密（当投标人过多时，解密时间可以适当延长）。在投标文件解密过程中，因投标人原因（如投标人准备不到位、电脑网络问题等），造成无法及时解密的，将被退回投标文件。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          136,
+          464,
+          1052,
+          540
+        ],
+        "regions": [
+          [
+            136,
+            464,
+            1052,
+            540
+          ]
+        ],
+        "content": "不见面开标服务的具体事宜，请查阅信阳市公共资源交易中心网站首页—下载中心—信阳市不见面开标大厅系统操作手册。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          134,
+          552,
+          1052,
+          627
+        ],
+        "regions": [
+          [
+            134,
+            552,
+            1052,
+            627
+          ]
+        ],
+        "content": "开标过程中，投标人如有异议，须在开标结束前通过系统提出，否则视同认可开标记录。开标结束后，对开标记录的任何异议不再接受。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "paragraph_title",
+        "bbox": [
+          183,
+          637,
+          360,
+          667
+        ],
+        "regions": [
+          [
+            183,
+            637,
+            360,
+            667
+          ]
+        ],
+        "content": "5.2.2 资格审查",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          136,
+          677,
+          1053,
+          748
+        ],
+        "regions": [
+          [
+            136,
+            677,
+            1053,
+            748
+          ]
+        ],
+        "content": "开标结束后，由采购人代表和采购代理机构成立资格审查小组，按照“投标人须知前附表1.4.1投标人资格要求”对投标人进行资格审查。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          182,
+          757,
+          972,
+          788
+        ],
+        "regions": [
+          [
+            182,
+            757,
+            972,
+            788
+          ]
+        ],
+        "content": "通过资格审查的投标人不足三家的，按废标处理，采购人应依法重新招标。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          797,
+          281,
+          827
+        ],
+        "regions": [
+          [
+            184,
+            797,
+            281,
+            827
+          ]
+        ],
+        "content": "6. 评标",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "paragraph_title",
+        "bbox": [
+          182,
+          837,
+          359,
+          868
+        ],
+        "regions": [
+          [
+            182,
+            837,
+            359,
+            868
+          ]
+        ],
+        "content": "6.1 评标委员会",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          135,
+          878,
+          1052,
+          988
+        ],
+        "regions": [
+          [
+            135,
+            878,
+            1052,
+            988
+          ]
+        ],
+        "content": "6.1.1 评标由采购人依法组建的评标委员会负责。评标委员会由采购人熟悉相关业务的代表，以及有关技术、经济等方面的专家组成。评标委员会成员人数以及技术、经济等方面专家的确定方式见投标人须知前附表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          181,
+          997,
+          755,
+          1027
+        ],
+        "regions": [
+          [
+            181,
+            997,
+            755,
+            1027
+          ]
+        ],
+        "content": "6.1.2 评标委员会成员有下列情形之一的，应当回避：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          188,
+          1038,
+          665,
+          1067
+        ],
+        "regions": [
+          [
+            188,
+            1038,
+            665,
+            1067
+          ]
+        ],
+        "content": "（1）投标人或投标人的主要负责人的近亲属；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          188,
+          1077,
+          666,
+          1107
+        ],
+        "regions": [
+          [
+            188,
+            1077,
+            666,
+            1107
+          ]
+        ],
+        "content": "（2）项目主管部门或者行政监督部门的人员；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          188,
+          1117,
+          833,
+          1147
+        ],
+        "regions": [
+          [
+            188,
+            1117,
+            833,
+            1147
+          ]
+        ],
+        "content": "（3）与投标人有经济利益关系，可能影响对投标公正评审的；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          179,
+          1157,
+          1053,
+          1227
+        ],
+        "regions": [
+          [
+            179,
+            1157,
+            1053,
+            1227
+          ]
+        ],
+        "content": "（4）曾因在招标、评标以及其他与招标投标有关活动中从事违法行为而受过行政处罚或刑事处罚的。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "paragraph_title",
+        "bbox": [
+          183,
+          1237,
+          340,
+          1267
+        ],
+        "regions": [
+          [
+            183,
+            1237,
+            340,
+            1267
+          ]
+        ],
+        "content": "6.2 评标原则",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          184,
+          1277,
+          684,
+          1307
+        ],
+        "regions": [
+          [
+            184,
+            1277,
+            684,
+            1307
+          ]
+        ],
+        "content": "评标活动遵循公平、公正、科学和择优的原则。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "paragraph_title",
+        "bbox": [
+          184,
+          1317,
+          412,
+          1347
+        ],
+        "regions": [
+          [
+            184,
+            1317,
+            412,
+            1347
+          ]
+        ],
+        "content": "6.3 评标过程的保密",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "text",
+        "bbox": [
+          136,
+          1358,
+          1053,
+          1467
+        ],
+        "regions": [
+          [
+            136,
+            1358,
+            1053,
+            1467
+          ]
+        ],
+        "content": "公开开标后，直到授予中标人合同为止，凡属于对投标文件的审查、澄清、评价和比较的有关资料以及中标候选人的推荐情况、与评标有关的其他任何情况均应严格保密。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 20,
+        "label": "paragraph_title",
+        "bbox": [
+          183,
+          1477,
+          291,
+          1507
+        ],
+        "regions": [
+          [
+            183,
+            1477,
+            291,
+            1507
+          ]
+        ],
+        "content": "6.4 评标",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 21,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            625,
+            1584
+          ]
+        ],
+        "content": "21",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 6144,
+    "completion_tokens": 498,
+    "total_tokens": 6642
+  }
+}

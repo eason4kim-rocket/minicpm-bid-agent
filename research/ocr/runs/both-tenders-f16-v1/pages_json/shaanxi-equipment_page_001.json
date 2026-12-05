@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "page_index": 0
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "项目编号：FGCG-GKZB-2024-005\n\n# 2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目\n招标文件\n\n采购人：府谷县教育和体育局\n\n采购代理机构：府谷县政府投资和采购服务中心\n\n2024年6月20日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          135,
+          160,
+          658,
+          202
+        ],
+        "regions": [
+          [
+            135,
+            160,
+            658,
+            202
+          ]
+        ],
+        "content": "项目编号：FGCG-GKZB-2024-005",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "doc_title",
+        "bbox": [
+          137,
+          379,
+          1050,
+          616
+        ],
+        "regions": [
+          [
+            137,
+            379,
+            1050,
+            616
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目\n招标文件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          207,
+          966,
+          731,
+          1009
+        ],
+        "regions": [
+          [
+            207,
+            966,
+            731,
+            1009
+          ]
+        ],
+        "content": "采购人：府谷县教育和体育局",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          208,
+          1042,
+          982,
+          1086
+        ],
+        "regions": [
+          [
+            208,
+            1042,
+            982,
+            1086
+          ]
+        ],
+        "content": "采购代理机构：府谷县政府投资和采购服务中心",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          449,
+          1272,
+          733,
+          1311
+        ],
+        "regions": [
+          [
+            449,
+            1272,
+            733,
+            1311
+          ]
+        ],
+        "content": "2024年6月20日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2140,
+    "completion_tokens": 74,
+    "total_tokens": 2214
+  }
+}

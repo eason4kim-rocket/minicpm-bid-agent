@@ -1,0 +1,33 @@
+{
+  "run_name": "minicpm-v4.7-1b-q4",
+  "by_kind": {
+    "evidence_decision": {
+      "cases": 4,
+      "json_valid": 0,
+      "exact": 0,
+      "errors": 4,
+      "field_correct": 0,
+      "field_total": 0,
+      "seconds_total": 0.0038218341069296002
+    },
+    "requirement_extraction": {
+      "cases": 6,
+      "json_valid": 0,
+      "exact": 0,
+      "errors": 6,
+      "field_correct": 0,
+      "field_total": 0,
+      "seconds_total": 0.009160708053968847
+    },
+    "text_qa": {
+      "cases": 30,
+      "json_valid": 0,
+      "exact": 0,
+      "errors": 30,
+      "field_correct": 0,
+      "field_total": 0,
+      "seconds_total": 0.03333466814365238
+    }
+  },
+  "limitations": "给定相关原页的局部理解、证据条件判断、要求抽取探针和4页视觉读取；非全标书端到端准确率"
+}

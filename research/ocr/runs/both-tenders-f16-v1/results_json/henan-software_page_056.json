@@ -1,0 +1,81 @@
+{
+  "image_id": "henan-software_page_056",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/henan-software.pdf",
+    "relative_path": "henan-software.pdf",
+    "raw_image_id": "henan-software_page_056",
+    "original_stem": "henan-software",
+    "page_index": 55
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        166,
+        168,
+        414,
+        198
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "日期：年月日",
+      "raw_content": "日期：年月日",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        164,
+        209,
+        1014,
+        278
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "注：1、投标人须在投标文件中按此模板提供承诺函，未提供视为未实质性响应招标文件要求，按无效投标处理。",
+      "raw_content": "注：1、投标人须在投标文件中按此模板提供承诺函，未提供视为未实质性响应招标文件要求，按无效投标处理。",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        163,
+        289,
+        1003,
+        360
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "2、投标人的法定代表人或者授权代表的签字或盖章应真实、有效，如由授权代表签字或盖章的，应提供“法定代表人授权书”。",
+      "raw_content": "2、投标人的法定代表人或者授权代表的签字或盖章应真实、有效，如由授权代表签字或盖章的，应提供“法定代表人授权书”。",
+      "inline_formula_mixed": false,
+      "output_token_count": 33
+    },
+    {
+      "label": "number",
+      "order": 3,
+      "bbox": [
+        601,
+        1579,
+        626,
+        1598
+      ],
+      "crop_filename": "003_number.png",
+      "status": "ok",
+      "content": "56",
+      "raw_content": "56",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    }
+  ],
+  "markdown": "日期：年月日\n\n注：1、投标人须在投标文件中按此模板提供承诺函，未提供视为未实质性响应招标文件要求，按无效投标处理。\n\n2、投标人的法定代表人或者授权代表的签字或盖章应真实、有效，如由授权代表签字或盖章的，应提供“法定代表人授权书”。",
+  "result_stage": "infer_final"
+}

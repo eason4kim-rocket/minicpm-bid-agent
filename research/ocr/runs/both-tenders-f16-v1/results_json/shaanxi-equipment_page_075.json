@@ -1,0 +1,241 @@
+{
+  "image_id": "shaanxi-equipment_page_075",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_075",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 74
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        190,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        158,
+        1033,
+        285
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "3.4 中标单位遇到可能妨碍按时交货和提供服务的情况，应当及时以书面形式通知采购单位，说明原由、拖延的期限等；采购单位在收到通知后，尽快进行情况评估并确定是否通过修改合同，酌情延长交货时间或者通过协商加收误期赔偿金。",
+      "raw_content": "3.4 中标单位遇到可能妨碍按时交货和提供服务的情况，应当及时以书面形式通知采购单位，说明原由、拖延的期限等；采购单位在收到通知后，尽快进行情况评估并确定是否通过修改合同，酌情延长交货时间或者通过协商加收误期赔偿金。",
+      "inline_formula_mixed": false,
+      "output_token_count": 63
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        136,
+        302,
+        1032,
+        429
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "4. 付款方式：本标的合同款共分两次支付，所有设备到货，全部按照招标人采购要求安装国产正版软件到位，能够正常运转，学校初验合格后组织专家进行正式验收，全部验收合格后付 80%，年底支付合同剩余价款的 20%。",
+      "raw_content": "4. 付款方式：本标的合同款共分两次支付，所有设备到货，全部按照招标人采购要求安装国产正版软件到位，能够正常运转，学校初验合格后组织专家进行正式验收，全部验收合格后付 80%，年底支付合同剩余价款的 20%。",
+      "inline_formula_mixed": false,
+      "output_token_count": 63
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        136,
+        447,
+        1031,
+        528
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "初验合格指设备安装调试完成之后，可以正常使用的，学校人员签署的安装调试完成单，作为初验合格的凭据。",
+      "raw_content": "初验合格指设备安装调试完成之后，可以正常使用的，学校人员签署的安装调试完成单，作为初验合格的凭据。",
+      "inline_formula_mixed": false,
+      "output_token_count": 29
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        135,
+        546,
+        1033,
+        721
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "5. 货物包装：所有货物必须严格按照国家标准规定的包装要求进行包装（正规的出厂包装），并出具货物清单。货物清单一式三份（打印），并标明“货物名称、数量、总件数及供货单位”等内容，一份装在包装箱内，一份贴在包装箱外，另一份交甲方进行查验。",
+      "raw_content": "5. 货物包装：所有货物必须严格按照国家标准规定的包装要求进行包装（正规的出厂包装），并出具货物清单。货物清单一式三份（打印），并标明“货物名称、数量、总件数及供货单位”等内容，一份装在包装箱内，一份贴在包装箱外，另一份交甲方进行查验。",
+      "inline_formula_mixed": false,
+      "output_token_count": 69
+    },
+    {
+      "label": "paragraph_title",
+      "order": 5,
+      "bbox": [
+        184,
+        738,
+        327,
+        767
+      ],
+      "crop_filename": "005_paragraph_title.png",
+      "status": "ok",
+      "content": "6. 安装要求：",
+      "raw_content": "6. 安装要求：",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        134,
+        786,
+        1028,
+        913
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "6.1 乙方进入学校安装前必须和学校负责人进行沟通，提出可行的实施方案，经学校负责人签字确认后方可实施，如未经教体局或学校同意，施工单位随意实施，所造成的一切损失由乙方全部负责。",
+      "raw_content": "6.1 乙方进入学校安装前必须和学校负责人进行沟通，提出可行的实施方案，经学校负责人签字确认后方可实施，如未经教体局或学校同意，施工单位随意实施，所造成的一切损失由乙方全部负责。",
+      "inline_formula_mixed": false,
+      "output_token_count": 49
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        137,
+        930,
+        1030,
+        1008
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "6.2 安装期间，安全责任由乙方全部承担，出现任何安全事故甲方不承担任何责任。",
+      "raw_content": "6.2 安装期间，安全责任由乙方全部承担，出现任何安全事故甲方不承担任何责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        136,
+        1026,
+        1029,
+        1104
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "6.3 所有设备未交付使用前，运输、存放、保管、安装等相关工作，由乙方自行负责。",
+      "raw_content": "6.3 所有设备未交付使用前，运输、存放、保管、安装等相关工作，由乙方自行负责。",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        184,
+        1122,
+        667,
+        1151
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "6.4 乙方工作人员食宿等均由乙方自行解决。",
+      "raw_content": "6.4 乙方工作人员食宿等均由乙方自行解决。",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        186,
+        1170,
+        327,
+        1198
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "7. 质量保证：",
+      "raw_content": "7. 质量保证：",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        135,
+        1218,
+        1028,
+        1391
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "7.1 乙方所供设备必须是全新未使用的优质产品，并提供所有产品的附件、说明书、技术资料、检验报告、出厂合格证。设备及其辅助装置的品牌、使用指示、警告指示应以中文及易懂的通用符号来表示，应能够准确无误地表示设备的型号、规格和制造商。",
+      "raw_content": "7.1 乙方所供设备必须是全新未使用的优质产品，并提供所有产品的附件、说明书、技术资料、检验报告、出厂合格证。设备及其辅助装置的品牌、使用指示、警告指示应以中文及易懂的通用符号来表示，应能够准确无误地表示设备的型号、规格和制造商。",
+      "inline_formula_mixed": false,
+      "output_token_count": 65
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        136,
+        1410,
+        1032,
+        1536
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "7.2 乙方所供设备必须成套和完整，在技术要求或招投标文件中未列明但属于设备运行的所需附件必须一并供应。如果在安装运行过程中发现有缺限，且又是设备正常运行所必要的，乙方要无偿提供。",
+      "raw_content": "7.2 乙方所供设备必须成套和完整，在技术要求或招投标文件中未列明但属于设备运行的所需附件必须一并供应。如果在安装运行过程中发现有缺限，且又是设备正常运行所必要的，乙方要无偿提供。",
+      "inline_formula_mixed": false,
+      "output_token_count": 52
+    },
+    {
+      "label": "number",
+      "order": 13,
+      "bbox": [
+        520,
+        1563,
+        670,
+        1585
+      ],
+      "crop_filename": "013_number.png",
+      "status": "ok",
+      "content": "第73页 共113页",
+      "raw_content": "第73页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "3.4 中标单位遇到可能妨碍按时交货和提供服务的情况，应当及时以书面形式通知采购单位，说明原由、拖延的期限等；采购单位在收到通知后，尽快进行情况评估并确定是否通过修改合同，酌情延长交货时间或者通过协商加收误期赔偿金。\n\n4. 付款方式：本标的合同款共分两次支付，所有设备到货，全部按照招标人采购要求安装国产正版软件到位，能够正常运转，学校初验合格后组织专家进行正式验收，全部验收合格后付 80%，年底支付合同剩余价款的 20%。\n\n初验合格指设备安装调试完成之后，可以正常使用的，学校人员签署的安装调试完成单，作为初验合格的凭据。\n\n5. 货物包装：所有货物必须严格按照国家标准规定的包装要求进行包装（正规的出厂包装），并出具货物清单。货物清单一式三份（打印），并标明“货物名称、数量、总件数及供货单位”等内容，一份装在包装箱内，一份贴在包装箱外，另一份交甲方进行查验。\n\n## 6. 安装要求：\n\n6.1 乙方进入学校安装前必须和学校负责人进行沟通，提出可行的实施方案，经学校负责人签字确认后方可实施，如未经教体局或学校同意，施工单位随意实施，所造成的一切损失由乙方全部负责。\n\n6.2 安装期间，安全责任由乙方全部承担，出现任何安全事故甲方不承担任何责任。\n\n6.3 所有设备未交付使用前，运输、存放、保管、安装等相关工作，由乙方自行负责。\n\n6.4 乙方工作人员食宿等均由乙方自行解决。\n\n7. 质量保证：\n\n7.1 乙方所供设备必须是全新未使用的优质产品，并提供所有产品的附件、说明书、技术资料、检验报告、出厂合格证。设备及其辅助装置的品牌、使用指示、警告指示应以中文及易懂的通用符号来表示，应能够准确无误地表示设备的型号、规格和制造商。\n\n7.2 乙方所供设备必须成套和完整，在技术要求或招投标文件中未列明但属于设备运行的所需附件必须一并供应。如果在安装运行过程中发现有缺限，且又是设备正常运行所必要的，乙方要无偿提供。",
+  "result_stage": "infer_final"
+}

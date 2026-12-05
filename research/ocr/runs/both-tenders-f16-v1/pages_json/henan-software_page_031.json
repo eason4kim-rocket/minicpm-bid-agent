@@ -1,0 +1,687 @@
+{
+  "metadata": {
+    "page_index": 30
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "2. 甲方有权监督乙方的售后服务，并对乙方的售后服务不符合投标文件承诺内容时加以指出乃至追究合同责任。\n\n3. 甲方在合同规定期限内协助履行付款责任。\n\n4. 甲方对乙方的技术及商业机密予以保密。\n\n5. 乙方有权按照合同要求及时支付相应合同款项。\n\n6. 乙方有义务按投标文件中的售后服务承诺提供良好的服务。\n\n## 七、违约责任\n\n甲乙双方均应遵守本合同，如有违约，将赔偿因违约给对方造成的经济损失，并向对方支付本合同总额5%的违约金。若因乙方原因在合同规定期限内无法交货，甲方有权终止合同。甲方将视情况在延迟交货期内每天按合同总额3‰的标准收取违约金，并提请政府采购监管部门将其列入不良行为记录。因不可抗力所导致的交货及付款延迟等按照《中华人民共和国民法典》有关条文及本合同第八条处理。\n\n## 八、不可抗力\n\n甲方由于不可抗力的原因不能履行合同时，应及时向乙方通报不能履行或不能完全履行的理由；乙方由于不可抗力的原因不能履行合同时，应在交货时间到期以前及时向甲方通报不能履行或不能完全履行的理由；在取得有关主管机关证明以后，可以签订延期履行、部分履行补充合同或者不履行合同，并根据情况可部分或全部免予承担违约责任。\n\n## 九、争议\n\n双方本着友好合作的态度，对合同履行过程中发生的违约行为进行及时的协商解决，如不能协商解决可向甲方所在地人民法院提起诉讼。\n\n## 十、其它\n\n1. 本合同一式陆份，甲方叁份，乙方叁份。\n\n2. 本合同自双方签订之日起生效。\n\n3. 本项目招标文件、投标文件等是本合同的附件，与合同具有同等的法律效力。\n\n4. 其它未尽事宜，由甲乙双方友好协商解决，并参照《中华人民共和国民法典》有关条款执行。\n\n附：乙方报价表。\n\n甲方（印章）：\n\n甲方代表（签字）：\n\n地址：\n\n电话：\n\n开户银行：\n\n开户账号：\n\n乙方（印章）：\n\n乙方代表（签字）：\n\n地址：\n\n电话：\n\n开户银行：\n\n开户账号：\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          137,
+          155,
+          1047,
+          222
+        ],
+        "regions": [
+          [
+            137,
+            155,
+            1047,
+            222
+          ]
+        ],
+        "content": "2. 甲方有权监督乙方的售后服务，并对乙方的售后服务不符合投标文件承诺内容时加以指出乃至追究合同责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          179,
+          235,
+          618,
+          262
+        ],
+        "regions": [
+          [
+            179,
+            235,
+            618,
+            262
+          ]
+        ],
+        "content": "3. 甲方在合同规定期限内协助履行付款责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          179,
+          276,
+          596,
+          302
+        ],
+        "regions": [
+          [
+            179,
+            276,
+            596,
+            302
+          ]
+        ],
+        "content": "4. 甲方对乙方的技术及商业机密予以保密。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          179,
+          315,
+          662,
+          342
+        ],
+        "regions": [
+          [
+            179,
+            315,
+            662,
+            342
+          ]
+        ],
+        "content": "5. 乙方有权按照合同要求及时支付相应合同款项。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          178,
+          355,
+          771,
+          383
+        ],
+        "regions": [
+          [
+            178,
+            355,
+            771,
+            383
+          ]
+        ],
+        "content": "6. 乙方有义务按投标文件中的售后服务承诺提供良好的服务。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "paragraph_title",
+        "bbox": [
+          182,
+          395,
+          325,
+          422
+        ],
+        "regions": [
+          [
+            182,
+            395,
+            325,
+            422
+          ]
+        ],
+        "content": "七、违约责任",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          136,
+          435,
+          1049,
+          624
+        ],
+        "regions": [
+          [
+            136,
+            435,
+            1049,
+            624
+          ]
+        ],
+        "content": "甲乙双方均应遵守本合同，如有违约，将赔偿因违约给对方造成的经济损失，并向对方支付本合同总额5%的违约金。若因乙方原因在合同规定期限内无法交货，甲方有权终止合同。甲方将视情况在延迟交货期内每天按合同总额3‰的标准收取违约金，并提请政府采购监管部门将其列入不良行为记录。因不可抗力所导致的交货及付款延迟等按照《中华人民共和国民法典》有关条文及本合同第八条处理。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "paragraph_title",
+        "bbox": [
+          180,
+          635,
+          324,
+          662
+        ],
+        "regions": [
+          [
+            180,
+            635,
+            324,
+            662
+          ]
+        ],
+        "content": "八、不可抗力",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          135,
+          675,
+          1049,
+          824
+        ],
+        "regions": [
+          [
+            135,
+            675,
+            1049,
+            824
+          ]
+        ],
+        "content": "甲方由于不可抗力的原因不能履行合同时，应及时向乙方通报不能履行或不能完全履行的理由；乙方由于不可抗力的原因不能履行合同时，应在交货时间到期以前及时向甲方通报不能履行或不能完全履行的理由；在取得有关主管机关证明以后，可以签订延期履行、部分履行补充合同或者不履行合同，并根据情况可部分或全部免予承担违约责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "paragraph_title",
+        "bbox": [
+          180,
+          835,
+          280,
+          862
+        ],
+        "regions": [
+          [
+            180,
+            835,
+            280,
+            862
+          ]
+        ],
+        "content": "九、争议",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          136,
+          875,
+          1048,
+          943
+        ],
+        "regions": [
+          [
+            136,
+            875,
+            1048,
+            943
+          ]
+        ],
+        "content": "双方本着友好合作的态度，对合同履行过程中发生的违约行为进行及时的协商解决，如不能协商解决可向甲方所在地人民法院提起诉讼。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "paragraph_title",
+        "bbox": [
+          180,
+          955,
+          280,
+          982
+        ],
+        "regions": [
+          [
+            180,
+            955,
+            280,
+            982
+          ]
+        ],
+        "content": "十、其它",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          180,
+          996,
+          595,
+          1022
+        ],
+        "regions": [
+          [
+            180,
+            996,
+            595,
+            1022
+          ]
+        ],
+        "content": "1. 本合同一式陆份，甲方叁份，乙方叁份。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          180,
+          1035,
+          508,
+          1062
+        ],
+        "regions": [
+          [
+            180,
+            1035,
+            508,
+            1062
+          ]
+        ],
+        "content": "2. 本合同自双方签订之日起生效。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          179,
+          1075,
+          946,
+          1103
+        ],
+        "regions": [
+          [
+            179,
+            1075,
+            946,
+            1103
+          ]
+        ],
+        "content": "3. 本项目招标文件、投标文件等是本合同的附件，与合同具有同等的法律效力。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          137,
+          1116,
+          1047,
+          1181
+        ],
+        "regions": [
+          [
+            137,
+            1116,
+            1047,
+            1181
+          ]
+        ],
+        "content": "4. 其它未尽事宜，由甲乙双方友好协商解决，并参照《中华人民共和国民法典》有关条款执行。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          180,
+          1196,
+          353,
+          1222
+        ],
+        "regions": [
+          [
+            180,
+            1196,
+            353,
+            1222
+          ]
+        ],
+        "content": "附：乙方报价表。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          240,
+          1236,
+          387,
+          1262
+        ],
+        "regions": [
+          [
+            240,
+            1236,
+            387,
+            1262
+          ]
+        ],
+        "content": "甲方（印章）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          239,
+          1275,
+          430,
+          1302
+        ],
+        "regions": [
+          [
+            239,
+            1275,
+            430,
+            1302
+          ]
+        ],
+        "content": "甲方代表（签字）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "text",
+        "bbox": [
+          239,
+          1315,
+          298,
+          1340
+        ],
+        "regions": [
+          [
+            239,
+            1315,
+            298,
+            1340
+          ]
+        ],
+        "content": "地址：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 20,
+        "label": "text",
+        "bbox": [
+          240,
+          1355,
+          297,
+          1381
+        ],
+        "regions": [
+          [
+            240,
+            1355,
+            297,
+            1381
+          ]
+        ],
+        "content": "电话：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 21,
+        "label": "text",
+        "bbox": [
+          238,
+          1395,
+          342,
+          1422
+        ],
+        "regions": [
+          [
+            238,
+            1395,
+            342,
+            1422
+          ]
+        ],
+        "content": "开户银行：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 22,
+        "label": "text",
+        "bbox": [
+          238,
+          1435,
+          342,
+          1462
+        ],
+        "regions": [
+          [
+            238,
+            1435,
+            342,
+            1462
+          ]
+        ],
+        "content": "开户账号：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 23,
+        "label": "text",
+        "bbox": [
+          800,
+          1235,
+          948,
+          1262
+        ],
+        "regions": [
+          [
+            800,
+            1235,
+            948,
+            1262
+          ]
+        ],
+        "content": "乙方（印章）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 24,
+        "label": "text",
+        "bbox": [
+          799,
+          1275,
+          992,
+          1302
+        ],
+        "regions": [
+          [
+            799,
+            1275,
+            992,
+            1302
+          ]
+        ],
+        "content": "乙方代表（签字）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 25,
+        "label": "text",
+        "bbox": [
+          800,
+          1315,
+          859,
+          1341
+        ],
+        "regions": [
+          [
+            800,
+            1315,
+            859,
+            1341
+          ]
+        ],
+        "content": "地址：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 26,
+        "label": "text",
+        "bbox": [
+          801,
+          1355,
+          858,
+          1382
+        ],
+        "regions": [
+          [
+            801,
+            1355,
+            858,
+            1382
+          ]
+        ],
+        "content": "电话：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 27,
+        "label": "text",
+        "bbox": [
+          799,
+          1395,
+          903,
+          1422
+        ],
+        "regions": [
+          [
+            799,
+            1395,
+            903,
+            1422
+          ]
+        ],
+        "content": "开户银行：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 28,
+        "label": "text",
+        "bbox": [
+          799,
+          1435,
+          903,
+          1462
+        ],
+        "regions": [
+          [
+            799,
+            1435,
+            903,
+            1462
+          ]
+        ],
+        "content": "开户账号：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 29,
+        "label": "text",
+        "bbox": [
+          775,
+          1486,
+          968,
+          1513
+        ],
+        "regions": [
+          [
+            775,
+            1486,
+            968,
+            1513
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 30,
+        "label": "number",
+        "bbox": [
+          602,
+          1566,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            602,
+            1566,
+            625,
+            1584
+          ]
+        ],
+        "content": "31",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 8409,
+    "completion_tokens": 457,
+    "total_tokens": 8866
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "page_index": 102
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 五、商务及合同主要条款响应\n\n完全理解并接受招标文件中第五章“商务响应及合同主要条款”要求。\n\n投标人全称：（公章）\n\n法定代表人或授权代表（签字）：\n\n年 月 日"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          381,
+          267,
+          809,
+          304
+        ],
+        "regions": [
+          [
+            381,
+            267,
+            809,
+            304
+          ]
+        ],
+        "content": "五、商务及合同主要条款响应",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          193,
+          372,
+          1052,
+          406
+        ],
+        "regions": [
+          [
+            193,
+            372,
+            1052,
+            406
+          ]
+        ],
+        "content": "完全理解并接受招标文件中第五章“商务响应及合同主要条款”要求。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          137,
+          972,
+          409,
+          1004
+        ],
+        "regions": [
+          [
+            137,
+            972,
+            409,
+            1004
+          ]
+        ],
+        "content": "投标人全称：（公章）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          137,
+          1061,
+          549,
+          1093
+        ],
+        "regions": [
+          [
+            137,
+            1061,
+            549,
+            1093
+          ]
+        ],
+        "content": "法定代表人或授权代表（签字）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          847,
+          1362,
+          1048,
+          1394
+        ],
+        "regions": [
+          [
+            847,
+            1362,
+            1048,
+            1394
+          ]
+        ],
+        "content": "年 月 日",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "number",
+        "bbox": [
+          520,
+          1563,
+          679,
+          1585
+        ],
+        "regions": [
+          [
+            520,
+            1563,
+            679,
+            1585
+          ]
+        ],
+        "content": "第101页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1861,
+    "completion_tokens": 84,
+    "total_tokens": 1945
+  }
+}

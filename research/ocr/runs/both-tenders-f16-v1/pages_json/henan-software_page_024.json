@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "page_index": 23
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "10.4 本招标技术文件未尽事宜，由甲乙双方在合同技术谈判时协商确定。\n\n10.5 投标人所投产品应符合招标文件要求，且所有部件均应为全新的、未使用过的合格产品；\n\n10.6 投标人提供的产品所涉及的技术、设计、设备、技术培训和技术服务等，均应来自于合格的原产地；\n\n10.7 中标人对合同义务全面负责；对货物的质量、使用性能、技术培训及售后服务全面负责；对与采购人所供产品的交接及验收全面负责；\n\n10.8 投标人所提供的产品、软件，如若发生侵犯知识产权的行为时，其侵犯责任与采购人无关，应由投标人承担相应的责任，并不得损害采购人利益；\n\n10.9 对需要投标人代表的产品制造厂商做出书面承诺的，由投标人负责请货物制造商作出书面承诺。\n\n## 10.10 保密和保证\n\n(1) 参与招标投标活动的各方应对招标文件和投标文件中的商业和技术等秘密保密，违者应对由此造成的后果承担法律责任。\n\n(2) 投标人应保证在投标文件中所提交的资料和数据是真实的。\n\n(3)本项目不接受联合体投标，中标人应当按照合同约定履行义务，完成中标项目。中标人不得向他人转让中标项目，也不得将中标项目肢解后分别向他人转让。否则，取消其中标资格并追究其违约责任。\n\n10.11 采购人不承诺最低价中标，而且采购人没有义务解释说明未中标原因。\n\n10.12 其它未尽事宜，按国家有关法律、法规执行。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          184,
+          154,
+          954,
+          184
+        ],
+        "regions": [
+          [
+            184,
+            154,
+            954,
+            184
+          ]
+        ],
+        "content": "10.4 本招标技术文件未尽事宜，由甲乙双方在合同技术谈判时协商确定。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          137,
+          194,
+          1039,
+          264
+        ],
+        "regions": [
+          [
+            137,
+            194,
+            1039,
+            264
+          ]
+        ],
+        "content": "10.5 投标人所投产品应符合招标文件要求，且所有部件均应为全新的、未使用过的合格产品；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          137,
+          274,
+          1040,
+          343
+        ],
+        "regions": [
+          [
+            137,
+            274,
+            1040,
+            343
+          ]
+        ],
+        "content": "10.6 投标人提供的产品所涉及的技术、设计、设备、技术培训和技术服务等，均应来自于合格的原产地；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          137,
+          354,
+          1039,
+          424
+        ],
+        "regions": [
+          [
+            137,
+            354,
+            1039,
+            424
+          ]
+        ],
+        "content": "10.7 中标人对合同义务全面负责；对货物的质量、使用性能、技术培训及售后服务全面负责；对与采购人所供产品的交接及验收全面负责；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          136,
+          434,
+          1039,
+          504
+        ],
+        "regions": [
+          [
+            136,
+            434,
+            1039,
+            504
+          ]
+        ],
+        "content": "10.8 投标人所提供的产品、软件，如若发生侵犯知识产权的行为时，其侵犯责任与采购人无关，应由投标人承担相应的责任，并不得损害采购人利益；",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          137,
+          514,
+          1041,
+          583
+        ],
+        "regions": [
+          [
+            137,
+            514,
+            1041,
+            583
+          ]
+        ],
+        "content": "10.9 对需要投标人代表的产品制造厂商做出书面承诺的，由投标人负责请货物制造商作出书面承诺。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "paragraph_title",
+        "bbox": [
+          185,
+          594,
+          382,
+          623
+        ],
+        "regions": [
+          [
+            185,
+            594,
+            382,
+            623
+          ]
+        ],
+        "content": "10.10 保密和保证",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          136,
+          634,
+          1053,
+          704
+        ],
+        "regions": [
+          [
+            136,
+            634,
+            1053,
+            704
+          ]
+        ],
+        "content": "(1) 参与招标投标活动的各方应对招标文件和投标文件中的商业和技术等秘密保密，违者应对由此造成的后果承担法律责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          188,
+          713,
+          841,
+          744
+        ],
+        "regions": [
+          [
+            188,
+            713,
+            841,
+            744
+          ]
+        ],
+        "content": "(2) 投标人应保证在投标文件中所提交的资料和数据是真实的。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          136,
+          754,
+          1055,
+          864
+        ],
+        "regions": [
+          [
+            136,
+            754,
+            1055,
+            864
+          ]
+        ],
+        "content": "(3)本项目不接受联合体投标，中标人应当按照合同约定履行义务，完成中标项目。中标人不得向他人转让中标项目，也不得将中标项目肢解后分别向他人转让。否则，取消其中标资格并追究其违约责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          183,
+          873,
+          990,
+          904
+        ],
+        "regions": [
+          [
+            183,
+            873,
+            990,
+            904
+          ]
+        ],
+        "content": "10.11 采购人不承诺最低价中标，而且采购人没有义务解释说明未中标原因。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          185,
+          914,
+          728,
+          943
+        ],
+        "regions": [
+          [
+            185,
+            914,
+            728,
+            943
+          ]
+        ],
+        "content": "10.12 其它未尽事宜，按国家有关法律、法规执行。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "number",
+        "bbox": [
+          602,
+          1565,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            602,
+            1565,
+            625,
+            1584
+          ]
+        ],
+        "content": "24",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3409,
+    "completion_tokens": 338,
+    "total_tokens": 3747
+  }
+}

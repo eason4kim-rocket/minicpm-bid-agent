@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "page_index": 52
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 七、综合部分\n\n(内容及格式由投标人自拟)"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          506,
+          181,
+          684,
+          215
+        ],
+        "regions": [
+          [
+            506,
+            181,
+            684,
+            215
+          ]
+        ],
+        "content": "七、综合部分",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          445,
+          243,
+          745,
+          275
+        ],
+        "regions": [
+          [
+            445,
+            243,
+            745,
+            275
+          ]
+        ],
+        "content": "(内容及格式由投标人自拟)",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "number",
+        "bbox": [
+          601,
+          1565,
+          625,
+          1584
+        ],
+        "regions": [
+          [
+            601,
+            1565,
+            625,
+            1584
+          ]
+        ],
+        "content": "53",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 809,
+    "completion_tokens": 17,
+    "total_tokens": 826
+  }
+}

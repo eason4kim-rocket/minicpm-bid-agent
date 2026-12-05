@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "page_index": 59
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 十、残疾人福利性单位声明函（如有）\n\n（属于残疾人福利企业的填写，不属于的无需填写此项内容）\n\n本单位郑重声明，根据《财政部民政部中国残疾人联合会关于促进残疾人就业政府采购政策的通知》财库（2017〔141〕号）的规定，本单位为符合该文件之规定条件的残疾人福利性单位，参加本次政府采购活动提供本单位制造的货物，或者提供（其他残疾人福利性单位名称）制造的货物（不包括使用非残疾人福利性单位注册商标的货物）。货物的名称品牌型号是____。\n\n本单位对上述声明的真实性负责。如有虚假，将承担相应的法律责任。\n\n供应商名称（单位电子签章）：\n\n日期："
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "paragraph_title",
+        "bbox": [
+          351,
+          175,
+          825,
+          207
+        ],
+        "regions": [
+          [
+            351,
+            175,
+            825,
+            207
+          ]
+        ],
+        "content": "十、残疾人福利性单位声明函（如有）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          301,
+          233,
+          934,
+          261
+        ],
+        "regions": [
+          [
+            301,
+            233,
+            934,
+            261
+          ]
+        ],
+        "content": "（属于残疾人福利企业的填写，不属于的无需填写此项内容）",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          137,
+          320,
+          1054,
+          541
+        ],
+        "regions": [
+          [
+            137,
+            320,
+            1054,
+            541
+          ]
+        ],
+        "content": "本单位郑重声明，根据《财政部民政部中国残疾人联合会关于促进残疾人就业政府采购政策的通知》财库（2017〔141〕号）的规定，本单位为符合该文件之规定条件的残疾人福利性单位，参加本次政府采购活动提供本单位制造的货物，或者提供（其他残疾人福利性单位名称）制造的货物（不包括使用非残疾人福利性单位注册商标的货物）。货物的名称品牌型号是____。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          185,
+          558,
+          923,
+          586
+        ],
+        "regions": [
+          [
+            185,
+            558,
+            923,
+            586
+          ]
+        ],
+        "content": "本单位对上述声明的真实性负责。如有虚假，将承担相应的法律责任。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          185,
+          701,
+          513,
+          729
+        ],
+        "regions": [
+          [
+            185,
+            701,
+            513,
+            729
+          ]
+        ],
+        "content": "供应商名称（单位电子签章）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          188,
+          750,
+          248,
+          776
+        ],
+        "regions": [
+          [
+            188,
+            750,
+            248,
+            776
+          ]
+        ],
+        "content": "日期：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "number",
+        "bbox": [
+          602,
+          1566,
+          625,
+          1583
+        ],
+        "regions": [
+          [
+            602,
+            1566,
+            625,
+            1583
+          ]
+        ],
+        "content": "60",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 2694,
+    "completion_tokens": 147,
+    "total_tokens": 2841
+  }
+}

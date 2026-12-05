@@ -1,0 +1,97 @@
+{
+  "image_id": "shaanxi-equipment_page_033",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_033",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 32
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        995,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        137,
+        161,
+        1050,
+        243
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "有关人员对评标情况以及在评标过程中获悉的国家秘密、商业秘密负有保密责任。",
+      "raw_content": "有关人员对评标情况以及在评标过程中获悉的国家秘密、商业秘密负有保密责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 18
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        137,
+        261,
+        1051,
+        343
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "10.5 招标文件未明确的其他事项，按《政府采购法》及其相关法律法规执行。",
+      "raw_content": "10.5 招标文件未明确的其他事项，按《政府采购法》及其相关法律法规执行。",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        430,
+        358,
+        814,
+        392
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "十一、采购代理服务费：免费",
+      "raw_content": "十一、采购代理服务费：免费",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "number",
+      "order": 4,
+      "bbox": [
+        521,
+        1563,
+        670,
+        1585
+      ],
+      "crop_filename": "004_number.png",
+      "status": "ok",
+      "content": "第31页 共113页",
+      "raw_content": "第31页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "有关人员对评标情况以及在评标过程中获悉的国家秘密、商业秘密负有保密责任。\n\n10.5 招标文件未明确的其他事项，按《政府采购法》及其相关法律法规执行。\n\n## 十一、采购代理服务费：免费",
+  "result_stage": "infer_final"
+}

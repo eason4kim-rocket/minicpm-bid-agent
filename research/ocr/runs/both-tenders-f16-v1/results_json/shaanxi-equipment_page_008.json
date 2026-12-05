@@ -1,0 +1,145 @@
+{
+  "image_id": "shaanxi-equipment_page_008",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_008",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 7
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        87,
+        994,
+        115
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        208,
+        160,
+        515,
+        192
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "联系方式：0912-8030203",
+      "raw_content": "联系方式：0912-8030203",
+      "inline_formula_mixed": false,
+      "output_token_count": 15
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        221,
+        209,
+        442,
+        242
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "3、项目联系方式",
+      "raw_content": "3、项目联系方式",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "text",
+      "order": 3,
+      "bbox": [
+        209,
+        252,
+        442,
+        283
+      ],
+      "crop_filename": "003_text.png",
+      "status": "ok",
+      "content": "项目联系人：武工",
+      "raw_content": "项目联系人：武工",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        208,
+        293,
+        517,
+        323
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "联系电话：18691264470",
+      "raw_content": "联系电话：18691264470",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        593,
+        340,
+        995,
+        373
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "府谷县政府投资和采购服务中心",
+      "raw_content": "府谷县政府投资和采购服务中心",
+      "inline_formula_mixed": false,
+      "output_token_count": 7
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        809,
+        391,
+        990,
+        421
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "2024年6月20日",
+      "raw_content": "2024年6月20日",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    },
+    {
+      "label": "number",
+      "order": 7,
+      "bbox": [
+        521,
+        1563,
+        660,
+        1584
+      ],
+      "crop_filename": "007_number.png",
+      "status": "ok",
+      "content": "第6页 共113页",
+      "raw_content": "第6页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    }
+  ],
+  "markdown": "联系方式：0912-8030203\n\n3、项目联系方式\n\n项目联系人：武工\n\n联系电话：18691264470\n\n府谷县政府投资和采购服务中心\n\n2024年6月20日",
+  "result_stage": "infer_final"
+}

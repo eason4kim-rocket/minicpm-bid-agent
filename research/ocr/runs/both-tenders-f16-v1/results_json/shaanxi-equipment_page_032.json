@@ -1,0 +1,257 @@
+{
+  "image_id": "shaanxi-equipment_page_032",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_032",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 31
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        158,
+        1053,
+        292
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "9.7 采购人应当加强对中标人的履约管理，并按照采购合同约定，及时向中标人支付采购资金。对于中标人违反采购合同约定的行为，采购人应当及时处理，依法追究其违约责任。",
+      "raw_content": "9.7 采购人应当加强对中标人的履约管理，并按照采购合同约定，及时向中标人支付采购资金。对于中标人违反采购合同约定的行为，采购人应当及时处理，依法追究其违约责任。",
+      "inline_formula_mixed": false,
+      "output_token_count": 42
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        190,
+        309,
+        917,
+        344
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "9.8 采购人按有关规定将政府采购合同报送监管机构备案。",
+      "raw_content": "9.8 采购人按有关规定将政府采购合同报送监管机构备案。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        558,
+        356,
+        694,
+        392
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "十、其他",
+      "raw_content": "十、其他",
+      "inline_formula_mixed": false,
+      "output_token_count": 4
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        134,
+        410,
+        1053,
+        644
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "10.1 评标委员会发现招标文件存在歧义、重大缺陷导致评标工作无法进行，或者招标文件内容违反国家有关强制性规定的，应当停止评标工作，与采购人或者府谷县政府投资和采购服务中心沟通并作书面记录。采购人或者府谷县政府投资和采购服务中心确认后，应当修改招标文件，重新组织采购活动。",
+      "raw_content": "10.1 评标委员会发现招标文件存在歧义、重大缺陷导致评标工作无法进行，或者招标文件内容违反国家有关强制性规定的，应当停止评标工作，与采购人或者府谷县政府投资和采购服务中心沟通并作书面记录。采购人或者府谷县政府投资和采购服务中心确认后，应当修改招标文件，重新组织采购活动。",
+      "inline_formula_mixed": false,
+      "output_token_count": 70
+    },
+    {
+      "label": "text",
+      "order": 5,
+      "bbox": [
+        136,
+        659,
+        1052,
+        744
+      ],
+      "crop_filename": "005_text.png",
+      "status": "ok",
+      "content": "10.2 根据《政府采购法》第三十六条规定，在招标采购中，出现下列情形之一的，本项目按废标处理：",
+      "raw_content": "10.2 根据《政府采购法》第三十六条规定，在招标采购中，出现下列情形之一的，本项目按废标处理：",
+      "inline_formula_mixed": false,
+      "output_token_count": 30
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        191,
+        760,
+        742,
+        792
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "1、出现影响采购公正的违法、违规行为的；",
+      "raw_content": "1、出现影响采购公正的违法、违规行为的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        190,
+        810,
+        910,
+        843
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "2、投标人的报价均超过了采购预算，采购人不能支付的；",
+      "raw_content": "2、投标人的报价均超过了采购预算，采购人不能支付的；",
+      "inline_formula_mixed": false,
+      "output_token_count": 16
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        191,
+        860,
+        627,
+        892
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "2、因重大变故，采购任务取消的。",
+      "raw_content": "2、因重大变故，采购任务取消的。",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        137,
+        910,
+        1050,
+        994
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "废标后，由府谷县政府投资和采购服务中心发布废标公告。除采购任务取消外，本项目将重新组织招标。",
+      "raw_content": "废标后，由府谷县政府投资和采购服务中心发布废标公告。除采购任务取消外，本项目将重新组织招标。",
+      "inline_formula_mixed": false,
+      "output_token_count": 29
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        136,
+        1010,
+        1052,
+        1145
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "10.3 在递交投标文件阶段、投标文件解密阶段、资格审查阶段或评标委员会评标阶段，当出现有效投标投标人不足 3 家时，除采购任务取消外，按照以下方式处理：",
+      "raw_content": "10.3 在递交投标文件阶段、投标文件解密阶段、资格审查阶段或评标委员会评标阶段，当出现有效投标投标人不足 3 家时，除采购任务取消外，按照以下方式处理：",
+      "inline_formula_mixed": false,
+      "output_token_count": 47
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        137,
+        1160,
+        1041,
+        1245
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "1、招标文件存在不合理条款或者招标程序不符合规定的，采购人、采购代理机构改正后依法重新招标；",
+      "raw_content": "1、招标文件存在不合理条款或者招标程序不符合规定的，采购人、采购代理机构改正后依法重新招标；",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 12,
+      "bbox": [
+        137,
+        1259,
+        1052,
+        1345
+      ],
+      "crop_filename": "012_text.png",
+      "status": "ok",
+      "content": "2、招标文件没有不合理条款、招标程序符合规定，需要采用其他采购方式采购的，采购人应当依法报财政部门批准。",
+      "raw_content": "2、招标文件没有不合理条款、招标程序符合规定，需要采用其他采购方式采购的，采购人应当依法报财政部门批准。",
+      "inline_formula_mixed": false,
+      "output_token_count": 28
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        135,
+        1360,
+        1051,
+        1494
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "10.4 采购代理机构将采取必要措施，保证评标在严格保密的情况下进行。除采购人代表、评标现场组织人员外，采购人的其他工作人员以及与评标工作无关的人员不得进入评标现场。",
+      "raw_content": "10.4 采购代理机构将采取必要措施，保证评标在严格保密的情况下进行。除采购人代表、评标现场组织人员外，采购人的其他工作人员以及与评标工作无关的人员不得进入评标现场。",
+      "inline_formula_mixed": false,
+      "output_token_count": 46
+    },
+    {
+      "label": "number",
+      "order": 14,
+      "bbox": [
+        520,
+        1562,
+        670,
+        1585
+      ],
+      "crop_filename": "014_number.png",
+      "status": "ok",
+      "content": "第30页 共113页",
+      "raw_content": "第30页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 11
+    }
+  ],
+  "markdown": "9.7 采购人应当加强对中标人的履约管理，并按照采购合同约定，及时向中标人支付采购资金。对于中标人违反采购合同约定的行为，采购人应当及时处理，依法追究其违约责任。\n\n9.8 采购人按有关规定将政府采购合同报送监管机构备案。\n\n## 十、其他\n\n10.1 评标委员会发现招标文件存在歧义、重大缺陷导致评标工作无法进行，或者招标文件内容违反国家有关强制性规定的，应当停止评标工作，与采购人或者府谷县政府投资和采购服务中心沟通并作书面记录。采购人或者府谷县政府投资和采购服务中心确认后，应当修改招标文件，重新组织采购活动。\n\n10.2 根据《政府采购法》第三十六条规定，在招标采购中，出现下列情形之一的，本项目按废标处理：\n\n1、出现影响采购公正的违法、违规行为的；\n\n2、投标人的报价均超过了采购预算，采购人不能支付的；\n\n2、因重大变故，采购任务取消的。\n\n废标后，由府谷县政府投资和采购服务中心发布废标公告。除采购任务取消外，本项目将重新组织招标。\n\n10.3 在递交投标文件阶段、投标文件解密阶段、资格审查阶段或评标委员会评标阶段，当出现有效投标投标人不足 3 家时，除采购任务取消外，按照以下方式处理：\n\n1、招标文件存在不合理条款或者招标程序不符合规定的，采购人、采购代理机构改正后依法重新招标；\n\n2、招标文件没有不合理条款、招标程序符合规定，需要采用其他采购方式采购的，采购人应当依法报财政部门批准。\n\n10.4 采购代理机构将采取必要措施，保证评标在严格保密的情况下进行。除采购人代表、评标现场组织人员外，采购人的其他工作人员以及与评标工作无关的人员不得进入评标现场。",
+  "result_stage": "infer_final"
+}

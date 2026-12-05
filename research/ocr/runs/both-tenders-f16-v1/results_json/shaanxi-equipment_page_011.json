@@ -1,0 +1,209 @@
+{
+  "image_id": "shaanxi-equipment_page_011",
+  "image_width": 1191,
+  "image_height": 1684,
+  "source": {
+    "type": "pdf",
+    "path": "/Users/eason/Documents/ChatGPT/123面壁/research/sources/shaanxi-equipment.pdf",
+    "relative_path": "shaanxi-equipment.pdf",
+    "raw_image_id": "shaanxi-equipment_page_011",
+    "original_stem": "shaanxi-equipment",
+    "page_index": 10
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        191,
+        86,
+        995,
+        116
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "raw_content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        136,
+        160,
+        1051,
+        295
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "2.3.5 质疑人对采购人或府谷县政府投资和采购服务中心的答复不满意，以及采购人或府谷县政府投资和采购服务中心未在规定时间内做出答复的，可以在答复期满后 15 个工作日内向政府采购监管机构提出投诉。",
+      "raw_content": "2.3.5 质疑人对采购人或府谷县政府投资和采购服务中心的答复不满意，以及采购人或府谷县政府投资和采购服务中心未在规定时间内做出答复的，可以在答复期满后 15 个工作日内向政府采购监管机构提出投诉。",
+      "inline_formula_mixed": false,
+      "output_token_count": 52
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        190,
+        310,
+        844,
+        343
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "2.3.6 投标人投诉的事项不得超出已质疑事项的范围。",
+      "raw_content": "2.3.6 投标人投诉的事项不得超出已质疑事项的范围。",
+      "inline_formula_mixed": false,
+      "output_token_count": 17
+    },
+    {
+      "label": "paragraph_title",
+      "order": 3,
+      "bbox": [
+        190,
+        360,
+        1052,
+        394
+      ],
+      "crop_filename": "003_paragraph_title.png",
+      "status": "ok",
+      "content": "2.3.7 对捏造事实、提供虚假材料进行质疑、投诉的行为予以严肃处理：",
+      "raw_content": "2.3.7 对捏造事实、提供虚假材料进行质疑、投诉的行为予以严肃处理：",
+      "inline_formula_mixed": false,
+      "output_token_count": 24
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        133,
+        409,
+        1053,
+        745
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "依据《中华人民共和国政府采购法》及其实施条例、《政府采购货物和服务招标投标管理办法》、《政府采购质疑和投诉办法》等法律法规的规定，投标人质疑、投诉应当有明确的请求和必要的证明材料。投诉人在全国范围内十二个月内三次以上投诉查无实据的，由财政部门列入不良行为记录名单。对于捏造事实、提供虚假材料或者以非法手段取得证明材料进行投诉的，财政部门应当予以驳回，并将其列入不良行为记录名单，禁止其一至三年内参加政府采购活动。",
+      "raw_content": "依据《中华人民共和国政府采购法》及其实施条例、《政府采购货物和服务招标投标管理办法》、《政府采购质疑和投诉办法》等法律法规的规定，投标人质疑、投诉应当有明确的请求和必要的证明材料。投诉人在全国范围内十二个月内三次以上投诉查无实据的，由财政部门列入不良行为记录名单。对于捏造事实、提供虚假材料或者以非法手段取得证明材料进行投诉的，财政部门应当予以驳回，并将其列入不良行为记录名单，禁止其一至三年内参加政府采购活动。",
+      "inline_formula_mixed": false,
+      "output_token_count": 104
+    },
+    {
+      "label": "paragraph_title",
+      "order": 5,
+      "bbox": [
+        190,
+        760,
+        873,
+        794
+      ],
+      "crop_filename": "005_paragraph_title.png",
+      "status": "ok",
+      "content": "2.3.8 对捏造事实诬告陷害他人、诽谤他人的法律适用：",
+      "raw_content": "2.3.8 对捏造事实诬告陷害他人、诽谤他人的法律适用：",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "text",
+      "order": 6,
+      "bbox": [
+        136,
+        810,
+        1052,
+        945
+      ],
+      "crop_filename": "006_text.png",
+      "status": "ok",
+      "content": "《中华人民共和国刑法》第243条【诬告陷害罪】捏造事实诬告陷害他人，意图使他人受刑事追究，情节严重的，处三年以下有期徒刑、拘役或者管制；造成严重后果的，处三年以上十年以下有期徒刑。",
+      "raw_content": "《中华人民共和国刑法》第243条【诬告陷害罪】捏造事实诬告陷害他人，意图使他人受刑事追究，情节严重的，处三年以下有期徒刑、拘役或者管制；造成严重后果的，处三年以上十年以下有期徒刑。",
+      "inline_formula_mixed": false,
+      "output_token_count": 52
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        135,
+        959,
+        1052,
+        1095
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "《中华人民共和国刑法》第246条【侮辱罪、诽谤罪】以暴力或者其他方法公然侮辱他人或者捏造事实诽谤他人，情节严重的，处三年以下有期徒刑、拘役、管制或者剥夺政治权利。",
+      "raw_content": "《中华人民共和国刑法》第246条【侮辱罪、诽谤罪】以暴力或者其他方法公然侮辱他人或者捏造事实诽谤他人，情节严重的，处三年以下有期徒刑、拘役、管制或者剥夺政治权利。",
+      "inline_formula_mixed": false,
+      "output_token_count": 47
+    },
+    {
+      "label": "paragraph_title",
+      "order": 8,
+      "bbox": [
+        191,
+        1109,
+        583,
+        1143
+      ],
+      "crop_filename": "008_paragraph_title.png",
+      "status": "ok",
+      "content": "2.4 关于信用记录的查询和使用",
+      "raw_content": "2.4 关于信用记录的查询和使用",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 9,
+      "bbox": [
+        134,
+        1160,
+        1051,
+        1244
+      ],
+      "crop_filename": "009_text.png",
+      "status": "ok",
+      "content": "2.4.1 投标人信用记录查询渠道：“信用中国”（www.creditchina.gov.cn）网站、“中国政府采购网”（www.ccgp.gov.cn）。",
+      "raw_content": "2.4.1 投标人信用记录查询渠道：“信用中国”（www.creditchina.gov.cn）网站、“中国政府采购网”（www.ccgp.gov.cn）。",
+      "inline_formula_mixed": false,
+      "output_token_count": 37
+    },
+    {
+      "label": "text",
+      "order": 10,
+      "bbox": [
+        134,
+        1260,
+        1053,
+        1497
+      ],
+      "crop_filename": "010_text.png",
+      "status": "ok",
+      "content": "2.4.2、采购人将在资格审查阶段通过以上网站对投标文件中的信用情况进行甄别。投标人提供的信用证明材料应与网上查询结果一致，如有不一致的，以现场查询结果为准。对列入失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单及其他不符合《中华人民共和国政府采购法》第二十二条规定的投标人，根据《关于在政府采购",
+      "raw_content": "2.4.2、采购人将在资格审查阶段通过以上网站对投标文件中的信用情况进行甄别。投标人提供的信用证明材料应与网上查询结果一致，如有不一致的，以现场查询结果为准。对列入失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单及其他不符合《中华人民共和国政府采购法》第二十二条规定的投标人，根据《关于在政府采购",
+      "inline_formula_mixed": false,
+      "output_token_count": 78
+    },
+    {
+      "label": "number",
+      "order": 11,
+      "bbox": [
+        520,
+        1562,
+        661,
+        1585
+      ],
+      "crop_filename": "011_number.png",
+      "status": "ok",
+      "content": "第9页 共113页",
+      "raw_content": "第9页 共113页",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    }
+  ],
+  "markdown": "2.3.5 质疑人对采购人或府谷县政府投资和采购服务中心的答复不满意，以及采购人或府谷县政府投资和采购服务中心未在规定时间内做出答复的，可以在答复期满后 15 个工作日内向政府采购监管机构提出投诉。\n\n2.3.6 投标人投诉的事项不得超出已质疑事项的范围。\n\n## 2.3.7 对捏造事实、提供虚假材料进行质疑、投诉的行为予以严肃处理：\n\n依据《中华人民共和国政府采购法》及其实施条例、《政府采购货物和服务招标投标管理办法》、《政府采购质疑和投诉办法》等法律法规的规定，投标人质疑、投诉应当有明确的请求和必要的证明材料。投诉人在全国范围内十二个月内三次以上投诉查无实据的，由财政部门列入不良行为记录名单。对于捏造事实、提供虚假材料或者以非法手段取得证明材料进行投诉的，财政部门应当予以驳回，并将其列入不良行为记录名单，禁止其一至三年内参加政府采购活动。\n\n## 2.3.8 对捏造事实诬告陷害他人、诽谤他人的法律适用：\n\n《中华人民共和国刑法》第243条【诬告陷害罪】捏造事实诬告陷害他人，意图使他人受刑事追究，情节严重的，处三年以下有期徒刑、拘役或者管制；造成严重后果的，处三年以上十年以下有期徒刑。\n\n《中华人民共和国刑法》第246条【侮辱罪、诽谤罪】以暴力或者其他方法公然侮辱他人或者捏造事实诽谤他人，情节严重的，处三年以下有期徒刑、拘役、管制或者剥夺政治权利。\n\n## 2.4 关于信用记录的查询和使用\n\n2.4.1 投标人信用记录查询渠道：“信用中国”（www.creditchina.gov.cn）网站、“中国政府采购网”（www.ccgp.gov.cn）。\n\n2.4.2、采购人将在资格审查阶段通过以上网站对投标文件中的信用情况进行甄别。投标人提供的信用证明材料应与网上查询结果一致，如有不一致的，以现场查询结果为准。对列入失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单及其他不符合《中华人民共和国政府采购法》第二十二条规定的投标人，根据《关于在政府采购",
+  "result_stage": "infer_final"
+}

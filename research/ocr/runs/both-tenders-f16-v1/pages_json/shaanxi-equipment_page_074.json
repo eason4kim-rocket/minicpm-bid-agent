@@ -1,0 +1,456 @@
+{
+  "metadata": {
+    "page_index": 73
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "## 合同文本\n\n( 合同编号: )\n\n甲方（采购方）：\n\n乙方（供货方）：\n\n府谷县教育和体育局（以下简称“甲方”）和____（以下简称“乙方”）同意按下述条款和条件签署本合同。\n\n1. 合同文件：本合同及所附下列文件构成本合同不可分割的部分\n\n1.1 招标文件\n\n1.2 乙方提供的投标文件\n\n1.3《中标通知书》\n\n1.4 中华人民共和国《民法典》\n\n2. 项目内容及合同金额：\n\n2.1 完成本项目《招标文件》和《投标文件》规定的全部供货及配送、安装、调试任务。\n\n2.2 合同金额：根据上述合同文件要求，合同总价为元，人民币大写为____元整。\n\n合同总价包括所有器材设备的总价、运杂费（含存储费、运输费）、施工费、保险费、安装调试费、人员培训费、检测验收费、税费及未列出的其它必须物资及劳务的一切费用。\n\n3. 交货安装地点及期限：\n\n3.1 交货安装地点：采购人指定地点。\n\n3.2 从合同签订后的 30 日内，将设备运送到指定地点，由学校组织人员对设备进行初验，初验合格后，乙方进行安装、调试。设备安装调试完成之后，可以正常使用的，由学校签署初验安装调试完成单，作为乙方完成设备安装调试义务及初验合格的凭据。\n\n3.3 中标单位未征得采购单位同意单方面延迟服务，将按违约终止合同。"
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 1191,
+    "image_height": 1684,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "header",
+        "bbox": [
+          191,
+          87,
+          995,
+          115
+        ],
+        "regions": [
+          [
+            191,
+            87,
+            995,
+            115
+          ]
+        ],
+        "content": "2024 年全县教育信息化设备配置（智慧黑板、触控一体机、电子白板）项目",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "paragraph_title",
+        "bbox": [
+          495,
+          145,
+          673,
+          176
+        ],
+        "regions": [
+          [
+            495,
+            145,
+            673,
+            176
+          ]
+        ],
+        "content": "合同文本",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 2,
+        "label": "text",
+        "bbox": [
+          477,
+          246,
+          682,
+          277
+        ],
+        "regions": [
+          [
+            477,
+            246,
+            682,
+            277
+          ]
+        ],
+        "content": "( 合同编号: )",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 3,
+        "label": "text",
+        "bbox": [
+          139,
+          295,
+          328,
+          325
+        ],
+        "regions": [
+          [
+            139,
+            295,
+            328,
+            325
+          ]
+        ],
+        "content": "甲方（采购方）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 4,
+        "label": "text",
+        "bbox": [
+          138,
+          343,
+          329,
+          373
+        ],
+        "regions": [
+          [
+            138,
+            343,
+            329,
+            373
+          ]
+        ],
+        "content": "乙方（供货方）：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 5,
+        "label": "text",
+        "bbox": [
+          138,
+          390,
+          1034,
+          470
+        ],
+        "regions": [
+          [
+            138,
+            390,
+            1034,
+            470
+          ]
+        ],
+        "content": "府谷县教育和体育局（以下简称“甲方”）和____（以下简称“乙方”）同意按下述条款和条件签署本合同。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 6,
+        "label": "text",
+        "bbox": [
+          184,
+          487,
+          882,
+          518
+        ],
+        "regions": [
+          [
+            184,
+            487,
+            882,
+            518
+          ]
+        ],
+        "content": "1. 合同文件：本合同及所附下列文件构成本合同不可分割的部分",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 7,
+        "label": "text",
+        "bbox": [
+          186,
+          535,
+          344,
+          566
+        ],
+        "regions": [
+          [
+            186,
+            535,
+            344,
+            566
+          ]
+        ],
+        "content": "1.1 招标文件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 8,
+        "label": "text",
+        "bbox": [
+          186,
+          582,
+          459,
+          614
+        ],
+        "regions": [
+          [
+            186,
+            582,
+            459,
+            614
+          ]
+        ],
+        "content": "1.2 乙方提供的投标文件",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 9,
+        "label": "text",
+        "bbox": [
+          186,
+          631,
+          394,
+          660
+        ],
+        "regions": [
+          [
+            186,
+            631,
+            394,
+            660
+          ]
+        ],
+        "content": "1.3《中标通知书》",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 10,
+        "label": "text",
+        "bbox": [
+          185,
+          678,
+          522,
+          709
+        ],
+        "regions": [
+          [
+            185,
+            678,
+            522,
+            709
+          ]
+        ],
+        "content": "1.4 中华人民共和国《民法典》",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 11,
+        "label": "text",
+        "bbox": [
+          184,
+          727,
+          452,
+          757
+        ],
+        "regions": [
+          [
+            184,
+            727,
+            452,
+            757
+          ]
+        ],
+        "content": "2. 项目内容及合同金额：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 12,
+        "label": "text",
+        "bbox": [
+          136,
+          776,
+          1021,
+          854
+        ],
+        "regions": [
+          [
+            136,
+            776,
+            1021,
+            854
+          ]
+        ],
+        "content": "2.1 完成本项目《招标文件》和《投标文件》规定的全部供货及配送、安装、调试任务。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 13,
+        "label": "text",
+        "bbox": [
+          137,
+          872,
+          1032,
+          950
+        ],
+        "regions": [
+          [
+            137,
+            872,
+            1032,
+            950
+          ]
+        ],
+        "content": "2.2 合同金额：根据上述合同文件要求，合同总价为元，人民币大写为____元整。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 14,
+        "label": "text",
+        "bbox": [
+          136,
+          967,
+          1030,
+          1094
+        ],
+        "regions": [
+          [
+            136,
+            967,
+            1030,
+            1094
+          ]
+        ],
+        "content": "合同总价包括所有器材设备的总价、运杂费（含存储费、运输费）、施工费、保险费、安装调试费、人员培训费、检测验收费、税费及未列出的其它必须物资及劳务的一切费用。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 15,
+        "label": "text",
+        "bbox": [
+          184,
+          1112,
+          451,
+          1141
+        ],
+        "regions": [
+          [
+            184,
+            1112,
+            451,
+            1141
+          ]
+        ],
+        "content": "3. 交货安装地点及期限：",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 16,
+        "label": "text",
+        "bbox": [
+          184,
+          1159,
+          599,
+          1190
+        ],
+        "regions": [
+          [
+            184,
+            1159,
+            599,
+            1190
+          ]
+        ],
+        "content": "3.1 交货安装地点：采购人指定地点。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 17,
+        "label": "text",
+        "bbox": [
+          136,
+          1207,
+          1032,
+          1383
+        ],
+        "regions": [
+          [
+            136,
+            1207,
+            1032,
+            1383
+          ]
+        ],
+        "content": "3.2 从合同签订后的 30 日内，将设备运送到指定地点，由学校组织人员对设备进行初验，初验合格后，乙方进行安装、调试。设备安装调试完成之后，可以正常使用的，由学校签署初验安装调试完成单，作为乙方完成设备安装调试义务及初验合格的凭据。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 18,
+        "label": "text",
+        "bbox": [
+          184,
+          1399,
+          963,
+          1430
+        ],
+        "regions": [
+          [
+            184,
+            1399,
+            963,
+            1430
+          ]
+        ],
+        "content": "3.3 中标单位未征得采购单位同意单方面延迟服务，将按违约终止合同。",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 19,
+        "label": "number",
+        "bbox": [
+          520,
+          1562,
+          670,
+          1585
+        ],
+        "regions": [
+          [
+            520,
+            1562,
+            670,
+            1585
+          ]
+        ],
+        "content": "第72页 共113页",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": false,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": null
+    }
+  },
+  "usage": {
+    "prompt_tokens": 5387,
+    "completion_tokens": 372,
+    "total_tokens": 5759
+  }
+}
