@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-07",
+  "scope": "Exact same 44 frozen OCR-only cases (MiniCPM-OCR 1.0 F16 blocks, no native PDF text layer), exact same prompts and strict scorer.",
+  "baseline_run": "research/runs/minicpm-ocr-f16-plus-minicpm5-2b",
+  "upgrade_run": "research/runs/minicpm-ocr-f16-plus-minicpm5-15b-a2.5b-q4",
+  "hardware": "Apple Silicon Mac (24GB unified memory), llama.cpp v1.1.1 (b12977), enable_thinking=False",
+  "comparison": {
+    "text_qa": {
+      "cases": 30,
+      "minicpm5_2b_bf16": { "exact": 26, "field_correct": 60, "field_total": 65, "single_json_object": 23, "integration_pass": 10, "median_seconds": 2.51 },
+      "minicpm5_15b_a2_5b_q4": { "exact": 29, "field_correct": 64, "field_total": 65, "single_json_object": 30, "integration_pass": 0, "median_seconds": 2.48 }
+    },
+    "evidence_decision": {
+      "cases": 4,
+      "minicpm5_2b_bf16": { "exact": 1, "field_correct": 2, "field_total": 5, "single_json_object": 3, "integration_pass": 0, "median_seconds": 2.21 },
+      "minicpm5_15b_a2_5b_q4": { "exact": 4, "field_correct": 5, "field_total": 5, "single_json_object": 4, "integration_pass": 0, "median_seconds": 2.45 }
+    },
+    "vision_qa": {
+      "cases": 4,
+      "minicpm5_2b_bf16": { "exact": 3, "field_correct": 10, "field_total": 11, "single_json_object": 3, "integration_pass": 0, "median_seconds": 2.41 },
+      "minicpm5_15b_a2_5b_q4": { "exact": 3, "field_correct": 10, "field_total": 11, "single_json_object": 4, "integration_pass": 0, "median_seconds": 3.18 }
+    },
+    "requirement_extraction": {
+      "cases": 6,
+      "minicpm5_2b_bf16": { "items": 26, "valid_quotes_in_ocr": 26, "quotes_in_native_pdf": 22, "single_json_object": 2, "median_seconds": 27.43 },
+      "minicpm5_15b_a2_5b_q4": { "items": 35, "valid_quotes_in_ocr": 33, "quotes_in_native_pdf": 29, "single_json_object": 6, "median_seconds": 34.68 }
+    },
+    "objective_total_38": {
+      "minicpm5_2b_bf16": { "exact": 30, "exact_rate": 0.7895, "field_correct": 72, "field_total": 81, "single_json_all_44": 31 },
+      "minicpm5_15b_a2_5b_q4": { "exact": 36, "exact_rate": 0.9474, "field_correct": 79, "field_total": 81, "single_json_all_44": 44 }
+    }
+  },
+  "key_takeaways": [
+    "Synthetic material verification jumped from 1/4 (25%) to 4/4 (100% exact) on MiniCPM5-15B-A2.5B Q4_K_M.",
+    "Fixed text QA rose from 26/30 to 29/30 (including HN-Q09: 36-month base maintenance vs 6-year 3-point warranty tier).",
+    "Single valid JSON formatting reached 44/44 (100%) with median QA latency 2.48s on a 24GB Mac (~36.4 tok/s).",
+    "Honest limitation: without enforced outer schema grammar, MiniCPM5-15B-A2.5B emitted flat result JSON omitting the outer {result, source_pages} wrapper (integration_pass=0/38), and missed printed page 95 vs PDF page 97 on SX-V01 and invoice_lookup on HN-Q07. This directly justifies binding provenance fragment IDs, printed page parsing, proof bundles, and model-drift checks deterministically in the Agent runtime."
+  ]
+}

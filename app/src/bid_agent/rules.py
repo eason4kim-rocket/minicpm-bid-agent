@@ -1,0 +1,388 @@
+"""Deterministic verification rules, anti-copy-paste guard, and incremental recalculation."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from difflib import SequenceMatcher
+from typing import Optional
+
+from .models import (
+    CheckIssue,
+    CompanyFact,
+    ProjectState,
+    RequirementItem,
+    ResponseRow,
+    RowStatus,
+    SourceStatus,
+)
+
+MATERIAL_LABELS_ZH = {
+    "contract": "项目合同",
+    "acceptance": "项目验收报告",
+    "first_invoice": "首款发票",
+    "invoice_lookup": "发票查验结果打印件（盖章）",
+    "enterprise_warranty_authorization": "企业授权质保承诺函",
+}
+
+
+def compute_copy_paste_similarity(tender_text: str, response_text: str) -> float:
+    """Detect verbatim copying of tender text into bidder response (HN-R051 rejection risk!)."""
+    a = re.sub(r"\s+", "", tender_text or "")
+    b = re.sub(r"\s+", "", response_text or "")
+    if not a or not b:
+        return 0.0
+    # Strip leading numbering like "1）" / "3）▲"
+    a = re.sub(r"^[0-9一二三四五六七八九十]+[)）\.、]\s*[▲★]?", "", a)
+    b = re.sub(r"^[0-9一二三四五六七八九十]+[)）\.、]\s*[▲★]?", "", b)
+    if not a or not b:
+        return 0.0
+    return round(SequenceMatcher(None, a, b).ratio(), 3)
+
+
+def compute_evidence_hash(facts: list[CompanyFact]) -> str:
+    payload = [
+        {
+            "fact_id": f.fact_id,
+            "doc_version": f.doc_version,
+            "actor_role": f.actor_role,
+            "actor_name": f.actor_name,
+            "product_model": f.product_model,
+            "metric_value": f.metric_value,
+            "metric_unit": f.metric_unit,
+            "material_types": sorted(f.material_types),
+            "actual_response_spec": f.actual_response_spec,
+            "scope": f.scope,
+        }
+        for f in sorted(facts, key=lambda x: x.fact_id)
+    ]
+    return hashlib.sha256(json.dumps(payload, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:16]
+
+
+def match_facts_for_requirement(req: RequirementItem, facts: dict[str, CompanyFact]) -> list[CompanyFact]:
+    matched = [f for f in facts.values() if req.req_id in f.target_req_ids]
+    return sorted(matched, key=lambda x: (x.doc_version, x.fact_id))
+
+
+def default_deviation_label(template_id: str, kind: str) -> str:
+    """Template-aware deviation label (HN-F02 uses 无偏差/正偏差/负偏差; SX-F01 uses 响应/正偏离/负偏离)."""
+    if template_id == "SX-F01":
+        return {"none": "响应", "positive": "正偏离", "negative": "负偏离", "pending": "待补充"}.get(kind, "待补充")
+    return {"none": "无偏差", "positive": "正偏差", "negative": "负偏差", "pending": "待补充"}.get(kind, "待补充")
+
+
+def evaluate_row(
+    state: ProjectState,
+    row: ResponseRow,
+    req: RequirementItem,
+    matched_facts: list[CompanyFact],
+    *,
+    llm_draft: Optional[str] = None,
+    llm_model_name: Optional[str] = None,
+) -> ResponseRow:
+    """Evaluate a single response row with strict deterministic rules.
+
+    Core invariants (from roadmap state_rules):
+    1. Missing required material -> `missing_material` (distinct from mismatch!).
+    2. Present material with wrong actor/model/numeric threshold -> `mismatch` (NOT missing!).
+    3. Ambiguous condition, unverified source, OCR l/1 warning, or invalidated old confirmation -> `needs_review`.
+    4. Never auto-fill "无偏差" when evidence is missing or unconfirmed.
+    5. Preserve untouched human edits; invalidate old confirmation when backing evidence hash changes.
+    """
+    issues: list[CheckIssue] = []
+    evidence_hash = compute_evidence_hash(matched_facts)
+    evidence_changed = bool(row.confirmed_evidence_hash and row.confirmed_evidence_hash != evidence_hash)
+
+    row.matched_fact_ids = [f.fact_id for f in matched_facts]
+    row.fact_versions = {f.fact_id: f.doc_version for f in matched_facts}
+    row.is_triangle = req.is_triangle
+    row.is_mandatory = req.is_mandatory
+
+    # 1. Source provenance & OCR warning checks
+    if req.source_status == SourceStatus.UNVERIFIED_SOURCE:
+        issues.append(
+            CheckIssue(
+                code="UNVERIFIED_SOURCE",
+                severity="high",
+                category="needs_review",
+                message="该条款未绑定到已核验的招标原文OCR区域，需人工核对来源页码。",
+                suggested_action="核对招标原文页码并重新绑定区域ID",
+            )
+        )
+    elif req.source_status == SourceStatus.OCR_WARNING:
+        issues.append(
+            CheckIssue(
+                code="OCR_SUSPICION",
+                severity="high",
+                category="ocr_warning",
+                message="; ".join(req.source_binding_notes) or "OCR原文存在疑似字符/单位识别误差（如 l/1），请核对PDF原件。",
+                suggested_action="点击右侧原件裁图核对真实指标后再确认",
+            )
+        )
+
+    # 2. Missing enterprise material check
+    has_missing_material = False
+    has_mismatch = False
+    has_ambiguous = False
+
+    if not matched_facts:
+        has_missing_material = True
+        missing_hint = ""
+        if req.required_materials:
+            labels = [MATERIAL_LABELS_ZH.get(m, m) for m in req.required_materials]
+            missing_hint = f"（需提供：{'、'.join(labels)}）"
+        issues.append(
+            CheckIssue(
+                code="MISSING_EVIDENCE",
+                severity="high",
+                category="missing_material",
+                message=f"缺少对应企业产品参数或证明材料{missing_hint}，严禁自动填写“无偏差”。",
+                suggested_action="上传补充材料包或由企业授权录入真实承诺",
+            )
+        )
+    else:
+        primary = matched_facts[-1]
+        # 2a. Required material bundle check (e.g. HN-R040 4-piece performance bundle!)
+        if req.required_materials:
+            provided = set()
+            for f in matched_facts:
+                provided.update(f.material_types)
+            # Only apply strict bundle check for known proof bundles (avoid free-text labels)
+            strict_required = [m for m in req.required_materials if m in MATERIAL_LABELS_ZH]
+            if strict_required:
+                # Special case: enterprise_warranty_authorization satisfied by extra_metrics
+                if strict_required == ["enterprise_warranty_authorization"]:
+                    if not primary.extra_metrics.get("authorized_by_company"):
+                        has_missing_material = True
+                        issues.append(
+                            CheckIssue(
+                                code="MISSING_WARRANTY_AUTH",
+                                severity="high",
+                                category="missing_material",
+                                message="缺少企业正式授权的延长质保承诺函，不得擅自承诺加分质保年限。",
+                                suggested_action="补充经企业授权签章的延长质保承诺函",
+                            )
+                        )
+                else:
+                    missing_items = [m for m in strict_required if m not in provided]
+                    if missing_items:
+                        has_missing_material = True
+                        missing_zh = "、".join(MATERIAL_LABELS_ZH[m] for m in missing_items)
+                        provided_zh = "、".join(MATERIAL_LABELS_ZH.get(m, m) for m in sorted(provided)) or "无"
+                        issues.append(
+                            CheckIssue(
+                                code="INCOMPLETE_PROOF_BUNDLE",
+                                severity="high",
+                                category="missing_material",
+                                message=f"证明材料组合不齐：已有【{provided_zh}】，缺少【{missing_zh}】。",
+                                suggested_action=f"补传缺失的{missing_zh}后触发局部重核",
+                            )
+                        )
+
+        # 2b. Actor role check (bidder vs affiliate — HN-R039!)
+        if req.actor_role == "bidder_exact" and primary.actor_role != "bidder":
+            has_mismatch = True
+            issues.append(
+                CheckIssue(
+                    code="ACTOR_ROLE_MISMATCH",
+                    severity="high",
+                    category="mismatch",
+                    message=(
+                        f"主体角色不符：当前材料权利人为“{primary.actor_name}”（角色：{primary.actor_role}），"
+                        f"但条款要求与投标人“{state.bidder_name}”本体一致，不可用关联公司替代。"
+                    ),
+                    suggested_action="替换为投标人本体名下的有效证书，或如实申报无法得分",
+                )
+            )
+
+        # 2c. Product model consistency check (HN-T024 V2.0 vs V3.2!)
+        if (
+            state.template_id == "HN-F02"
+            and req.origin == "technical_inventory"
+            and state.product_model
+            and primary.product_model
+            and primary.product_model != state.product_model
+        ):
+            has_mismatch = True
+            issues.append(
+                CheckIssue(
+                    code="PRODUCT_MODEL_MISMATCH",
+                    severity="high",
+                    category="mismatch",
+                    message=(
+                        f"产品型号不一致：当前归档资料为旧型号【{primary.product_model}】，"
+                        f"与本项目所投型号【{state.product_model}】不符（已提供材料但不匹配，非未上传）。"
+                    ),
+                    suggested_action=f"补传所投型号 {state.product_model} 对应的真实参数与检测证明",
+                )
+            )
+
+        # 2d. Numeric / unit / warranty tier rule checks
+        if req.numeric_spec:
+            spec = req.numeric_spec
+            target_val = float(spec["value"])
+            target_unit = spec.get("unit", "")
+            actual_val = primary.metric_value
+            actual_unit = primary.metric_unit or ""
+
+            if actual_val is not None:
+                # Normalize years <-> months when comparing warranty periods cleanly
+                comparable_actual = float(actual_val)
+                if target_unit == "months" and actual_unit == "years":
+                    comparable_actual = float(actual_val) * 12.0
+                elif target_unit == "years" and actual_unit == "months":
+                    comparable_actual = float(actual_val) / 12.0
+
+                if spec.get("op") == ">=" and comparable_actual < target_val:
+                    has_mismatch = True
+                    extra_tip = ""
+                    if spec.get("metric") == "extended_warranty_years":
+                        extra_tip = "（注意：4/5/6年分别对应1/2/3分，不可将3年混同为6年满分）"
+                    issues.append(
+                        CheckIssue(
+                            code="NUMERIC_THRESHOLD_MISMATCH",
+                            severity="high",
+                            category="mismatch",
+                            message=(
+                                f"数值不满足要求（{spec.get('label', '')}）：要求≥{spec['value']}{target_unit}，"
+                                f"当前企业资料仅载明 {actual_val:g}{actual_unit}{extra_tip}。"
+                            ),
+                            suggested_action="补充专项授权承诺或如实标注负偏差",
+                        )
+                    )
+
+        # 2e. Ambiguous condition / scope check (e.g., HN-T049 WeChat vs Enterprise WeChat!)
+        if "条件依赖" in (primary.scope or "") or "待与采购人确认" in (primary.actual_response_spec or ""):
+            has_ambiguous = True
+            issues.append(
+                CheckIssue(
+                    code="AMBIGUOUS_CONDITION",
+                    severity="medium",
+                    category="needs_review",
+                    message=f"适用条件待确认：{primary.scope}。现有资料说明需依赖采购人提供接口，需人工确认是否构成偏差。",
+                    suggested_action="与售前/采购人核实接口条件后手动确认响应与偏差状态",
+                )
+            )
+
+    # 3. Build model draft strictly from verified facts (NEVER invent capability when missing!)
+    if llm_draft:
+        row.model_draft = llm_draft
+        if llm_model_name:
+            row.last_updated_by_model = llm_model_name
+    elif matched_facts:
+        primary = matched_facts[-1]
+        row.model_draft = primary.actual_response_spec or primary.summary
+        row.last_updated_by_model = llm_model_name or "deterministic_rule_engine"
+    else:
+        row.model_draft = ""
+
+    # Evidence note (for workspace & SX-F01 column 8)
+    if matched_facts:
+        hints = [f"{f.doc_name}({f.evidence_page_hint})" for f in matched_facts if f.evidence_page_hint]
+        row.evidence_note = "；".join(dict.fromkeys(hints))
+    else:
+        row.evidence_note = "待补充企业佐证资料"
+
+    # Update user_response ONLY if user has NOT manually edited it
+    if not row.user_edited:
+        if matched_facts and not has_missing_material and not has_mismatch:
+            row.user_response = row.model_draft
+        elif not matched_facts:
+            row.user_response = ""
+        else:
+            # Show factual current status, NOT fake compliance
+            row.user_response = row.model_draft
+
+    # 4. Anti-copy-paste guard (HN-R051!) & LLM draft model-drift guard
+    effective_resp = row.user_response or row.model_draft
+    sim = compute_copy_paste_similarity(req.raw_text, effective_resp)
+    row.copy_paste_similarity = sim
+    if effective_resp and sim >= 0.85:
+        issues.append(
+            CheckIssue(
+                code="COPY_PASTE_RISK",
+                severity="high",
+                category="copy_paste",
+                message=f"投标响应与招标原文高度雷同（相似度 {sim:.0%}），按第51页注存在“照抄主要技术指标按无效投标处理”风险！",
+                suggested_action="改写为所投产品的真实参数、模块名称与实测指标",
+            )
+        )
+
+    if effective_resp and matched_facts:
+        expected_models = {f.product_model for f in matched_facts if f.product_model}
+        expected_prefixes = {m.split("-")[0] for m in expected_models if "-" in m}
+        mentioned_models = set(re.findall(r"[A-Za-z]{2,8}-[A-Za-z0-9]+(?:-[A-Za-z0-9\.]+)*", effective_resp))
+        drifted = [
+            m
+            for m in sorted(mentioned_models)
+            if expected_models
+            and m not in expected_models
+            and m != req.req_id
+            and not re.match(r"^(?:HN|SX|UP)-[RTF]\d+", m)
+            and (m.split("-")[0] in expected_prefixes)
+        ]
+        if drifted:
+            issues.append(
+                CheckIssue(
+                    code="DRAFT_MODEL_DRIFT",
+                    severity="high",
+                    category="needs_review",
+                    message=(
+                        f"响应草稿中出现与企业事实不符的型号字符【{', '.join(drifted)}】"
+                        f"（企业事实记录型号为【{', '.join(sorted(expected_models))}】），疑似模型改写失真。"
+                    ),
+                    suggested_action="核对并修正为企业事实中的准确型号后再确认",
+                )
+            )
+
+    # 5. Handle stale confirmation when evidence changed!
+    if evidence_changed and row.confirmed_at:
+        row.needs_recheck = True
+        row.recheck_reason = "关联企业资料已更新，旧版人工确认自动失效，需重新复核确认。"
+        row.confirmed_by = None
+        row.confirmed_at = None
+        row.confirmed_evidence_hash = None
+        issues.append(
+            CheckIssue(
+                code="STALE_CONFIRMATION",
+                severity="high",
+                category="stale_confirmation",
+                message=row.recheck_reason,
+                suggested_action="核对新版企业资料差异后重新点击确认",
+            )
+        )
+
+    # 6. Final status & default deviation (never auto-set 无偏差 unless supported or confirmed!)
+    row.issues = issues
+
+    if row.confirmed_at and not row.needs_recheck and not any(i.severity == "high" for i in issues):
+        row.status = RowStatus.CONFIRMED
+    elif has_mismatch:
+        row.status = RowStatus.MISMATCH
+        if not row.user_edited:
+            row.deviation = "待补充"
+            row.deviation_note = "存在型号/主体/参数不一致，待补件或人工确认是否填负偏差"
+    elif has_missing_material:
+        row.status = RowStatus.MISSING_MATERIAL
+        if not row.user_edited:
+            row.deviation = "待补充"
+            row.deviation_note = "缺少企业佐证资料，不得自动标注无偏差"
+    elif (
+        has_ambiguous
+        or req.source_status != SourceStatus.BOUND
+        or row.needs_recheck
+        or any(i.category in {"copy_paste", "ocr_warning", "stale_confirmation", "needs_review"} for i in issues)
+    ):
+        row.status = RowStatus.NEEDS_REVIEW
+        if not row.user_edited:
+            row.deviation = "待补充"
+            row.deviation_note = "存在待确认条件、OCR警示或资料变更，请人工复核"
+    else:
+        row.status = RowStatus.SUPPORTED
+        if not row.user_edited:
+            # Ready for human confirmation; keep explicit prompt that human must confirm!
+            row.deviation = default_deviation_label(state.template_id, "none")
+            row.deviation_note = f"依据：{row.evidence_note}（待人工最终确认）"
+
+    return row

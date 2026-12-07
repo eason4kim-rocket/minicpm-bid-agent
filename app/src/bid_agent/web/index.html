@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MiniCPM 投标响应表 Agent</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-soft: #f1f5f9;
+    --border: #e5e7eb;
+    --text: #111827;
+    --muted: #6b7280;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --ok: #047857;
+    --ok-bg: #ecfdf5;
+    --info: #0369a1;
+    --info-bg: #f0f9ff;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --purple: #6d28d9;
+    --purple-bg: #f5f3ff;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  header {
+    background: #ffffff;
+    border-bottom: 1px solid var(--border);
+    padding: 0 24px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 30;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .brand-mark {
+    width: 28px; height: 28px; border-radius: 8px;
+    background: linear-gradient(135deg, #2563eb, #0ea5e9);
+    color: #fff; font-weight: 700; font-size: 13px;
+    display: grid; place-items: center; flex-shrink: 0;
+  }
+  .brand-title { font-size: 15px; font-weight: 600; white-space: nowrap; }
+  .brand-sub {
+    color: var(--muted); font-size: 12px; margin-left: 6px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 280px;
+  }
+
+  .nav-tabs {
+    display: flex; gap: 4px; background: var(--surface-soft);
+    padding: 4px; border-radius: 10px; flex-shrink: 0;
+  }
+  .nav-btn {
+    background: transparent; color: #475569; border: none;
+    padding: 6px 14px; border-radius: 7px; cursor: pointer;
+    font-size: 13px; font-weight: 500; white-space: nowrap; transition: all .15s;
+  }
+  .nav-btn:hover { color: var(--text); }
+  .nav-btn.active { background: #fff; color: var(--text); box-shadow: 0 1px 2px rgba(0,0,0,.06); font-weight: 600; }
+
+  .engine-pill {
+    font-size: 12px; color: #475569; background: var(--surface-soft);
+    padding: 5px 11px; border-radius: 999px;
+    display: flex; align-items: center; gap: 6px; white-space: nowrap; flex-shrink: 0;
+  }
+  .dot { width: 7px; height: 7px; border-radius: 50%; }
+  .dot.on { background: #10b981; }
+  .dot.off { background: #f59e0b; }
+
+  main { max-width: 1480px; margin: 0 auto; padding: 18px 24px 36px; }
+  .view { display: none; }
+  .view.active { display: block; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    margin-bottom: 16px;
+  }
+  .card h2 { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
+  .card h3 { margin: 0 0 6px; font-size: 14px; font-weight: 600; }
+  .muted { color: var(--muted); font-size: 12.5px; }
+
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .grid-2 { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 16px; }
+  .workspace-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.18fr) minmax(400px, 0.92fr);
+    gap: 18px;
+    align-items: start;
+  }
+  @media (max-width: 1080px) {
+    .grid-3, .grid-2, .workspace-grid { grid-template-columns: 1fr; }
+    .brand-sub { display: none; }
+  }
+
+  .btn {
+    border: 1px solid #d1d5db; background: #fff; color: var(--text);
+    padding: 7px 14px; border-radius: 8px; cursor: pointer;
+    font-size: 13px; font-weight: 500; transition: all .15s;
+    display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
+    text-decoration: none;
+  }
+  .btn:hover:not(:disabled) { background: #f3f4f6; }
+  .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .btn-primary:hover:not(:disabled) { background: var(--primary-hover); }
+  .btn-ok { background: var(--ok); border-color: var(--ok); color: #fff; }
+  .btn-ok:hover:not(:disabled) { background: #065f46; }
+  .btn-soft { background: #eff6ff; border-color: #bfdbfe; color: #1d4ed8; }
+  .btn-soft:hover:not(:disabled) { background: #dbeafe; }
+  .btn-sm { padding: 5px 11px; font-size: 12.5px; }
+
+  .pill {
+    display: inline-flex; align-items: center; padding: 2px 9px;
+    border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap;
+  }
+  .pill-confirmed { background: var(--ok-bg); color: var(--ok); }
+  .pill-supported { background: var(--info-bg); color: var(--info); }
+  .pill-missing_material { background: var(--danger-bg); color: var(--danger); }
+  .pill-mismatch { background: var(--warn-bg); color: var(--warn); }
+  .pill-needs_review { background: var(--purple-bg); color: var(--purple); }
+  .pill-tri { background: #fee2e2; color: #991b1b; font-size: 11px; padding: 1px 6px; margin-left: 4px; }
+
+  /* Compact top action bar in Editor view */
+  .editor-topbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px 16px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .editor-summary { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; min-width: 0; }
+  .progress-ring {
+    font-size: 13px; font-weight: 600; color: var(--primary);
+    background: #eff6ff; padding: 4px 10px; border-radius: 8px; white-space: nowrap;
+  }
+  .progress-ring.done { color: var(--ok); background: var(--ok-bg); }
+  .editor-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+  .filter-row {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 10px; margin-bottom: 12px; flex-wrap: wrap;
+  }
+  .filter-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    background: transparent; border: 1px solid transparent; color: var(--muted);
+    padding: 5px 11px; border-radius: 8px; cursor: pointer; font-size: 12.5px; font-weight: 500;
+  }
+  .chip:hover { background: #e2e8f0; color: var(--text); }
+  .chip.active { background: #111827; color: #fff; }
+
+  table { width: 100%; border-collapse: collapse; }
+  th {
+    text-align: left; font-size: 12px; font-weight: 600; color: var(--muted);
+    padding: 10px 12px; border-bottom: 1px solid var(--border); background: #fafafa;
+    position: sticky; top: 0; z-index: 2;
+  }
+  td { padding: 12px; border-bottom: 1px solid #f1f5f9; vertical-align: top; }
+  tbody tr { cursor: pointer; transition: background .12s; }
+  tbody tr:hover { background: #f8fafc; }
+  tbody tr.selected { background: #eff6ff; }
+  .row-title { font-weight: 600; font-size: 13.5px; color: var(--text); }
+  .row-snippet {
+    font-size: 12.5px; color: #4b5563; margin-top: 3px;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .row-resp-preview {
+    font-size: 12.5px; color: #1f2937;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+
+  .drawer {
+    position: sticky; top: 74px;
+    max-height: calc(100vh - 92px); overflow-y: auto;
+    padding: 18px 20px;
+  }
+  .drawer-block { margin-bottom: 16px; }
+  .drawer-label {
+    font-size: 12px; font-weight: 600; color: var(--muted);
+    margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center;
+  }
+
+  .notice {
+    padding: 10px 12px; border-radius: 9px; font-size: 13px; margin-bottom: 8px;
+  }
+  .notice-danger { background: var(--danger-bg); color: #991b1b; border: 1px solid #fecaca; }
+  .notice-warn { background: var(--warn-bg); color: #92400e; border: 1px solid #fde68a; }
+  .notice-ok { background: var(--ok-bg); color: #065f46; border: 1px solid #a7f3d0; }
+  .notice-info { background: var(--info-bg); color: #075985; border: 1px solid #bae6fd; }
+
+  .crop-wrap {
+    border: 1px solid var(--border); border-radius: 9px; overflow: hidden; background: #fff;
+    cursor: zoom-in; position: relative;
+  }
+  .crop-img { width: 100%; max-height: 210px; object-fit: contain; display: block; background: #fff; }
+  .crop-cap {
+    font-size: 11.5px; color: var(--muted); padding: 6px 10px;
+    background: #fafafa; border-top: 1px solid #f1f5f9;
+    display: flex; justify-content: space-between;
+  }
+
+  textarea, input[type="text"], select {
+    width: 100%; border: 1px solid #d1d5db; border-radius: 8px;
+    padding: 8px 10px; font-family: inherit; font-size: 13px; background: #fff;
+  }
+  textarea:focus, input:focus, select:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37,99,235,.1); }
+
+  details.tech-details {
+    border-top: 1px solid var(--border); padding-top: 10px; margin-top: 12px;
+    font-size: 12px; color: var(--muted);
+  }
+  details.tech-details summary { cursor: pointer; font-weight: 500; user-select: none; }
+
+  /* Clean Modal for Supplement Center & Image Zoom */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(15,23,42,.45);
+    display: none; align-items: center; justify-content: center; z-index: 60; padding: 20px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: #fff; border-radius: 14px; width: 100%; max-width: 720px;
+    max-height: 86vh; overflow-y: auto; padding: 22px 24px;
+    box-shadow: 0 20px 50px rgba(15,23,42,.22);
+  }
+  .supp-item {
+    border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+    margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; gap: 14px;
+  }
+  .supp-item:hover { border-color: #93c5fd; background: #fafcff; }
+
+  .toast {
+    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+    background: #111827; color: #fff; padding: 10px 18px; border-radius: 999px;
+    font-size: 13px; box-shadow: 0 10px 30px rgba(0,0,0,.22); z-index: 99; display: none;
+  }
+  .toast.error { background: #991b1b; }
+
+  .timeline-item {
+    border-left: 2px solid #e5e7eb; padding: 0 0 14px 14px; margin-left: 6px; position: relative;
+  }
+  .timeline-item::before {
+    content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--primary);
+    position: absolute; left: -5px; top: 6px;
+  }
+  .timeline-item.waiting::before { background: #d97706; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="brand-mark">M</div>
+    <span class="brand-title">投标响应表 Agent</span>
+    <span class="brand-sub" id="headerSubtitle">基于 MiniCPM-OCR 与证据核验</span>
+  </div>
+  <nav class="nav-tabs">
+    <button class="nav-btn active" data-view="import" onclick="switchView('import')">1. 项目与任务</button>
+    <button class="nav-btn" data-view="editor" onclick="switchView('editor')">2. 响应表编制</button>
+    <button class="nav-btn" data-view="export" onclick="switchView('export')">3. 导出原表</button>
+  </nav>
+  <div class="engine-pill">
+    <span class="dot off" id="llmDot"></span>
+    <span id="engineText">检测引擎...</span>
+  </div>
+</header>
+
+<main>
+  <!-- VIEW 1: PROJECT & AGENT -->
+  <section id="view-import" class="view active">
+    <div class="card" style="border-color:#bfdbfe; background:linear-gradient(180deg, #fafcff, #ffffff);">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
+        <div>
+          <h2 style="margin:0;">上传你的招标文件与企业资料（纯本地解析）</h2>
+          <div class="muted">支持任意电子招标书 PDF（带原件红框定位）及 Word / PDF / TXT 企业产品说明书，所有文件仅保存在本机。</div>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px; align-items:end;">
+        <div>
+          <label class="muted">1. 招标文件（必选 .pdf）</label>
+          <input type="file" id="upTenderPdf" accept=".pdf" style="margin-top:4px; width:100%;" />
+        </div>
+        <div>
+          <label class="muted">2. 企业产品/资质资料（可选，支持多选 .docx/.pdf/.txt）</label>
+          <input type="file" id="upCompanyDocs" accept=".docx,.pdf,.txt,.md,.json" multiple style="margin-top:4px; width:100%;" />
+        </div>
+        <div>
+          <label class="muted">3. 技术参数页码范围（可选，如 33-41）</label>
+          <input type="text" id="upPageRange" placeholder="留空自动解析，例如 33-41" style="margin-top:4px;" />
+        </div>
+        <div>
+          <label class="muted">4. 导出原表模板</label>
+          <select id="upTemplateId" style="margin-top:4px;">
+            <option value="HN-F02">6 列技术偏差表（合并表头 · 河南范式）</option>
+            <option value="SX-F01">8 列技术指标偏离表（横向 · 陕西范式）</option>
+          </select>
+        </div>
+        <div>
+          <label class="muted">所投主型号（可选）</label>
+          <input type="text" id="upProductModel" placeholder="例如 XH-YB-V3.2" style="margin-top:4px;" />
+        </div>
+        <div>
+          <button class="btn btn-primary" style="width:100%; justify-content:center;" id="btnUploadCreate" onclick="createProjectFromUpload()">解析标书并生成响应表</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="padding:14px 18px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <div>
+          <strong style="font-size:13.5px;">或一键体验内置公开标书演示案例</strong>
+          <span class="muted" style="margin-left:8px;">已内置 181 页 MiniCPM-OCR 1.0 实测缓存与合成企业资料</span>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-soft btn-sm" onclick="createProject('hn_core_demo')">河南 6 列核心演示（9条）</button>
+          <button class="btn btn-sm" onclick="createProject('hn_full_85')">河南全量技术表（89条）</button>
+          <button class="btn btn-sm" onclick="createProject('sx_regression')">陕西 8 列跨模板回归</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Agent 执行记录</h2>
+        <div id="agentTimeline" style="margin-top:12px;"><p class="muted">选择或新建项目后，这里显示每一步核验与补件重核记录。</p></div>
+      </div>
+      <div>
+        <div class="card">
+          <h2>历史项目</h2>
+          <div id="projectList" style="margin-top:8px;"><p class="muted">加载中...</p></div>
+        </div>
+        <div class="card">
+          <details>
+            <summary style="cursor:pointer; font-weight:600; font-size:14px;">本地 MiniCPM 模型连接设置</summary>
+            <div style="display:grid; gap:10px; margin-top:12px;">
+              <div>
+                <label class="muted">本地服务地址（llama-server / OpenAI 兼容）</label>
+                <input type="text" id="cfgLlmUrl" value="http://127.0.0.1:18849" />
+              </div>
+              <div>
+                <label class="muted">模型名称</label>
+                <input type="text" id="cfgLlmModel" value="MiniCPM5-15B-A2.5B" />
+              </div>
+              <div style="display:flex; gap:10px; align-items:center;">
+                <button class="btn btn-sm" onclick="saveModelConfig()">测试连接</button>
+                <span class="muted" id="modelStatusDetail"></span>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: CLEAN RESPONSE WORKBENCH -->
+  <section id="view-editor" class="view">
+    <div class="editor-topbar">
+      <div class="editor-summary">
+        <span class="progress-ring" id="progressPill">未加载</span>
+        <span id="triageHeadline" style="font-size:13.5px; font-weight:500;">请先在“项目与任务”中启动一个案例</span>
+      </div>
+      <div class="editor-actions">
+        <button class="btn btn-soft btn-sm" onclick="openSuppModal()">+ 补件重核</button>
+        <button class="btn btn-sm" id="btnBatchConfirm" onclick="confirmAllSupported()" style="display:none;">一键确认全部有据项</button>
+        <button class="btn btn-primary btn-sm" onclick="switchView('export')">导出原表 →</button>
+      </div>
+    </div>
+
+    <!-- Last incremental recheck inline banner (only shown right after a supplement!) -->
+    <div id="recheckBanner" class="notice notice-ok" style="display:none; justify-content:space-between; align-items:center;">
+      <div id="recheckBannerText"></div>
+      <button class="btn btn-sm" onclick="document.getElementById('recheckBanner').style.display='none'">知道了</button>
+    </div>
+
+    <div class="workspace-grid">
+      <!-- LEFT: CLEAN 4-COLUMN TABLE -->
+      <div class="card" style="padding:14px 16px;">
+        <div class="filter-row">
+          <div class="filter-pills" id="statBar"></div>
+          <input type="text" id="searchInput" placeholder="搜索条款..." style="max-width:190px; padding:5px 10px;" oninput="renderTable()" />
+        </div>
+        <div style="max-height:calc(100vh - 230px); overflow-y:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:42px;">#</th>
+                <th style="width:46%;">条款与招标要求</th>
+                <th>投标响应摘要</th>
+                <th style="width:96px;">状态</th>
+              </tr>
+            </thead>
+            <tbody id="responseTbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- RIGHT: FOCUSED DETAIL DRAWER -->
+      <div class="card drawer" id="detailDrawer">
+        <p class="muted">点击左侧任意一条要求，查看原件红框位置、核验问题并确认响应。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: EXPORT GATE -->
+  <section id="view-export" class="view">
+    <div class="grid-2">
+      <div class="card">
+        <h2>导出前核验门禁</h2>
+        <div id="preflightBox" style="margin-top:10px;"><p class="muted">尚未加载项目。</p></div>
+        <div style="display:flex; gap:10px; margin-top:16px; flex-wrap:wrap;">
+          <button class="btn" id="btnExportDraft" onclick="runExport('draft')">导出编制草稿（Word + 台账）</button>
+          <button class="btn btn-ok" id="btnExportConfirmed" onclick="runExport('confirmed')">导出确认版原表 Word</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>已生成交付包</h2>
+        <div id="exportHistoryBox" style="margin-top:10px;"><p class="muted">点击左侧按钮即可生成可编辑的 Word 原表与审计台账。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SUPPLEMENT MODAL -->
+<div class="modal-backdrop" id="suppModal" onclick="if(event.target===this) closeSuppModal()">
+  <div class="modal">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+      <div>
+        <h2 style="margin:0;">导入补充材料（局部重核）</h2>
+        <div class="muted">只重算受影响的行，已确认的无关行保持不动；证据变化时旧确认自动失效。</div>
+      </div>
+      <button class="btn btn-sm" onclick="closeSuppModal()">关闭</button>
+    </div>
+    <div id="builtinSuppList"></div>
+    <div style="margin-top:14px; padding-top:14px; border-top:1px solid var(--border); display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+      <span class="muted">上传自定义补件（.docx / .pdf / .json / .txt / .md）：</span>
+      <input type="file" id="uploadSuppFile" accept=".docx,.pdf,.json,.txt,.md" style="max-width:240px;" />
+      <button class="btn btn-sm btn-primary" onclick="uploadCustomSupplement()">上传并重核</button>
+    </div>
+  </div>
+</div>
+
+<!-- IMAGE LIGHTBOX MODAL -->
+<div class="modal-backdrop" id="imgModal" onclick="closeImgModal()">
+  <div style="max-width:92vw; max-height:90vh; background:#fff; padding:12px; border-radius:12px;">
+    <img id="imgModalSrc" style="max-width:88vw; max-height:82vh; display:block;" />
+    <div class="muted" style="text-align:center; margin-top:6px;">点击任意处关闭原件预览</div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+const STATUS_ZH = {
+  confirmed: '已确认',
+  supported: '待确认',
+  missing_material: '缺材料',
+  mismatch: '不符',
+  needs_review: '待复核',
+};
+
+let healthData = null;
+let currentData = null;
+let selectedRowId = null;
+let statusFilter = 'all';
+
+function esc(str) {
+  return String(str ?? '').replace(/[&<>"']/g, s => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
+}
+
+function showToast(msg, isError = false) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.className = isError ? 'toast error' : 'toast';
+  el.style.display = 'block';
+  clearTimeout(window._toastTimer);
+  window._toastTimer = setTimeout(() => { el.style.display = 'none'; }, 3500);
+}
+
+function switchView(name) {
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('view-' + name).classList.add('active');
+  document.querySelector(`.nav-btn[data-view="${name}"]`).classList.add('active');
+}
+
+function openSuppModal() { document.getElementById('suppModal').classList.add('open'); }
+function closeSuppModal() { document.getElementById('suppModal').classList.remove('open'); }
+function openImgModal(src) {
+  document.getElementById('imgModalSrc').src = src;
+  document.getElementById('imgModal').classList.add('open');
+}
+function closeImgModal() { document.getElementById('imgModal').classList.remove('open'); }
+
+async function api(path, opts = {}) {
+  const res = await fetch(path, opts);
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.detail || `请求失败 (${res.status})`);
+  return data;
+}
+
+async function loadHealthAndProjects() {
+  try {
+    healthData = await api('/api/health');
+    const llm = healthData.models.llm;
+    document.getElementById('llmDot').className = llm.online ? 'dot on' : 'dot off';
+    document.getElementById('engineText').textContent = llm.online ? llm.configured_model : 'OCR 缓存 + 规则引擎';
+    document.getElementById('modelStatusDetail').textContent = llm.online ? `已连接 ${llm.url}` : '未检测到本地 LLM（使用离线规则引擎）';
+    renderBuiltinSupplements();
+
+    const list = await api('/api/projects');
+    renderProjectList(list.projects || []);
+    if (list.projects?.length && !currentData) {
+      await openProject(list.projects[0].project_id, false);
+    }
+  } catch (e) {
+    showToast(e.message, true);
+  }
+}
+
+async function saveModelConfig() {
+  try {
+    const res = await api('/api/models/config', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        llm_base_url: document.getElementById('cfgLlmUrl').value,
+        llm_model_name: document.getElementById('cfgLlmModel').value,
+      }),
+    });
+    showToast(res.llm.online ? `已连接 ${res.llm.configured_model}` : '未检测到本地模型服务');
+    await loadHealthAndProjects();
+  } catch (e) { showToast(e.message, true); }
+}
+
+function renderProjectList(projects) {
+  const box = document.getElementById('projectList');
+  if (!projects.length) {
+    box.innerHTML = '<p class="muted">暂无历史项目，点击上方卡片即可开始。</p>';
+    return;
+  }
+  box.innerHTML = projects.slice(0, 6).map(p => `
+    <div style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px solid #f1f5f9;">
+      <div>
+        <div style="font-weight:600; font-size:13.5px;">${esc(p.name)}</div>
+        <div class="muted">${esc(p.template_id)} · 版本 v${p.version}</div>
+      </div>
+      <button class="btn btn-sm" onclick="openProject('${esc(p.project_id)}', true)">继续编制</button>
+    </div>
+  `).join('');
+}
+
+function renderBuiltinSupplements() {
+  if (!healthData) return;
+  document.getElementById('builtinSuppList').innerHTML = healthData.builtin_supplements.map(s => `
+    <div class="supp-item">
+      <div>
+        <div style="font-weight:600; font-size:13.5px;">${esc(s.title)}</div>
+        <div class="muted" style="margin-top:2px;">${esc(s.description)}</div>
+      </div>
+      <button class="btn btn-sm btn-primary" onclick="applyBuiltinSupplement('${esc(s.supplement_id)}')">导入重核</button>
+    </div>
+  `).join('');
+}
+
+async function createProjectFromUpload() {
+  const tenderInput = document.getElementById('upTenderPdf');
+  if (!tenderInput.files.length) return showToast('请先选择一份招标文件 (.pdf)', true);
+  const btn = document.getElementById('btnUploadCreate');
+  btn.disabled = true;
+  btn.textContent = '正在解析标书...';
+  try {
+    const fd = new FormData();
+    fd.append('tender_file', tenderInput.files[0]);
+    const compInput = document.getElementById('upCompanyDocs');
+    for (const f of compInput.files) fd.append('company_files', f);
+    fd.append('page_range', document.getElementById('upPageRange').value || '');
+    fd.append('template_id', document.getElementById('upTemplateId').value);
+    fd.append('product_model', document.getElementById('upProductModel').value || '');
+    fd.append('use_llm', String(Boolean(healthData?.models?.llm?.online)));
+
+    const data = await api('/api/projects/upload', { method: 'POST', body: fd });
+    currentData = data;
+    selectedRowId = data.project.rows[0]?.row_id || null;
+    statusFilter = 'all';
+    document.getElementById('recheckBanner').style.display = 'none';
+    renderAll();
+    const list = await api('/api/projects');
+    renderProjectList(list.projects || []);
+    showToast(`解析完成：已提取 ${data.project.rows.length} 条要求`);
+    switchView('editor');
+  } catch (e) {
+    showToast(e.message, true);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '解析标书并生成响应表';
+  }
+}
+
+async function createProject(scopeMode) {
+  try {
+    const data = await api('/api/projects', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ scope_mode: scopeMode, use_llm: Boolean(healthData?.models?.llm?.online) }),
+    });
+    currentData = data;
+    selectedRowId = data.project.rows[0]?.row_id || null;
+    statusFilter = 'all';
+    document.getElementById('recheckBanner').style.display = 'none';
+    renderAll();
+    const list = await api('/api/projects');
+    renderProjectList(list.projects || []);
+    showToast(`已载入 ${data.project.rows.length} 条要求`);
+    switchView('editor');
+  } catch (e) { showToast(e.message, true); }
+}
+
+async function openProject(projectId, goToEditor = true) {
+  try {
+    currentData = await api(`/api/projects/${projectId}`);
+    if (!selectedRowId || !currentData.project.rows.some(r => r.row_id === selectedRowId)) {
+      selectedRowId = currentData.project.rows[0]?.row_id || null;
+    }
+    renderAll();
+    if (goToEditor) switchView('editor');
+  } catch (e) { showToast(e.message, true); }
+}
+
+function renderAll() {
+  if (!currentData) return;
+  const p = currentData.project;
+  document.getElementById('headerSubtitle').textContent = `${p.name} · ${currentData.template.name}`;
+  renderTimeline();
+  renderTopBar();
+  renderTable();
+  renderDetailDrawer();
+  renderExportView();
+}
+
+function renderTimeline() {
+  const steps = [...(currentData.project.agent_steps || [])].reverse().slice(0, 10);
+  document.getElementById('agentTimeline').innerHTML = steps.map(s => `
+    <div class="timeline-item ${s.status === 'waiting_user' ? 'waiting' : ''}">
+      <div style="font-size:13px;">${esc(s.summary)}</div>
+      <div class="muted" style="margin-top:2px;">${esc(s.created_at.slice(11, 19))} · ${esc(s.model_used)}</div>
+    </div>
+  `).join('');
+}
+
+function renderTopBar() {
+  const c = currentData.counts;
+  const t = currentData.triage;
+  const pill = document.getElementById('progressPill');
+  pill.textContent = `已确认 ${c.confirmed} / ${c.total}`;
+  pill.className = t.can_export_confirmed ? 'progress-ring done' : 'progress-ring';
+
+  if (t.can_export_confirmed) {
+    document.getElementById('triageHeadline').textContent = '全部条目已确认，可导出最终原表 Word';
+  } else if (t.blocking_count === 0) {
+    document.getElementById('triageHeadline').textContent = `已无缺口与冲突，剩余 ${c.supported} 项有据待确认`;
+  } else {
+    const parts = [];
+    if (c.missing_material) parts.push(`${c.missing_material} 项缺材料`);
+    if (c.mismatch) parts.push(`${c.mismatch} 项不符`);
+    if (c.needs_review) parts.push(`${c.needs_review} 项待复核`);
+    document.getElementById('triageHeadline').textContent = `还有 ${parts.join('、')}，建议点击右侧“+ 补件重核”处理`;
+  }
+
+  const batchBtn = document.getElementById('btnBatchConfirm');
+  batchBtn.style.display = c.supported > 0 ? 'inline-flex' : 'none';
+  batchBtn.textContent = `一键确认 ${c.supported} 项有据草稿`;
+
+  const filters = [
+    ['all', `全部 ${c.total}`],
+    ['missing_material', `缺材料 ${c.missing_material}`],
+    ['mismatch', `不符 ${c.mismatch}`],
+    ['needs_review', `待复核 ${c.needs_review}`],
+    ['supported', `待确认 ${c.supported}`],
+    ['confirmed', `已确认 ${c.confirmed}`],
+  ];
+  document.getElementById('statBar').innerHTML = filters
+    .filter(([k, _]) => k === 'all' || c[k] > 0)
+    .map(([k, label]) => `<button class="chip ${statusFilter === k ? 'active' : ''}" onclick="setFilter('${k}')">${label}</button>`)
+    .join('');
+}
+
+function setFilter(key) {
+  statusFilter = key;
+  renderTopBar();
+  renderTable();
+}
+
+function renderTable() {
+  const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+  const rows = currentData.project.rows.filter(r => {
+    if (statusFilter !== 'all' && r.status !== statusFilter) return false;
+    if (q && !(r.req_id + r.item_name + r.tender_requirement + r.user_response).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  const tbody = document.getElementById('responseTbody');
+  if (!rows.length) {
+    tbody.innerHTML = '<tr><td colspan="4" class="muted" style="text-align:center; padding:28px;">没有符合条件的条目</td></tr>';
+    return;
+  }
+  tbody.innerHTML = rows.map(r => `
+    <tr class="${r.row_id === selectedRowId ? 'selected' : ''}" onclick="selectRow('${esc(r.row_id)}')">
+      <td class="muted">${esc(r.seq_no)}</td>
+      <td>
+        <div class="row-title">
+          ${esc(r.item_name)}
+          ${r.is_triangle ? '<span class="pill pill-tri">▲核心</span>' : ''}
+        </div>
+        <div class="row-snippet">${esc(r.tender_requirement)}</div>
+      </td>
+      <td>
+        <div class="row-resp-preview">
+          ${r.user_response ? esc(r.user_response) : '<span class="muted">待补充企业资料</span>'}
+        </div>
+        <div class="muted" style="margin-top:4px;">偏差：<strong>${esc(r.deviation)}</strong>${r.needs_recheck ? ' · <span style="color:#6d28d9;">资料更新需复核</span>' : ''}</div>
+      </td>
+      <td><span class="pill pill-${esc(r.status)}">${STATUS_ZH[r.status] || r.status}</span></td>
+    </tr>
+  `).join('');
+}
+
+function selectRow(rowId) {
+  selectedRowId = rowId;
+  renderTable();
+  renderDetailDrawer();
+}
+
+function renderDetailDrawer() {
+  const drawer = document.getElementById('detailDrawer');
+  const row = currentData.project.rows.find(r => r.row_id === selectedRowId);
+  if (!row) {
+    drawer.innerHTML = '<p class="muted">点击左侧任意一条要求查看详情。</p>';
+    return;
+  }
+  const req = currentData.project.requirements[row.req_id];
+  const firstFragId = req.fragment_ids[0];
+  const frag = firstFragId ? currentData.project.fragments[firstFragId] : null;
+  const facts = row.matched_fact_ids.map(fid => currentData.project.facts[fid]).filter(Boolean);
+  const isSX = currentData.project.template_id === 'SX-F01';
+  const devOptions = isSX ? ['待补充', '响应', '正偏离', '负偏离'] : ['待补充', '无偏差', '正偏差', '负偏差'];
+
+  const issuesHtml = row.issues.length
+    ? row.issues.map(i => `
+        <div class="notice ${i.severity === 'medium' ? 'notice-warn' : 'notice-danger'}">
+          <div>${esc(i.message)}</div>
+          ${i.suggested_action ? `<div style="font-size:12px; opacity:.85; margin-top:3px;">建议：${esc(i.suggested_action)}</div>` : ''}
+        </div>
+      `).join('')
+    : '<div class="notice notice-ok">核验通过：已有对应企业依据，未检测到冲突或照抄风险。</div>';
+
+  const cropUrl = frag ? `/api/projects/${esc(currentData.project.project_id)}/fragments/${encodeURIComponent(frag.fragment_id)}/crop.png` : '';
+  const cropHtml = frag
+    ? `<div class="crop-wrap" onclick="openImgModal('${cropUrl}')">
+         <img class="crop-img" src="${cropUrl}" alt="招标PDF原件" />
+         <div class="crop-cap">
+           <span>招标原件 · PDF 第 ${frag.pdf_page} 页${frag.printed_page ? `（印刷第 ${frag.printed_page} 页）` : ''}</span>
+           <span>点击放大</span>
+         </div>
+       </div>`
+    : `<div class="notice notice-warn">未定位到招标原文 OCR 区域，请人工核对原件。</div>`;
+
+  const factSummaryHtml = facts.length
+    ? facts.map(f => `
+        <div class="notice notice-info" style="margin-bottom:6px;">
+          <div style="font-weight:600;">${esc(f.doc_name)} · ${esc(f.evidence_page_hint)}</div>
+          <div style="font-size:12.5px; margin-top:3px;">${esc(f.summary)}</div>
+        </div>
+      `).join('')
+    : `<div class="muted">暂无匹配的企业资料。<button class="btn btn-soft btn-sm" style="margin-left:6px;" onclick="openSuppModal()">去上传补件</button></div>`;
+
+  drawer.innerHTML = `
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:14px;">
+      <div>
+        <div style="font-size:15px; font-weight:600;">${esc(row.item_name)}</div>
+        <div class="muted">${esc(row.req_id)}${row.is_triangle ? ' · ▲核心评分项' : ''}</div>
+      </div>
+      <span class="pill pill-${esc(row.status)}">${STATUS_ZH[row.status] || row.status}</span>
+    </div>
+
+    <div class="drawer-block">${issuesHtml}</div>
+
+    <div class="drawer-block">
+      <div class="drawer-label"><span>招标原文与原件定位</span></div>
+      <div style="font-size:13px; color:#374151; margin-bottom:8px;">${esc(req.raw_text)}</div>
+      ${cropHtml}
+    </div>
+
+    <div class="drawer-block">
+      <div class="drawer-label"><span>企业依据（${facts.length} 份）</span></div>
+      ${factSummaryHtml}
+    </div>
+
+    <div class="drawer-block">
+      <div class="drawer-label">
+        <span>投标技术响应</span>
+        <button class="btn btn-sm" onclick="redraftRow('${esc(row.row_id)}')" ${facts.length ? '' : 'disabled'}>AI 重写草稿</button>
+      </div>
+      <textarea id="editResponse" rows="4" placeholder="请依据企业真实资料填写，勿照抄招标原文">${esc(row.user_response)}</textarea>
+      <div style="display:grid; grid-template-columns: 1fr 1.6fr; gap:8px; margin-top:8px;">
+        <select id="editDeviation">
+          ${devOptions.map(opt => `<option value="${opt}" ${row.deviation === opt ? 'selected' : ''}>偏差：${opt}</option>`).join('')}
+        </select>
+        <input type="text" id="editNote" value="${esc(row.deviation_note)}" placeholder="偏差说明或证明材料页码备注" />
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top:12px; flex-wrap:wrap;">
+        <label class="muted" style="display:flex; align-items:center; gap:5px; cursor:pointer;">
+          <input type="checkbox" id="allowNegCheck" /> 按负偏差如实申报
+        </label>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-sm" onclick="saveRowEdit('${esc(row.row_id)}')">保存</button>
+          <button class="btn btn-sm btn-ok" onclick="confirmRow('${esc(row.row_id)}')">确认该行</button>
+        </div>
+      </div>
+    </div>
+
+    <details class="tech-details">
+      <summary>溯源与审计详情（OCR 区域 ID / 相似度 / 引擎）</summary>
+      <div class="mono" style="margin-top:8px; display:grid; gap:4px;">
+        <div>OCR 区域：${esc(req.fragment_ids.join(', ') || '未绑定')}（${esc(req.source_status)}）</div>
+        <div>防照抄相似度：${Math.round(row.copy_paste_similarity * 100)}%（阈值 85%）</div>
+        <div>处理引擎：${esc(row.last_updated_by_model)}</div>
+        ${row.confirmed_at ? `<div>确认记录：${esc(row.confirmed_by)} @ ${esc(row.confirmed_at)}</div>` : ''}
+      </div>
+    </details>
+  `;
+}
+
+async function saveRowEdit(rowId, silent = false) {
+  currentData = await api(`/api/projects/${currentData.project.project_id}/rows/${rowId}`, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      user_response: document.getElementById('editResponse').value,
+      deviation: document.getElementById('editDeviation').value,
+      deviation_note: document.getElementById('editNote').value,
+    }),
+  });
+  renderAll();
+  if (!silent) showToast('已保存并重新校验');
+}
+
+async function confirmRow(rowId) {
+  try {
+    await saveRowEdit(rowId, true);
+    currentData = await api(`/api/projects/${currentData.project.project_id}/rows/${rowId}/confirm`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        actor: '售前复核员',
+        allow_negative_deviation: document.getElementById('allowNegCheck').checked,
+      }),
+    });
+    renderAll();
+    showToast('已确认锁定该行');
+  } catch (e) { showToast(e.message, true); }
+}
+
+async function confirmAllSupported() {
+  const targets = currentData.project.rows.filter(r => r.status === 'supported');
+  if (!targets.length) return;
+  let okCount = 0;
+  for (const r of targets) {
+    try {
+      currentData = await api(`/api/projects/${currentData.project.project_id}/rows/${r.row_id}/confirm`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ actor: '售前复核员' }),
+      });
+      okCount++;
+    } catch (_) {}
+  }
+  renderAll();
+  showToast(`已批量确认 ${okCount} 项有据草稿`);
+}
+
+async function redraftRow(rowId) {
+  try {
+    showToast('正在基于企业依据重新起草...');
+    const res = await api(`/api/projects/${currentData.project.project_id}/rows/${rowId}/redraft`, { method: 'POST' });
+    currentData = res;
+    renderAll();
+    showToast(`起草完成（${res.model_used}）`);
+  } catch (e) { showToast(e.message, true); }
+}
+
+async function applyBuiltinSupplement(suppId) {
+  try {
+    const res = await api(`/api/projects/${currentData.project.project_id}/supplements/builtin`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ supplement_id: suppId, use_llm: Boolean(healthData?.models?.llm?.online) }),
+    });
+    currentData = res;
+    closeSuppModal();
+    renderAll();
+    showRecheckBanner(res.changes, res.preserved_untouched_rows);
+    showToast(`局部重核完成：更新 ${res.changes.length} 行`);
+  } catch (e) { showToast(e.message, true); }
+}
+
+async function uploadCustomSupplement() {
+  const input = document.getElementById('uploadSuppFile');
+  if (!input.files.length) return showToast('请先选择补件文件', true);
+  const fd = new FormData();
+  fd.append('file', input.files[0]);
+  fd.append('use_llm', String(Boolean(healthData?.models?.llm?.online)));
+  try {
+    const res = await api(`/api/projects/${currentData.project.project_id}/supplements/upload`, { method: 'POST', body: fd });
+    currentData = res;
+    closeSuppModal();
+    renderAll();
+    showRecheckBanner(res.changes, res.preserved_untouched_rows);
+    showToast(`已导入补件并局部重核 ${res.changes.length} 行`);
+  } catch (e) { showToast(e.message, true); }
+}
+
+function showRecheckBanner(changes, preserved) {
+  const box = document.getElementById('recheckBanner');
+  const summary = changes.map(c =>
+    `${c.req_id}（${STATUS_ZH[c.before_status] || c.before_status} → ${STATUS_ZH[c.after_status] || c.after_status}${c.confirmation_invalidated ? ' · 旧确认已失效' : ''}）`
+  ).join('、');
+  document.getElementById('recheckBannerText').innerHTML =
+    `<strong>局部重核完成：</strong>仅重算 ${changes.length} 行（${esc(summary)}），其余 ${preserved} 行人工状态保持不变。`;
+  box.style.display = 'flex';
+}
+
+function renderExportView() {
+  const pf = currentData.preflight;
+  const warnHtml = pf.warnings.length
+    ? `<div class="notice notice-warn"><strong>尚未全部就绪：</strong><ul style="margin:6px 0 0 18px; padding:0;">${pf.warnings.map(w => `<li>${esc(w)}</li>`).join('')}</ul></div>`
+    : `<div class="notice notice-ok"><strong>全部 ${pf.total_rows} 行已核验并确认！</strong>确认版导出门禁已解锁。</div>`;
+
+  document.getElementById('preflightBox').innerHTML = `
+    <div style="margin-bottom:8px; font-weight:600;">${esc(currentData.template.name)}（${esc(currentData.template.template_id)}）</div>
+    <div class="muted" style="margin-bottom:12px;">按招标原表字段导出：${esc(currentData.template.columns.join(' / '))}</div>
+    ${warnHtml}
+  `;
+  document.getElementById('btnExportConfirmed').disabled = !pf.can_export_confirmed;
+
+  const exports = [...(currentData.project.exports || [])].reverse();
+  const box = document.getElementById('exportHistoryBox');
+  if (!exports.length) {
+    box.innerHTML = '<p class="muted">暂无导出记录。</p>';
+    return;
+  }
+  const pid = currentData.project.project_id;
+  box.innerHTML = exports.map(e => `
+    <div style="border:1px solid var(--border); border-radius:10px; padding:12px 14px; margin-bottom:10px;">
+      <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+        <strong>${e.mode === 'confirmed' ? '确认版' : '草稿版'} · ${esc(e.template_id)}</strong>
+        <span class="muted">${esc(e.created_at.replace('T',' ').slice(0,19))}</span>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <a class="btn btn-sm btn-primary" href="/api/projects/${pid}/exports/${e.export_id}/${encodeURIComponent(e.docx_name)}">下载 Word 原表</a>
+        <a class="btn btn-sm" href="/api/projects/${pid}/exports/${e.export_id}/${encodeURIComponent(e.xlsx_name)}">审计台账 Excel</a>
+        <a class="btn btn-sm" href="/api/projects/${pid}/exports/${e.export_id}/${encodeURIComponent(e.checklist_name)}">待补清单</a>
+      </div>
+    </div>
+  `).join('');
+}
+
+async function runExport(mode) {
+  try {
+    currentData = await api(`/api/projects/${currentData.project.project_id}/export`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ mode }),
+    });
+    renderAll();
+    showToast('已生成交付包，点击右侧按钮下载');
+  } catch (e) { showToast(e.message, true); }
+}
+
+loadHealthAndProjects();
+</script>
+</body>
+</html>

@@ -15,3 +15,5 @@ __pycache__/
 !.env.example
 *.gguf
 *.safetensors
+/app/.runtime/
+
