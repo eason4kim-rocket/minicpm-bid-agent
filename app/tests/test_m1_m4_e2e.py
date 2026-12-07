@@ -23,7 +23,7 @@ from bid_agent.ingestion import (
 )
 from bid_agent.model_gateway import LocalMiniCPMGateway
 from bid_agent.models import DocumentFragment, RowStatus, SourceStatus
-from bid_agent.rules import compute_evidence_hash, evaluate_row, match_facts_for_requirement
+from bid_agent.rules import compute_evidence_hash, evaluate_row, is_llm_declined_draft, match_facts_for_requirement
 from bid_agent.ocr_index import (
     load_ocr_fragments_for_pages,
     normalize_ocr_text,
@@ -551,3 +551,79 @@ def test_p0_llm_fact_excerpt_validation_and_limit_warnings(monkeypatch):
     assert any("前 4000 字" in w for w in warnings)
     assert any("未通过原文短摘校验" in w for w in warnings)
 
+
+
+def test_llm_declined_draft_is_never_used_as_bid_response(tmp_path: Path):
+    """Live 15B eval: the model sometimes refuses ("无法基于…生成") — that text must not become a SUPPORTED response."""
+    assert is_llm_declined_draft("【事实不足】缺少该功能的截图证明")
+    assert is_llm_declined_draft("无法基于提供的企业事实生成该项响应。")
+    assert is_llm_declined_draft("抱歉，无法确认所投产品具备该功能")
+    assert is_llm_declined_draft("我无法按该要求起草。招标要求免费维护36个月，企业事实仅支持24个月。")
+    assert not is_llm_declined_draft("所投 XH-YB-V3.2 支持门诊费用统计，无法登录用户自动锁定。")
+
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "declined.sqlite3"))
+    state = orch.create_project(scope_mode="hn_core_demo")
+    row = next(r for r in state.rows if r.status == RowStatus.SUPPORTED)
+    req = state.requirements[row.req_id]
+    matched = match_facts_for_requirement(req, state.facts)
+    refusal = "【事实不足】企业事实仅说明已通过内部功能验证，缺少该功能的具体参数证明。"
+
+    evaluated = evaluate_row(state, row, req, matched, llm_draft=refusal, llm_model_name="minicpm_local_test")
+    assert evaluated.status == RowStatus.NEEDS_REVIEW
+    assert any(i.code == "LLM_DECLINED_INSUFFICIENT_FACTS" for i in evaluated.issues)
+    assert "事实不足" not in (evaluated.user_response or "")
+    assert "事实不足" not in (evaluated.model_draft or "")
+    assert evaluated.deviation != "无偏差"
+    assert evaluated.last_updated_by_model == "minicpm_local_test"
+
+
+def test_model_drift_guard_ignores_identifiers_quoted_from_evidence(tmp_path: Path):
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "drift.sqlite3"))
+    state = orch.create_project(scope_mode="hn_core_demo")
+    row = next(r for r in state.rows if r.status == RowStatus.SUPPORTED)
+    req = state.requirements[row.req_id]
+    matched = match_facts_for_requirement(req, state.facts)
+    model = next(f.product_model for f in matched if f.product_model)
+    prefix = model.split("-")[0]
+    report_no = f"{prefix}-2025-001"
+    matched = [matched[0].model_copy(update={"raw_excerpt": matched[0].raw_excerpt + f"（检测报告编号 {report_no}）"})] + matched[1:]
+
+    quoted = evaluate_row(
+        state, row, req, matched, llm_draft=f"所投 {model} 满足本项要求，见检测报告 {report_no}。", llm_model_name="minicpm_local_test"
+    )
+    assert not any(i.code == "DRAFT_MODEL_DRIFT" for i in quoted.issues)
+
+    drifted = evaluate_row(
+        state, row, req, matched, llm_draft=f"所投 {prefix}-YB-V9.9 满足本项要求。", llm_model_name="minicpm_local_test"
+    )
+    assert any(i.code == "DRAFT_MODEL_DRIFT" for i in drifted.issues)
+
+
+def test_fact_extraction_requests_grammar_constrained_json_schema(monkeypatch):
+    from bid_agent import model_gateway as mg
+
+    sent: list[dict] = []
+
+    class _Resp:
+        def __init__(self, body: dict):
+            self._b = json.dumps(body).encode()
+
+        def read(self):
+            return self._b
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    def fake_urlopen(req, timeout=None):
+        sent.append(json.loads(req.data.decode()))
+        return _Resp({"choices": [{"message": {"content": json.dumps({"facts": []})}}]})
+
+    monkeypatch.setattr(mg.urllib.request, "urlopen", fake_urlopen)
+    gw = LocalMiniCPMGateway()
+    gw.chat_completion("sys", "x", json_schema=mg.FACTS_JSON_SCHEMA)
+    rf = sent[-1]["response_format"]
+    assert rf["type"] == "json_schema"
+    assert rf["json_schema"]["schema"]["required"] == ["facts"]

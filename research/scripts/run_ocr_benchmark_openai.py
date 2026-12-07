@@ -42,6 +42,49 @@ def ocr_page(sid: str, n: int) -> tuple[str, Path]:
     return f"【PDF第{n}页；以下内容来自专用OCR，不含原PDF文本层】\n" + text, p
 
 
+_LEAF = {
+    "number": {"type": "number"},
+    "boolean": {"type": "boolean"},
+    "string": {"type": "string"},
+    "verbatim string": {"type": "string"},
+    # Allowed enum values are stated only in the question text; the grammar does not hand them to the model.
+    "enum": {"type": "string"},
+    "array": {"type": "array", "items": {"type": "string"}},
+    "array of numbers": {"type": "array", "items": {"type": "number"}},
+}
+
+
+def to_json_schema(shorthand):
+    """Translate the benchmark's shorthand result_schema into a JSON Schema for constrained decoding."""
+    if isinstance(shorthand, dict):
+        return {
+            "type": "object",
+            "properties": {k: to_json_schema(v) for k, v in shorthand.items()},
+            "required": list(shorthand),
+            "additionalProperties": False,
+        }
+    if isinstance(shorthand, list):
+        return {"type": "array", "items": to_json_schema(shorthand[0])}
+    return dict(_LEAF[shorthand])
+
+
+def wrapper_schema(case) -> dict:
+    """The integration interface: {"result": <case schema>, "source_pages": [int, ...]}.
+
+    source_pages is only typed as a non-empty integer array; the correct page numbers are NOT
+    enumerated, so citation correctness is still the model's own answer.
+    """
+    return {
+        "type": "object",
+        "properties": {
+            "result": to_json_schema(case["result_schema"]),
+            "source_pages": {"type": "array", "items": {"type": "integer"}, "minItems": 1},
+        },
+        "required": ["result", "source_pages"],
+        "additionalProperties": False,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--endpoint", default="http://127.0.0.1:18849")
@@ -49,6 +92,13 @@ def main() -> None:
     parser.add_argument("--run-name", default="minicpm-ocr-f16-plus-minicpm5-15b-a2.5b-q4")
     parser.add_argument("--qa-max-tokens", type=int, default=384)
     parser.add_argument("--extraction-max-tokens", type=int, default=1800)
+    parser.add_argument(
+        "--schema-mode",
+        choices=["none", "wrapper"],
+        default="none",
+        help="wrapper: enforce the {result, source_pages} interface with llama.cpp JSON-schema constrained decoding; "
+        "the prompt text is unchanged.",
+    )
     args = parser.parse_args()
 
     out = ROOT / "runs" / args.run_name
@@ -88,6 +138,7 @@ def main() -> None:
         "max_qa_tokens": args.qa_max_tokens,
         "max_extraction_tokens": args.extraction_max_tokens,
         "native_pdf_text_used": False,
+        "schema_mode": args.schema_mode,
     }
     (out / "runtime.json").write_text(json.dumps(runtime, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -110,19 +161,21 @@ def main() -> None:
         output = ""
         error = None
         tokens = 0
+        body = {
+            "model": args.model,
+            "messages": [{"role": "user", "content": prompt}],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": max_tokens,
+            "chat_template_kwargs": {"enable_thinking": False},
+        }
+        if args.schema_mode == "wrapper":
+            body["response_format"] = {
+                "type": "json_schema",
+                "json_schema": {"name": "bid_probe_answer", "strict": True, "schema": wrapper_schema(c)},
+            }
         try:
-            resp = requests.post(
-                f"{args.endpoint.rstrip('/')}/v1/chat/completions",
-                json={
-                    "model": args.model,
-                    "messages": [{"role": "user", "content": prompt}],
-                    "temperature": 0,
-                    "seed": 42,
-                    "max_tokens": max_tokens,
-                    "chat_template_kwargs": {"enable_thinking": False},
-                },
-                timeout=180,
-            )
+            resp = requests.post(f"{args.endpoint.rstrip('/')}/v1/chat/completions", json=body, timeout=180)
             resp.raise_for_status()
             payload = resp.json()
             output = payload["choices"][0]["message"].get("content") or ""
@@ -156,6 +209,7 @@ def main() -> None:
             "scoring": scoring,
             "prompt_sha256": hashlib.sha256(prompt.encode("utf-8")).hexdigest(),
             "ocr_input_files": inputs,
+            "schema_mode": args.schema_mode,
         }
         with results_path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -201,6 +255,7 @@ def main() -> None:
         "run_name": args.run_name,
         "model": args.model,
         "completed": len(rows),
+        "schema_mode": args.schema_mode,
         "by_kind": by_kind,
     }
     (out / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")

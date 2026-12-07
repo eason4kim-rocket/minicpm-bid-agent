@@ -13,6 +13,38 @@ from typing import Any, Optional
 from .models import CompanyFact, RequirementItem
 
 
+MATERIAL_TYPES = ["contract", "acceptance", "first_invoice", "invoice_lookup"]
+
+# Grammar-constrained output for company-fact extraction. On the frozen 44-task probe, adding a JSON-schema
+# constraint (prompt unchanged) lifted the strict interface pass from 0/38 to 36/38 with identical accuracy.
+FACTS_JSON_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "facts": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "target_req_ids": {"type": "array", "items": {"type": "string"}},
+                    "actor_role": {"type": "string"},
+                    "actor_name": {"type": "string"},
+                    "product_model": {"type": "string"},
+                    "summary": {"type": "string"},
+                    "actual_response_spec": {"type": "string"},
+                    "metric_value": {"type": ["number", "null"]},
+                    "metric_unit": {"type": ["string", "null"]},
+                    "material_types": {"type": "array", "items": {"type": "string", "enum": MATERIAL_TYPES}},
+                    "evidence_page_hint": {"type": "string"},
+                    "raw_excerpt": {"type": "string"},
+                },
+                "required": ["target_req_ids", "summary", "raw_excerpt"],
+            },
+        }
+    },
+    "required": ["facts"],
+}
+
+
 @dataclass
 class ModelGatewayConfig:
     llm_base_url: str = os.environ.get("MINICPM_LLM_URL", "http://127.0.0.1:18849")
@@ -71,10 +103,13 @@ class LocalMiniCPMGateway:
         max_tokens: int = 600,
         *,
         json_mode: bool = False,
+        json_schema: Optional[dict[str, Any]] = None,
         enable_thinking: bool = False,
     ) -> tuple[Optional[str], str]:
         """Call local OpenAI-compatible MiniCPM endpoint with finite retries.
 
+        json_schema enables grammar-constrained decoding; if the server rejects it (older builds),
+        the call degrades once to plain JSON mode instead of failing.
         Returns (content_or_None, model_label_or_error).
         """
         payload: dict[str, Any] = {
@@ -87,7 +122,12 @@ class LocalMiniCPMGateway:
             "max_tokens": max_tokens,
             "chat_template_kwargs": {"enable_thinking": enable_thinking},
         }
-        if json_mode:
+        if json_schema is not None:
+            payload["response_format"] = {
+                "type": "json_schema",
+                "json_schema": {"name": "structured_output", "strict": True, "schema": json_schema},
+            }
+        elif json_mode:
             payload["response_format"] = {"type": "json_object"}
         data = json.dumps(payload).encode("utf-8")
         endpoint = f"{self.config.llm_base_url.rstrip('/')}/v1/chat/completions"
@@ -107,6 +147,11 @@ class LocalMiniCPMGateway:
                     model_used = raw.get("model") or self.config.llm_model_name
                     if content:
                         return content, f"minicpm_local:{model_used}"
+            except urllib.error.HTTPError as exc:
+                last_err = f"{type(exc).__name__}: {exc}"
+                if exc.code == 400 and json_schema is not None and payload["response_format"]["type"] == "json_schema":
+                    payload["response_format"] = {"type": "json_object"}
+                    data = json.dumps(payload).encode("utf-8")
             except Exception as exc:
                 last_err = f"{type(exc).__name__}: {exc}"
         return None, f"fallback_after_error({last_err or 'empty_content'})"
@@ -191,7 +236,11 @@ class LocalMiniCPMGateway:
                 f"【待解析补件正文】\n{raw_text[:4000]}"
             )
             content, model_used = self.chat_completion(
-                system_prompt, user_prompt, max_tokens=1400, json_mode=True, enable_thinking=False
+                system_prompt,
+                user_prompt,
+                max_tokens=1400,
+                json_schema=FACTS_JSON_SCHEMA,
+                enable_thinking=False,
             )
             if content:
                 cleaned = re.sub(r"<think>.*?</think>", "", content, flags=re.S).strip()

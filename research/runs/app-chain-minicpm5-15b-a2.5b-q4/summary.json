@@ -1,0 +1,46 @@
+{
+  "run_name": "app-chain-minicpm5-15b-a2.5b-q4",
+  "platform": "macOS-15.7.9-arm64-arm-64bit",
+  "llm_base_url": "http://127.0.0.1:18849",
+  "llm_model_name": "MiniCPM5-15B-A2.5B",
+  "temperature": 0,
+  "unsupported_number_rule": "digits in the draft that appear in neither the requirement text nor any matched company fact",
+  "scopes": {
+    "hn_core_demo": {
+      "rows": 9,
+      "rows_with_company_facts": 7,
+      "rows_drafted_by_llm": 7,
+      "seconds_total": 27.0,
+      "model_drift_flagged": 0,
+      "drafts_with_unsupported_numbers": 0,
+      "over_length": 0,
+      "copy_paste_ge_085": 0,
+      "max_copy_paste_similarity": 0.374,
+      "median_chars": 102
+    },
+    "hn_full_85": {
+      "rows": 89,
+      "rows_with_company_facts": 60,
+      "rows_drafted_by_llm": 60,
+      "seconds_total": 326.6,
+      "model_drift_flagged": 0,
+      "drafts_with_unsupported_numbers": 1,
+      "over_length": 10,
+      "copy_paste_ge_085": 0,
+      "max_copy_paste_similarity": 0.782,
+      "median_chars": 93.0
+    },
+    "sx_regression": {
+      "rows": 6,
+      "rows_with_company_facts": 2,
+      "rows_drafted_by_llm": 2,
+      "seconds_total": 15.7,
+      "model_drift_flagged": 1,
+      "drafts_with_unsupported_numbers": 0,
+      "over_length": 1,
+      "copy_paste_ge_085": 0,
+      "max_copy_paste_similarity": 0.556,
+      "median_chars": 146.5
+    }
+  }
+}

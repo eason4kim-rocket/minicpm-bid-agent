@@ -102,6 +102,26 @@ def finalize_deviation_note(note: str, *, is_negative: bool) -> str:
     return "｜".join(out)
 
 
+LLM_DECLINE_MARKER = "【事实不足】"
+_DECLINE_RE = re.compile(r"^(?:抱歉[，,、\s]*)?(?:我方?)?(?:无法|不能|难以)(?:基于|根据|依据|按|就|对|在|为|生成|起草|确认|形成)")
+
+
+def is_llm_declined_draft(text: Optional[str]) -> bool:
+    """True when the model answered "the facts are not enough" instead of writing a bid response.
+
+    Such text is the model's (often correct) judgement, but it must never be used as the bid response itself.
+    """
+    s = (text or "").strip()
+    return s.startswith(LLM_DECLINE_MARKER) or bool(_DECLINE_RE.match(s))
+
+
+def _fact_text(f: CompanyFact) -> str:
+    return " ".join(
+        str(x or "")
+        for x in (f.raw_excerpt, f.actual_response_spec, f.summary, f.evidence_page_hint, f.doc_name, f.product_model)
+    )
+
+
 def evaluate_row(
     state: ProjectState,
     row: ResponseRow,
@@ -307,7 +327,26 @@ def evaluate_row(
             )
 
     # 3. Build model draft strictly from verified facts (NEVER invent capability when missing!)
-    if llm_draft:
+    if llm_draft and is_llm_declined_draft(llm_draft):
+        reason = llm_draft.strip().removeprefix(LLM_DECLINE_MARKER).strip()
+        issues.append(
+            CheckIssue(
+                code="LLM_DECLINED_INSUFFICIENT_FACTS",
+                severity="medium",
+                category="needs_review",
+                message=f"本地模型判断现有企业事实不足以支撑该项响应，未采用其输出作为投标文本。模型说明：{reason[:160]}",
+                suggested_action="补充该项的具体功能/参数证明材料，或人工核实后改写响应与偏差",
+            )
+        )
+        if llm_model_name:
+            row.last_updated_by_model = llm_model_name
+        llm_draft = None
+        if matched_facts:
+            primary = matched_facts[-1]
+            row.model_draft = primary.actual_response_spec or primary.summary
+        else:
+            row.model_draft = ""
+    elif llm_draft:
         row.model_draft = llm_draft
         if llm_model_name:
             row.last_updated_by_model = llm_model_name
@@ -354,11 +393,13 @@ def evaluate_row(
         expected_models = {f.product_model for f in matched_facts if f.product_model}
         expected_prefixes = {m.split("-")[0] for m in expected_models if "-" in m}
         mentioned_models = set(re.findall(r"[A-Za-z]{2,8}-[A-Za-z0-9]+(?:-[A-Za-z0-9\.]+)*", effective_resp))
+        fact_corpus = " ".join(_fact_text(f) for f in matched_facts)
         drifted = [
             m
             for m in sorted(mentioned_models)
             if expected_models
             and m not in expected_models
+            and m not in fact_corpus  # e.g. a test-report number quoted from the evidence is not a model drift
             and m != req.req_id
             and not re.match(r"^(?:HN|SX|UP)-[RTF]\d+", m)
             and (m.split("-")[0] in expected_prefixes)
