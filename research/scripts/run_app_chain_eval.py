@@ -111,6 +111,8 @@ def main() -> None:
         state = orch.create_project(scope_mode=scope, use_llm=True)
         secs = time.perf_counter() - t0
         checked = [c for c in (check_row(state, r) for r in state.rows) if c]
+        # Length / copy-paste stats describe the model's own drafts; declined rows hold fact text, not model text.
+        drafted = [c for c in checked if not c["llm_declined"]]
         with_facts = sum(1 for r in state.rows if match_facts_for_requirement(state.requirements[r.req_id], state.facts))
         for c in checked:
             c["scope"] = scope
@@ -123,10 +125,11 @@ def main() -> None:
             "llm_declined_insufficient_facts": sum(c["llm_declined"] for c in checked),
             "model_drift_flagged": sum(c["model_drift_flagged"] for c in checked),
             "drafts_with_unsupported_numbers": sum(bool(c["unsupported_numbers"]) for c in checked),
-            "over_length": sum(c["over_length"] for c in checked),
-            "copy_paste_ge_085": sum(c["copy_paste_similarity"] >= 0.85 for c in checked),
-            "max_copy_paste_similarity": max((c["copy_paste_similarity"] for c in checked), default=0.0),
-            "median_chars": statistics.median([c["chars"] for c in checked]) if checked else 0,
+            "model_drafts_used": len(drafted),
+            "over_length": sum(c["over_length"] for c in drafted),
+            "copy_paste_ge_085": sum(c["copy_paste_similarity"] >= 0.85 for c in drafted),
+            "max_copy_paste_similarity": max((c["copy_paste_similarity"] for c in drafted), default=0.0),
+            "median_chars": statistics.median([c["chars"] for c in drafted]) if drafted else 0,
         }
         print(json.dumps({scope: report["scopes"][scope]}, ensure_ascii=False), flush=True)
 

@@ -103,16 +103,36 @@ def finalize_deviation_note(note: str, *, is_negative: bool) -> str:
 
 
 LLM_DECLINE_MARKER = "【事实不足】"
-_DECLINE_RE = re.compile(r"^(?:抱歉[，,、\s]*)?(?:我方?)?(?:无法|不能|难以)(?:基于|根据|依据|按|就|对|在|为|生成|起草|确认|形成)")
+# A refusal says it cannot *draft* ("无法基于…起草该响应", "我无法按该要求起草") or that the facts cannot *support*
+# the item ("现有企业事实不足以支撑…"). A bid response may itself start with "不能/无法…" when the requirement is a
+# prohibition ("不能对已结算单据进行二次修改"), so a leading negation alone is not a refusal.
+_DECLINE_DRAFTING_RE = re.compile(
+    r"(?:无法|不能|难以|不宜)[^。；;！!]{0,12}?(?:起草|生成|撰写|编写|形成|给出)"
+    r"(?:[^。；;，,！!\s]{0,8}?(?:响应|草稿|答复|应答)|(?=[。；;，,！!]|$))"
+)
+_DECLINE_SUPPORT_RE = re.compile(r"(?:事实|资料|材料|证据|依据)[^。；;！!]{0,10}?(?:不足以|无法|不能)(?:支撑|支持|证明)")
+_DECLINE_APOLOGY_RE = re.compile(r"^(?:很|非常)?抱歉")
 
 
 def is_llm_declined_draft(text: Optional[str]) -> bool:
     """True when the model answered "the facts are not enough" instead of writing a bid response.
 
+    Only the first sentence is inspected: a real response that honestly notes a gap later on stays a response.
     Such text is the model's (often correct) judgement, but it must never be used as the bid response itself.
     """
     s = (text or "").strip()
-    return s.startswith(LLM_DECLINE_MARKER) or bool(_DECLINE_RE.match(s))
+    if s.startswith(LLM_DECLINE_MARKER) or _DECLINE_APOLOGY_RE.match(s):
+        return True
+    head = re.split(r"[。！!\n]", s, maxsplit=1)[0][:80]
+    return bool(_DECLINE_DRAFTING_RE.search(head) or _DECLINE_SUPPORT_RE.search(head))
+
+
+_MODEL_TOKEN_RE = re.compile(r"[A-Za-z]{2,8}-[A-Za-z0-9]+(?:-[A-Za-z0-9\.]+)*")
+
+
+def _model_tokens(text: str) -> set[str]:
+    """Whole model-like identifiers (XH-YB-V3.2, ZJ-2025-001); a sentence-final '.' is not part of the token."""
+    return {t.rstrip(".") for t in _MODEL_TOKEN_RE.findall(text or "")}
 
 
 def _fact_text(f: CompanyFact) -> str:
@@ -392,14 +412,16 @@ def evaluate_row(
     if effective_resp and matched_facts:
         expected_models = {f.product_model for f in matched_facts if f.product_model}
         expected_prefixes = {m.split("-")[0] for m in expected_models if "-" in m}
-        mentioned_models = set(re.findall(r"[A-Za-z]{2,8}-[A-Za-z0-9]+(?:-[A-Za-z0-9\.]+)*", effective_resp))
-        fact_corpus = " ".join(_fact_text(f) for f in matched_facts)
+        mentioned_models = _model_tokens(effective_resp)
+        # Whole identifiers quoted from the evidence (e.g. report no. ZJ-2025-001) are not drift; a truncated model
+        # such as XH-YB-V3 is still drift even though it is a substring of XH-YB-V3.2.
+        evidence_tokens = _model_tokens(" ".join(_fact_text(f) for f in matched_facts))
         drifted = [
             m
             for m in sorted(mentioned_models)
             if expected_models
             and m not in expected_models
-            and m not in fact_corpus  # e.g. a test-report number quoted from the evidence is not a model drift
+            and m not in evidence_tokens
             and m != req.req_id
             and not re.match(r"^(?:HN|SX|UP)-[RTF]\d+", m)
             and (m.split("-")[0] in expected_prefixes)

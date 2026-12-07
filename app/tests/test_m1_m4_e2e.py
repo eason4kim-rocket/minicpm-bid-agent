@@ -559,7 +559,18 @@ def test_llm_declined_draft_is_never_used_as_bid_response(tmp_path: Path):
     assert is_llm_declined_draft("无法基于提供的企业事实生成该项响应。")
     assert is_llm_declined_draft("抱歉，无法确认所投产品具备该功能")
     assert is_llm_declined_draft("我无法按该要求起草。招标要求免费维护36个月，企业事实仅支持24个月。")
+    assert is_llm_declined_draft("很抱歉，现有事实无法支撑本项")
+    assert is_llm_declined_draft("根据现有企业事实，无法起草该项响应。")
+    assert is_llm_declined_draft("现有企业事实不足以支撑本项响应。")
+    assert is_llm_declined_draft("我无法基于现有企业事实起草该响应草稿。现有事实仅说明…")
+    assert is_llm_declined_draft("我无法按该要求起草。招标要求免费维护36个月。")
+    # prohibition-style requirements are answered with a leading negation; those are real responses
     assert not is_llm_declined_draft("所投 XH-YB-V3.2 支持门诊费用统计，无法登录用户自动锁定。")
+    assert not is_llm_declined_draft("不能对已结算单据进行二次修改，所投XH-YB-V3.2通过权限锁定实现。")
+    assert not is_llm_declined_draft("无法为未授权用户导出数据，所投XH-YB-V3.2支持按角色控制。")
+    assert not is_llm_declined_draft("未授权用户无法生成报表，所投XH-YB-V3.2按角色分配报表权限。")
+    # an honest gap later in a real response stays a response
+    assert not is_llm_declined_draft("所投XH-YB-V3.2支持门诊统计（白皮书第4页）。现有资料不足以证明柱形图展示，需补充截图。")
 
     orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "declined.sqlite3"))
     state = orch.create_project(scope_mode="hn_core_demo")
@@ -598,15 +609,29 @@ def test_model_drift_guard_ignores_identifiers_quoted_from_evidence(tmp_path: Pa
     )
     assert any(i.code == "DRAFT_MODEL_DRIFT" for i in drifted.issues)
 
+    # a truncated model is still drift even though it is a substring of the real one in the evidence
+    if "." in model:
+        truncated = model.rsplit(".", 1)[0]
+        cut = evaluate_row(state, row, req, matched, llm_draft=f"所投 {truncated} 版本满足本项要求。", llm_model_name="minicpm_local_test")
+        assert any(i.code == "DRAFT_MODEL_DRIFT" for i in cut.issues)
+    # a sentence-final ASCII period is not part of the model token
+    period = evaluate_row(state, row, req, matched, llm_draft=f"所投产品为 {model}.", llm_model_name="minicpm_local_test")
+    assert not any(i.code == "DRAFT_MODEL_DRIFT" for i in period.issues)
 
-def test_fact_extraction_requests_grammar_constrained_json_schema(monkeypatch):
+
+def test_fact_extraction_uses_json_schema_and_degrades_on_http_400(monkeypatch):
+    import io
+    import urllib.error
+
     from bid_agent import model_gateway as mg
 
     sent: list[dict] = []
+    raw_text = "针对条款 HN-T001：所投 XH-YB-V3.2 支持门诊费用统计并附白皮书。"
+    facts_payload = {"facts": [{"target_req_ids": ["HN-T001"], "summary": "门诊费用统计", "raw_excerpt": "所投 XH-YB-V3.2 支持门诊费用统计"}]}
 
     class _Resp:
         def __init__(self, body: dict):
-            self._b = json.dumps(body).encode()
+            self._b = json.dumps(body, ensure_ascii=False).encode()
 
         def read(self):
             return self._b
@@ -618,12 +643,19 @@ def test_fact_extraction_requests_grammar_constrained_json_schema(monkeypatch):
             return False
 
     def fake_urlopen(req, timeout=None):
-        sent.append(json.loads(req.data.decode()))
-        return _Resp({"choices": [{"message": {"content": json.dumps({"facts": []})}}]})
+        body = json.loads(req.data.decode())
+        sent.append(body)
+        if body["response_format"]["type"] == "json_schema":
+            raise urllib.error.HTTPError(req.full_url, 400, "schema unsupported", {}, io.BytesIO(b""))
+        return _Resp({"model": "m", "choices": [{"message": {"content": json.dumps(facts_payload, ensure_ascii=False)}}]})
 
     monkeypatch.setattr(mg.urllib.request, "urlopen", fake_urlopen)
     gw = LocalMiniCPMGateway()
-    gw.chat_completion("sys", "x", json_schema=mg.FACTS_JSON_SCHEMA)
-    rf = sent[-1]["response_format"]
-    assert rf["type"] == "json_schema"
-    assert rf["json_schema"]["schema"]["required"] == ["facts"]
+    monkeypatch.setattr(gw, "health_status", lambda: {"llm": {"online": True}})
+    facts, engine = gw.extract_facts_from_free_text(raw_text, "doc-x", "company.txt", ["HN-T001"], "测试企业", "XH-YB-V3.2")
+
+    assert sent[0]["response_format"]["type"] == "json_schema"
+    assert sent[0]["response_format"]["json_schema"]["schema"]["required"] == ["facts"]
+    assert sent[1]["response_format"] == {"type": "json_object"}
+    assert engine.startswith("minicpm_local")
+    assert len(facts) == 1 and facts[0].target_req_ids == ["HN-T001"]

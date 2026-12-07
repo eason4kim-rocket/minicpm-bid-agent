@@ -937,10 +937,10 @@ async function redraftRow(rowId) {
     renderAll();
     const newRow = res.project.rows.find(r => r.row_id === rowId);
     const after = newRow?.user_response || '';
+    const recheck = newRow?.needs_recheck ? '；原确认已按规则失效，请重新确认' : '';
     if ((newRow?.issues || []).some(i => i.code === 'LLM_DECLINED_INSUFFICIENT_FACTS')) {
-      showToast(`模型（${res.model_used}）判断现有企业事实不足以支撑本项，未采用其输出；请补充证明材料或人工改写`, true);
+      showToast(`模型（${res.model_used}）判断现有企业事实不足以支撑本项，未采用其输出${recheck}；请补充证明材料或人工改写`, true);
     } else if (after.trim() === before.trim()) {
-      const recheck = newRow?.needs_recheck ? '；原确认已按规则失效，请重新确认' : '';
       showToast(`模型（${res.model_used}）基于同一组企业依据给出的结果与当前草稿一致，文本未变化${recheck}；如需不同表述请补充资料或手动修改`);
     } else {
       showToast(`起草完成（${res.model_used}），请核对后重新确认`);

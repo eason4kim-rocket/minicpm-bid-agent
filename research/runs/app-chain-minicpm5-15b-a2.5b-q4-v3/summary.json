@@ -1,5 +1,5 @@
 {
-  "run_name": "app-chain-minicpm5-15b-a2.5b-q4-v2",
+  "run_name": "app-chain-minicpm5-15b-a2.5b-q4-v3",
   "platform": "macOS-15.7.9-arm64-arm-64bit",
   "llm_base_url": "http://127.0.0.1:18849",
   "llm_model_name": "MiniCPM5-15B-A2.5B",
@@ -10,40 +10,43 @@
       "rows": 9,
       "rows_with_company_facts": 7,
       "rows_drafted_by_llm": 7,
-      "seconds_total": 14.4,
+      "seconds_total": 10.4,
       "llm_declined_insufficient_facts": 1,
       "model_drift_flagged": 0,
       "drafts_with_unsupported_numbers": 0,
+      "model_drafts_used": 6,
       "over_length": 0,
       "copy_paste_ge_085": 0,
-      "max_copy_paste_similarity": 0.386,
-      "median_chars": 83
+      "max_copy_paste_similarity": 0.374,
+      "median_chars": 90.5
     },
     "hn_full_85": {
       "rows": 89,
       "rows_with_company_facts": 60,
       "rows_drafted_by_llm": 60,
-      "seconds_total": 139.9,
+      "seconds_total": 123.5,
       "llm_declined_insufficient_facts": 16,
       "model_drift_flagged": 0,
       "drafts_with_unsupported_numbers": 0,
+      "model_drafts_used": 44,
       "over_length": 3,
       "copy_paste_ge_085": 0,
       "max_copy_paste_similarity": 0.812,
-      "median_chars": 93.5
+      "median_chars": 73.5
     },
     "sx_regression": {
       "rows": 6,
       "rows_with_company_facts": 2,
       "rows_drafted_by_llm": 2,
-      "seconds_total": 6.1,
+      "seconds_total": 5.9,
       "llm_declined_insufficient_facts": 1,
       "model_drift_flagged": 0,
       "drafts_with_unsupported_numbers": 0,
+      "model_drafts_used": 1,
       "over_length": 0,
       "copy_paste_ge_085": 0,
       "max_copy_paste_similarity": 0.556,
-      "median_chars": 65.5
+      "median_chars": 62
     }
   }
 }

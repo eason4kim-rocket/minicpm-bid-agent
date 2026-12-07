@@ -810,11 +810,16 @@ class BidAgentOrchestrator:
         row.user_edited = False
         row = evaluate_row(state, row, req, matched, llm_draft=draft, llm_model_name=model_used)
         state.rows[target_idx] = row
+        declined = any(i.code == "LLM_DECLINED_INSUFFICIENT_FACTS" for i in row.issues)
         self._add_step(
             state,
             AgentStage.EXTRACT_AND_MATCH,
             "redraft_row_with_minicpm",
-            f"已基于 {len(matched)} 条企业事实重新起草 {row.req_id} 响应草稿（引擎：{model_used}）。",
+            (
+                f"模型（{model_used}）判断 {len(matched)} 条企业事实不足以支撑 {row.req_id}，未采用其输出；已回落为企业事实原文并转人工复核。"
+                if declined
+                else f"已基于 {len(matched)} 条企业事实重新起草 {row.req_id} 响应草稿（引擎：{model_used}）。"
+            ),
             model_used=model_used,
             target_row_ids=[row.row_id],
         )
