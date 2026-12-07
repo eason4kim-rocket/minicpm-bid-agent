@@ -1,4 +1,4 @@
-"""Original-template editable Word (.docx), Audit Ledger (.xlsx), Checklist (.md), and JSON exporters."""
+"""Known-template editable Word (.docx), Audit Ledger (.xlsx), Checklist (.md), and JSON exporters."""
 
 from __future__ import annotations
 
@@ -20,6 +20,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
 from .models import ExportRecord, ProjectState, RowStatus
+from .rules import compute_evidence_hash, compute_response_hash
 from .seed_data import TEMPLATE_SPECS
 
 DEFAULT_EXPORT_ROOT = Path(__file__).resolve().parents[2] / ".runtime" / "exports"
@@ -124,6 +125,22 @@ def compute_export_preflight(state: ProjectState) -> dict:
     mismatch = [r.req_id for r in state.rows if r.status == RowStatus.MISMATCH]
     needs_review = [r.req_id for r in state.rows if r.status == RowStatus.NEEDS_REVIEW]
     recheck = [r.req_id for r in state.rows if r.needs_recheck]
+    stale_confirmation = []
+    for row in state.rows:
+        if row.status != RowStatus.CONFIRMED:
+            continue
+        matched = [state.facts[fid] for fid in row.matched_fact_ids if fid in state.facts]
+        response_stale = (
+            not row.confirmed_response_hash
+            or row.confirmed_response_hash != compute_response_hash(row)
+        )
+        evidence_stale = (
+            not row.confirmed_evidence_hash
+            or row.confirmed_evidence_hash != compute_evidence_hash(matched)
+        )
+        if response_stale or evidence_stale:
+            stale_confirmation.append(row.req_id)
+    recheck = list(dict.fromkeys([*recheck, *stale_confirmation]))
     unconfirmed = [r.req_id for r in state.rows if r.status != RowStatus.CONFIRMED]
     copy_paste = [r.req_id for r in state.rows if any(i.category == "copy_paste" for i in r.issues)]
 
@@ -135,13 +152,19 @@ def compute_export_preflight(state: ProjectState) -> dict:
     if needs_review:
         warnings.append(f"存在 {len(needs_review)} 项待复核（含条件/OCR警示/变更失效）：{', '.join(needs_review[:8])}")
     if recheck:
-        warnings.append(f"存在 {len(recheck)} 项因证据更新导致旧确认失效：{', '.join(recheck[:8])}")
+        warnings.append(f"存在 {len(recheck)} 项响应或证据确认快照失效：{', '.join(recheck[:8])}")
     if copy_paste:
         warnings.append(f"存在 {len(copy_paste)} 项疑似照抄招标原文风险：{', '.join(copy_paste[:8])}")
     if unconfirmed and not (missing or mismatch or needs_review):
         warnings.append(f"尚有 {len(unconfirmed)} 项已有证据支撑但未点击人工最终确认。")
 
-    can_export_confirmed = len(unconfirmed) == 0 and len(copy_paste) == 0 and len(recheck) == 0 and len(state.rows) > 0
+    can_export_confirmed = (
+        len(unconfirmed) == 0
+        and len(copy_paste) == 0
+        and len(recheck) == 0
+        and len(stale_confirmation) == 0
+        and len(state.rows) > 0
+    )
     return {
         "can_export_draft": len(state.rows) > 0,
         "can_export_confirmed": can_export_confirmed,

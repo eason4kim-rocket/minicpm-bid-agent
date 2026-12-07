@@ -241,8 +241,10 @@ def extract_requirements_from_uploaded_fragments(
     source_id: str,
     *,
     max_items: int = 50,
+    processing_warnings: Optional[list[str]] = None,
 ) -> dict[str, RequirementItem]:
     """Deterministically extract requirement items directly bound to verified PDF fragments."""
+    warnings = processing_warnings if processing_warnings is not None else []
     reqs: dict[str, RequirementItem] = {}
     seq = 0
 
@@ -250,6 +252,9 @@ def extract_requirements_from_uploaded_fragments(
         if frag.label in {"number", "header", "footer"}:
             continue
         if frag.label == "scanned_page":
+            if len(reqs) >= max_items:
+                warnings.append(f"招标条款达到 {max_items} 条上限，后续条款未解析；当前结果不是完整条款清单。")
+                return reqs
             seq += 1
             rid = f"UP-R{seq:03d}"
             reqs[rid] = RequirementItem(
@@ -296,6 +301,9 @@ def extract_requirements_from_uploaded_fragments(
             if "……" in chunk or "...." in chunk:
                 continue
 
+            if len(reqs) >= max_items:
+                warnings.append(f"招标条款达到 {max_items} 条上限，后续条款未解析；当前结果不是完整条款清单。")
+                return reqs
             seq += 1
             rid = f"UP-R{seq:03d}"
             is_tri = "▲" in chunk
@@ -333,13 +341,14 @@ def extract_requirements_from_uploaded_fragments(
                     else [f"从上传PDF第{frag.pdf_page}页区域 {frag.fragment_id} 直接绑定"]
                 ),
             )
-            if seq >= max_items:
-                return reqs
 
     # Fallback if a very short PDF had no numbered clauses
     if not reqs:
         for frag in fragments.values():
             if frag.label == "text" and len(frag.normalized_text.strip()) >= 12:
+                if len(reqs) >= 15:
+                    warnings.append("短文档兜底抽取达到 15 条上限，后续文本未解析；当前结果不是完整条款清单。")
+                    break
                 seq += 1
                 rid = f"UP-R{seq:03d}"
                 reqs[rid] = RequirementItem(
@@ -356,8 +365,6 @@ def extract_requirements_from_uploaded_fragments(
                     source_status=SourceStatus.BOUND,
                     source_binding_notes=[f"从上传PDF第{frag.pdf_page}页原文块提取"],
                 )
-                if seq >= 15:
-                    break
 
     return reqs
 
@@ -379,8 +386,10 @@ def extract_company_facts_from_uploaded_doc(
     default_model: str,
     gateway: Optional[LocalMiniCPMGateway] = None,
     use_llm: bool = False,
+    processing_warnings: Optional[list[str]] = None,
 ) -> tuple[list[CompanyFact], str]:
     """Parse an uploaded company file (.json / .docx / .pdf / .txt / .md) into CompanyFacts."""
+    warnings = processing_warnings if processing_warnings is not None else []
     ext = Path(filename).suffix.lower()
 
     # 1. Structured JSON package
@@ -424,6 +433,7 @@ def extract_company_facts_from_uploaded_doc(
             req_ids_catalog=req_ids,
             default_bidder=default_bidder,
             default_model=default_model,
+            processing_warnings=warnings,
         )
         if facts and model_used.startswith("minicpm_local"):
             return facts, model_used
@@ -487,7 +497,7 @@ def extract_company_facts_from_uploaded_doc(
             matched_pairs.add((rid, p_idx))
             facts.append(
                 CompanyFact(
-                    fact_id=f"FACT-UP-{rid}-{p_idx:02d}",
+                    fact_id=f"FACT-UP-{doc_id}-{rid}-{p_idx:02d}",
                     doc_id=doc_id,
                     doc_name=filename,
                     doc_version=2,

@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 from pathlib import Path
+import hashlib
+import json
 import sys
 
 import pytest
@@ -15,7 +17,13 @@ if str(APP_SRC) not in sys.path:
 
 from bid_agent.agent import BidAgentOrchestrator
 from bid_agent.exporters import compute_export_preflight, export_project_bundle
-from bid_agent.models import RowStatus, SourceStatus
+from bid_agent.ingestion import (
+    extract_company_facts_from_uploaded_doc,
+    extract_requirements_from_uploaded_fragments,
+)
+from bid_agent.model_gateway import LocalMiniCPMGateway
+from bid_agent.models import DocumentFragment, RowStatus, SourceStatus
+from bid_agent.rules import compute_evidence_hash, evaluate_row, match_facts_for_requirement
 from bid_agent.ocr_index import (
     load_ocr_fragments_for_pages,
     normalize_ocr_text,
@@ -147,7 +155,12 @@ def test_m2_m3_m4_full_henan_closed_loop(tmp_path: Path):
         if r.status != RowStatus.CONFIRMED:
             if r.deviation == "待补充":
                 orch.update_row(state.project_id, r.row_id, deviation="无偏差")
-            orch.confirm_row(state.project_id, r.row_id, actor="张工")
+            orch.confirm_row(
+                state.project_id,
+                r.row_id,
+                actor="张工",
+                review_note="已核对招标原件、企业资料及本次响应变更",
+            )
 
     final_state = store.load(state.project_id)
     assert final_state is not None
@@ -302,4 +315,177 @@ def test_arbitrary_tender_pdf_and_docx_company_upload(tmp_path: Path):
     )
     assert supp_res.status_code == 200, supp_res.text
     assert any(c["req_id"] == missing_row["req_id"] and c["after_status"] == "supported" for c in supp_res.json()["changes"])
+
+    supplemented_project = supp_res.json()["project"]
+    supplement_record = supplemented_project["docs"][-1]
+    assert supplement_record["is_synthetic"] is False
+    assert supplement_record["sha256"] == hashlib.sha256(supp_buf.getvalue()).hexdigest()
+    saved_originals = [
+        p for p in (tmp_path / "uploads" / pid).glob("supplement-*")
+        if p.read_bytes() == supp_buf.getvalue()
+    ]
+    assert len(saved_originals) == 1
+    supplement_facts = [
+        f for f in supplemented_project["facts"].values()
+        if f["doc_id"] == supplement_record["doc_id"]
+    ]
+    assert supplement_facts and all(f["is_synthetic"] is False for f in supplement_facts)
+
+
+def test_p0_redraft_invalidates_confirmation_and_export_detects_tamper(tmp_path: Path, monkeypatch):
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "redraft.sqlite3"))
+    state = orch.create_project(scope_mode="hn_core_demo")
+    row = next(r for r in state.rows if r.req_id == "HN-T001")
+    state = orch.confirm_row(state.project_id, row.row_id, actor="复核员")
+    confirmed_row = next(r for r in state.rows if r.req_id == "HN-T001")
+    assert confirmed_row.confirmed_response_hash
+
+    original_response = confirmed_row.user_response
+    confirmed_row.user_response += "（未经复核的外部改动）"
+    preflight = compute_export_preflight(state)
+    assert preflight["can_export_confirmed"] is False
+    assert "HN-T001" in preflight["recheck"]
+    confirmed_row.user_response = original_response
+
+    monkeypatch.setattr(
+        orch.gateway,
+        "draft_grounded_response",
+        lambda req, matched, use_llm=False: (
+            "所投 XH-YB-V3.2 门诊费用统计响应已依据企业白皮书第4页重新核对并改写。",
+            "minicpm_local_regression",
+        ),
+    )
+    result = orch.redraft_row_with_minicpm(state.project_id, row.row_id)
+    redrafted = result["row"]
+    assert redrafted.user_response != original_response
+    assert redrafted.confirmed_at is None
+    assert redrafted.confirmed_response_hash is None
+    assert redrafted.needs_recheck is True
+    assert redrafted.status == RowStatus.NEEDS_REVIEW
+    assert any(i.code == "STALE_CONFIRMATION" for i in redrafted.issues)
+
+
+def test_p0_numeric_requirement_without_actual_value_is_not_supported(tmp_path: Path):
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "numeric.sqlite3"))
+    state = orch.create_project(scope_mode="hn_core_demo")
+    req = state.requirements["HN-R050"]
+    row = next(r for r in state.rows if r.req_id == req.req_id)
+    matched = match_facts_for_requirement(req, state.facts)
+    assert matched and req.numeric_spec
+    for fact in matched:
+        fact.metric_value = None
+        fact.metric_unit = None
+
+    evaluated = evaluate_row(state, row, req, matched)
+    assert evaluated.status == RowStatus.MISSING_MATERIAL
+    assert any(i.code == "NUMERIC_VALUE_MISSING" for i in evaluated.issues)
+
+
+def test_p0_evidence_hash_covers_excerpt_and_extra_metrics(tmp_path: Path):
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "hash.sqlite3"))
+    state = orch.create_project(scope_mode="hn_core_demo")
+    fact = next(iter(state.facts.values()))
+    original_hash = compute_evidence_hash([fact])
+    changed_excerpt = fact.model_copy(update={"raw_excerpt": fact.raw_excerpt + "新增出处内容"})
+    changed_metrics = fact.model_copy(update={"extra_metrics": {**fact.extra_metrics, "authorization_scope": "changed"}})
+    assert compute_evidence_hash([changed_excerpt]) != original_hash
+    assert compute_evidence_hash([changed_metrics]) != original_hash
+
+
+def test_p0_high_risk_confirmation_requires_audit_note(tmp_path: Path):
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "review.sqlite3"))
+    state = orch.create_project(scope_mode="sx_regression")
+    row = next(r for r in state.rows if r.req_id == "SX-T177")
+    state = orch.update_row(state.project_id, row.row_id, deviation="响应")
+    with pytest.raises(ValueError, match="复核备注"):
+        orch.confirm_row(state.project_id, row.row_id)
+
+    state = orch.confirm_row(
+        state.project_id,
+        row.row_id,
+        actor="复核员",
+        review_note="已对照PDF原件确认lm/w单位及实际响应数值",
+    )
+    confirmed = next(r for r in state.rows if r.req_id == "SX-T177")
+    assert confirmed.status == RowStatus.CONFIRMED
+    assert "已对照PDF原件" in confirmed.deviation_note
+    assert confirmed.confirmed_response_hash
+
+
+def test_p0_extraction_limits_and_fact_ids_are_explicit(tmp_path: Path):
+    fragments = {}
+    for idx in range(1, 4):
+        text = f"{idx}、必须提供不少于三项真实功能参数并出具完整测试材料。"
+        fragment_id = f"upload-test:p001:r{idx:03d}"
+        fragments[fragment_id] = DocumentFragment(
+            fragment_id=fragment_id,
+            doc_id="doc-tender-test",
+            source_id="upload-test",
+            pdf_page=1,
+            region_id=f"r{idx:03d}",
+            raw_text=text,
+            normalized_text=text,
+        )
+
+    warnings = []
+    reqs = extract_requirements_from_uploaded_fragments(
+        fragments,
+        "upload-test",
+        max_items=2,
+        processing_warnings=warnings,
+    )
+    assert len(reqs) == 2
+    assert warnings and "不是完整条款清单" in warnings[0]
+
+    req_id = next(iter(reqs))
+    content = f"针对条款 {req_id}：所投 AB-123 已支持对应功能并附实际测试记录。".encode()
+    facts_a, _ = extract_company_facts_from_uploaded_doc(
+        "a.txt", content, "doc-a", reqs,
+        default_bidder="测试企业", default_model="AB-123",
+    )
+    facts_b, _ = extract_company_facts_from_uploaded_doc(
+        "b.txt", content, "doc-b", reqs,
+        default_bidder="测试企业", default_model="AB-123",
+    )
+    assert len(facts_a) == len(facts_b) == 1
+    assert facts_a[0].fact_id != facts_b[0].fact_id
+    assert facts_a[0].raw_excerpt in content.decode()
+
+
+def test_p0_llm_fact_excerpt_validation_and_limit_warnings(monkeypatch):
+    gateway = LocalMiniCPMGateway()
+    monkeypatch.setattr(gateway, "health_status", lambda: {"llm": {"online": True}})
+    model_payload = {
+        "facts": [{
+            "target_req_ids": ["HN-T001"],
+            "summary": "不成立的模型短摘",
+            "actual_response_spec": "XH-YB-V3.2 支持门诊费用统计",
+            "raw_excerpt": "这段文字并不存在于企业原件",
+        }]
+    }
+    monkeypatch.setattr(
+        gateway,
+        "chat_completion",
+        lambda *args, **kwargs: (json.dumps(model_payload, ensure_ascii=False), "minicpm_local_test"),
+    )
+    raw_text = "针对条款 HN-T001：所投 XH-YB-V3.2 支持门诊费用统计并附白皮书。" + "补充材料" * 1100
+    req_ids = ["HN-T001", *[f"UP-R{i:03d}" for i in range(2, 32)]]
+    warnings = []
+    facts, engine = gateway.extract_facts_from_free_text(
+        raw_text,
+        "doc-upload-test",
+        "company.txt",
+        req_ids,
+        "测试企业",
+        "XH-YB-V3.2",
+        processing_warnings=warnings,
+    )
+
+    assert engine == "deterministic_text_parser"
+    assert len(facts) == 1
+    assert facts[0].raw_excerpt in raw_text
+    assert facts[0].is_synthetic is False
+    assert any("前 30 个条款编号" in w for w in warnings)
+    assert any("前 4000 字" in w for w in warnings)
+    assert any("未通过原文短摘校验" in w for w in warnings)
 

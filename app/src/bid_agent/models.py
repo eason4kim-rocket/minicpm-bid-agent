@@ -145,6 +145,7 @@ class ResponseRow(BaseModel):
     confirmed_by: Optional[str] = None
     confirmed_at: Optional[str] = None
     confirmed_evidence_hash: Optional[str] = None
+    confirmed_response_hash: Optional[str] = None
     needs_recheck: bool = False
     recheck_reason: str = ""
     last_updated_by_model: str = "deterministic_rule_engine"

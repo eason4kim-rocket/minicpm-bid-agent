@@ -43,20 +43,19 @@ def compute_copy_paste_similarity(tender_text: str, response_text: str) -> float
 
 def compute_evidence_hash(facts: list[CompanyFact]) -> str:
     payload = [
-        {
-            "fact_id": f.fact_id,
-            "doc_version": f.doc_version,
-            "actor_role": f.actor_role,
-            "actor_name": f.actor_name,
-            "product_model": f.product_model,
-            "metric_value": f.metric_value,
-            "metric_unit": f.metric_unit,
-            "material_types": sorted(f.material_types),
-            "actual_response_spec": f.actual_response_spec,
-            "scope": f.scope,
-        }
+        f.model_dump(exclude={"updated_at"})
         for f in sorted(facts, key=lambda x: x.fact_id)
     ]
+    return hashlib.sha256(json.dumps(payload, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:16]
+
+
+def compute_response_hash(row: ResponseRow) -> str:
+    payload = {
+        "user_response": row.user_response.strip(),
+        "deviation": row.deviation,
+        "deviation_note": row.deviation_note,
+        "product_model": row.product_model,
+    }
     return hashlib.sha256(json.dumps(payload, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:16]
 
 
@@ -226,7 +225,18 @@ def evaluate_row(
             actual_val = primary.metric_value
             actual_unit = primary.metric_unit or ""
 
-            if actual_val is not None:
+            if actual_val is None:
+                has_missing_material = True
+                issues.append(
+                    CheckIssue(
+                        code="NUMERIC_VALUE_MISSING",
+                        severity="high",
+                        category="missing_material",
+                        message=f"企业资料未载明可核对的数值指标（{spec.get('label', '')}），不得默认判定为满足。",
+                        suggested_action="补充包含明确数值与单位的企业资料后重新核验",
+                    )
+                )
+            else:
                 # Normalize years <-> months when comparing warranty periods cleanly
                 comparable_actual = float(actual_val)
                 if target_unit == "months" and actual_unit == "years":
@@ -336,20 +346,33 @@ def evaluate_row(
                 )
             )
 
-    # 5. Handle stale confirmation when evidence changed!
-    if evidence_changed and row.confirmed_at:
+    # 5. Any confirmed response or evidence change invalidates the old confirmation.
+    response_changed = bool(
+        row.confirmed_at
+        and (
+            not row.confirmed_response_hash
+            or row.confirmed_response_hash != compute_response_hash(row)
+        )
+    )
+    if (evidence_changed or response_changed) and row.confirmed_at:
         row.needs_recheck = True
-        row.recheck_reason = "关联企业资料已更新，旧版人工确认自动失效，需重新复核确认。"
+        if evidence_changed and response_changed:
+            row.recheck_reason = "响应内容及其关联企业资料均已变化，旧版人工确认自动失效，需重新复核确认。"
+        elif response_changed:
+            row.recheck_reason = "响应内容已变化，旧版人工确认自动失效，需重新复核确认。"
+        else:
+            row.recheck_reason = "关联企业资料已更新，旧版人工确认自动失效，需重新复核确认。"
         row.confirmed_by = None
         row.confirmed_at = None
         row.confirmed_evidence_hash = None
+        row.confirmed_response_hash = None
         issues.append(
             CheckIssue(
                 code="STALE_CONFIRMATION",
                 severity="high",
                 category="stale_confirmation",
                 message=row.recheck_reason,
-                suggested_action="核对新版企业资料差异后重新点击确认",
+                suggested_action="核对当前响应与全部依据后重新点击确认",
             )
         )
 

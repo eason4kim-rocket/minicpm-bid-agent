@@ -31,6 +31,7 @@ from .ocr_index import load_tender_requirements_from_frozen_sample
 from .rules import (
     compute_copy_paste_similarity,
     compute_evidence_hash,
+    compute_response_hash,
     evaluate_row,
     match_facts_for_requirement,
 )
@@ -249,14 +250,22 @@ class BidAgentOrchestrator:
             project_id, tender_filename, tender_bytes, upload_root=self.upload_root
         )
 
+        processing_warnings: list[str] = []
         tender_doc, fragments, scanned_pages = parse_uploaded_tender_pdf(
             pdf_path,
             doc_id=f"doc-tender-{project_id}",
             source_id=source_id,
             page_range=page_range,
         )
+        if scanned_pages:
+            processing_warnings.append(
+                f"检测到 {len(scanned_pages)} 个扫描页，本轮未执行 OCR，这些页面仅作为待识别占位项。"
+            )
         reqs = extract_requirements_from_uploaded_fragments(
-            fragments, source_id=source_id, max_items=max_items
+            fragments,
+            source_id=source_id,
+            max_items=max_items,
+            processing_warnings=processing_warnings,
         )
         if not reqs:
             raise ValueError("未能从上传的 PDF 指定页码中识别到有效条款，请检查页码范围或确认是否为扫描件")
@@ -269,7 +278,7 @@ class BidAgentOrchestrator:
             if not c_bytes:
                 continue
             _, c_sha = save_uploaded_bytes(
-                project_id, c_name, c_bytes, upload_root=self.upload_root
+                project_id, f"company-{idx:02d}-{Path(c_name).name}", c_bytes, upload_root=self.upload_root
             )
             c_doc_id = f"doc-company-{idx:02d}-{uuid4().hex[:4]}"
             extracted, engine_used = extract_company_facts_from_uploaded_doc(
@@ -281,6 +290,7 @@ class BidAgentOrchestrator:
                 default_model=product_model,
                 gateway=self.gateway,
                 use_llm=use_llm,
+                processing_warnings=processing_warnings,
             )
             parse_engines.add(engine_used)
             comp_docs.append(
@@ -320,7 +330,11 @@ class BidAgentOrchestrator:
             AgentStage.INGEST_TENDER,
             "parse_uploaded_tender_pdf",
             tender_doc.summary,
-            model_used="PyMuPDF(bbox) + MiniCPM-OCR fallback",
+            model_used=(
+                "PyMuPDF(bbox); scanned pages pending OCR (not run)"
+                if scanned_pages
+                else "PyMuPDF(bbox)"
+            ),
             details={
                 "pdf_sha256": tender_doc.sha256[:16],
                 "fragments": len(fragments),
@@ -385,6 +399,15 @@ class BidAgentOrchestrator:
             target_row_ids=triage["blocking_row_ids"],
             details=triage,
         )
+        if processing_warnings:
+            self._add_step(
+                state,
+                AgentStage.GAP_TRIAGE,
+                "partial_extraction_warning",
+                "解析范围存在明确限制：" + "；".join(processing_warnings),
+                status="waiting_user",
+                details={"warnings": processing_warnings, "is_complete": False},
+            )
         return self.store.save(state)
 
     def compute_summary_counts(self, state: ProjectState) -> dict[str, int]:
@@ -452,7 +475,7 @@ class BidAgentOrchestrator:
         can_export_confirmed = len(blocking_rows) == 0 and len(supported_unconfirmed) == 0 and len(confirmed) > 0
 
         if can_export_confirmed:
-            headline = f"全部 {len(confirmed)} 行已完成证据核验与人工确认，门禁已解锁，可导出确认版原表 Word。"
+            headline = f"全部 {len(confirmed)} 行已完成证据核验与人工确认，门禁已解锁，可按当前模板导出确认版 Word。"
         elif not blocking_rows:
             headline = f"无高风险缺口与冲突！剩余 {len(supported_unconfirmed)} 行已有证据支撑，人工逐行确认后即可导出确认版。"
         else:
@@ -488,6 +511,7 @@ class BidAgentOrchestrator:
 
         new_facts: list[CompanyFact] = []
         model_used = "deterministic_rule_engine"
+        processing_warnings: list[str] = []
 
         if builtin_supplement_id:
             if builtin_supplement_id not in BUILTIN_SUPPLEMENTS:
@@ -515,8 +539,14 @@ class BidAgentOrchestrator:
             if not payload_bytes:
                 raise ValueError("Supplement content is empty")
             doc_id = f"doc-upload-{uuid4().hex[:6]}"
-            doc_name = filename or "上传补件资料.txt"
+            doc_name = Path(filename).name if filename else "上传补件资料.txt"
             doc_summary = f"用户上传补件：{doc_name}"
+            _, sha = save_uploaded_bytes(
+                project_id,
+                f"supplement-{doc_id}-{doc_name}",
+                payload_bytes,
+                upload_root=self.upload_root,
+            )
             new_facts, model_used = extract_company_facts_from_uploaded_doc(
                 doc_name,
                 payload_bytes,
@@ -526,22 +556,26 @@ class BidAgentOrchestrator:
                 default_model=state.product_model,
                 gateway=self.gateway,
                 use_llm=use_llm,
+                processing_warnings=processing_warnings,
             )
 
         if not new_facts:
             raise ValueError("未能从补件中提取到匹配当前项目条款编号（如 HN-T013、HN-R050）的企业事实")
 
-        # Register supplement document
-        sha = hashlib.sha256(
-            json.dumps([f.model_dump() for f in new_facts], ensure_ascii=False, sort_keys=True).encode("utf-8")
-        ).hexdigest()
+        # Register supplement document; user uploads retain the original file hash.
+        if builtin_supplement_id:
+            sha = hashlib.sha256(
+                json.dumps([f.model_dump() for f in new_facts], ensure_ascii=False, sort_keys=True).encode("utf-8")
+            ).hexdigest()
+        if processing_warnings:
+            doc_summary += "；解析限制：" + "；".join(processing_warnings)
         supp_doc = DocumentRecord(
             doc_id=doc_id,
             role="supplement",
             name=doc_name,
             version=max((d.version for d in state.docs), default=1) + 1,
             sha256=sha,
-            is_synthetic=True,
+            is_synthetic=bool(builtin_supplement_id),
             page_count=len(new_facts),
             summary=doc_summary,
         )
@@ -608,6 +642,16 @@ class BidAgentOrchestrator:
         )
         if triage["can_export_confirmed"]:
             state.current_stage = AgentStage.EXPORT_READY
+        if processing_warnings:
+            self._add_step(
+                state,
+                AgentStage.SUPPLEMENT_RECHECK,
+                "supplement_extraction_warning",
+                "补件解析范围存在明确限制：" + "；".join(processing_warnings),
+                status="waiting_user",
+                target_row_ids=affected_row_ids,
+                details={"warnings": processing_warnings, "is_complete": False},
+            )
 
         self.store.save(state)
         return {
@@ -654,6 +698,7 @@ class BidAgentOrchestrator:
         row.confirmed_by = None
         row.confirmed_at = None
         row.confirmed_evidence_hash = None
+        row.confirmed_response_hash = None
 
         row = evaluate_row(state, row, req, matched)
         state.rows[target_idx] = row
@@ -711,6 +756,14 @@ class BidAgentOrchestrator:
         if row.deviation == "待补充":
             raise ValueError("偏差状态仍为“待补充”，请明确选择无偏差/正偏差/负偏差（或响应/正偏离/负偏离）后再确认。")
 
+        review_issues = [
+            i
+            for i in row.issues
+            if i.category in {"needs_review", "ocr_warning", "stale_confirmation"}
+        ]
+        if review_issues and not review_note.strip():
+            raise ValueError("当前行仍存在来源、OCR或变更复核警示，请填写具体复核备注后再确认。")
+
         row.confirmed_by = actor
         row.confirmed_at = utc_now()
         row.confirmed_evidence_hash = compute_evidence_hash(matched)
@@ -719,6 +772,7 @@ class BidAgentOrchestrator:
         if review_note:
             row.deviation_note = f"{row.deviation_note}｜复核备注：{review_note}".strip("｜")
         row.issues = [i for i in row.issues if i.category not in {"stale_confirmation", "needs_review", "ocr_warning"}]
+        row.confirmed_response_hash = compute_response_hash(row)
         row.status = RowStatus.CONFIRMED
         state.rows[target_idx] = row
 

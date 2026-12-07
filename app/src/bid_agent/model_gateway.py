@@ -160,13 +160,23 @@ class LocalMiniCPMGateway:
         req_ids_catalog: list[str],
         default_bidder: str,
         default_model: str,
+        processing_warnings: Optional[list[str]] = None,
     ) -> tuple[list[CompanyFact], str]:
         """Extract structured CompanyFacts from plain text/Markdown supplement.
 
         Uses local MiniCPM when online; otherwise parses explicit `[REQ_ID]` tags deterministically.
         """
         status = self.health_status()
+        warnings = processing_warnings if processing_warnings is not None else []
         if status["llm"]["online"]:
+            if len(req_ids_catalog) > 30:
+                warnings.append(
+                    f"本地模型本次仅接收前 30 个条款编号（共 {len(req_ids_catalog)} 个），未输入的编号不会被本轮模型匹配。"
+                )
+            if len(raw_text) > 4000:
+                warnings.append(
+                    f"本地模型本次仅接收企业资料前 4000 字（原文 {len(raw_text)} 字），后续内容未被本轮模型读取。"
+                )
             system_prompt = (
                 "你是投标企业资料结构化抽取助手。把待解析补件正文中提到的每一条企业能力或证明材料都完整抽取出来，不要遗漏任何一条。"
                 '只输出一个合法JSON对象：{"facts":[{"target_req_ids":["HN-T013"],"actor_role":"bidder","actor_name":"...","product_model":"...",'
@@ -194,9 +204,15 @@ class LocalMiniCPMGateway:
                             targets = [t for t in item.get("target_req_ids", []) if t in req_ids_catalog]
                             if not targets:
                                 continue
+                            raw_excerpt = str(item.get("raw_excerpt") or "").strip()
+                            excerpt_normalized = re.sub(r"\s+", "", raw_excerpt)
+                            source_normalized = re.sub(r"\s+", "", raw_text)
+                            if not excerpt_normalized or excerpt_normalized not in source_normalized:
+                                warnings.append(f"模型第 {idx} 条企业事实未通过原文短摘校验，已丢弃该条模型结果。")
+                                continue
                             facts.append(
                                 CompanyFact(
-                                    fact_id=f"FACT-UPLOAD-{doc_id[-6:]}-{idx:02d}",
+                                    fact_id=f"FACT-UPLOAD-{doc_id}-{idx:02d}",
                                     doc_id=doc_id,
                                     doc_name=doc_name,
                                     doc_version=2,
@@ -210,14 +226,14 @@ class LocalMiniCPMGateway:
                                     metric_unit=item.get("metric_unit"),
                                     material_types=item.get("material_types") or [],
                                     evidence_page_hint=item.get("evidence_page_hint") or doc_name,
-                                    raw_excerpt=item.get("raw_excerpt") or raw_text[:180],
-                                    is_synthetic=True,
+                                    raw_excerpt=raw_excerpt,
+                                    is_synthetic=False,
                                 )
                             )
                         if facts:
                             return facts, model_used
                 except Exception:
-                    pass
+                    warnings.append("模型企业事实结构化解析失败，已回退到确定性原文解析。")
 
         # Deterministic structured fallback: detect explicit requirement IDs like HN-T013, HN-R050, SX-T177
         found_ids = [rid for rid in req_ids_catalog if rid in raw_text]
@@ -250,7 +266,7 @@ class LocalMiniCPMGateway:
 
             facts.append(
                 CompanyFact(
-                    fact_id=f"FACT-TXT-{rid}",
+                    fact_id=f"FACT-TXT-{doc_id}-{rid}",
                     doc_id=doc_id,
                     doc_name=doc_name,
                     doc_version=2,
@@ -266,7 +282,7 @@ class LocalMiniCPMGateway:
                     material_types=material_types,
                     evidence_page_hint=f"上传补件 {doc_name}",
                     raw_excerpt=excerpt,
-                    is_synthetic=True,
+                    is_synthetic=False,
                 )
             )
         return facts, "deterministic_text_parser"

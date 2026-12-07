@@ -281,7 +281,7 @@
   <nav class="nav-tabs">
     <button class="nav-btn active" data-view="import" onclick="switchView('import')">1. 项目与任务</button>
     <button class="nav-btn" data-view="editor" onclick="switchView('editor')">2. 响应表编制</button>
-    <button class="nav-btn" data-view="export" onclick="switchView('export')">3. 导出原表</button>
+    <button class="nav-btn" data-view="export" onclick="switchView('export')">3. 导出 Word</button>
   </nav>
   <div class="engine-pill">
     <span class="dot off" id="llmDot"></span>
@@ -296,7 +296,7 @@
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
         <div>
           <h2 style="margin:0;">上传你的招标文件与企业资料（纯本地解析）</h2>
-          <div class="muted">支持任意电子招标书 PDF（带原件红框定位）及 Word / PDF / TXT 企业产品说明书，所有文件仅保存在本机。</div>
+          <div class="muted">支持电子文本型招标书 PDF（带原件红框定位）及 Word / PDF / TXT 企业资料；扫描页仅标记待 OCR，所有文件仅保存在本机。</div>
         </div>
       </div>
       <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px; align-items:end;">
@@ -313,7 +313,7 @@
           <input type="text" id="upPageRange" placeholder="留空自动解析，例如 33-41" style="margin-top:4px;" />
         </div>
         <div>
-          <label class="muted">4. 导出原表模板</label>
+          <label class="muted">4. Word 表格模板</label>
           <select id="upTemplateId" style="margin-top:4px;">
             <option value="HN-F02">6 列技术偏差表（合并表头 · 河南范式）</option>
             <option value="SX-F01">8 列技术指标偏离表（横向 · 陕西范式）</option>
@@ -386,7 +386,7 @@
       <div class="editor-actions">
         <button class="btn btn-soft btn-sm" onclick="openSuppModal()">+ 补件重核</button>
         <button class="btn btn-sm" id="btnBatchConfirm" onclick="confirmAllSupported()" style="display:none;">一键确认全部有据项</button>
-        <button class="btn btn-primary btn-sm" onclick="switchView('export')">导出原表 →</button>
+        <button class="btn btn-primary btn-sm" onclick="switchView('export')">导出 Word →</button>
       </div>
     </div>
 
@@ -433,12 +433,12 @@
         <div id="preflightBox" style="margin-top:10px;"><p class="muted">尚未加载项目。</p></div>
         <div style="display:flex; gap:10px; margin-top:16px; flex-wrap:wrap;">
           <button class="btn" id="btnExportDraft" onclick="runExport('draft')">导出编制草稿（Word + 台账）</button>
-          <button class="btn btn-ok" id="btnExportConfirmed" onclick="runExport('confirmed')">导出确认版原表 Word</button>
+          <button class="btn btn-ok" id="btnExportConfirmed" onclick="runExport('confirmed')">导出确认版 Word</button>
         </div>
       </div>
       <div class="card">
         <h2>已生成交付包</h2>
-        <div id="exportHistoryBox" style="margin-top:10px;"><p class="muted">点击左侧按钮即可生成可编辑的 Word 原表与审计台账。</p></div>
+        <div id="exportHistoryBox" style="margin-top:10px;"><p class="muted">点击左侧按钮即可按当前模板生成可编辑的 Word 表格与审计台账。</p></div>
       </div>
     </div>
   </section>
@@ -679,7 +679,7 @@ function renderTopBar() {
   pill.className = t.can_export_confirmed ? 'progress-ring done' : 'progress-ring';
 
   if (t.can_export_confirmed) {
-    document.getElementById('triageHeadline').textContent = '全部条目已确认，可导出最终原表 Word';
+    document.getElementById('triageHeadline').textContent = '全部条目已确认，可按当前模板导出确认版 Word';
   } else if (t.blocking_count === 0) {
     document.getElementById('triageHeadline').textContent = `已无缺口与冲突，剩余 ${c.supported} 项有据待确认`;
   } else {
@@ -869,13 +869,25 @@ async function saveRowEdit(rowId, silent = false) {
 
 async function confirmRow(rowId) {
   try {
+    const allowNegativeDeviation = document.getElementById('allowNegCheck').checked;
     await saveRowEdit(rowId, true);
+    const row = currentData.project.rows.find(r => r.row_id === rowId);
+    const needsReviewNote = row.issues.some(i => ['needs_review', 'ocr_warning', 'stale_confirmation'].includes(i.category));
+    let reviewNote = '';
+    if (needsReviewNote) {
+      reviewNote = window.prompt('该行仍有来源、OCR或变更复核警示。请填写已核对的内容与处理依据：') || '';
+      if (!reviewNote.trim()) {
+        showToast('未填写复核备注，已取消确认', true);
+        return;
+      }
+    }
     currentData = await api(`/api/projects/${currentData.project.project_id}/rows/${rowId}/confirm`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         actor: '售前复核员',
-        allow_negative_deviation: document.getElementById('allowNegCheck').checked,
+        allow_negative_deviation: allowNegativeDeviation,
+        review_note: reviewNote,
       }),
     });
     renderAll();
@@ -960,7 +972,7 @@ function renderExportView() {
 
   document.getElementById('preflightBox').innerHTML = `
     <div style="margin-bottom:8px; font-weight:600;">${esc(currentData.template.name)}（${esc(currentData.template.template_id)}）</div>
-    <div class="muted" style="margin-bottom:12px;">按招标原表字段导出：${esc(currentData.template.columns.join(' / '))}</div>
+    <div class="muted" style="margin-bottom:12px;">按当前已知模板字段导出：${esc(currentData.template.columns.join(' / '))}</div>
     ${warnHtml}
   `;
   document.getElementById('btnExportConfirmed').disabled = !pf.can_export_confirmed;
@@ -979,7 +991,7 @@ function renderExportView() {
         <span class="muted">${esc(e.created_at.replace('T',' ').slice(0,19))}</span>
       </div>
       <div style="display:flex; gap:8px; flex-wrap:wrap;">
-        <a class="btn btn-sm btn-primary" href="/api/projects/${pid}/exports/${e.export_id}/${encodeURIComponent(e.docx_name)}">下载 Word 原表</a>
+        <a class="btn btn-sm btn-primary" href="/api/projects/${pid}/exports/${e.export_id}/${encodeURIComponent(e.docx_name)}">下载 Word 表格</a>
         <a class="btn btn-sm" href="/api/projects/${pid}/exports/${e.export_id}/${encodeURIComponent(e.xlsx_name)}">审计台账 Excel</a>
         <a class="btn btn-sm" href="/api/projects/${pid}/exports/${e.export_id}/${encodeURIComponent(e.checklist_name)}">待补清单</a>
       </div>
