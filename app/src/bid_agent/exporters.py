@@ -84,6 +84,32 @@ def _set_table_borders(table, color: str = "64748B") -> None:
     tblPr.append(borders)
 
 
+def _set_a4(section, *, landscape: bool = False) -> None:
+    """Chinese tender documents are A4; python-docx defaults to US Letter."""
+    short, long_ = Cm(21.0), Cm(29.7)
+    section.orientation = WD_ORIENT.LANDSCAPE if landscape else WD_ORIENT.PORTRAIT
+    section.page_width, section.page_height = (long_, short) if landscape else (short, long_)
+
+
+def _apply_column_widths(table, col_widths) -> None:
+    """Keep tblGrid, tblW and every cell's tcW in step, so Word/WPS/LibreOffice agree on column widths."""
+    tbl = table._tbl
+    for grid_col, width in zip(tbl.tblGrid.findall(qn("w:gridCol")), col_widths):
+        grid_col.set(qn("w:w"), str(int(width.twips)))
+    tblW = tbl.tblPr.find(qn("w:tblW"))
+    if tblW is None:
+        tblW = OxmlElement("w:tblW")
+        tbl.tblPr.append(tblW)
+    tblW.set(qn("w:type"), "dxa")
+    tblW.set(qn("w:w"), str(int(sum(w.twips for w in col_widths))))
+    for tr in tbl.tr_lst:
+        col = 0
+        for tc in tr.tc_lst:
+            span = tc.grid_span
+            tc.width = sum(col_widths[col : col + span], Cm(0))
+            col += span
+
+
 def _mark_header_row(row) -> None:
     trPr = row._tr.get_or_add_trPr()
     trPr.append(OxmlElement("w:tblHeader"))
@@ -184,6 +210,7 @@ def _export_docx_henan_f02(state: ProjectState, dest: Path, mode: str, warnings:
     spec = TEMPLATE_SPECS["HN-F02"]
     doc = Document()
     section = doc.sections[0]
+    _set_a4(section)
     section.top_margin = Cm(2.0)
     section.bottom_margin = Cm(2.0)
     section.left_margin = Cm(1.8)
@@ -257,11 +284,8 @@ def _export_docx_henan_f02(state: ProjectState, dest: Path, mode: str, warnings:
         for c_idx, val in enumerate(vals):
             align = WD_ALIGN_PARAGRAPH.CENTER if c_idx in {0, 4} else WD_ALIGN_PARAGRAPH.LEFT
             _write_cell(tr.cells[c_idx], val, align=align, size=8.5)
-            tr.cells[c_idx].width = col_widths[c_idx]
 
-    for r_obj in table.rows[:2]:
-        for c_idx, w in enumerate(col_widths):
-            r_obj.cells[c_idx].width = w
+    _apply_column_widths(table, col_widths)
 
     # Original mandatory note from PDF p.51
     note_p = doc.add_paragraph()
@@ -287,8 +311,7 @@ def _export_docx_shaanxi_f01(state: ProjectState, dest: Path, mode: str, warning
     spec = TEMPLATE_SPECS["SX-F01"]
     doc = Document()
     section = doc.sections[0]
-    section.orientation = WD_ORIENT.LANDSCAPE
-    section.page_width, section.page_height = section.page_height, section.page_width
+    _set_a4(section, landscape=True)
     section.top_margin = Cm(1.8)
     section.bottom_margin = Cm(1.8)
     section.left_margin = Cm(1.5)
@@ -315,7 +338,6 @@ def _export_docx_shaanxi_f01(state: ProjectState, dest: Path, mode: str, warning
     _mark_header_row(table.rows[0])
     for idx, header in enumerate(spec.columns):
         _write_cell(table.rows[0].cells[idx], header, bold=True, align=WD_ALIGN_PARAGRAPH.CENTER, fill="EFF6FF")
-        table.rows[0].cells[idx].width = col_widths[idx]
 
     for row_data in state.rows:
         tr = table.add_row()
@@ -333,7 +355,8 @@ def _export_docx_shaanxi_f01(state: ProjectState, dest: Path, mode: str, warning
         for idx, val in enumerate(vals):
             align = WD_ALIGN_PARAGRAPH.CENTER if idx in {0, 5} else WD_ALIGN_PARAGRAPH.LEFT
             _write_cell(tr.cells[idx], val, align=align, size=8.5)
-            tr.cells[idx].width = col_widths[idx]
+
+    _apply_column_widths(table, col_widths)
 
     note_p = doc.add_paragraph()
     note_p.paragraph_format.space_before = Pt(8)

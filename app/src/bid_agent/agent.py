@@ -33,6 +33,7 @@ from .rules import (
     compute_evidence_hash,
     compute_response_hash,
     evaluate_row,
+    finalize_deviation_note,
     match_facts_for_requirement,
 )
 from .seed_data import (
@@ -111,7 +112,7 @@ class BidAgentOrchestrator:
         elif scope_mode == "hn_full_85":
             template_id = "HN-F02"
             source_id = "henan-software"
-            project_name = name or "河南医保软件-85条完整技术偏差表项目"
+            project_name = name or "河南医保软件-89条完整技术偏差表项目"
             bidder = SYNTHETIC_BIDDER_NAME
             model = SYNTHETIC_PRODUCT_MODEL
             tender_doc, fragments, reqs = load_tender_requirements_from_frozen_sample(
@@ -769,8 +770,9 @@ class BidAgentOrchestrator:
         row.confirmed_evidence_hash = compute_evidence_hash(matched)
         row.needs_recheck = False
         row.recheck_reason = ""
-        if review_note:
-            row.deviation_note = f"{row.deviation_note}｜复核备注：{review_note}".strip("｜")
+        row.deviation_note = finalize_deviation_note(row.deviation_note, is_negative=is_negative)
+        if review_note.strip():
+            row.deviation_note = f"{row.deviation_note}｜复核备注：{review_note.strip()}".strip("｜")
         row.issues = [i for i in row.issues if i.category not in {"stale_confirmation", "needs_review", "ocr_warning"}]
         row.confirmed_response_hash = compute_response_hash(row)
         row.status = RowStatus.CONFIRMED

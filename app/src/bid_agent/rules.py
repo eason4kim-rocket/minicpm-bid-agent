@@ -71,6 +71,37 @@ def default_deviation_label(template_id: str, kind: str) -> str:
     return {"none": "无偏差", "positive": "正偏差", "negative": "负偏差", "pending": "待补充"}.get(kind, "待补充")
 
 
+NOTE_MISMATCH_PENDING = "存在型号/主体/参数不一致，待补件或人工确认是否填负偏差"
+NOTE_MISSING_PENDING = "缺少企业佐证资料，不得自动标注无偏差"
+NOTE_REVIEW_PENDING = "存在待确认条件、OCR警示或资料变更，请人工复核"
+_PENDING_SUFFIX = "（待人工最终确认）"
+
+
+def finalize_deviation_note(note: str, *, is_negative: bool) -> str:
+    """Turn workflow placeholder notes into submission-ready wording at human confirmation.
+
+    Placeholders such as "（待人工最终确认）" or "请人工复核" are prompts for the reviewer, not text that
+    belongs in a signed bid document. Free text typed by the reviewer is kept untouched.
+    """
+    parts = [p.strip() for p in (note or "").split("｜") if p.strip()]
+    out: list[str] = []
+    for part in parts:
+        if part == NOTE_REVIEW_PENDING:
+            continue
+        if part == NOTE_MISMATCH_PENDING:
+            if is_negative:
+                out.append("所投产品型号/主体/参数与本项要求不一致，如实申报负偏差")
+            continue
+        if part == NOTE_MISSING_PENDING:
+            if is_negative:
+                out.append("暂无企业佐证资料证明满足本项要求，如实申报负偏差")
+            continue
+        if part.endswith(_PENDING_SUFFIX):
+            part = part[: -len(_PENDING_SUFFIX)].rstrip()
+        out.append(part)
+    return "｜".join(out)
+
+
 def evaluate_row(
     state: ProjectState,
     row: ResponseRow,
@@ -385,12 +416,12 @@ def evaluate_row(
         row.status = RowStatus.MISMATCH
         if not row.user_edited:
             row.deviation = "待补充"
-            row.deviation_note = "存在型号/主体/参数不一致，待补件或人工确认是否填负偏差"
+            row.deviation_note = NOTE_MISMATCH_PENDING
     elif has_missing_material:
         row.status = RowStatus.MISSING_MATERIAL
         if not row.user_edited:
             row.deviation = "待补充"
-            row.deviation_note = "缺少企业佐证资料，不得自动标注无偏差"
+            row.deviation_note = NOTE_MISSING_PENDING
     elif (
         has_ambiguous
         or req.source_status != SourceStatus.BOUND
@@ -400,12 +431,12 @@ def evaluate_row(
         row.status = RowStatus.NEEDS_REVIEW
         if not row.user_edited:
             row.deviation = "待补充"
-            row.deviation_note = "存在待确认条件、OCR警示或资料变更，请人工复核"
+            row.deviation_note = NOTE_REVIEW_PENDING
     else:
         row.status = RowStatus.SUPPORTED
         if not row.user_edited:
             # Ready for human confirmation; keep explicit prompt that human must confirm!
             row.deviation = default_deviation_label(state.template_id, "none")
-            row.deviation_note = f"依据：{row.evidence_note}（待人工最终确认）"
+            row.deviation_note = f"依据：{row.evidence_note}{_PENDING_SUFFIX}"
 
     return row

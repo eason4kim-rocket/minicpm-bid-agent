@@ -409,7 +409,69 @@ def test_p0_high_risk_confirmation_requires_audit_note(tmp_path: Path):
     confirmed = next(r for r in state.rows if r.req_id == "SX-T177")
     assert confirmed.status == RowStatus.CONFIRMED
     assert "已对照PDF原件" in confirmed.deviation_note
+    assert "请人工复核" not in confirmed.deviation_note
     assert confirmed.confirmed_response_hash
+
+
+def test_confirm_strips_workflow_placeholder_notes(tmp_path: Path):
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "notes.sqlite3"))
+    state = orch.create_project(scope_mode="hn_core_demo")
+
+    supported = next(r for r in state.rows if r.status == RowStatus.SUPPORTED)
+    assert supported.deviation_note.endswith("（待人工最终确认）")
+    state = orch.confirm_row(state.project_id, supported.row_id, actor="复核员")
+    row = next(r for r in state.rows if r.row_id == supported.row_id)
+    assert row.deviation_note.startswith("依据：")
+    assert "待人工最终确认" not in row.deviation_note
+
+    # Saved state must not drift: preflight sees no tampering after the note rewrite.
+    assert row.req_id not in compute_export_preflight(store_state := orch.store.load(state.project_id))["recheck"]
+    assert store_state is not None
+
+    missing = next(r for r in state.rows if r.status == RowStatus.MISSING_MATERIAL)
+    state = orch.update_row(
+        state.project_id, missing.row_id, user_response="暂未提供该项实际能力证明材料", deviation="负偏差"
+    )
+    state = orch.confirm_row(
+        state.project_id,
+        missing.row_id,
+        actor="复核员",
+        allow_negative_deviation=True,
+        review_note="确认暂无佐证，按负偏差如实申报",
+    )
+    row = next(r for r in state.rows if r.row_id == missing.row_id)
+    assert row.status == RowStatus.CONFIRMED
+    assert "不得自动标注无偏差" not in row.deviation_note
+    assert "如实申报负偏差" in row.deviation_note
+    assert row.deviation_note.endswith("复核备注：确认暂无佐证，按负偏差如实申报")
+
+
+def test_docx_export_is_a4_with_consistent_column_widths(tmp_path: Path):
+    from docx.oxml.ns import qn
+    from docx.shared import Cm, Emu
+
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "a4.sqlite3"))
+    for scope, landscape in [("hn_core_demo", False), ("sx_regression", True)]:
+        state = orch.create_project(scope_mode=scope)
+        rec, out_dir = export_project_bundle(state, mode="draft", export_root=tmp_path / "exports")
+        doc = Document(out_dir / rec.docx_name)
+        sec = doc.sections[0]
+        short, long_ = sorted([sec.page_width, sec.page_height])
+        assert abs(short - Cm(21.0)) < Cm(0.05) and abs(long_ - Cm(29.7)) < Cm(0.05)
+        assert (sec.page_width > sec.page_height) is landscape
+
+        tbl = doc.tables[0]._tbl
+        grid = [int(g.get(qn("w:w"))) for g in tbl.tblGrid.findall(qn("w:gridCol"))]
+        assert int(tbl.tblPr.find(qn("w:tblW")).get(qn("w:w"))) == sum(grid)
+        usable = sec.page_width - sec.left_margin - sec.right_margin
+        assert sum(grid) <= Emu(usable).twips
+        for tr in tbl.tr_lst:
+            col = 0
+            for tc in tr.tc_lst:
+                span = tc.grid_span
+                assert tc.width.twips == pytest.approx(sum(grid[col : col + span]), abs=2)
+                col += span
+            assert col == len(grid)
 
 
 def test_p0_extraction_limits_and_fact_ids_are_explicit(tmp_path: Path):

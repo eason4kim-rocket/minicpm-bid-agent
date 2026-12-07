@@ -336,9 +336,9 @@
           <span class="muted" style="margin-left:8px;">已内置 181 页 MiniCPM-OCR 1.0 实测缓存与合成企业资料</span>
         </div>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <button class="btn btn-soft btn-sm" onclick="createProject('hn_core_demo')">河南 6 列核心演示（9条）</button>
-          <button class="btn btn-sm" onclick="createProject('hn_full_85')">河南全量技术表（89条）</button>
-          <button class="btn btn-sm" onclick="createProject('sx_regression')">陕西 8 列跨模板回归</button>
+          <button class="btn btn-soft btn-sm demo-btn" onclick="createProject('hn_core_demo', this)">河南 6 列核心演示（9条）</button>
+          <button class="btn btn-sm demo-btn" onclick="createProject('hn_full_85', this)">河南全量技术表（89条）</button>
+          <button class="btn btn-sm demo-btn" onclick="createProject('sx_regression', this)">陕西 8 列跨模板回归</button>
         </div>
       </div>
     </div>
@@ -491,13 +491,13 @@ function esc(str) {
   return String(str ?? '').replace(/[&<>"']/g, s => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
 }
 
-function showToast(msg, isError = false) {
+function showToast(msg, isError = false, sticky = false) {
   const el = document.getElementById('toast');
   el.textContent = msg;
   el.className = isError ? 'toast error' : 'toast';
   el.style.display = 'block';
   clearTimeout(window._toastTimer);
-  window._toastTimer = setTimeout(() => { el.style.display = 'none'; }, 3500);
+  if (!sticky) window._toastTimer = setTimeout(() => { el.style.display = 'none'; }, 3500);
 }
 
 function switchView(name) {
@@ -620,12 +620,19 @@ async function createProjectFromUpload() {
   }
 }
 
-async function createProject(scopeMode) {
+async function createProject(scopeMode, btn) {
+  const demoBtns = [...document.querySelectorAll('.demo-btn')];
+  if (demoBtns.some(b => b.disabled)) return;  // a demo project is already being created
+  const label = btn ? btn.textContent : '';
+  const useLlm = Boolean(healthData?.models?.llm?.online);
+  demoBtns.forEach(b => { b.disabled = true; });
+  if (btn) btn.textContent = '正在生成...';
+  showToast(useLlm ? '正在载入演示项目，本地 MiniCPM 逐行起草中，约需 10 秒...' : '正在载入演示项目...', false, true);
   try {
     const data = await api('/api/projects', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ scope_mode: scopeMode, use_llm: Boolean(healthData?.models?.llm?.online) }),
+      body: JSON.stringify({ scope_mode: scopeMode, use_llm: useLlm }),
     });
     currentData = data;
     selectedRowId = data.project.rows[0]?.row_id || null;
@@ -636,7 +643,12 @@ async function createProject(scopeMode) {
     renderProjectList(list.projects || []);
     showToast(`已载入 ${data.project.rows.length} 条要求`);
     switchView('editor');
-  } catch (e) { showToast(e.message, true); }
+  } catch (e) {
+    showToast(e.message, true);
+  } finally {
+    demoBtns.forEach(b => { b.disabled = false; });
+    if (btn) btn.textContent = label;
+  }
 }
 
 async function openProject(projectId, goToEditor = true) {
@@ -821,7 +833,7 @@ function renderDetailDrawer() {
     <div class="drawer-block">
       <div class="drawer-label">
         <span>投标技术响应</span>
-        <button class="btn btn-sm" onclick="redraftRow('${esc(row.row_id)}')" ${facts.length ? '' : 'disabled'}>AI 重写草稿</button>
+        <button class="btn btn-sm" id="btnRedraft" onclick="redraftRow('${esc(row.row_id)}')" ${facts.length ? '' : 'disabled'}>AI 重写草稿</button>
       </div>
       <textarea id="editResponse" rows="4" placeholder="请依据企业真实资料填写，勿照抄招标原文">${esc(row.user_response)}</textarea>
       <div style="display:grid; grid-template-columns: 1fr 1.6fr; gap:8px; margin-top:8px;">
@@ -914,13 +926,27 @@ async function confirmAllSupported() {
 }
 
 async function redraftRow(rowId) {
+  const btn = document.getElementById('btnRedraft');
+  if (btn?.disabled) return;
+  const before = currentData.project.rows.find(r => r.row_id === rowId)?.user_response || '';
+  if (btn) { btn.disabled = true; btn.textContent = '起草中...'; }
   try {
-    showToast('正在基于企业依据重新起草...');
+    showToast('正在基于企业依据重新起草...', false, true);
     const res = await api(`/api/projects/${currentData.project.project_id}/rows/${rowId}/redraft`, { method: 'POST' });
     currentData = res;
     renderAll();
-    showToast(`起草完成（${res.model_used}）`);
-  } catch (e) { showToast(e.message, true); }
+    const newRow = res.project.rows.find(r => r.row_id === rowId);
+    const after = newRow?.user_response || '';
+    if (after.trim() === before.trim()) {
+      const recheck = newRow?.needs_recheck ? '；原确认已按规则失效，请重新确认' : '';
+      showToast(`模型（${res.model_used}）基于同一组企业依据给出的结果与当前草稿一致，文本未变化${recheck}；如需不同表述请补充资料或手动修改`);
+    } else {
+      showToast(`起草完成（${res.model_used}），请核对后重新确认`);
+    }
+  } catch (e) {
+    showToast(e.message, true);
+    if (btn) { btn.disabled = false; btn.textContent = 'AI 重写草稿'; }
+  }
 }
 
 async function applyBuiltinSupplement(suppId) {
