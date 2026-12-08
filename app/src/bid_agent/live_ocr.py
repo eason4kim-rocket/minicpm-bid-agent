@@ -260,6 +260,13 @@ def _reread_suspicious_line(
         if difflib.SequenceMatcher(None, line, reread, autojunk=False).ratio() < _LINE_MATCH_RATIO:
             continue
         rs, re_ = _map_span(line, reread, s - ls, e - ls)
+        # Strip rows are REREAD_ZOOM pixels of the region clip; convert back to page points.
+        line_bbox = [
+            round(clip.x0, 1),
+            round(clip.y0 + max(0, a - pad) / REREAD_ZOOM, 1),
+            round(clip.x1, 1),
+            round(clip.y0 + min(gray.height, b + pad) / REREAD_ZOOM, 1),
+        ]
         return {
             "line": line,
             "reread": reread,
@@ -267,6 +274,7 @@ def _reread_suspicious_line(
             "abs_span": (s, e),
             "replacement": reread[rs:re_],
             "strip": i,
+            "line_bbox": line_bbox,
         }
     return None
 
@@ -305,6 +313,7 @@ def recognize_scanned_pages(
                 notes: list[str] = []
                 warnings: list[str] = []
                 warning_lines: list[str] = []
+                warning_line_bboxes: list[list[float]] = []
                 frag_id = f"{source_id}:p{page_no:03d}:r{order:03d}"
 
                 if issues and text is not None:
@@ -345,10 +354,17 @@ def recognize_scanned_pages(
                         if not whole_region and all(i in OCR_SUSPICION_MESSAGES for i in [*issues, *issues2]):
                             # Only the located line is doubtful; the rest of the region read cleanly.
                             warning_lines.append(normalize_ocr_text(line_fix["line"])[0])
+                            warning_line_bboxes.append(line_fix["line_bbox"])
                         warnings.extend(issues2)
                         warnings.append(f"Agent {method}后仍存在问题，已转人工核对原件。{evidence}")
                         report.events.append(
-                            {"fragment_id": frag_id, "action": "escalated", "issues": issues2, "evidence": evidence}
+                            {
+                                "fragment_id": frag_id,
+                                "action": "escalated",
+                                "issues": issues2,
+                                "evidence": evidence,
+                                "line_bbox": line_fix["line_bbox"] if not whole_region else None,
+                            }
                         )
                         if candidate and whole_region:
                             text = candidate
@@ -382,6 +398,7 @@ def recognize_scanned_pages(
                         normalization_notes=[*notes, *norm_notes, "MiniCPM-OCR 1.0 实时识别"],
                         ocr_warnings=warnings,
                         ocr_warning_lines=warning_lines,
+                        ocr_warning_line_bboxes=warning_line_bboxes,
                     )
                 )
 

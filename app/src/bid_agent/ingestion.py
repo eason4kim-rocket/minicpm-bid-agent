@@ -317,9 +317,14 @@ def extract_requirements_from_uploaded_fragments(
                 return reqs
             seq += 1
             rid = f"UP-R{seq:03d}"
-            chunk_warned = bool(frag.ocr_warnings) and (
-                not frag.ocr_warning_lines
-                or any(_squash(line) in _squash(chunk) for line in frag.ocr_warning_lines)
+            hit_lines = [
+                j for j, line in enumerate(frag.ocr_warning_lines) if _squash(line) in _squash(chunk)
+            ]
+            chunk_warned = bool(frag.ocr_warnings) and (not frag.ocr_warning_lines or bool(hit_lines))
+            highlight = (
+                frag.ocr_warning_line_bboxes[hit_lines[0]]
+                if chunk_warned and hit_lines and hit_lines[0] < len(frag.ocr_warning_line_bboxes)
+                else []
             )
             is_tri = "▲" in chunk
             is_mand = "★" in chunk or "无效投标" in chunk or "否决" in chunk
@@ -355,6 +360,7 @@ def extract_requirements_from_uploaded_fragments(
                     if chunk_warned
                     else [f"从上传PDF第{frag.pdf_page}页区域 {frag.fragment_id} 直接绑定"]
                 ),
+                ocr_highlight_bbox=list(highlight),
             )
 
     # Fallback if a very short PDF had no numbered clauses

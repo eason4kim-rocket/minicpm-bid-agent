@@ -139,6 +139,13 @@
   .pill-mismatch { background: var(--warn-bg); color: var(--warn); }
   .pill-needs_review { background: var(--purple-bg); color: var(--purple); }
   .pill-tri { background: #fee2e2; color: #991b1b; font-size: 11px; padding: 1px 6px; margin-left: 4px; }
+  .pill-star { background: #fef3c7; color: #92400e; font-size: 11px; padding: 1px 6px; margin-left: 4px; }
+  .pill-ocr { background: var(--purple-bg); color: var(--purple); font-size: 11px; padding: 1px 6px; margin-top: 4px; }
+  .ocr-doubt { display: grid; gap: 5px; font-size: 12.5px; }
+  .ocr-doubt .k { display: inline-block; min-width: 3.2em; font-weight: 600; opacity: .8; }
+  .ocr-doubt mark { background: #fde68a; color: #7c2d12; padding: 0 2px; border-radius: 3px; font-weight: 600; }
+  .ocr-ev { margin-top: 2px; opacity: .9; }
+  .ocr-ev mark { background: #fde68a; color: #7c2d12; padding: 0 1px; border-radius: 2px; }
 
   /* Compact top action bar in Editor view */
   .editor-topbar {
@@ -689,12 +696,35 @@ function renderTimeline() {
 }
 
 const OCR_ACTION_LABEL = { reread_resolved: '放大重识别后消除', escalated: '复读仍存疑 → 人工核对', failed: '调用失败' };
+// Mirrors _OCR_SUSPICION_PATTERNS in ocr_index.py: spans the agent flagged as likely l/1 confusion.
+const OCR_SUSPECT_RE = /\d+1m\/[wW]|\d+[lI]0{2,}/g;
+function markSuspect(text) {
+  return esc(text).replace(OCR_SUSPECT_RE, m => `<mark>${m}</mark>`);
+}
+function isOcrDoubt(row) {
+  return row.issues.some(i => i.category === 'ocr_warning');
+}
+// Split an escalation note into problem / first read / re-read / method (see live_ocr.py).
+function parseOcrDoubt(message) {
+  const m = /^(.*?)[;；\s]*Agent (.+?)后仍存在问题，已转人工核对原件。首读「([\s\S]*?)」；(单行)?复读「([\s\S]*?)」/.exec(message || '');
+  if (!m) return null;
+  return { problem: m[1].replace(/[;；\s]+$/, ''), method: m[2], first: m[3], lineOnly: !!m[4], reread: m[5] };
+}
+function splitEvidence(ev) {
+  const m = /首读「([\s\S]*?)」；(单行)?复读「([\s\S]*?)」/.exec(ev || '');
+  return m ? { first: m[1], reread: m[3], lineOnly: !!m[2] } : null;
+}
 function renderOcrEvents(step) {
   const events = step.details?.events || [];
   if (step.action !== 'minicpm_ocr_live_recognition' || !events.length) return '';
-  return `<ul class="muted" style="margin:4px 0 0 16px; padding:0; font-size:12px;">${events.slice(0, 8).map(e =>
-    `<li>${esc(e.fragment_id.split(':').slice(1).join(':'))}：${esc((e.issues || []).join('；'))} — ${esc(OCR_ACTION_LABEL[e.action] || e.action)}</li>`
-  ).join('')}</ul>`;
+  return `<ul class="muted" style="margin:4px 0 0 16px; padding:0; font-size:12px;">${events.slice(0, 8).map(e => {
+    const ev = splitEvidence(e.evidence);
+    const evHtml = ev
+      ? `<div class="ocr-ev">首读：${markSuspect(ev.first)}</div>
+         <div class="ocr-ev">${ev.lineOnly ? '单行放大复读' : '整区放大复读'}：${markSuspect(ev.reread)}</div>`
+      : '';
+    return `<li>${esc(e.fragment_id.split(':').slice(1).join(':'))}：${esc((e.issues || []).map(x => x.split('，')[0]).join('；'))} — ${esc(OCR_ACTION_LABEL[e.action] || e.action)}${evHtml}</li>`;
+  }).join('')}</ul>`;
 }
 
 function renderTopBar() {
@@ -713,7 +743,9 @@ function renderTopBar() {
     if (c.missing_material) parts.push(`${c.missing_material} 项缺材料`);
     if (c.mismatch) parts.push(`${c.mismatch} 项不符`);
     if (c.needs_review) parts.push(`${c.needs_review} 项待复核`);
-    document.getElementById('triageHeadline').textContent = `还有 ${parts.join('、')}，建议点击右侧“+ 补件重核”处理`;
+    const ocrN = currentData.project.rows.filter(isOcrDoubt).length;
+    const ocrHint = ocrN ? `；其中 ${ocrN} 项 OCR 存疑需对照原件核对` : '';
+    document.getElementById('triageHeadline').textContent = `还有 ${parts.join('、')}${ocrHint}，建议点击右侧“+ 补件重核”处理`;
   }
 
   const batchBtn = document.getElementById('btnBatchConfirm');
@@ -727,9 +759,11 @@ function renderTopBar() {
     ['needs_review', `待复核 ${c.needs_review}`],
     ['supported', `待确认 ${c.supported}`],
     ['confirmed', `已确认 ${c.confirmed}`],
+    ['ocr_doubt', `OCR 存疑 ${currentData.project.rows.filter(isOcrDoubt).length}`],
   ];
+  const filterCount = k => k === 'ocr_doubt' ? currentData.project.rows.filter(isOcrDoubt).length : c[k];
   document.getElementById('statBar').innerHTML = filters
-    .filter(([k, _]) => k === 'all' || c[k] > 0)
+    .filter(([k, _]) => k === 'all' || filterCount(k) > 0)
     .map(([k, label]) => `<button class="chip ${statusFilter === k ? 'active' : ''}" onclick="setFilter('${k}')">${label}</button>`)
     .join('');
 }
@@ -743,7 +777,8 @@ function setFilter(key) {
 function renderTable() {
   const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
   const rows = currentData.project.rows.filter(r => {
-    if (statusFilter !== 'all' && r.status !== statusFilter) return false;
+    if (statusFilter === 'ocr_doubt') { if (!isOcrDoubt(r)) return false; }
+    else if (statusFilter !== 'all' && r.status !== statusFilter) return false;
     if (q && !(r.req_id + r.item_name + r.tender_requirement + r.user_response).toLowerCase().includes(q)) return false;
     return true;
   });
@@ -759,6 +794,7 @@ function renderTable() {
         <div class="row-title">
           ${esc(r.item_name)}
           ${r.is_triangle ? '<span class="pill pill-tri">▲核心</span>' : ''}
+          ${currentData.project.requirements[r.req_id]?.is_mandatory ? '<span class="pill pill-star" title="实质性条款：不满足将导致投标无效">★实质性</span>' : ''}
         </div>
         <div class="row-snippet">${esc(r.tender_requirement)}</div>
       </td>
@@ -768,7 +804,10 @@ function renderTable() {
         </div>
         <div class="muted" style="margin-top:4px;">偏差：<strong>${esc(r.deviation)}</strong>${r.needs_recheck ? ' · <span style="color:#6d28d9;">资料更新需复核</span>' : ''}</div>
       </td>
-      <td><span class="pill pill-${esc(r.status)}">${STATUS_ZH[r.status] || r.status}</span></td>
+      <td>
+        <span class="pill pill-${esc(r.status)}">${STATUS_ZH[r.status] || r.status}</span>
+        ${isOcrDoubt(r) ? '<div><span class="pill pill-ocr" title="OCR 复读仍存疑，需对照原件核对">OCR 存疑</span></div>' : ''}
+      </td>
     </tr>
   `).join('');
 }
@@ -793,8 +832,22 @@ function renderDetailDrawer() {
   const isSX = currentData.project.template_id === 'SX-F01';
   const devOptions = isSX ? ['待补充', '响应', '正偏离', '负偏离'] : ['待补充', '无偏差', '正偏差', '负偏差'];
 
+  const renderIssue = i => {
+    const d = i.category === 'ocr_warning' ? parseOcrDoubt(i.message) : null;
+    if (!d) return null;
+    return `
+        <div class="notice notice-danger">
+          <div style="font-weight:600; margin-bottom:6px;">OCR 存疑：Agent 两次识别均未消除，已转人工核对</div>
+          <div class="ocr-doubt">
+            <div><span class="k">问题</span>${esc(d.problem)}</div>
+            <div><span class="k">首读</span>…${markSuspect(d.first)}…</div>
+            <div><span class="k">复读</span>${markSuspect(d.reread)}<span class="muted">（${esc(d.method)}）</span></div>
+            <div><span class="k">结论</span>放大复读结果与首读一致，模型无法区分 l/1；请对照下方原件红框处确认真实指标后再确认该行。</div>
+          </div>
+        </div>`;
+  };
   const issuesHtml = row.issues.length
-    ? row.issues.map(i => `
+    ? row.issues.map(i => renderIssue(i) || `
         <div class="notice ${i.severity === 'medium' ? 'notice-warn' : 'notice-danger'}">
           <div>${esc(i.message)}</div>
           ${i.suggested_action ? `<div style="font-size:12px; opacity:.85; margin-top:3px;">建议：${esc(i.suggested_action)}</div>` : ''}
@@ -802,12 +855,15 @@ function renderDetailDrawer() {
       `).join('')
     : '<div class="notice notice-ok">核验通过：已有对应企业依据，未检测到冲突或照抄风险。</div>';
 
-  const cropUrl = frag ? `/api/projects/${esc(currentData.project.project_id)}/fragments/${encodeURIComponent(frag.fragment_id)}/crop.png` : '';
+  const hasLineBox = (req.ocr_highlight_bbox || []).length === 4;
+  const cropUrl = frag
+    ? `/api/projects/${esc(currentData.project.project_id)}/fragments/${encodeURIComponent(frag.fragment_id)}/crop.png${hasLineBox ? `?req_id=${encodeURIComponent(row.req_id)}` : ''}`
+    : '';
   const cropHtml = frag
     ? `<div class="crop-wrap" onclick="openImgModal('${cropUrl}')">
          <img class="crop-img" src="${cropUrl}" alt="招标PDF原件" />
          <div class="crop-cap">
-           <span>招标原件 · PDF 第 ${frag.pdf_page} 页${frag.printed_page ? `（印刷第 ${frag.printed_page} 页）` : ''}</span>
+           <span>招标原件 · PDF 第 ${frag.pdf_page} 页${frag.printed_page ? `（印刷第 ${frag.printed_page} 页）` : ''}${hasLineBox ? ' · 红框为存疑行' : ''}</span>
            <span>点击放大</span>
          </div>
        </div>`
@@ -826,7 +882,7 @@ function renderDetailDrawer() {
     <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:14px;">
       <div>
         <div style="font-size:15px; font-weight:600;">${esc(row.item_name)}</div>
-        <div class="muted">${esc(row.req_id)}${row.is_triangle ? ' · ▲核心评分项' : ''}</div>
+        <div class="muted">${esc(row.req_id)}${row.is_triangle ? ' · ▲核心评分项' : ''}${req.is_mandatory ? ' · ★实质性条款' : ''}</div>
       </div>
       <span class="pill pill-${esc(row.status)}">${STATUS_ZH[row.status] || row.status}</span>
     </div>

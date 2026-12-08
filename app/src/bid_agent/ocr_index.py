@@ -477,8 +477,13 @@ def render_fragment_crop_png(
     fragment: DocumentFragment,
     pad: int = 28,
     pdf_path_override: Optional[Path] = None,
+    highlight_bbox: Optional[list[float]] = None,
 ) -> bytes:
-    """Render the real tender PDF page region with a red bounding box highlight."""
+    """Render the real tender PDF page region with a red bounding box highlight.
+
+    With ``highlight_bbox`` (page points) the region is outlined thinly and the doubtful line gets
+    the thick red box; the crop then centres on that line so it stays legible in a small preview.
+    """
     pdf_path = pdf_path_override or (SOURCES_DIR / f"{fragment.source_id}.pdf")
     if not pdf_path.exists():
         raise FileNotFoundError(f"Tender PDF not found: {pdf_path.name}")
@@ -495,24 +500,41 @@ def render_fragment_crop_png(
     if len(fragment.bbox) == 4 and fragment.image_width > 0 and fragment.image_height > 0:
         sx = img.width / float(fragment.image_width)
         sy = img.height / float(fragment.image_height)
-        x1 = int(fragment.bbox[0] * sx)
-        y1 = int(fragment.bbox[1] * sy)
-        x2 = int(fragment.bbox[2] * sx)
-        y2 = int(fragment.bbox[3] * sy)
 
-        draw = ImageDraw.Draw(img)
-        for offset in range(3):
-            draw.rectangle(
-                [max(0, x1 - offset), max(0, y1 - offset), min(img.width - 1, x2 + offset), min(img.height - 1, y2 + offset)],
-                outline=(220, 38, 38),
+        def to_px(box: list[float]) -> tuple[int, int, int, int]:
+            return (
+                max(0, int(box[0] * sx)),
+                max(0, int(box[1] * sy)),
+                min(img.width - 1, int(box[2] * sx)),
+                min(img.height - 1, int(box[3] * sy)),
             )
 
-        # Crop with generous vertical/horizontal context around the highlighted region
-        cx1 = max(0, x1 - pad * 3)
-        cy1 = max(0, y1 - pad * 3)
-        cx2 = min(img.width, x2 + pad * 3)
-        cy2 = min(img.height, y2 + pad * 3)
-        img = img.crop((cx1, cy1, cx2, cy2))
+        x1, y1, x2, y2 = to_px(fragment.bbox)
+        line = to_px(highlight_bbox) if highlight_bbox and len(highlight_bbox) == 4 else None
+        draw = ImageDraw.Draw(img, "RGBA")
+        if line:
+            draw.rectangle([x1, y1, x2, y2], outline=(220, 38, 38, 110), width=2)
+            lx1, ly1, lx2, ly2 = line
+            draw.rectangle([lx1, ly1, lx2, ly2], fill=(250, 204, 21, 60))
+            for offset in range(4):
+                draw.rectangle(
+                    [max(0, lx1 - offset), max(0, ly1 - offset), min(img.width - 1, lx2 + offset), min(img.height - 1, ly2 + offset)],
+                    outline=(220, 38, 38, 255),
+                )
+            ctx = max(pad * 4, (ly2 - ly1) * 2)
+            img = img.crop((max(0, x1 - pad), max(0, ly1 - ctx), min(img.width, x2 + pad), min(img.height, ly2 + ctx)))
+        else:
+            for offset in range(3):
+                draw.rectangle(
+                    [max(0, x1 - offset), max(0, y1 - offset), min(img.width - 1, x2 + offset), min(img.height - 1, y2 + offset)],
+                    outline=(220, 38, 38),
+                )
+            # Crop with generous vertical/horizontal context around the highlighted region
+            cx1 = max(0, x1 - pad * 3)
+            cy1 = max(0, y1 - pad * 3)
+            cx2 = min(img.width, x2 + pad * 3)
+            cy2 = min(img.height, y2 + pad * 3)
+            img = img.crop((cx1, cy1, cx2, cy2))
 
     buf = io.BytesIO()
     img.save(buf, format="PNG")

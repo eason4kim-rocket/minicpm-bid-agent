@@ -68,6 +68,8 @@ class DocumentFragment(BaseModel):
     # When set, ocr_warnings concern only these lines of the region (localized suspicion);
     # empty means the warnings apply to the whole region.
     ocr_warning_lines: list[str] = Field(default_factory=list)
+    # Page-point boxes [x0, y0, x1, y1] of those lines, parallel to ocr_warning_lines ([] if unknown).
+    ocr_warning_line_bboxes: list[list[float]] = Field(default_factory=list)
 
 
 class RequirementItem(BaseModel):
@@ -90,6 +92,8 @@ class RequirementItem(BaseModel):
     printed_pages: list[Optional[int]] = Field(default_factory=list)
     source_status: SourceStatus = SourceStatus.UNVERIFIED_SOURCE
     source_binding_notes: list[str] = Field(default_factory=list)
+    # Page-point box of the exact doubtful OCR line inside the bound fragment, for the evidence crop.
+    ocr_highlight_bbox: list[float] = Field(default_factory=list)
 
 
 class CompanyFact(BaseModel):

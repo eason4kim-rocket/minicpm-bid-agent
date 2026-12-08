@@ -158,7 +158,7 @@ def create_app(
         return _project_response(state, orchestrator)
 
     @app.get("/api/projects/{project_id}/fragments/{fragment_id}/crop.png")
-    def get_fragment_crop(project_id: str, fragment_id: str):
+    def get_fragment_crop(project_id: str, fragment_id: str, req_id: Optional[str] = None):
         state = proj_store.load(project_id)
         if not state:
             raise HTTPException(status_code=404, detail="项目不存在")
@@ -171,7 +171,9 @@ def create_app(
             if candidate.is_file():
                 pdf_override = candidate
         try:
-            png = render_fragment_crop_png(frag, pdf_path_override=pdf_override)
+            req = state.requirements.get(req_id) if req_id else None
+            highlight = req.ocr_highlight_bbox if req and fragment_id in req.fragment_ids else None
+            png = render_fragment_crop_png(frag, pdf_path_override=pdf_override, highlight_bbox=highlight)
         except Exception as exc:
             raise HTTPException(status_code=500, detail=str(exc)) from exc
         return Response(content=png, media_type="image/png")

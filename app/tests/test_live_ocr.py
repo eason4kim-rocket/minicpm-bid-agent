@@ -128,6 +128,14 @@ def test_persisting_suspicion_escalates_to_human_review(tmp_path: Path):
     warn = frags["s:p001:r000"].ocr_warnings
     assert warn and any("转人工核对原件" in w for w in warn)
     assert report.events[0]["action"] == "escalated"
+    # The doubtful line's box is kept (page points) so the evidence crop can frame that line only.
+    frag = frags["s:p001:r000"]
+    assert frag.ocr_warning_lines and len(frag.ocr_warning_line_bboxes) == 1
+    lx0, ly0, lx1, ly1 = frag.ocr_warning_line_bboxes[0]
+    fx0, fy0, fx1, fy1 = frag.bbox
+    assert fx0 - 1 <= lx0 < lx1 <= fx1 + 1 and fy0 - 1 <= ly0 < ly1 <= fy1 + 1
+    assert ly0 <= 112 and ly1 >= 120 and ly1 - ly0 < 30  # baseline at y=120, 11pt font
+    assert report.events[0]["line_bbox"] == frag.ocr_warning_line_bboxes[0]
 
 
 def test_service_failure_aborts_page_instead_of_partial_result(tmp_path: Path):
@@ -176,6 +184,20 @@ def test_upload_scanned_pdf_runs_live_ocr_and_gates_escalations(tmp_path: Path):
     step = next(s for s in state.agent_steps if s.action == "minicpm_ocr_live_recognition")
     assert step.status == "waiting_user"
     assert step.details["escalated_to_review"] == 1
+    # Only the gated clause carries the doubtful-line box; the crop draws it.
+    assert len(reqs[0].ocr_highlight_bbox) == 4 and not reqs[1].ocr_highlight_bbox
+    from bid_agent.ocr_index import render_fragment_crop_png
+
+    frag = state.fragments[reqs[0].fragment_ids[0]]
+    src = tmp_path / "uploads" / state.project_id / state.uploaded_tender_filename
+    plain = Image.open(__import__("io").BytesIO(render_fragment_crop_png(frag, pdf_path_override=src)))
+    lined = Image.open(
+        __import__("io").BytesIO(
+            render_fragment_crop_png(frag, pdf_path_override=src, highlight_bbox=reqs[0].ocr_highlight_bbox)
+        )
+    )
+    red = lambda im: sum(1 for px in im.convert("RGB").getdata() if px[0] > 200 and px[1] < 80 and px[2] < 80)
+    assert red(lined) > 0 and lined.tobytes() != plain.tobytes()
 
 
 def test_upload_scanned_pdf_without_ocr_service_keeps_placeholder(tmp_path: Path):
