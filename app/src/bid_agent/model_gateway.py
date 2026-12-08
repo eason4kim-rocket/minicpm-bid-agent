@@ -317,6 +317,11 @@ class LocalMiniCPMGateway:
                                     actor_role=item.get("actor_role") or "bidder",
                                     actor_name=item.get("actor_name") or default_bidder,
                                     product_model=item.get("product_model") or default_model,
+                                    model_explicit=bool(item.get("product_model"))
+                                    and (
+                                        item.get("product_model") != default_model
+                                        or re.sub(r"\s+", "", str(item.get("product_model"))) in source_normalized
+                                    ),
                                     target_req_ids=targets,
                                     summary=item.get("summary") or "",
                                     actual_response_spec=item.get("actual_response_spec") or item.get("summary") or "",

@@ -8,7 +8,7 @@ import re
 from difflib import SequenceMatcher
 from typing import Optional
 
-from .proofs import PROOF_LABELS_ZH, fact_text, mentions_model, model_tokens, provides
+from .proofs import PROOF_LABELS_ZH, fact_content, fact_text, mentions_model, model_tokens, provides
 from .models import (
     CheckIssue,
     CompanyFact,
@@ -134,6 +134,11 @@ _MODEL_TOKEN_RE = re.compile(r"[A-Za-z]{2,8}-[A-Za-z0-9]+(?:-[A-Za-z0-9\.]+)*")
 def _model_tokens(text: str) -> set[str]:
     """Whole model-like identifiers (XH-YB-V3.2, ZJ-2025-001); a sentence-final '.' is not part of the token."""
     return {t.rstrip(".") for t in _MODEL_TOKEN_RE.findall(text or "")}
+
+
+# Clauses whose generic "证明材料" are about the offered goods, not the company's 业绩/人员/资质.
+_PRODUCT_CLAUSE = re.compile(r"所投|设备|产品|型号|参数|货物|整机|规格|彩页")
+_NON_PRODUCT_PROOF = re.compile(r"业绩|合同|人员|社保|职称|资质|财务|信用|中标通知")
 
 
 def _norm_model(s: str) -> str:
@@ -311,12 +316,34 @@ def evaluate_row(
                 )
             bid_model = (state.product_model or "").strip()
             if bid_model:
+                doc_rank = {d.doc_id: d.version for d in state.docs}
+
+                def names_bid(f: CompanyFact) -> bool:
+                    return mentions_model(fact_text(f), bid_model) or (
+                        f.model_explicit and _norm_model(f.product_model) == _norm_model(bid_model)
+                    )
+
+                def other_models(f: CompanyFact) -> set[str]:
+                    found = model_tokens(fact_content(f), ignore=req.raw_text)
+                    if f.model_explicit and f.product_model and _norm_model(f.product_model) != _norm_model(bid_model):
+                        found |= model_tokens(f.product_model, ignore=req.raw_text)
+                    return found
+
+                def superseded(old: CompanyFact) -> bool:
+                    # A later upload naming the bid model and carrying the same proofs replaces the old-model
+                    # material; within one upload both stay, since that is the mismatch itself.
+                    old_rank = doc_rank.get(old.doc_id, 0)
+                    old_kinds = [k for k in proof_kinds if provides(old, k)]
+                    return any(
+                        doc_rank.get(g.doc_id, 0) > old_rank
+                        and names_bid(g)
+                        and all(provides(g, k) for k in old_kinds)
+                        for g in matched_facts
+                    )
+
                 for f in matched_facts:
-                    text = fact_text(f)
-                    others = model_tokens(text, ignore=req.raw_text)
-                    if f.product_model and _norm_model(f.product_model) != _norm_model(bid_model):
-                        others |= model_tokens(f.product_model, ignore=req.raw_text)
-                    if others and not mentions_model(text, bid_model):
+                    others = other_models(f)
+                    if others and not names_bid(f) and not superseded(f):
                         has_mismatch = True
                         issues.append(
                             CheckIssue(
@@ -331,15 +358,19 @@ def evaluate_row(
                             )
                         )
                         break
-            # A product proof (检测报告, 彩页/证明材料) must name a model when the bid is for a modelled product;
-            # certificates and letters are often about the company or staff, so they are not checked.
-            product_proofs = [k for k in ("test_report", "proof") if k in proof_kinds and k not in absent]
+            # A product proof (检测报告; 彩页等证明材料 of the offered goods) must name a model when the bid is
+            # for a modelled product. Certificates, letters and 业绩/人员 proofs are about the company or staff.
+            product_proofs = [k for k in ("test_report",) if k in proof_kinds and k not in absent]
+            if (
+                "proof" in proof_kinds
+                and "proof" not in absent
+                and _PRODUCT_CLAUSE.search(req.raw_text or "")
+                and not _NON_PRODUCT_PROOF.search(req.raw_text or "")
+            ):
+                product_proofs.append("proof")
             if bid_model and product_proofs:
                 reports = [f for f in matched_facts if any(provides(f, k) for k in product_proofs)]
-                if not any(
-                    mentions_model(fact_text(f), bid_model) or model_tokens(fact_text(f), ignore=req.raw_text)
-                    for f in reports
-                ):
+                if not any(names_bid(f) or other_models(f) for f in reports):
                     has_missing_material = True
                     issues.append(
                         CheckIssue(

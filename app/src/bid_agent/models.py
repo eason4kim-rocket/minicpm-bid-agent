@@ -108,6 +108,9 @@ class CompanyFact(BaseModel):
     actor_name: str = ""
     product_name: str = ""
     product_model: str = ""
+    # True when product_model was read from the source (the paragraph, a JSON field, the model's own
+    # extraction) rather than filled in from the project's bid model as a default.
+    model_explicit: bool = False
     target_req_ids: list[str] = Field(default_factory=list)
     capability_tags: list[str] = Field(default_factory=list)
     summary: str = ""

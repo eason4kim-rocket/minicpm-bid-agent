@@ -14,7 +14,7 @@ import fitz  # PyMuPDF
 from docx import Document as DocxDocument
 
 from .model_gateway import LocalMiniCPMGateway
-from .proofs import required_proofs
+from .proofs import first_model, required_proofs
 from .models import (
     CompanyFact,
     DocumentFragment,
@@ -631,6 +631,7 @@ def extract_requirements_from_uploaded_fragments(
                     category="待确认条目",
                     origin="uploaded_pdf",
                     raw_text=frag.normalized_text.strip(),
+                    required_materials=required_proofs(frag.normalized_text.strip()),
                     fragment_ids=[frag.fragment_id],
                     pdf_pages=[frag.pdf_page],
                     printed_pages=[frag.printed_page],
@@ -681,6 +682,7 @@ def extract_company_facts_from_uploaded_doc(
                                 "doc_name": filename,
                                 "doc_version": int(raw_f.get("doc_version") or 2),
                                 "is_synthetic": bool(raw_f.get("is_synthetic", False)),
+                                "model_explicit": bool(raw_f.get("model_explicit", bool(raw_f.get("product_model")))),
                             }
                         )
                     )
@@ -760,8 +762,9 @@ def extract_company_facts_from_uploaded_doc(
             metric_unit = "years"
 
         actor_role = "affiliate" if "关联公司" in para or "关联研究院" in para else "bidder"
-        model_match = re.search(r"([A-Za-z]{2,8}-[A-Za-z0-9\.-]{2,16})", para)
-        detected_model = model_match.group(1) if model_match else default_model
+        # Not "Wi-Fi", a standard number or the clause id the paragraph cites (UP-R001).
+        found_model = first_model(para)
+        detected_model = found_model or default_model
 
         for rid in targets:
             if (rid, p_idx) in matched_pairs:
@@ -776,6 +779,7 @@ def extract_company_facts_from_uploaded_doc(
                     actor_role=actor_role,
                     actor_name=default_bidder,
                     product_model=detected_model,
+                    model_explicit=bool(found_model),
                     target_req_ids=[rid],
                     summary=para[:160],
                     actual_response_spec=para,

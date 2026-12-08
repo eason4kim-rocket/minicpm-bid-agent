@@ -130,7 +130,8 @@ def test_pending_deviation_blocks_confirmation(tmp_path: Path):
 
 # --- Proof documents and the model printed on them (IB-004/005/011/068/078/012/071/040/049/075/008/053/087/088) ---
 
-from bid_agent.proofs import model_tokens, required_proofs  # noqa: E402
+from bid_agent.models import CompanyFact  # noqa: E402
+from bid_agent.proofs import model_tokens, provides, required_proofs  # noqa: E402
 
 _STAR_REPORT = "1、★所投设备须提供权威第三方检测机构出具的整机防护等级检测报告，防护等级不低于IP65。"
 
@@ -261,3 +262,111 @@ def test_no_model_check_when_the_bid_names_no_model(tmp_path: Path):
         model="",
     )
     assert not _codes(row) & {"MISSING_PROOF_DOC", "PROOF_WITHOUT_MODEL", "PRODUCT_MODEL_MISMATCH"}
+
+
+def test_waived_or_promised_proofs_are_not_asked_for():
+    assert required_proofs("不需要提供检测报告") == []
+    assert required_proofs("可不提供检测报告") == []
+    assert required_proofs("本项目不提供检测报告，由采购人送检") == []
+    # ...but "不提供…的，无效" states the consequence of a missing proof, so it is asked for.
+    assert required_proofs("不提供检测报告的，按无效投标处理") == ["test_report"]
+    # A service promise is not a commitment letter; "提供承诺函/出具书面承诺" is.
+    assert required_proofs("提供7×24驻场服务，并承诺2小时到场") == []
+    assert required_proofs("须出具书面承诺，保证原厂正品") == ["commitment"]
+    assert required_proofs("投标人应提供绿色施工承诺。") == ["commitment"]  # IB-040
+    assert required_proofs("提供设备并承诺按期交货") == []
+    assert required_proofs("须提供原厂商出具的售后服务承诺原件") == ["commitment"]  # T02
+    assert required_proofs("如提供虚假承诺的，按相关规定处理") == []  # T01
+    # The ask runs past a comma, unless the next segment is about the purchaser.
+    assert required_proofs("提供设备安装调试，检测报告由采购人自行委托") == []
+    assert required_proofs("应提供详细的售后服务方案,包含《售后服务承诺书》,承诺") == ["commitment"]  # H08
+
+
+def test_unaltered_report_is_present_and_interfaces_are_not_models():
+    fact = CompanyFact(fact_id="F", doc_id="D", doc_name="d.txt", raw_excerpt="已提供未经涂改的检测报告原件扫描件")
+    assert provides(fact, "test_report")
+    assert model_tokens("支持Wi-Fi、USB-C、Type-C、RJ-45、RS-485接口，型号XH-YB-V3.2") == {"XH-YB-V3.2"}
+
+
+def test_interfaces_and_file_names_do_not_make_a_mismatch(tmp_path: Path):
+    orch, state, row = _upload_with_company(
+        tmp_path, _STAR_REPORT, "UP-R001 已提供XH-YB-V3.2整机防护等级检测报告，防护等级IP65，见第12页。"
+    )
+    assert not _codes(row) & {"MISSING_PROOF_DOC", "PROOF_WITHOUT_MODEL", "PRODUCT_MODEL_MISMATCH"}
+    # A spec page that names no model, only interfaces, in a hyphenated file.
+    orch.apply_supplement(
+        state.project_id, filename="spec-v2.txt", raw_content="UP-R001 设备接口：Wi-Fi、USB-C、Type-C、RJ-45。"
+    )
+    state = orch.store.load(state.project_id)
+    assert "PRODUCT_MODEL_MISMATCH" not in _codes(_row(state, row.row_id))
+
+
+def test_correct_report_uploaded_later_clears_the_mismatch(tmp_path: Path):
+    orch, state, row = _upload_with_company(
+        tmp_path, _STAR_REPORT, "UP-R001 已提供XH-YB-V2.0整机防护等级检测报告，防护等级IP65，见第12页。"
+    )
+    assert "PRODUCT_MODEL_MISMATCH" in _codes(row)
+    # A later note naming the bid model but no report does not replace the old-model report.
+    orch.apply_supplement(state.project_id, filename="说明.txt", raw_content="UP-R001 本项目所投型号为XH-YB-V3.2。")
+    state = orch.store.load(state.project_id)
+    assert "PRODUCT_MODEL_MISMATCH" in _codes(_row(state, row.row_id))
+    orch.apply_supplement(
+        state.project_id,
+        filename="新检测报告.txt",
+        raw_content="UP-R001 已提供XH-YB-V3.2整机防护等级检测报告，防护等级IP65，见第3页。",
+    )
+    state = orch.store.load(state.project_id)
+    fixed = _row(state, row.row_id)
+    assert not _codes(fixed) & {"MISSING_PROOF_DOC", "PROOF_WITHOUT_MODEL", "PRODUCT_MODEL_MISMATCH"}
+    state = orch.update_row(state.project_id, row.row_id, deviation="无偏离")
+    orch.confirm_row(state.project_id, row.row_id, actor="复核员", review_note="核对新报告第3页型号")
+
+
+def test_model_given_as_a_field_counts_as_named(tmp_path: Path):
+    import json
+
+    orch, state, row = _upload_with_company(
+        tmp_path, _STAR_REPORT, "UP-R001 已提供整机防护等级检测报告，防护等级IP65，见第12页。"
+    )
+    assert "PROOF_WITHOUT_MODEL" in _codes(row)
+    package = {
+        "facts": [
+            {
+                "target_req_ids": ["UP-R001"],
+                "product_model": "XH-YB-V3.2",
+                "summary": "整机防护等级检测报告，防护等级IP65",
+                "raw_excerpt": "整机防护等级检测报告，防护等级IP65，见第12页",
+            }
+        ]
+    }
+    orch.apply_supplement(
+        state.project_id, filename="报告.json", raw_content=json.dumps(package, ensure_ascii=False)
+    )
+    state = orch.store.load(state.project_id)
+    assert "PROOF_WITHOUT_MODEL" not in _codes(_row(state, row.row_id))
+
+
+def test_track_record_proof_needs_no_product_model(tmp_path: Path):
+    orch, state, row = _upload_with_company(
+        tmp_path,
+        "1、投标人须提供近三年类似项目业绩合同等证明材料。",
+        "UP-R001 已提供近三年类似项目业绩合同3份，见第30-45页。",
+    )
+    assert not _codes(row) & {"MISSING_PROOF_DOC", "PROOF_WITHOUT_MODEL", "PRODUCT_MODEL_MISMATCH"}
+
+
+def test_unnumbered_short_tender_still_lists_the_proofs(tmp_path: Path):
+    doc = fitz.open()
+    page = doc.new_page(width=595, height=842)
+    # Too short for a clause (<18 chars) and unnumbered, so only the short-document fallback picks it up.
+    for i, line in enumerate(["本页为采购需求补充说明附页", "附第三方机构的检测报告原件一份", "其余事项另行书面通知各供应商"]):
+        page.insert_text((75, 100 + 200 * i), line, fontname="china-s", fontsize=10)
+    pdf = tmp_path / "t.pdf"
+    doc.save(pdf)
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "db.sqlite3"), upload_root=tmp_path / "up")
+    state = orch.create_project_from_upload(
+        tender_filename="t.pdf", tender_bytes=pdf.read_bytes(), use_llm=False, use_ocr=False
+    )
+    reqs = list(state.requirements.values())
+    assert reqs and all(r.category == "待确认条目" for r in reqs)
+    assert {tuple(r.required_materials) for r in reqs} == {(), ("test_report",)}
