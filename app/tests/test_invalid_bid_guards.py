@@ -69,7 +69,9 @@ def test_star_clause_declared_negative_blocks_confirmed_export(tmp_path: Path):
     triage = orch.compute_gap_triage(state)
     assert triage["can_export_confirmed"] is False
     assert any(a["type"] == "mandatory_negative_deviation" for a in triage["next_actions"])
-    assert "★条款负偏离" in triage["headline"]
+    # Only the ★ negative deviation blocks now: the headline must not send the user off to 补件.
+    assert "将被判无效投标" in triage["headline"] and "补件无法解除" in triage["headline"]
+    assert triage["blocking_row_ids"] == [star[0].row_id]
 
     with pytest.raises(ValueError, match="负偏离"):
         export_project_bundle(state, mode="confirmed", export_root=tmp_path / "exp")
@@ -96,3 +98,31 @@ def test_unanswered_star_clause_cannot_be_confirmed_or_exported(tmp_path: Path):
     assert pf["can_export_confirmed"] is False
     with pytest.raises(ValueError):
         export_project_bundle(state, mode="confirmed", export_root=tmp_path / "exp")
+
+
+def test_star_negative_shows_in_triage_before_it_is_confirmed(tmp_path: Path):
+    # The warning must appear as soon as the deviation is set, not only after confirmation, and a row
+    # that is both 缺材料 and ★负偏离 is one blocking row, not two.
+    orch, state = _upload(tmp_path, ["1、★设备整机质保期不少于36个月，自验收合格之日起计算。"])
+    (row,) = state.rows
+    state = orch.update_row(state.project_id, row.row_id, user_response="暂不满足", deviation="负偏离")
+    triage = orch.compute_gap_triage(state)
+    action = next(a for a in triage["next_actions"] if a["type"] == "mandatory_negative_deviation")
+    assert action["rows"] == [row.req_id]
+    assert triage["blocking_row_ids"] == [row.row_id]
+    assert triage["blocking_count"] == 1
+    assert compute_export_preflight(state)["mandatory_negative"] == [row.req_id]
+
+
+def test_pending_deviation_blocks_confirmation(tmp_path: Path):
+    # A row with evidence but a deviation still "待补充" (偏离情况未应答) cannot be confirmed.
+    from bid_agent.models import RowStatus
+
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "db.sqlite3"))
+    state = orch.create_project(scope_mode="hn_core_demo")
+    row = next(r for r in state.rows if r.status == RowStatus.SUPPORTED)
+    state = orch.update_row(state.project_id, row.row_id, deviation="待补充")
+    row = next(r for r in state.rows if r.row_id == row.row_id)
+    assert row.deviation == "待补充"
+    with pytest.raises(ValueError, match="待补充"):
+        orch.confirm_row(state.project_id, row.row_id, actor="复核员", review_note="已核对")

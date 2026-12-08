@@ -240,3 +240,26 @@ def test_marked_cell_split_into_line_blocks_keeps_every_line(tmp_path: Path, lab
     tri = [r for r in _upload_reqs(pdf) if r.is_triangle]
     assert [r.raw_text for r in tri] == ["▲能够针对复杂问题进行任务拆解并输出最终答案。(提供截图)"]
     assert len(tri[0].fragment_ids) == 5
+
+
+def test_cell_tail_lines_are_never_also_their_own_clause(tmp_path: Path, monkeypatch):
+    # A marked cell's continuation lines (label_tail) are glued into the clause whole, so they must be
+    # consumed whatever their length; a tiny _CONTINUATION_MAX makes every line "long".
+    from bid_agent import ingestion
+
+    monkeypatch.setattr(ingestion, "_CONTINUATION_MAX", 10)
+    pdf = _ruled_pdf(
+        tmp_path / "t.pdf",
+        [100, 220],
+        [
+            (300, 133, "深度模式"),
+            (380, 133, "▲能够针对复杂问题进行任务拆解并"),
+            (380, 151, "输出最终答案并且支持多轮追问与结果修正"),
+            (380, 169, "（须提供功能截图并加盖供应商公章原件）"),
+        ],
+    )
+    reqs = _upload_reqs(pdf)
+    tri = [r for r in reqs if r.is_triangle]
+    assert len(tri) == 1 and "加盖供应商公章" in tri[0].raw_text, [r.raw_text for r in reqs]
+    assert len(tri[0].fragment_ids) == 3
+    assert len(reqs) == 1, [r.raw_text for r in reqs]

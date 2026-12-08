@@ -743,14 +743,27 @@ function renderTopBar() {
     if (c.missing_material) parts.push(`${c.missing_material} 项缺材料`);
     if (c.mismatch) parts.push(`${c.mismatch} 项不符`);
     if (c.needs_review) parts.push(`${c.needs_review} 项待复核`);
+    const starNeg = (t.next_actions || []).find(a => a.type === 'mandatory_negative_deviation');
+    const starNegN = starNeg ? (starNeg.rows || []).length : 0;
     const ocrN = currentData.project.rows.filter(isOcrDoubt).length;
     const ocrHint = ocrN ? `；其中 ${ocrN} 项 OCR 存疑需对照原件核对` : '';
-    document.getElementById('triageHeadline').textContent = `还有 ${parts.join('、')}${ocrHint}，建议点击右侧“+ 补件重核”处理`;
+    let headline;
+    if (parts.length) {
+      const starHint = starNegN ? `；另有 ${starNegN} 项★条款负偏离（将被判无效投标）` : '';
+      headline = `还有 ${parts.join('、')}${ocrHint}${starHint}，建议点击右侧“+ 补件重核”处理`;
+    } else if (starNegN) {
+      headline = `${starNegN} 项★/实质性条款为负偏离，按招标文件将被判无效投标；补件无法解除，需换用满足条款的产品（当前仅可导出草稿版）`;
+    } else {
+      headline = t.headline || '仍有未解决的阻断项，当前仅可导出草稿版';
+    }
+    document.getElementById('triageHeadline').textContent = headline;
   }
 
   const batchBtn = document.getElementById('btnBatchConfirm');
-  batchBtn.style.display = c.supported > 0 ? 'inline-flex' : 'none';
-  batchBtn.textContent = `一键确认 ${c.supported} 项有据草稿`;
+  const batchN = currentData.project.rows.filter(batchConfirmable).length;
+  batchBtn.style.display = batchN > 0 ? 'inline-flex' : 'none';
+  batchBtn.textContent = `一键确认 ${batchN} 项有据草稿（★/▲需逐行）`;
+  batchBtn.title = '★/▲条款决定是否被判无效投标，不参与一键确认，请逐行核对后确认';
 
   const filters = [
     ['all', `全部 ${c.total}`],
@@ -984,8 +997,13 @@ async function confirmRow(rowId) {
   } catch (e) { showToast(e.message, true); }
 }
 
+// ★/▲ clauses decide 无效投标 at 符合性审查: they are never confirmed in bulk, only row by row.
+function batchConfirmable(r) {
+  return r.status === 'supported' && !r.is_mandatory && !r.is_triangle;
+}
+
 async function confirmAllSupported() {
-  const targets = currentData.project.rows.filter(r => r.status === 'supported');
+  const targets = currentData.project.rows.filter(batchConfirmable);
   if (!targets.length) return;
   let okCount = 0;
   for (const r of targets) {
@@ -999,7 +1017,8 @@ async function confirmAllSupported() {
     } catch (_) {}
   }
   renderAll();
-  showToast(`已批量确认 ${okCount} 项有据草稿`);
+  const markedLeft = currentData.project.rows.filter(r => r.status === 'supported' && (r.is_mandatory || r.is_triangle)).length;
+  showToast(`已批量确认 ${okCount} 项有据草稿` + (markedLeft ? `；${markedLeft} 项★/▲条款需逐行确认` : ''));
 }
 
 async function redraftRow(rowId) {

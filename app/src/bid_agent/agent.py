@@ -547,7 +547,9 @@ class BidAgentOrchestrator:
                 }
             )
 
-        mandatory_negative = [r for r in confirmed if r.is_mandatory and r.deviation in {"负偏差", "负偏离"}]
+        # Same scope as the export preflight: every row, confirmed or not, so the warning shows up as soon
+        # as a ★ clause is set to 负偏离 rather than only after it has been confirmed.
+        mandatory_negative = [r for r in state.rows if r.is_mandatory and r.deviation in {"负偏差", "负偏离"}]
         if mandatory_negative:
             next_actions.append(
                 {
@@ -559,13 +561,18 @@ class BidAgentOrchestrator:
                 }
             )
 
-        blocking_rows = missing_rows + mismatch_rows + review_rows + mandatory_negative
+        blocking_rows = list({r.row_id: r for r in missing_rows + mismatch_rows + review_rows + mandatory_negative}.values())
         can_export_confirmed = len(blocking_rows) == 0 and len(supported_unconfirmed) == 0 and len(confirmed) > 0
 
         if can_export_confirmed:
             headline = f"全部 {len(confirmed)} 行已完成证据核验与人工确认，门禁已解锁，可按当前模板导出确认版 Word。"
         elif not blocking_rows:
             headline = f"无高风险缺口与冲突！剩余 {len(supported_unconfirmed)} 行已有证据支撑，人工逐行确认后即可导出确认版。"
+        elif not (missing_rows or mismatch_rows or review_rows):
+            headline = (
+                f"Agent 缺口分诊：{len(mandatory_negative)} 项★/实质性条款为负偏离，按招标文件将被判无效投标；"
+                "补件无法解除，需换用满足该条款的产品或放弃投标（当前仅可导出草稿版）。"
+            )
         else:
             # Same definition as the workbench chip: any row still carrying an OCR-doubt issue.
             ocr_doubt = sum(1 for r in state.rows if any(i.category == "ocr_warning" for i in r.issues))

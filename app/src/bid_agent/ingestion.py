@@ -464,10 +464,12 @@ def extract_requirements_from_uploaded_fragments(
         )
     catalog_pages = {page for page, hits in catalog_hits.items() if hits >= 3}
     continuations = _heading_continuations(fragments)
-    borrowed = {
+    # label_tail lines are glued in whole, so they are always consumed; a body cell longer than
+    # _CONTINUATION_MAX is only quoted (truncated) and still stands as its own clause.
+    borrowed = {f.fragment_id for cont in continuations.values() for f in cont.label_tail} | {
         f.fragment_id
         for cont in continuations.values()
-        for f in cont.body + cont.label_tail
+        for f in cont.body
         if len(f.normalized_text.strip()) <= _CONTINUATION_MAX
     }
 

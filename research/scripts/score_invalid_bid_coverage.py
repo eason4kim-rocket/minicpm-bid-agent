@@ -2,8 +2,8 @@
 research/invalid_bid_reasons/{reasons.jsonl, coverage.tsv}.
 
 coverage.tsv levels: A 自动拦截 (a rule/gate blocks the confirmed export without human judgement),
-R 强制复核 (the clause is extracted/flagged and must be confirmed row by row, but whether the response
-is right is a human call), N 不能 (outside the tool's inputs, or in scope with no rule today).
+R 强制复核 (the clause is extracted/flagged and must be confirmed before the confirmed export, but
+whether the response is right is a human call; split by whether the clause carries ★/▲), N 不能 (outside the tool's inputs, or in scope with no rule today).
 in_scope: Y (a defect in responding to tender clauses), N (fraud, collusion, qualification, price,
 seal/signature, SME forms…), ? (reason too vague to tell).
 
@@ -36,6 +36,9 @@ def main() -> None:
         scope = collections.Counter(cov[i]["in_scope"] for i in ids)
         inscope = [i for i in ids if cov[i]["in_scope"] == "Y"]
         lv = collections.Counter(cov[i]["level"] for i in inscope)
+        # R on a ★/▲ clause is confirmed row by row only (batch confirm skips marked rows); R on an
+        # unmarked clause still needs confirmation but can go through 一键确认 once it has evidence.
+        r_marked = sum(1 for i in inscope if cov[i]["level"] == "R" and reasons[i]["clause_mark"] in {"★", "▲"})
         n = len(inscope)
         out[name] = {
             "total": len(ids),
@@ -44,9 +47,12 @@ def main() -> None:
             "unclear": scope["?"],
             "auto_block": lv["A"],
             "forced_review": lv["R"],
+            "forced_review_marked": r_marked,
+            "forced_review_unmarked": lv["R"] - r_marked,
             "no_rule": lv["N"],
             "auto_block_rate": round(lv["A"] / n, 3) if n else None,
             "auto_or_review_rate": round((lv["A"] + lv["R"]) / n, 3) if n else None,
+            "auto_or_row_by_row_rate": round((lv["A"] + r_marked) / n, 3) if n else None,
         }
         print(name, out[name])
     by_cat = collections.defaultdict(collections.Counter)
