@@ -56,6 +56,47 @@ def _html_table_to_text(html: str) -> str:
     return "\n".join(rows) if rows else soup.get_text(" ", strip=True)
 
 
+_OTSL_CELL_RE = re.compile(r"<(?:fcel|ecel|lcel|ucel|xcel|ched|rhed|srow)>")
+
+
+def _otsl_table_to_text(raw: str) -> str:
+    """MiniCPM-OCR "Table Recognition:" emits OTSL (<fcel> cell, <ecel> empty, <nl> row end).
+
+    Rows are separated by a blank line; short single-line cells before a long cell (row number,
+    item name) share one line, so a multi-line cell of numbered clauses keeps one clause per line.
+    """
+    if "<otsl>" not in raw:
+        return raw
+    body = re.sub(r"</?otsl>|<loc_\d+>", "", raw)
+    rows: list[str] = []
+    for row in body.split("<nl>"):
+        cells = [c.strip() for c in _OTSL_CELL_RE.split(row) if c.strip()]
+        lines: list[str] = []
+        short: list[str] = []
+        for cell in cells:
+            if "\n" not in cell and len(cell) <= 24:
+                short.append(cell)
+                continue
+            if short:
+                lines.append(" | ".join(short))
+                short = []
+            lines.append(cell)
+        if short:
+            lines.append(" | ".join(short))
+        if lines:
+            rows.append("\n".join(lines))
+    return "\n\n".join(rows)
+
+
+OCR_SUSPICION_MESSAGES = frozenset(msg for _, msg in _OCR_SUSPICION_PATTERNS)
+
+
+def find_ocr_suspicion(text: str) -> Optional[tuple[int, int, str]]:
+    """First suspicious span (start, end, message) in OCR text, or None."""
+    hits = [(m.start(), m.end(), msg) for pat, msg in _OCR_SUSPICION_PATTERNS for m in [pat.search(text)] if m]
+    return min(hits) if hits else None
+
+
 def normalize_ocr_text(raw_text: str) -> tuple[str, list[str], list[str]]:
     """Return (normalized_text, normalization_notes, ocr_warnings).
 
@@ -67,6 +108,9 @@ def normalize_ocr_text(raw_text: str) -> tuple[str, list[str], list[str]]:
     plain = _html_table_to_text(raw_text)
     if "<table" in raw_text:
         notes.append("HTML表格已提取为管道分隔文本（保留原始HTML在raw_text）")
+    if "<otsl>" in plain:
+        plain = _otsl_table_to_text(plain)
+        notes.append("OTSL表格已按行列提取为文本（保留原始OTSL在raw_text）")
 
     norm = unicodedata.normalize("NFKC", plain)
     if norm != plain:

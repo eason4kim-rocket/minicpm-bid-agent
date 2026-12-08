@@ -226,6 +226,10 @@ def parse_uploaded_tender_pdf(
     return doc_rec, fragments, scanned_pages
 
 
+def _squash(text: str) -> str:
+    return re.sub(r"\s+", "", text)
+
+
 def _clean_clause_title(text: str, seq: int) -> str:
     line = re.sub(r"\s+", " ", text).strip()
     # Extract title before first colon if present (e.g. "1）门诊费用统计：...")
@@ -278,10 +282,15 @@ def extract_requirements_from_uploaded_fragments(
         if len(text) < 16:
             continue
 
-        lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
         chunks: list[str] = []
         buf: list[str] = []
-        for ln in lines:
+        for ln in (raw_ln.strip() for raw_ln in text.splitlines()):
+            if not ln:
+                # A blank line separates table rows / paragraphs: never glue across it.
+                if buf:
+                    chunks.append("".join(buf))
+                    buf = []
+                continue
             if _NUMBERED_CLAUSE_RE.match(ln) and buf:
                 chunks.append("".join(buf))
                 buf = [ln]
@@ -291,9 +300,11 @@ def extract_requirements_from_uploaded_fragments(
             chunks.append("".join(buf))
 
         for chunk in chunks:
-            if len(chunk) < 18:
-                continue
             looks_numbered = bool(_NUMBERED_CLAUSE_RE.match(chunk))
+            # Short numbered parameter lines ("2、★亮度:≥3400 流明;") are real requirements.
+            short_spec = looks_numbered and len(chunk) >= 8 and bool(re.search(r"[★▲≥≤<>＞＜]", chunk))
+            if len(chunk) < 18 and not short_spec:
+                continue
             has_hint = any(k in chunk for k in _REQUIREMENT_HINT_KEYWORDS)
             if not (looks_numbered or has_hint):
                 continue
@@ -306,6 +317,10 @@ def extract_requirements_from_uploaded_fragments(
                 return reqs
             seq += 1
             rid = f"UP-R{seq:03d}"
+            chunk_warned = bool(frag.ocr_warnings) and (
+                not frag.ocr_warning_lines
+                or any(_squash(line) in _squash(chunk) for line in frag.ocr_warning_lines)
+            )
             is_tri = "▲" in chunk
             is_mand = "★" in chunk or "无效投标" in chunk or "否决" in chunk
 
@@ -334,10 +349,10 @@ def extract_requirements_from_uploaded_fragments(
                 fragment_ids=[frag.fragment_id],
                 pdf_pages=[frag.pdf_page],
                 printed_pages=[frag.printed_page],
-                source_status=SourceStatus.OCR_WARNING if frag.ocr_warnings else SourceStatus.BOUND,
+                source_status=SourceStatus.OCR_WARNING if chunk_warned else SourceStatus.BOUND,
                 source_binding_notes=(
                     list(frag.ocr_warnings)
-                    if frag.ocr_warnings
+                    if chunk_warned
                     else [f"从上传PDF第{frag.pdf_page}页区域 {frag.fragment_id} 直接绑定"]
                 ),
             )

@@ -65,6 +65,9 @@ class DocumentFragment(BaseModel):
     normalized_text: str = ""
     normalization_notes: list[str] = Field(default_factory=list)
     ocr_warnings: list[str] = Field(default_factory=list)
+    # When set, ocr_warnings concern only these lines of the region (localized suspicion);
+    # empty means the warnings apply to the whole region.
+    ocr_warning_lines: list[str] = Field(default_factory=list)
 
 
 class RequirementItem(BaseModel):

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import base64
 import json
 import os
 import re
@@ -50,6 +51,8 @@ class ModelGatewayConfig:
     llm_base_url: str = os.environ.get("MINICPM_LLM_URL", "http://127.0.0.1:18849")
     llm_model_name: str = os.environ.get("MINICPM_LLM_MODEL", "MiniCPM5-15B-A2.5B")
     ocr_base_url: str = os.environ.get("MINICPM_OCR_URL", "http://127.0.0.1:18848")
+    ocr_model_name: str = os.environ.get("MINICPM_OCR_MODEL", "minicpm-ocr")
+    ocr_timeout_sec: float = float(os.environ.get("MINICPM_OCR_TIMEOUT_SEC", "180"))
     timeout_sec: float = float(os.environ.get("MINICPM_TIMEOUT_SEC", "45"))
     max_retries: int = 2
 
@@ -155,6 +158,52 @@ class LocalMiniCPMGateway:
             except Exception as exc:
                 last_err = f"{type(exc).__name__}: {exc}"
         return None, f"fallback_after_error({last_err or 'empty_content'})"
+
+    def ocr_recognize(
+        self,
+        image_png: bytes,
+        prompt: str = "Text Recognition:",
+        *,
+        max_tokens: int = 2048,
+    ) -> tuple[Optional[str], str]:
+        """Recognize one cropped region with the local MiniCPM-OCR 1.0 llama.cpp service.
+
+        Request shape and decoding follow the official MiniCPM-OCR guide (image before the region
+        prompt, greedy decoding, thinking off). Returns (text_or_None, finish_reason_or_error).
+        """
+        payload: dict[str, Any] = {
+            "model": self.config.ocr_model_name,
+            "messages": [
+                {
+                    "role": "user",
+                    "content": [
+                        {
+                            "type": "image_url",
+                            "image_url": {"url": "data:image/png;base64," + base64.b64encode(image_png).decode("ascii")},
+                        },
+                        {"type": "text", "text": prompt},
+                    ],
+                }
+            ],
+            "temperature": 0.0,
+            "top_p": 0.001,
+            "top_k": 1,
+            "max_tokens": max_tokens,
+            "chat_template_kwargs": {"enable_thinking": False},
+        }
+        req = urllib.request.Request(
+            f"{self.config.ocr_base_url.rstrip('/')}/v1/chat/completions",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=self.config.ocr_timeout_sec) as resp:
+                raw = json.loads(resp.read().decode("utf-8"))
+            choice = raw["choices"][0]
+            return (choice["message"].get("content") or "").strip(), str(choice.get("finish_reason") or "stop")
+        except Exception as exc:
+            return None, f"error({type(exc).__name__}: {exc})"
 
     def draft_grounded_response(
         self,

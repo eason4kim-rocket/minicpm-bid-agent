@@ -296,7 +296,7 @@
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
         <div>
           <h2 style="margin:0;">上传你的招标文件与企业资料（纯本地解析）</h2>
-          <div class="muted">支持电子文本型招标书 PDF（带原件红框定位）及 Word / PDF / TXT 企业资料；扫描页仅标记待 OCR，所有文件仅保存在本机。</div>
+          <div class="muted">支持电子文本型招标书 PDF（带原件红框定位）及 Word / PDF / TXT 企业资料；扫描页在本地 MiniCPM-OCR 1.0 服务在线时实时识别（离线时标记待 OCR），所有文件仅保存在本机。</div>
         </div>
       </div>
       <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px; align-items:end;">
@@ -527,8 +527,12 @@ async function loadHealthAndProjects() {
     healthData = await api('/api/health');
     const llm = healthData.models.llm;
     document.getElementById('llmDot').className = llm.online ? 'dot on' : 'dot off';
-    document.getElementById('engineText').textContent = llm.online ? llm.configured_model : 'OCR 缓存 + 规则引擎';
-    document.getElementById('modelStatusDetail').textContent = llm.online ? `已连接 ${llm.url}` : '未检测到本地 LLM（使用离线规则引擎）';
+    const ocr = healthData.models.ocr;
+    document.getElementById('engineText').textContent =
+      (llm.online ? llm.configured_model : '规则引擎') + (ocr.online ? ' · OCR 实时' : ' · OCR 缓存');
+    document.getElementById('modelStatusDetail').textContent =
+      (llm.online ? `LLM 已连接 ${llm.url}` : '未检测到本地 LLM（使用离线规则引擎）') + '；' +
+      (ocr.online ? `MiniCPM-OCR 已连接 ${ocr.url}，扫描页将实时识别` : '未检测到 MiniCPM-OCR 服务，上传扫描页仅标记待识别');
     renderBuiltinSupplements();
 
     const list = await api('/api/projects');
@@ -591,7 +595,7 @@ async function createProjectFromUpload() {
   if (!tenderInput.files.length) return showToast('请先选择一份招标文件 (.pdf)', true);
   const btn = document.getElementById('btnUploadCreate');
   btn.disabled = true;
-  btn.textContent = '正在解析标书...';
+  btn.textContent = healthData?.models?.ocr?.online ? '正在解析标书（扫描页 OCR 每页约需数十秒）...' : '正在解析标书...';
   try {
     const fd = new FormData();
     fd.append('tender_file', tenderInput.files[0]);
@@ -679,8 +683,18 @@ function renderTimeline() {
     <div class="timeline-item ${s.status === 'waiting_user' ? 'waiting' : ''}">
       <div style="font-size:13px;">${esc(s.summary)}</div>
       <div class="muted" style="margin-top:2px;">${esc(s.created_at.slice(11, 19))} · ${esc(s.model_used)}</div>
+      ${renderOcrEvents(s)}
     </div>
   `).join('');
+}
+
+const OCR_ACTION_LABEL = { reread_resolved: '放大重识别后消除', escalated: '复读仍存疑 → 人工核对', failed: '调用失败' };
+function renderOcrEvents(step) {
+  const events = step.details?.events || [];
+  if (step.action !== 'minicpm_ocr_live_recognition' || !events.length) return '';
+  return `<ul class="muted" style="margin:4px 0 0 16px; padding:0; font-size:12px;">${events.slice(0, 8).map(e =>
+    `<li>${esc(e.fragment_id.split(':').slice(1).join(':'))}：${esc((e.issues || []).join('；'))} — ${esc(OCR_ACTION_LABEL[e.action] || e.action)}</li>`
+  ).join('')}</ul>`;
 }
 
 function renderTopBar() {

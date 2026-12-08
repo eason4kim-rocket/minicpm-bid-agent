@@ -8,6 +8,7 @@ from typing import Optional
 from fastapi import FastAPI, File, Form, HTTPException, Response, UploadFile
 from fastapi.responses import FileResponse, HTMLResponse
 from pydantic import BaseModel
+from starlette.concurrency import run_in_threadpool
 
 from .agent import BidAgentOrchestrator
 from .exporters import DEFAULT_EXPORT_ROOT, compute_export_preflight, export_project_bundle
@@ -122,6 +123,7 @@ def create_app(
         template_id: str = Form("HN-F02"),
         page_range: str = Form(""),
         use_llm: bool = Form(False),
+        use_ocr: bool = Form(True),
     ):
         tender_bytes = await tender_file.read()
         comp_payload: list[tuple[str, bytes]] = []
@@ -129,7 +131,9 @@ def create_app(
             if cf and cf.filename:
                 comp_payload.append((cf.filename, await cf.read()))
         try:
-            state = orchestrator.create_project_from_upload(
+            # Live OCR of scanned pages can take minutes; keep it off the event loop.
+            state = await run_in_threadpool(
+                orchestrator.create_project_from_upload,
                 tender_filename=tender_file.filename or "tender.pdf",
                 tender_bytes=tender_bytes,
                 company_files=comp_payload,
@@ -140,6 +144,7 @@ def create_app(
                 template_id=template_id,
                 page_range=page_range,
                 use_llm=use_llm,
+                use_ocr=use_ocr,
             )
             return _project_response(state, orchestrator)
         except ValueError as exc:

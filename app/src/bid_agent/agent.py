@@ -15,6 +15,7 @@ from .ingestion import (
     parse_uploaded_tender_pdf,
     save_uploaded_bytes,
 )
+from .live_ocr import recognize_scanned_pages
 from .model_gateway import LocalMiniCPMGateway
 from .models import (
     AgentStage,
@@ -238,6 +239,8 @@ class BidAgentOrchestrator:
         page_range: str = "",
         max_items: int = 45,
         use_llm: bool = False,
+        use_ocr: bool = True,
+        max_ocr_pages: int = 6,
     ) -> ProjectState:
         """Create a real project from any user-uploaded tender PDF + optional company docs."""
         if not tender_filename.lower().endswith(".pdf"):
@@ -258,10 +261,44 @@ class BidAgentOrchestrator:
             source_id=source_id,
             page_range=page_range,
         )
+        ocr_report = None
+        ocr_offline_reason = ""
         if scanned_pages:
-            processing_warnings.append(
-                f"检测到 {len(scanned_pages)} 个扫描页，本轮未执行 OCR，这些页面仅作为待识别占位项。"
-            )
+            if not use_ocr:
+                ocr_offline_reason = "本次上传未启用实时 OCR"
+            elif not self.gateway.health_status()["ocr"]["online"]:
+                ocr_offline_reason = f"未检测到本地 MiniCPM-OCR 服务（{self.gateway.config.ocr_base_url}）"
+            else:
+                ocr_frags, ocr_report = recognize_scanned_pages(
+                    pdf_path,
+                    scanned_pages,
+                    doc_id=tender_doc.doc_id,
+                    source_id=source_id,
+                    gateway=self.gateway,
+                    max_pages=max_ocr_pages,
+                )
+                done = set(ocr_report.pages)
+                merged = {k: v for k, v in fragments.items() if v.pdf_page not in done}
+                merged.update(ocr_frags)
+                fragments = dict(sorted(merged.items(), key=lambda kv: (kv[1].pdf_page, kv[1].region_id)))
+                if ocr_report.skipped_pages:
+                    processing_warnings.append(
+                        f"实时 OCR 本轮最多识别 {max_ocr_pages} 个扫描页，第 {ocr_report.skipped_pages} 页未识别，仍为待识别占位项。"
+                    )
+            pending = [p for p in scanned_pages if not ocr_report or p not in ocr_report.pages]
+            if ocr_offline_reason:
+                processing_warnings.append(
+                    f"检测到 {len(scanned_pages)} 个扫描页，{ocr_offline_reason}，这些页面仅作为待识别占位项。"
+                )
+            if pending:
+                tender_doc.summary += f"；{len(pending)} 页扫描页未识别"
+            if ocr_report and ocr_report.pages:
+                tender_doc.summary = tender_doc.summary.replace(
+                    f"，其中 {len(scanned_pages)} 页为扫描页待 OCR", f"，其中 {len(scanned_pages)} 页为扫描页"
+                )
+                tender_doc.summary += (
+                    f"；{len(ocr_report.pages)} 页扫描页已由 MiniCPM-OCR 1.0 实时识别为 {ocr_report.regions} 个区域"
+                )
         reqs = extract_requirements_from_uploaded_fragments(
             fragments,
             source_id=source_id,
@@ -333,7 +370,7 @@ class BidAgentOrchestrator:
             tender_doc.summary,
             model_used=(
                 "PyMuPDF(bbox); scanned pages pending OCR (not run)"
-                if scanned_pages
+                if scanned_pages and not (ocr_report and ocr_report.pages)
                 else "PyMuPDF(bbox)"
             ),
             details={
@@ -342,6 +379,22 @@ class BidAgentOrchestrator:
                 "scanned_pages": scanned_pages,
             },
         )
+        if ocr_report is not None:
+            self._add_step(
+                state,
+                AgentStage.INGEST_TENDER,
+                "minicpm_ocr_live_recognition",
+                (
+                    f"MiniCPM-OCR 1.0 实时识别 {len(ocr_report.pages)} 个扫描页、{ocr_report.regions} 个区域"
+                    f"（{ocr_report.seconds:.0f}s）。识别结果自检发现 {ocr_report.reread} 处可疑，已放大重识别："
+                    f"{ocr_report.resolved} 处复读后消除，{ocr_report.escalated} 处仍存疑并转人工核对原件"
+                    + (f"，{ocr_report.failed} 处调用失败" if ocr_report.failed else "")
+                    + "。"
+                ),
+                status="completed" if not (ocr_report.escalated or ocr_report.failed) else "waiting_user",
+                model_used=f"{self.gateway.config.ocr_model_name} (MiniCPM-OCR-1.0, live llama.cpp)",
+                details=ocr_report.as_details(),
+            )
 
         self._add_step(
             state,
