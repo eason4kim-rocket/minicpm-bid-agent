@@ -1,0 +1,86 @@
+{
+ "upheld（采购结果/投诉维持）": {
+  "total": 68,
+  "in_scope": 51,
+  "out_of_scope": 16,
+  "unclear": 1,
+  "auto_block": 10,
+  "forced_review": 38,
+  "no_rule": 3,
+  "auto_block_rate": 0.196,
+  "auto_or_review_rate": 0.941
+ },
+ "penalty_case（行政处罚）": {
+  "total": 20,
+  "in_scope": 2,
+  "out_of_scope": 18,
+  "unclear": 0,
+  "auto_block": 0,
+  "forced_review": 2,
+  "no_rule": 0,
+  "auto_block_rate": 0.0,
+  "auto_or_review_rate": 1.0
+ },
+ "overturned/disputed": {
+  "total": 4,
+  "in_scope": 1,
+  "out_of_scope": 3,
+  "unclear": 0,
+  "auto_block": 0,
+  "forced_review": 1,
+  "no_rule": 0,
+  "auto_block_rate": 0.0,
+  "auto_or_review_rate": 1.0
+ },
+ "全部": {
+  "total": 92,
+  "in_scope": 54,
+  "out_of_scope": 37,
+  "unclear": 1,
+  "auto_block": 10,
+  "forced_review": 41,
+  "no_rule": 3,
+  "auto_block_rate": 0.185,
+  "auto_or_review_rate": 0.944
+ },
+ "upheld_by_category": {
+  "DECLARATION": {
+   "NN": 4,
+   "YA": 4,
+   "YR": 3
+  },
+  "MISSING_PROOF": {
+   "YR": 13,
+   "YN": 1
+  },
+  "MODEL_MISMATCH": {
+   "YN": 1
+  },
+  "OTHER": {
+   "YR": 3,
+   "?N": 1,
+   "NN": 2
+  },
+  "PARAM_INCONSISTENT": {
+   "NN": 1,
+   "YN": 1
+  },
+  "PARAM_NOT_MET": {
+   "YR": 8
+  },
+  "PRICE": {
+   "NN": 3
+  },
+  "QUALIFICATION": {
+   "NN": 3
+  },
+  "SIGN_SEAL_FORMAT": {
+   "NN": 2
+  },
+  "STAR_NOT_MET": {
+   "YA": 6,
+   "YR": 11,
+   "NN": 1
+  }
+ }
+}

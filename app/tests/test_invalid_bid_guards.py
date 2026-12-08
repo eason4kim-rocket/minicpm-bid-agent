@@ -82,3 +82,17 @@ def test_negative_deviation_on_ordinary_clause_does_not_block(tmp_path: Path):
     pf = compute_export_preflight(state)
     assert pf["mandatory_negative"] == []
     assert pf["can_export_confirmed"] is True
+
+
+def test_unanswered_star_clause_cannot_be_confirmed_or_exported(tmp_path: Path):
+    # IB-015 / IB-047 / IB-050 / IB-073 / IB-081 / IB-091: a ★ clause left unanswered (偏离情况未应答).
+    orch, state = _upload(tmp_path, ["1、★供应商须提供7×24小时驻场运维服务。"])
+    (row,) = state.rows
+    assert row.is_mandatory and not row.user_response
+    assert row.deviation == "待补充"  # never auto-filled as 无偏差 without company evidence
+    with pytest.raises(ValueError):
+        orch.confirm_row(state.project_id, row.row_id, actor="复核员", review_note="x")
+    pf = compute_export_preflight(state)
+    assert pf["can_export_confirmed"] is False
+    with pytest.raises(ValueError):
+        export_project_bundle(state, mode="confirmed", export_root=tmp_path / "exp")
