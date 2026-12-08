@@ -451,7 +451,8 @@ def test_docx_export_is_a4_with_consistent_column_widths(tmp_path: Path):
     from docx.shared import Cm, Emu
 
     orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "a4.sqlite3"))
-    for scope, landscape in [("hn_core_demo", False), ("sx_regression", True)]:
+    # HN-F02 has a two-row merged header; SX-F01 a single header row.
+    for scope, landscape, header_rows in [("hn_core_demo", False, 2), ("sx_regression", True, 1)]:
         state = orch.create_project(scope_mode=scope)
         rec, out_dir = export_project_bundle(state, mode="draft", export_root=tmp_path / "exports")
         doc = Document(out_dir / rec.docx_name)
@@ -472,6 +473,12 @@ def test_docx_export_is_a4_with_consistent_column_widths(tmp_path: Path):
                 assert tc.width.twips == pytest.approx(sum(grid[col : col + span]), abs=2)
                 col += span
             assert col == len(grid)
+
+        # Long tables paginate cleanly: header rows repeat on every page and no row splits across pages.
+        trs = tbl.tr_lst
+        is_header = [tr.trPr is not None and tr.trPr.find(qn("w:tblHeader")) is not None for tr in trs]
+        assert is_header == [True] * header_rows + [False] * (len(trs) - header_rows)
+        assert all(tr.trPr is not None and tr.trPr.find(qn("w:cantSplit")) is not None for tr in trs)
 
 
 def test_p0_extraction_limits_and_fact_ids_are_explicit(tmp_path: Path):
