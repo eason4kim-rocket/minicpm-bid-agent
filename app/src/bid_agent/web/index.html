@@ -806,7 +806,7 @@ function renderTable() {
       </td>
       <td>
         <span class="pill pill-${esc(r.status)}">${STATUS_ZH[r.status] || r.status}</span>
-        ${isOcrDoubt(r) ? '<div><span class="pill pill-ocr" title="OCR 复读仍存疑，需对照原件核对">OCR 存疑</span></div>' : ''}
+        ${isOcrDoubt(r) ? '<div><span class="pill pill-ocr" title="OCR 识别结果存疑，需对照原件核对">OCR 存疑</span></div>' : ''}
       </td>
     </tr>
   `).join('');
@@ -832,9 +832,16 @@ function renderDetailDrawer() {
   const isSX = currentData.project.template_id === 'SX-F01';
   const devOptions = isSX ? ['待补充', '响应', '正偏离', '负偏离'] : ['待补充', '无偏差', '正偏差', '负偏差'];
 
+  const lineBoxed = (req.ocr_highlight_bbox || []).length === 4;
   const renderIssue = i => {
     const d = i.category === 'ocr_warning' ? parseOcrDoubt(i.message) : null;
     if (!d) return null;
+    // Only a localized l/1 doubt justifies the "model can't tell l from 1" verdict and a line box.
+    const charDoubt = /字母|小写 l|l\/I/.test(d.problem);
+    const where = lineBoxed ? '下方原件红框中的存疑行' : '下方原件红框区域';
+    const verdict = charDoubt
+      ? `放大复读仍出现同样的可疑字符，模型无法可靠区分 l/1；请对照${where}确认真实指标，填写复核备注后再确认该行。`
+      : `放大复读后问题仍在，识别结果不可直接采信；请对照${where}核对原文，填写复核备注后再确认该行。`;
     return `
         <div class="notice notice-danger">
           <div style="font-weight:600; margin-bottom:6px;">OCR 存疑：Agent 两次识别均未消除，已转人工核对</div>
@@ -842,7 +849,7 @@ function renderDetailDrawer() {
             <div><span class="k">问题</span>${esc(d.problem)}</div>
             <div><span class="k">首读</span>…${markSuspect(d.first)}…</div>
             <div><span class="k">复读</span>${markSuspect(d.reread)}<span class="muted">（${esc(d.method)}）</span></div>
-            <div><span class="k">结论</span>放大复读结果与首读一致，模型无法区分 l/1；请对照下方原件红框处确认真实指标后再确认该行。</div>
+            <div><span class="k">结论</span>${verdict}</div>
           </div>
         </div>`;
   };
@@ -855,7 +862,7 @@ function renderDetailDrawer() {
       `).join('')
     : '<div class="notice notice-ok">核验通过：已有对应企业依据，未检测到冲突或照抄风险。</div>';
 
-  const hasLineBox = (req.ocr_highlight_bbox || []).length === 4;
+  const hasLineBox = lineBoxed;
   const cropUrl = frag
     ? `/api/projects/${esc(currentData.project.project_id)}/fragments/${encodeURIComponent(frag.fragment_id)}/crop.png${hasLineBox ? `?req_id=${encodeURIComponent(row.req_id)}` : ''}`
     : '';

@@ -245,3 +245,33 @@ def test_otsl_table_becomes_one_clause_per_requirement():
     frag.ocr_warning_lines = []
     reqs = list(extract_requirements_from_uploaded_fragments({frag.fragment_id: frag}, source_id="s").values())
     assert all(r.source_status == SourceStatus.OCR_WARNING for r in reqs)
+
+
+def test_crop_endpoint_frames_doubtful_line_only_for_its_own_fragment(tmp_path: Path):
+    from fastapi.testclient import TestClient
+
+    from bid_agent.server import create_app
+
+    pdf = _scanned_pdf(tmp_path / "scan.pdf", CLAUSES)
+    bad = "1、★投影机亮度不低于3600流明，光效≥121m/w，提供检测报告。"
+    gw = ScriptedOcr([(bad, bad), (CLAUSES[1], None), (CLAUSES[2], None), ("第 1页 共 1页", None)])
+    orch = _orchestrator_with_ocr(tmp_path, gw, online=True)
+    state = orch.create_project_from_upload(tender_filename="scan.pdf", tender_bytes=pdf.read_bytes())
+    reqs = list(state.requirements.values())
+    doubt, clean = reqs[0], reqs[1]
+    assert doubt.ocr_highlight_bbox and doubt.fragment_ids[0] != clean.fragment_ids[0]
+
+    client = TestClient(create_app(store=orch.store, upload_root=tmp_path / "uploads"))
+    base = f"/api/projects/{state.project_id}/fragments"
+
+    def crop(frag_id: str, req_id: Optional[str] = None) -> bytes:
+        r = client.get(f"{base}/{frag_id}/crop.png", params={"req_id": req_id} if req_id else None)
+        assert r.status_code == 200 and r.headers["content-type"] == "image/png"
+        return r.content
+
+    plain = crop(doubt.fragment_ids[0])
+    assert crop(doubt.fragment_ids[0], doubt.req_id) != plain
+    # Unknown requirement or one bound to another fragment: plain region crop, no foreign line box.
+    assert crop(doubt.fragment_ids[0], "UP-R999") == plain
+    other = clean.fragment_ids[0]
+    assert crop(other, doubt.req_id) == crop(other)

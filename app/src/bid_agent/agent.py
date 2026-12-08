@@ -533,9 +533,8 @@ class BidAgentOrchestrator:
         elif not blocking_rows:
             headline = f"无高风险缺口与冲突！剩余 {len(supported_unconfirmed)} 行已有证据支撑，人工逐行确认后即可导出确认版。"
         else:
-            ocr_doubt = sum(
-                1 for r in state.rows if not r.confirmed_at and any(i.category == "ocr_warning" for i in r.issues)
-            )
+            # Same definition as the workbench chip: any row still carrying an OCR-doubt issue.
+            ocr_doubt = sum(1 for r in state.rows if any(i.category == "ocr_warning" for i in r.issues))
             ocr_hint = f"（其中 {ocr_doubt} 项 OCR 存疑，需对照原件核对）" if ocr_doubt else ""
             headline = (
                 f"Agent 缺口分诊：发现 {len(missing_rows)} 项缺材料、{len(mismatch_rows)} 项不符、"
