@@ -14,6 +14,7 @@ import fitz  # PyMuPDF
 from docx import Document as DocxDocument
 
 from .model_gateway import LocalMiniCPMGateway
+from .proofs import required_proofs
 from .models import (
     CompanyFact,
     DocumentFragment,
@@ -600,6 +601,7 @@ def extract_requirements_from_uploaded_fragments(
                 is_mandatory=is_mand,
                 raw_text=chunk,
                 numeric_spec=numeric_spec,
+                required_materials=required_proofs(chunk),
                 fragment_ids=[frag.fragment_id, *(f.fragment_id for f in conts)],
                 pdf_pages=[frag.pdf_page],
                 printed_pages=[frag.printed_page],

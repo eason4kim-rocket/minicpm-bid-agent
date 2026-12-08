@@ -8,6 +8,7 @@ import re
 from difflib import SequenceMatcher
 from typing import Optional
 
+from .proofs import PROOF_LABELS_ZH, fact_text, mentions_model, model_tokens, provides
 from .models import (
     CheckIssue,
     CompanyFact,
@@ -135,6 +136,10 @@ def _model_tokens(text: str) -> set[str]:
     return {t.rstrip(".") for t in _MODEL_TOKEN_RE.findall(text or "")}
 
 
+def _norm_model(s: str) -> str:
+    return re.sub(r"\s+", "", s or "").casefold()
+
+
 def _fact_text(f: CompanyFact) -> str:
     return " ".join(
         str(x or "")
@@ -200,7 +205,7 @@ def evaluate_row(
         has_missing_material = True
         missing_hint = ""
         if req.required_materials:
-            labels = [MATERIAL_LABELS_ZH.get(m, m) for m in req.required_materials]
+            labels = [MATERIAL_LABELS_ZH.get(m) or PROOF_LABELS_ZH.get(m, m) for m in req.required_materials]
             missing_hint = f"（需提供：{'、'.join(labels)}）"
         issues.append(
             CheckIssue(
@@ -287,6 +292,64 @@ def evaluate_row(
                     suggested_action=f"补传所投型号 {state.product_model} 对应的真实参数与检测证明",
                 )
             )
+
+        # 2c'. Uploaded tenders: the proof documents the clause asks for, and the model printed on them.
+        if req.origin == "uploaded_pdf":
+            proof_kinds = [m for m in req.required_materials if m in PROOF_LABELS_ZH]
+            absent = [k for k in proof_kinds if not any(provides(f, k) for f in matched_facts)]
+            if absent:
+                has_missing_material = True
+                absent_zh = "、".join(PROOF_LABELS_ZH[k] for k in absent)
+                issues.append(
+                    CheckIssue(
+                        code="MISSING_PROOF_DOC",
+                        severity="high",
+                        category="missing_material",
+                        message=f"条款要求提供【{absent_zh}】，已匹配的企业资料中未见该证明，不得按“无偏差”确认。",
+                        suggested_action=f"补传{absent_zh}（注明名称、编号、页码）后触发局部重核，或如实申报负偏离",
+                    )
+                )
+            bid_model = (state.product_model or "").strip()
+            if bid_model:
+                for f in matched_facts:
+                    text = fact_text(f)
+                    others = model_tokens(text, ignore=req.raw_text)
+                    if f.product_model and _norm_model(f.product_model) != _norm_model(bid_model):
+                        others |= model_tokens(f.product_model, ignore=req.raw_text)
+                    if others and not mentions_model(text, bid_model):
+                        has_mismatch = True
+                        issues.append(
+                            CheckIssue(
+                                code="PRODUCT_MODEL_MISMATCH",
+                                severity="high",
+                                category="mismatch",
+                                message=(
+                                    f"证明材料型号不一致：《{f.doc_name}》载明型号【{'、'.join(sorted(others))}】，"
+                                    f"与本项目所投型号【{bid_model}】不符（已提供材料但型号对不上，非未上传）。"
+                                ),
+                                suggested_action=f"补传所投型号 {bid_model} 对应的证明材料，或更正所投型号",
+                            )
+                        )
+                        break
+            # A product proof (检测报告, 彩页/证明材料) must name a model when the bid is for a modelled product;
+            # certificates and letters are often about the company or staff, so they are not checked.
+            product_proofs = [k for k in ("test_report", "proof") if k in proof_kinds and k not in absent]
+            if bid_model and product_proofs:
+                reports = [f for f in matched_facts if any(provides(f, k) for k in product_proofs)]
+                if not any(
+                    mentions_model(fact_text(f), bid_model) or model_tokens(fact_text(f), ignore=req.raw_text)
+                    for f in reports
+                ):
+                    has_missing_material = True
+                    issues.append(
+                        CheckIssue(
+                            code="PROOF_WITHOUT_MODEL",
+                            severity="high",
+                            category="missing_material",
+                            message="检测报告/证明材料未载明产品型号，无法证明所投产品满足该条款（评审会按证明材料无效处理）。",
+                            suggested_action=f"补传载明所投型号 {bid_model} 的证明材料，或在资料中注明其对应的产品型号",
+                        )
+                    )
 
         # 2d. Numeric / unit / warranty tier rule checks
         if req.numeric_spec:

@@ -4,14 +4,14 @@
   "in_scope": 51,
   "out_of_scope": 16,
   "unclear": 1,
-  "auto_block": 10,
-  "forced_review": 38,
-  "forced_review_marked": 17,
-  "forced_review_unmarked": 21,
-  "no_rule": 3,
-  "auto_block_rate": 0.196,
-  "auto_or_review_rate": 0.941,
-  "auto_or_row_by_row_rate": 0.529
+  "auto_block": 23,
+  "forced_review": 27,
+  "forced_review_marked": 13,
+  "forced_review_unmarked": 14,
+  "no_rule": 1,
+  "auto_block_rate": 0.451,
+  "auto_or_review_rate": 0.98,
+  "auto_or_row_by_row_rate": 0.706
  },
  "penalty_case（行政处罚）": {
   "total": 20,
@@ -32,12 +32,12 @@
   "in_scope": 1,
   "out_of_scope": 3,
   "unclear": 0,
-  "auto_block": 0,
-  "forced_review": 1,
-  "forced_review_marked": 1,
+  "auto_block": 1,
+  "forced_review": 0,
+  "forced_review_marked": 0,
   "forced_review_unmarked": 0,
   "no_rule": 0,
-  "auto_block_rate": 0.0,
+  "auto_block_rate": 1.0,
   "auto_or_review_rate": 1.0,
   "auto_or_row_by_row_rate": 1.0
  },
@@ -46,14 +46,14 @@
   "in_scope": 54,
   "out_of_scope": 37,
   "unclear": 1,
-  "auto_block": 10,
-  "forced_review": 41,
-  "forced_review_marked": 18,
-  "forced_review_unmarked": 23,
-  "no_rule": 3,
-  "auto_block_rate": 0.185,
-  "auto_or_review_rate": 0.944,
-  "auto_or_row_by_row_rate": 0.519
+  "auto_block": 24,
+  "forced_review": 29,
+  "forced_review_marked": 13,
+  "forced_review_unmarked": 16,
+  "no_rule": 1,
+  "auto_block_rate": 0.444,
+  "auto_or_review_rate": 0.981,
+  "auto_or_row_by_row_rate": 0.685
  },
  "upheld_by_category": {
   "DECLARATION": {
@@ -62,8 +62,8 @@
    "YR": 3
   },
   "MISSING_PROOF": {
-   "YR": 13,
-   "YN": 1
+   "YA": 12,
+   "YR": 2
   },
   "MODEL_MISMATCH": {
    "YN": 1
@@ -75,7 +75,7 @@
   },
   "PARAM_INCONSISTENT": {
    "NN": 1,
-   "YN": 1
+   "YA": 1
   },
   "PARAM_NOT_MET": {
    "YR": 8
