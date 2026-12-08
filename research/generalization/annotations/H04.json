@@ -1,0 +1,64 @@
+{
+ "pdf": "pdfs/heldout/H04.pdf",
+ "tech_pages": "7-14",
+ "textless_pages": [],
+ "printed_offset": 0,
+ "heldout": true,
+ "method": "held-out: annotated from text layer + table cells + symbol-font/image scan BEFORE the tool was run on it; rules were not tuned on this file",
+ "clauses": [
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "6.设备支持2路温度监测（大",
+   "line": "▲6.设备支持2路温度监测（大",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "8.设备具有直流灌注模式（多",
+   "line": "▲8.设备具有直流灌注模式（多",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 9,
+   "mark": "triangle",
+   "snippet": "12.配套儿童体外膜肺耗材套",
+   "line": "▲12.配套儿童体外膜肺耗材套",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": "于1套为优于）。"
+  },
+  {
+   "page": 10,
+   "mark": "triangle",
+   "snippet": "3.主机重量12Kg（主机重",
+   "line": "▲3.主机重量12Kg（主机重量",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 10,
+   "mark": "triangle",
+   "snippet": "5.泵头预充量17ml（泵头",
+   "line": "▲5.泵头预充量17ml（泵头预",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 11,
+   "mark": "triangle",
+   "snippet": "17.配套成人体外膜肺耗材套",
+   "line": "▲17.配套成人体外膜肺耗材套",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": "于2套为优于）。"
+  }
+ ]
+}

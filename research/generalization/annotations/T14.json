@@ -1,0 +1,9 @@
+{
+ "pdf": "pdfs/T14.pdf",
+ "tech_pages": "15-19",
+ "textless_pages": [],
+ "method": "text_layer_draft + manual review of every marked line + rendered-page spot checks",
+ "clauses": [],
+ "printed_offset": 2,
+ "exclusion_rule": ""
+}

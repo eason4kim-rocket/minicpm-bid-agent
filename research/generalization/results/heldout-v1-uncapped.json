@@ -1,0 +1,776 @@
+[
+ {
+  "id": "H01",
+  "sha256_ok": true,
+  "pages_in_scope": 24,
+  "seconds": 0.1,
+  "seconds_per_page": 0.0,
+  "requirements": 354,
+  "cap_hit": false,
+  "ocr_doubt_reqs": 0,
+  "ocr_doubt_rate": 0.0,
+  "doc_summary": "用户上传招标文件（共 109 页，本次解析 24 页，切分 461 个定位区域）",
+  "scanned_pages": 0,
+  "scanned_pages_left_unread": 0,
+  "gt_star": 0,
+  "gt_triangle": 38,
+  "recall_star": null,
+  "recall_triangle": 1.0,
+  "recall_any_mark": 1.0,
+  "found_text_any_page": 1.0,
+  "page_binding_ok": 1.0,
+  "printed_page_ok": 1.0,
+  "extra_star_reqs": 0,
+  "extra_triangle_reqs": 1,
+  "mandatory_by_keyword_only": 1,
+  "misses": [],
+  "title": "许昌电气职业学院智慧管理综合实训室项目 招标文件",
+  "region": "河南省许昌市",
+  "category": "IT/教学实训设备（计算机、服务器、理实一体化系统/软件）",
+  "scanned": "否"
+ },
+ {
+  "id": "H02",
+  "sha256_ok": true,
+  "pages_in_scope": 34,
+  "seconds": 0.1,
+  "seconds_per_page": 0.0,
+  "requirements": 333,
+  "cap_hit": false,
+  "ocr_doubt_reqs": 0,
+  "ocr_doubt_rate": 0.0,
+  "doc_summary": "用户上传招标文件（共 101 页，本次解析 34 页，切分 1146 个定位区域）",
+  "scanned_pages": 0,
+  "scanned_pages_left_unread": 0,
+  "gt_star": 13,
+  "gt_triangle": 71,
+  "recall_star": 0.154,
+  "recall_triangle": 0.324,
+  "recall_any_mark": 0.298,
+  "found_text_any_page": 0.56,
+  "page_binding_ok": 0.979,
+  "printed_page_ok": 1.0,
+  "extra_star_reqs": 1,
+  "extra_triangle_reqs": 0,
+  "mandatory_by_keyword_only": 0,
+  "misses": [
+   {
+    "page": 21,
+    "mark": "triangle",
+    "snippet": "自动化：将即可用试剂条插",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 21,
+    "mark": "triangle",
+    "snippet": "测试容量：模块化设计，灵",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 21,
+    "mark": "triangle",
+    "snippet": "吸样系统：仪器自动进行免",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 21,
+    "mark": "triangle",
+    "snippet": "可储存预先设定标准曲线，",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 22,
+    "mark": "triangle",
+    "snippet": "试剂条：采用封闭、独立的",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 22,
+    "mark": "triangle",
+    "snippet": "多种测试条类别可供选择，",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 22,
+    "mark": "star",
+    "snippet": "培养箱容积：≥380L，",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 23,
+    "mark": "triangle",
+    "snippet": "加湿方式：设备需原厂标配",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 23,
+    "mark": "triangle",
+    "snippet": "支持程序控制编程设置，可",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R022"
+    ]
+   },
+   {
+    "page": 23,
+    "mark": "triangle",
+    "snippet": "数据存储：设备内置存储功",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R023"
+    ]
+   },
+   {
+    "page": 24,
+    "mark": "triangle",
+    "snippet": "具备至少三档调焦模式（具",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R030"
+    ]
+   },
+   {
+    "page": 24,
+    "mark": "triangle",
+    "snippet": "载物台：低位置同轴驱动旋",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 24,
+    "mark": "triangle",
+    "snippet": "万能聚光镜：带有孔径光阑",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 24,
+    "mark": "triangle",
+    "snippet": "DIC专用物镜，标配不少",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R035"
+    ]
+   },
+   {
+    "page": 25,
+    "mark": "star",
+    "snippet": "配置高灵敏度CCD，成像",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 26,
+    "mark": "triangle",
+    "snippet": "采用30度偏光专用三目镜",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 27,
+    "mark": "triangle",
+    "snippet": "冷凝管：三层冷凝管，全部",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 28,
+    "mark": "triangle",
+    "snippet": "加热锅安全设置：安全温度",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 28,
+    "mark": "triangle",
+    "snippet": "真空度：最低真空度≤10",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R067"
+    ]
+   },
+   {
+    "page": 28,
+    "mark": "triangle",
+    "snippet": "操作模式：不少于四种操作",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R074"
+    ]
+   },
+   {
+    "page": 29,
+    "mark": "star",
+    "snippet": "输液泵采用高精度双柱塞串",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 30,
+    "mark": "triangle",
+    "snippet": "不锈钢净化柱净化能力：同",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 30,
+    "mark": "triangle",
+    "snippet": "配备自动进样器和收集器，",
+    "found_anywhere": true,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 30,
+    "mark": "triangle",
+    "snippet": "收集器具有扩展功能，可以",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R089"
+    ]
+   },
+   {
+    "page": 30,
+    "mark": "triangle",
+    "snippet": "工作站可对泵、进样器及组",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 31,
+    "mark": "triangle",
+    "snippet": "柜体主体为镀锌板加环氧聚",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 31,
+    "mark": "triangle",
+    "snippet": "涵盖：库位、物品名称、C",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 32,
+    "mark": "triangle",
+    "snippet": "主机系统配置：≥15寸电",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 32,
+    "mark": "star",
+    "snippet": "外部尺寸（长×宽×高mm",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 32,
+    "mark": "triangle",
+    "snippet": "产品完全符合行业标准JG",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 33,
+    "mark": "triangle",
+    "snippet": "配备智能化操作系统，可对",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 34,
+    "mark": "triangle",
+    "snippet": "最大容量：≥4×400m",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 34,
+    "mark": "triangle",
+    "snippet": "设备转头更换简便，具备转",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R129"
+    ]
+   },
+   {
+    "page": 34,
+    "mark": "triangle",
+    "snippet": "生物安全性保证：配备转头",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R131"
+    ]
+   },
+   {
+    "page": 35,
+    "mark": "star",
+    "snippet": "测试波长范围：优于190",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R138"
+    ]
+   },
+   {
+    "page": 37,
+    "mark": "star",
+    "snippet": "空调设备采用机械压缩制冷",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 38,
+    "mark": "star",
+    "snippet": "投标时需提供整套的技术方",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R166"
+    ]
+   },
+   {
+    "page": 38,
+    "mark": "triangle",
+    "snippet": "有机物和微粒截留率＞99",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R171"
+    ]
+   },
+   {
+    "page": 38,
+    "mark": "triangle",
+    "snippet": "主机RO系统具有温度压力",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 39,
+    "mark": "triangle",
+    "snippet": "联动三级水需具有：1）纯",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 39,
+    "mark": "star",
+    "snippet": "电阻率：≥18.0MΩ·",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R178"
+    ]
+   },
+   {
+    "page": 39,
+    "mark": "triangle",
+    "snippet": "RNase（核糖核酸酶）",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 39,
+    "mark": "triangle",
+    "snippet": "TOC检测采用在线氧化精",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 41,
+    "mark": "triangle",
+    "snippet": "①样品采用独立光学组件定",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 41,
+    "mark": "triangle",
+    "snippet": "利用不可见光光学液位传感",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R195"
+    ]
+   },
+   {
+    "page": 41,
+    "mark": "triangle",
+    "snippet": "浓缩杯采用独立密封设计，",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 42,
+    "mark": "triangle",
+    "snippet": "冷凝回收模块：冷凝回收模",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R199"
+    ]
+   },
+   {
+    "page": 43,
+    "mark": "triangle",
+    "snippet": "转刀和环筛插拔式设计、配",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R205"
+    ]
+   },
+   {
+    "page": 43,
+    "mark": "star",
+    "snippet": "配备自动进样器和自动收集",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R213"
+    ]
+   },
+   {
+    "page": 44,
+    "mark": "triangle",
+    "snippet": "1.配备重力顶盖用于压缩",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R215"
+    ]
+   },
+   {
+    "page": 45,
+    "mark": "star",
+    "snippet": "四联并联式旋转蒸发仪，配",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R221"
+    ]
+   },
+   {
+    "page": 45,
+    "mark": "triangle",
+    "snippet": "制冷速度：室温25℃时，",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 45,
+    "mark": "triangle",
+    "snippet": "冷凝方式：采用直接冷凝方",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 46,
+    "mark": "triangle",
+    "snippet": "标准反射孔径：5个，最小",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R241"
+    ]
+   },
+   {
+    "page": 48,
+    "mark": "triangle",
+    "snippet": "手动气体控制系统",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 48,
+    "mark": "triangle",
+    "snippet": "测试门电动控制，按压按钮",
+    "found_anywhere": true,
+    "found_on_page": true,
+    "flag_ok": false,
+    "printed_ok": true,
+    "req_ids": [
+     "UP-R268"
+    ]
+   },
+   {
+    "page": 49,
+    "mark": "star",
+    "snippet": "产品为内置制冷系统的全自",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 50,
+    "mark": "triangle",
+    "snippet": "提取时，设备可控制循环次",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 50,
+    "mark": "triangle",
+    "snippet": "适用于各种有机溶剂，包括",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   }
+  ],
+  "title": "绍兴海关综合技术服务中心2025年实验室仪器设备更新项目 招标文件",
+  "region": "浙江省绍兴市",
+  "category": "实验室仪器/检测设备（货物）",
+  "scanned": "否"
+ },
+ {
+  "id": "H03",
+  "sha256_ok": true,
+  "pages_in_scope": 21,
+  "seconds": 0.1,
+  "seconds_per_page": 0.0,
+  "requirements": 321,
+  "cap_hit": false,
+  "ocr_doubt_reqs": 0,
+  "ocr_doubt_rate": 0.0,
+  "doc_summary": "用户上传招标文件（共 84 页，本次解析 21 页，切分 744 个定位区域）",
+  "scanned_pages": 0,
+  "scanned_pages_left_unread": 0,
+  "gt_star": 1,
+  "gt_triangle": 6,
+  "recall_star": 1.0,
+  "recall_triangle": 0.667,
+  "recall_any_mark": 0.714,
+  "found_text_any_page": 0.714,
+  "page_binding_ok": 1.0,
+  "printed_page_ok": 1.0,
+  "extra_star_reqs": 1,
+  "extra_triangle_reqs": 0,
+  "mandatory_by_keyword_only": 0,
+  "misses": [
+   {
+    "page": 48,
+    "mark": "triangle",
+    "snippet": "最长飞行时间：≥49分钟",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   },
+   {
+    "page": 55,
+    "mark": "triangle",
+    "snippet": "最大负荷：3000kN",
+    "found_anywhere": false,
+    "found_on_page": false,
+    "flag_ok": false,
+    "printed_ok": null,
+    "req_ids": []
+   }
+  ],
+  "title": "湖南城市学院智能建造实验室建设项目 竞争性磋商文件",
+  "region": "湖南省益阳市",
+  "category": "工程类相邻货物/实验室建设（智能建造实验室设备）",
+  "scanned": "否"
+ },
+ {
+  "id": "H04",
+  "sha256_ok": true,
+  "pages_in_scope": 8,
+  "seconds": 0.0,
+  "seconds_per_page": 0.0,
+  "requirements": 72,
+  "cap_hit": false,
+  "ocr_doubt_reqs": 0,
+  "ocr_doubt_rate": 0.0,
+  "doc_summary": "用户上传招标文件（共 95 页，本次解析 8 页，切分 138 个定位区域）",
+  "scanned_pages": 0,
+  "scanned_pages_left_unread": 0,
+  "gt_star": 0,
+  "gt_triangle": 6,
+  "recall_star": null,
+  "recall_triangle": 1.0,
+  "recall_any_mark": 1.0,
+  "found_text_any_page": 1.0,
+  "page_binding_ok": 1.0,
+  "printed_page_ok": 1.0,
+  "extra_star_reqs": 0,
+  "extra_triangle_reqs": 0,
+  "mandatory_by_keyword_only": 1,
+  "misses": [],
+  "title": "许昌市中心医院体外膜肺ECMO项目 招标文件",
+  "region": "河南省许昌市",
+  "category": "医疗设备（含运维技术服务）",
+  "scanned": "否"
+ }
+]

@@ -1,0 +1,130 @@
+{
+ "pdf": "pdfs/T05.pdf",
+ "tech_pages": "37-41",
+ "textless_pages": [],
+ "method": "text_layer_draft + manual review of every marked line + rendered-page spot checks",
+ "clauses": [
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "（1）外形尺寸（长×宽×高）",
+   "line": "★（1）外形尺寸（长×宽×高）（mm）≤6300*2550*3000",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "（2）接近角/离去角（°）≥",
+   "line": "★（2）接近角/离去角（°）≥18/19",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "（4）额定载质量（kg）≥7",
+   "line": "★（4）额定载质量（kg）≥7200",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "（5）整备质量（kg）≥65",
+   "line": "★（5）整备质量（kg）≥6500",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "(9)拉臂结构尾端配备防倾斜",
+   "line": "★(9)拉臂结构尾端配备防倾斜的承重支架",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "（4）采用锻打可拆卸式拉臂钩",
+   "line": "★（4）采用锻打可拆卸式拉臂钩头，方便维护更换。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "（1）外形尺寸（长x宽x高）",
+   "line": "★（1）外形尺寸（长x 宽x 高）（mm）≤9000*2550*3300",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "（3）额定载质量（kg）≥5",
+   "line": "★（3）额定载质量（kg）≥5000",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "（4）接近角/离去角（°）≥",
+   "line": "★（4）接近角/离去角（°）≥15/6",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "（5）垃圾箱有效容积（m³）",
+   "line": "★（5）垃圾箱有效容积（m³）≥8",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "（6）清水箱容积（m³）≥6",
+   "line": "★（6）清水箱容积（m³）≥6",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "（7）清扫宽度（m）：≥3.",
+   "line": "★（7）清扫宽度（m）：≥3.5",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "star",
+   "snippet": "外形尺寸（长*宽*高）≤74",
+   "line": "（1）★外形尺寸（长*宽*高）≤7400×2400×2900（mm)（包含翻桶机构）；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "star",
+   "snippet": "额定载质量≥3800Kg；",
+   "line": "（4）★额定载质量≥3800Kg；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "star",
+   "snippet": "厢体容积≥10m3",
+   "line": "（2）★厢体容积≥10m3",
+   "keep": true,
+   "cell_end": null
+  }
+ ],
+ "printed_offset": null,
+ "exclusion_rule": ""
+}

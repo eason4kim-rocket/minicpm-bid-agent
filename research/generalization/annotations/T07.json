@@ -1,0 +1,50 @@
+{
+ "pdf": "pdfs/T07.pdf",
+ "tech_pages": "7-12",
+ "textless_pages": [],
+ "method": "text_layer_draft + manual review of every marked line + rendered-page spot checks",
+ "clauses": [
+  {
+   "page": 10,
+   "mark": "star",
+   "snippet": "服务期限",
+   "line": "1.★服务期限",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 10,
+   "mark": "star",
+   "snippet": "付款方式",
+   "line": "2.★付款方式",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 11,
+   "mark": "star",
+   "snippet": "4.报价要求",
+   "line": "★4.报价要求",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 11,
+   "mark": "star",
+   "snippet": "”的条款必须满足，否则作投标",
+   "line": "本《用户需求书》打“★”的条款必须满足，否则作投标无效处理；打“▲”的为重要扣分项。",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 11,
+   "mark": "triangle",
+   "snippet": "”的为重要扣分项。",
+   "line": "本《用户需求书》打“★”的条款必须满足，否则作投标无效处理；打“▲”的为重要扣分项。",
+   "keep": false,
+   "cell_end": null
+  }
+ ],
+ "printed_offset": null,
+ "exclusion_rule": "释义句不计入"
+}

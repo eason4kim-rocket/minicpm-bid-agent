@@ -1,0 +1,210 @@
+{
+ "pdf": "pdfs/T02.pdf",
+ "tech_pages": "6-29",
+ "textless_pages": [],
+ "method": "text_layer_draft + manual review of every marked line + rendered-page spot checks",
+ "clauses": [
+  {
+   "page": 6,
+   "mark": "triangle",
+   "snippet": "”的条款。本项目凡标注“▲”",
+   "line": "或者采购需求中带“▲”的条款。本项目凡标注“▲”的条款或要求不响应或不满足的，投标文件",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "1、质量保证期三年（自提交服",
+   "line": "▲1、质量保证期三年（自提交服务成果并验收合格之日起",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "2、质保期内，按国家有关产品",
+   "line": "▲2、质保期内，按国家有关产品“三包”规定执行“三包”，",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "5、处理问题响应时间：接到采",
+   "line": "▲5、处理问题响应时间：接到采购人处理问题通知后 1 小",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "6、中标人在提供服务过程中，",
+   "line": "▲6、中标人在提供服务过程中，对所接触到的所有信息负",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "8、培训要求：",
+   "line": "▲8、培训要求：",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "验收标准",
+   "line": "▲验收标准",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "star",
+   "snippet": "A02010104台式计",
+   "line": "★A02010104 台式计",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "star",
+   "snippet": "A02010105便携式",
+   "line": "★A02010105 便携式",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "star",
+   "snippet": "A02010107平板式",
+   "line": "★A02010107 平板式",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "star",
+   "snippet": "A0201060102激光",
+   "line": "★A0201060102 激光",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "star",
+   "snippet": "A0201060104针式",
+   "line": "★A0201060104 针式",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "star",
+   "snippet": "A0201060401液晶",
+   "line": "A02010604 显示设备 ★A0201060401 液晶",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "star",
+   "snippet": "A02052301制冷压",
+   "line": "★A02052301 制冷压",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "star",
+   "snippet": "A02052305空调机",
+   "line": "★A02052305 空调机",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "star",
+   "snippet": "A02052309专用制机房",
+   "line": "★A02052309 专用制 机房空调",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "star",
+   "snippet": "A020609镇管型荧光灯镇",
+   "line": "9 ★A020609 镇 管型荧光灯镇流器",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "star",
+   "snippet": "A0206180203空调",
+   "line": "★A0206180203 空调",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "star",
+   "snippet": "电热水器",
+   "line": "★电热水器",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "star",
+   "snippet": "普通照明用双端",
+   "line": "★普通照明用双端",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "star",
+   "snippet": "A020910电",
+   "line": "12 ★A020910 电",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "star",
+   "snippet": "A020911视",
+   "line": "13 ★A020911 视",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "star",
+   "snippet": "A060805便",
+   "line": "★A060805 便",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 28,
+   "mark": "star",
+   "snippet": "A060806水",
+   "line": "16 ★A060806 水",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 28,
+   "mark": "star",
+   "snippet": "”标注的为政府强制采购产品。",
+   "line": "2.以“★”标注的为政府强制采购产品。",
+   "keep": false,
+   "cell_end": null
+  }
+ ],
+ "printed_offset": 1,
+ "exclusion_rule": "品目清单★与释义句不计入"
+}

@@ -1,0 +1,148 @@
+{
+ "pdf": "pdfs/T11.pdf",
+ "tech_pages": "6-35",
+ "textless_pages": [
+  35
+ ],
+ "method": "text_layer_draft + manual review of every marked line + rendered-page spot checks",
+ "clauses": [
+  {
+   "page": 6,
+   "mark": "star",
+   "snippet": "”的(详见本章后附的节能产",
+   "line": "号)的规定，采购需求中的产品属于节能产品政府采购品目清单内标注“★”的(详见本章后附的节能产",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 6,
+   "mark": "star",
+   "snippet": "”的产品时，应优先采购具体详",
+   "line": "处理。如本项目包含的货物属于品目清单内非标注“★”的产品时，应优先采购具体详见“第四章评标",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 6,
+   "mark": "triangle",
+   "snippet": "”的条款。",
+   "line": "者采购需求中带“▲”的条款。",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 7,
+   "mark": "triangle",
+   "snippet": "2.1球管阳极热容量≥5.2",
+   "line": "▲2.1 球管阳极热容量≥5.2MHU",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 7,
+   "mark": "triangle",
+   "snippet": "2.3球管阳极散热功率≥67",
+   "line": "▲2.3 球管阳极散热功率≥6720W；球管阳极散热效率≥",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 10,
+   "mark": "triangle",
+   "snippet": "交货时间和",
+   "line": "▲交货时间和",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 10,
+   "mark": "triangle",
+   "snippet": "投标报价",
+   "line": "▲投标报价",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 10,
+   "mark": "triangle",
+   "snippet": "质量保证",
+   "line": "▲质量保证",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 11,
+   "mark": "triangle",
+   "snippet": "质保期",
+   "line": "▲质保期",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 11,
+   "mark": "triangle",
+   "snippet": "付款条件",
+   "line": "▲付款条件",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 12,
+   "mark": "triangle",
+   "snippet": "售后服务",
+   "line": "▲售后服务",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 13,
+   "mark": "triangle",
+   "snippet": "验收标准",
+   "line": "▲验收标准",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 15,
+   "mark": "triangle",
+   "snippet": "备品备件及易",
+   "line": "▲备品备件及易",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 15,
+   "mark": "triangle",
+   "snippet": "进口产品说明",
+   "line": "▲进口产品说明",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 15,
+   "mark": "triangle",
+   "snippet": "产品质量要",
+   "line": "▲产品质量要",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 15,
+   "mark": "triangle",
+   "snippet": "投标时投标文件中必须提供所投",
+   "line": "▲投标时投标文件中必须提供所投标产品属于2 类、3 类医疗器械的医疗器械注册证复印件（加盖投标",
+   "keep": true,
+   "cell_end": "人单位电子签章）"
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "”的条款。",
+   "line": "或者采购需求中带“▲”的条款。",
+   "keep": false,
+   "cell_end": null
+  }
+ ],
+ "printed_offset": 2,
+ "exclusion_rule": "释义句不计入"
+}

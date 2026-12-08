@@ -1,0 +1,777 @@
+{
+ "pdf": "pdfs/heldout/H02.pdf",
+ "tech_pages": "20-53",
+ "textless_pages": [],
+ "printed_offset": 2,
+ "heldout": true,
+ "method": "held-out: annotated from text layer + table cells + symbol-font/image scan BEFORE the tool was run on it; rules were not tuned on this file",
+ "clauses": [
+  {
+   "page": 20,
+   "mark": "triangle",
+   "snippet": "符合国标GB/T、AOA",
+   "line": "▲2",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 21,
+   "mark": "triangle",
+   "snippet": "自动化：将即可用试剂条插",
+   "line": "▲4.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 21,
+   "mark": "triangle",
+   "snippet": "测试容量：模块化设计，灵",
+   "line": "▲4.2",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 21,
+   "mark": "triangle",
+   "snippet": "吸样系统：仪器自动进行免",
+   "line": "▲4.3",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 21,
+   "mark": "triangle",
+   "snippet": "可储存预先设定标准曲线，",
+   "line": "▲5.2",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "试剂条：采用封闭、独立的",
+   "line": "▲6.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "多种测试条类别可供选择，",
+   "line": "▲6.3",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "star",
+   "snippet": "培养箱容积：≥380L，",
+   "line": "★3.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "控温范围：需满足0℃～7",
+   "line": "▲3.4",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "加湿方式：设备需原厂标配",
+   "line": "▲3.5",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "支持程序控制编程设置，可",
+   "line": "▲3.9",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "数据存储：设备内置存储功",
+   "line": "▲3.10",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "调焦手轮高度可随意设定，",
+   "line": "▲3.4",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "具备至少三档调焦模式（具",
+   "line": "▲3.5",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "载物台：低位置同轴驱动旋",
+   "line": "▲3.7",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "万能聚光镜：带有孔径光阑",
+   "line": "▲3.8",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "DIC专用物镜，标配不少",
+   "line": "▲3.10",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "star",
+   "snippet": "配置高灵敏度CCD，成像",
+   "line": "★3.12",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "triangle",
+   "snippet": "采用30度偏光专用三目镜",
+   "line": "▲3",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "triangle",
+   "snippet": "冷凝管：三层冷凝管，全部",
+   "line": "▲2.4",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 28,
+   "mark": "triangle",
+   "snippet": "加热锅安全设置：安全温度",
+   "line": "▲2.10",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 28,
+   "mark": "triangle",
+   "snippet": "真空度：最低真空度≤10",
+   "line": "▲3.5",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 28,
+   "mark": "triangle",
+   "snippet": "操作模式：不少于四种操作",
+   "line": "▲4.6",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 29,
+   "mark": "star",
+   "snippet": "输液泵采用高精度双柱塞串",
+   "line": "★2.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 29,
+   "mark": "triangle",
+   "snippet": "10mL精密注射泵，进样",
+   "line": "▲2.2",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 30,
+   "mark": "triangle",
+   "snippet": "不锈钢净化柱净化能力：同",
+   "line": "▲2.5",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 30,
+   "mark": "triangle",
+   "snippet": "配备自动进样器和收集器，",
+   "line": "▲2.6",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 30,
+   "mark": "triangle",
+   "snippet": "收集器具有扩展功能，可以",
+   "line": "▲2.8",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 30,
+   "mark": "triangle",
+   "snippet": "工作站可对泵、进样器及组",
+   "line": "▲2.13",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 31,
+   "mark": "triangle",
+   "snippet": "柜体主体为镀锌板加环氧聚",
+   "line": "▲2.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 31,
+   "mark": "triangle",
+   "snippet": "涵盖：库位、物品名称、C",
+   "line": "▲2.2",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 32,
+   "mark": "triangle",
+   "snippet": "主机系统配置：≥15寸电",
+   "line": "▲2.4",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 32,
+   "mark": "star",
+   "snippet": "外部尺寸（长×宽×高mm",
+   "line": "★2.7",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 32,
+   "mark": "triangle",
+   "snippet": "产品完全符合行业标准JG",
+   "line": "▲2.11",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 33,
+   "mark": "triangle",
+   "snippet": "配备智能化操作系统，可对",
+   "line": "▲2.16",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 34,
+   "mark": "triangle",
+   "snippet": "特殊资质要求：具备相关机",
+   "line": "▲2",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 34,
+   "mark": "star",
+   "snippet": "最高转速：≥15000r",
+   "line": "★4.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 34,
+   "mark": "star",
+   "snippet": "最大离心力：≥25000",
+   "line": "★4.2",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 34,
+   "mark": "triangle",
+   "snippet": "最大容量：≥4×400m",
+   "line": "▲4.3",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 34,
+   "mark": "triangle",
+   "snippet": "设备转头更换简便，具备转",
+   "line": "▲4.6",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 34,
+   "mark": "triangle",
+   "snippet": "生物安全性保证：配备转头",
+   "line": "▲4.7",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "可供选择的转子数量≥15",
+   "line": "▲4.13",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "光学系统：双光束，全息光",
+   "line": "▲2.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 35,
+   "mark": "star",
+   "snippet": "测试波长范围：优于190",
+   "line": "★2.2",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "波长重复性：≤±0.10",
+   "line": "▲2.5",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "杂散光：≤0.005%T",
+   "line": "▲2.7",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 36,
+   "mark": "triangle",
+   "snippet": "光源：氙灯光源（质保5年",
+   "line": "▲2.14",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "空调设备采用机械压缩制冷",
+   "line": "★2.2.3",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "投标时需提供整套的技术方",
+   "line": "★4",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "triangle",
+   "snippet": "主机纯水产水流速：≥8L",
+   "line": "▲3.2.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "triangle",
+   "snippet": "有机物和微粒截留率＞99",
+   "line": "▲3.2.3",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "triangle",
+   "snippet": "主机RO系统具有温度压力",
+   "line": "▲3.2.4",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "triangle",
+   "snippet": "联动三级水需具有：1）纯",
+   "line": "▲3.2.5",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "star",
+   "snippet": "电阻率：≥18.0MΩ·",
+   "line": "★3.3.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "triangle",
+   "snippet": "RNase（核糖核酸酶）",
+   "line": "▲3.3.6",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "triangle",
+   "snippet": "TOC检测采用在线氧化精",
+   "line": "▲3.3.8",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "triangle",
+   "snippet": "无需改变主机，可更换≥5",
+   "line": "▲3.7",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "①样品采用独立光学组件定",
+   "line": "▲3.3",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "利用不可见光光学液位传感",
+   "line": "▲3.4",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "浓缩杯采用独立密封设计，",
+   "line": "▲3.5",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 42,
+   "mark": "triangle",
+   "snippet": "冷凝回收模块：冷凝回收模",
+   "line": "▲3.14",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 43,
+   "mark": "triangle",
+   "snippet": "转刀和环筛插拔式设计、配",
+   "line": "▲3.3",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 43,
+   "mark": "triangle",
+   "snippet": "转速：覆盖6000～20",
+   "line": "▲3.8",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 43,
+   "mark": "triangle",
+   "snippet": "收集盘：带倒出口，材质不",
+   "line": "▲3.10",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 43,
+   "mark": "star",
+   "snippet": "配备自动进样器和自动收集",
+   "line": "★3.12",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 44,
+   "mark": "triangle",
+   "snippet": "1.配备重力顶盖用于压缩",
+   "line": "▲3.14.3",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 45,
+   "mark": "star",
+   "snippet": "四联并联式旋转蒸发仪，配",
+   "line": "★3.1.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 45,
+   "mark": "triangle",
+   "snippet": "最低温度：≤-20℃。（",
+   "line": "▲3.3.3",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 45,
+   "mark": "triangle",
+   "snippet": "制冷速度：室温25℃时，",
+   "line": "▲3.3.4",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 45,
+   "mark": "triangle",
+   "snippet": "冷凝方式：采用直接冷凝方",
+   "line": "▲3.3.5",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 46,
+   "mark": "triangle",
+   "snippet": "标准反射孔径：5个，最小",
+   "line": "▲2.5",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 46,
+   "mark": "triangle",
+   "snippet": "SCE/SCI同步测量，",
+   "line": "▲2.6",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 46,
+   "mark": "triangle",
+   "snippet": "测量波长范围：360nm",
+   "line": "▲2.11",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 46,
+   "mark": "triangle",
+   "snippet": "有效带宽/数据间隔：10",
+   "line": "▲2.13",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 47,
+   "mark": "triangle",
+   "snippet": "内置校准软件，配有≥8块",
+   "line": "▲2.19",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "手动气体控制系统",
+   "line": "▲3.2",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "测试容器位：≥20个55",
+   "line": "▲2.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "测试门电动控制，按压按钮",
+   "line": "▲2.12",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 49,
+   "mark": "triangle",
+   "snippet": "温度升高速率：1.5℃/",
+   "line": "▲2.16",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 49,
+   "mark": "triangle",
+   "snippet": "可连接WIFIAPP远程",
+   "line": "▲2.18",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 49,
+   "mark": "star",
+   "snippet": "产品为内置制冷系统的全自",
+   "line": "★2.1",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 50,
+   "mark": "triangle",
+   "snippet": "提取时，设备可控制循环次",
+   "line": "▲2.3",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 50,
+   "mark": "triangle",
+   "snippet": "适用于各种有机溶剂，包括",
+   "line": "▲2.5",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 50,
+   "mark": "triangle",
+   "snippet": "配备2种溶剂杯（玻璃、金",
+   "line": "▲2.6",
+   "keep": true,
+   "snippet_source": "same_row_table_cell",
+   "cell_end": null
+  },
+  {
+   "page": 51,
+   "mark": "star",
+   "snippet": "的内容是采购人提出的实质性条",
+   "line": "(1)投标文件中所有带★的内容是采购人提出的实质性条款，投标文件响应内容若",
+   "keep": false,
+   "snippet_source": "text_after_mark",
+   "why_dropped": "释义：带★内容为实质性条款",
+   "cell_end": null
+  }
+ ],
+ "tuned_on": "v3: 表格行内标号单元格修复以 H02 为样本，v3 起 H02 不再是留出"
+}

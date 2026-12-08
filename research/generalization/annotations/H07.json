@@ -1,0 +1,93 @@
+{
+ "pdf": "pdfs/heldout2/H07.pdf",
+ "tech_pages": "24-29",
+ "textless_pages": [],
+ "printed_offset": 0,
+ "heldout": true,
+ "heldout_batch": 2,
+ "method": "held-out batch 2: annotated from text layer + rendered-page review + symbol-font/PUA/image scan BEFORE the tool was run on it; the tool was frozen at v3 (row_band fix) before these files were fetched. No mark dropped as explanation; H07 page images are a repeated watermark.",
+ "clauses": [
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "1、环保性能：依据GB/T7",
+   "line": "▲1、环保性能：依据GB/T7911-2024 检测标准，测试项不少于15 项。其中",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "2、防火性能：为了安全保障，",
+   "line": "▲2、防火性能：为了安全保障，依据GB 8624-2012,洁菌板需达到燃烧B1 级",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "3、抗菌性能：依据GB/T2",
+   "line": "▲3、抗菌性能：依据GB/T 21866-2008、GB/T 24128-2009，洁菌板需通过专",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "triangle",
+   "snippet": "5、总挥发性有机化合物(TV",
+   "line": "▲5、总挥发性有机化合物(TVOC)：根据ISO 16000-9:2006《建筑产品和家具",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 26,
+   "mark": "triangle",
+   "snippet": "1、外观质量：参照T/CIQ",
+   "line": "▲1、外观质量：参照T/CIQA10-2020 标准，采用一体成型黑色坯体，外观为",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "triangle",
+   "snippet": "2、依据T/CIQA10-2",
+   "line": "▲2、依据T/CIQA10-2020 技术要求，边沿带单边安全凹槽工艺，凹槽宽度≥",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "triangle",
+   "snippet": "4、断裂模数：参照GB/T3",
+   "line": "▲4、断裂模数：参照GB/T 3810.4-2016《陶瓷砖试验方法 第4 部分：断裂",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "triangle",
+   "snippet": "6、放射性：提供辐射限量检测",
+   "line": "▲6、放射性：提供辐射限量检测报告，符合 GB 6566-2010 A 类装修材料要",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "triangle",
+   "snippet": "7、承载能力：依据T/CIQ",
+   "line": "▲7、承载能力：依据T/CIQA 10-2020 标准，检测≥400kg，承重时长≥1190h",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  }
+ ],
+ "tuned_on": "v4: 长条款续行修复以 H07 为样本，v4 的内容完整度不再是留出"
+}

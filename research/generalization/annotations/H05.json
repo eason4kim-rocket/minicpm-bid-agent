@@ -1,0 +1,435 @@
+{
+ "pdf": "pdfs/heldout2/H05.pdf",
+ "tech_pages": "19-70",
+ "textless_pages": [],
+ "printed_offset": 2,
+ "heldout": true,
+ "heldout_batch": 2,
+ "method": "held-out batch 2: annotated from text layer + rendered-page review + symbol-font/PUA/image scan BEFORE the tool was run on it; the tool was frozen at v3 (row_band fix) before these files were fetched. No mark dropped as explanation; H07 page images are a repeated watermark.",
+ "clauses": [
+  {
+   "page": 19,
+   "mark": "star",
+   "snippet": "报价符合性审查",
+   "line": "★ 报价符合性审查",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "能够针对复杂",
+   "line": "▲能够针对复杂",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "展示用户近期",
+   "line": "▲展示用户近期",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 25,
+   "mark": "triangle",
+   "snippet": "可从第三方或",
+   "line": "▲可从第三方或",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "能够在知识库",
+   "line": "▲能够在知识库",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "针对向量模型",
+   "line": "▲针对向量模型",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 36,
+   "mark": "triangle",
+   "snippet": "可以在智能体",
+   "line": "▲可以在智能体",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 37,
+   "mark": "triangle",
+   "snippet": "网页端、桌面",
+   "line": "▲网页端、桌面",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "triangle",
+   "snippet": "针对生成视频",
+   "line": "▲针对生成视频",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "triangle",
+   "snippet": "能够通过自然",
+   "line": "▲能够通过自然",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 40,
+   "mark": "triangle",
+   "snippet": "可生成结构化",
+   "line": "▲可生成结构化",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 40,
+   "mark": "triangle",
+   "snippet": "用户可从文件",
+   "line": "▲用户可从文件",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "能够为Agent注",
+   "line": "▲能够为Agent注",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "能够为Agent配",
+   "line": "▲能够为Agent配",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 42,
+   "mark": "triangle",
+   "snippet": "能够为Agent配",
+   "line": "▲能够为Agent配",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 42,
+   "mark": "triangle",
+   "snippet": "用户可在设备",
+   "line": "▲用户可在设备",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 42,
+   "mark": "triangle",
+   "snippet": "在验证码输入",
+   "line": "▲在验证码输入",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 43,
+   "mark": "triangle",
+   "snippet": "可对视频及图",
+   "line": "▲可对视频及图",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 43,
+   "mark": "triangle",
+   "snippet": "能够提供开箱",
+   "line": "▲能够提供开箱",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 43,
+   "mark": "triangle",
+   "snippet": "系统可完成云",
+   "line": "▲系统可完成云",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 44,
+   "mark": "triangle",
+   "snippet": "多名人员可共",
+   "line": "▲多名人员可共",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 44,
+   "mark": "triangle",
+   "snippet": "内置视频生成",
+   "line": "▲内置视频生成",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 45,
+   "mark": "triangle",
+   "snippet": "能够将稳定、",
+   "line": "▲能够将稳定、",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 45,
+   "mark": "triangle",
+   "snippet": "能够将已落地",
+   "line": "▲能够将已落地",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 45,
+   "mark": "triangle",
+   "snippet": "打开浏览器网",
+   "line": "▲打开浏览器网",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 46,
+   "mark": "triangle",
+   "snippet": "可通过简单对",
+   "line": "▲可通过简单对",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 46,
+   "mark": "triangle",
+   "snippet": "可开发全代码",
+   "line": "▲可开发全代码",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 46,
+   "mark": "triangle",
+   "snippet": "可快速封装可",
+   "line": "▲可快速封装可",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 47,
+   "mark": "triangle",
+   "snippet": "可完成全栈网",
+   "line": "▲可完成全栈网",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 47,
+   "mark": "triangle",
+   "snippet": "可开发全代码",
+   "line": "▲可开发全代码",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 47,
+   "mark": "triangle",
+   "snippet": "可从零搭建微",
+   "line": "▲可从零搭建微",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 47,
+   "mark": "triangle",
+   "snippet": "预置丰富集成",
+   "line": "▲预置丰富集成",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "无需人工分配",
+   "line": "▲无需人工分配",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "可一键领取独",
+   "line": "▲可一键领取独",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "可依托VibeCo",
+   "line": "▲可依托Vibe Co",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 49,
+   "mark": "triangle",
+   "snippet": "原生底层访问",
+   "line": "▲原生底层访问",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 49,
+   "mark": "triangle",
+   "snippet": "可管控Token整",
+   "line": "▲可管控Token整",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 49,
+   "mark": "triangle",
+   "snippet": "可搭建学校私",
+   "line": "▲可搭建学校私",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 49,
+   "mark": "triangle",
+   "snippet": "针对智能体运",
+   "line": "▲针对智能体运",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 50,
+   "mark": "triangle",
+   "snippet": "可覆盖Prompt",
+   "line": "▲可覆盖Prompt",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 51,
+   "mark": "triangle",
+   "snippet": "观测功能可实",
+   "line": "▲观测功能可实",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 54,
+   "mark": "triangle",
+   "snippet": "用户可创建自",
+   "line": "▲用户可创建自",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "可搭建自动化",
+   "line": "▲可搭建自动化",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 61,
+   "mark": "triangle",
+   "snippet": "可创建异步任",
+   "line": "▲可创建异步任",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 62,
+   "mark": "triangle",
+   "snippet": "可针对组织、",
+   "line": "▲可针对组织、",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 64,
+   "mark": "triangle",
+   "snippet": "产品内置模板",
+   "line": "▲产品内置模板",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "加盖投标人公章）"
+  },
+  {
+   "page": 64,
+   "mark": "triangle",
+   "snippet": "提供不少于800",
+   "line": "▲提供不少于800",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  }
+ ],
+ "tuned_on": "v4: 单元格续行修复以 H05 为样本，v4 的内容完整度不再是留出"
+}

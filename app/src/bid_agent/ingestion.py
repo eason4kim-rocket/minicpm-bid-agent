@@ -7,7 +7,7 @@ import io
 import json
 import re
 from pathlib import Path
-from typing import Optional
+from typing import NamedTuple, Optional
 from uuid import uuid4
 
 import fitz  # PyMuPDF
@@ -26,8 +26,20 @@ from .ocr_index import normalize_ocr_text
 DEFAULT_UPLOAD_ROOT = Path(__file__).resolve().parents[2] / ".runtime" / "uploads"
 
 _NUMBERED_CLAUSE_RE = re.compile(
-    r"^(?:[（(]?\d{1,3}[)）\.、]|[一二三四五六七八九十]+[、\.])\s*[▲★\*]?"
+    r"^[▲★]?\s*(?:[（(]?\d{1,3}[)）\.、]|[一二三四五六七八九十]+[、\.])\s*[▲★\*]?"
 )
+_MARK_RE = re.compile(r"[★▲]")
+# "标注★的条款为实质性要求" / "以上▲内容需提供检测报告": the mark is being explained, not applied.
+_MARK_EXPLANATION_RE = re.compile(
+    r"(标注|标有|带有|注有|凡|打|加|以)[“\"‘]?[★▲]|[★▲][”\"’]?(号|标识|标记|标注|标明)"
+    r"|[★▲][”\"’]?的(条款|参数|项|内容|指标|为|是)|以上[^。；]{0,8}[★▲]"
+    # 节能/环保产品政府采购品目清单: "★A02010105 台式计算机" marks a mandatory-purchase catalogue code.
+    r"|[★▲]\s*A\d{6,}|[★▲][^。；]{0,16}能效"
+)
+_CATALOG_LINE_RE = re.compile(r"A0\d{5,}|能效限定值|品目清单")
+# A marked heading this short is a label ("▲质保期", "1.★服务期限") whose content sits in the next cell/line.
+_SHORT_HEADING_MAX = 16
+_CONTINUATION_MAX = 160
 _PRINTED_PAGE_RE = re.compile(r"(?:第\s*(\d{1,4})\s*页|^\s*[-—–]?\s*(\d{1,4})\s*[-—–]?\s*$)")
 _REQUIREMENT_HINT_KEYWORDS = (
     "支持",
@@ -121,6 +133,43 @@ def extract_text_from_document_bytes(filename: str, content: bytes) -> str:
     return content.decode("utf-8", errors="ignore")
 
 
+def _horizontal_rules(page: "fitz.Page") -> list[tuple[float, float, float]]:
+    """Horizontal ruling segments (x0, x1, y) drawn on a page: table row borders."""
+    rules: list[tuple[float, float, float]] = []
+    try:
+        drawings = page.get_drawings()
+    except Exception:  # damaged vector content: fall back to text geometry only
+        return rules
+    for d in drawings:
+        for item in d.get("items", []):
+            if item[0] == "l":
+                p1, p2 = item[1], item[2]
+                if abs(p1.y - p2.y) < 1.5 and abs(p1.x - p2.x) > 20:
+                    rules.append((min(p1.x, p2.x), max(p1.x, p2.x), (p1.y + p2.y) / 2))
+            elif item[0] == "re":
+                r = item[1]
+                if r.width > 20 and r.height < 2:
+                    rules.append((r.x0, r.x1, (r.y0 + r.y1) / 2))
+                elif r.width > 20:  # a cell drawn as a rectangle: its top and bottom edges
+                    rules.extend([(r.x0, r.x1, r.y0), (r.x0, r.x1, r.y1)])
+    return rules
+
+
+def _row_band(bbox: list[float], rules: list[tuple[float, float, float]], page_h: float) -> list[float]:
+    """The ruled table row around a text box: nearest rules above and below that span its centre."""
+    cx = (bbox[0] + bbox[2]) / 2
+    cy = (bbox[1] + bbox[3]) / 2
+    spanning = [y for x0, x1, y in rules if x0 - 1 <= cx <= x1 + 1]
+    above = [y for y in spanning if y <= bbox[1] + 2]
+    below = [y for y in spanning if y >= bbox[3] - 2]
+    if not above or not below:
+        return []
+    top, bottom = max(above), min(below)
+    if bottom - top > page_h * 0.5 or top >= cy or bottom <= cy:
+        return []
+    return [round(top, 1), round(bottom, 1)]
+
+
 def parse_uploaded_tender_pdf(
     pdf_path: Path,
     doc_id: str,
@@ -182,6 +231,7 @@ def parse_uploaded_tender_pdf(
                             printed_page = int(val)
                             break
 
+            rules = _horizontal_rules(page)
             for order, b in enumerate(sorted(text_blocks, key=lambda x: (round(x[1] / 10), x[0]))):
                 raw_text = str(b[4]).strip()
                 if not raw_text:
@@ -189,7 +239,13 @@ def parse_uploaded_tender_pdf(
                 norm_text, notes, warnings = normalize_ocr_text(raw_text)
                 region_id = f"r{order:03d}"
                 frag_id = f"{source_id}:p{page_no:03d}:{region_id}"
-                label = "number" if (b[1] > img_h * 0.86 and len(raw_text) <= 18) else "text"
+                # Short text low on the page is a page number only if it reads like one ("12", "第3页 共9页");
+                # a clause heading such as "2.★付款方式" can sit just as low.
+                looks_like_page_no = bool(_PRINTED_PAGE_RE.search(raw_text)) or not re.search(
+                    r"[\u4e00-\u9fff]", raw_text
+                )
+                in_footer_zone = b[1] > img_h * 0.86 and len(raw_text) <= 18
+                label = "number" if in_footer_zone and looks_like_page_no else "text"
                 fragments[frag_id] = DocumentFragment(
                     fragment_id=frag_id,
                     doc_id=doc_id,
@@ -205,6 +261,7 @@ def parse_uploaded_tender_pdf(
                     normalized_text=norm_text,
                     normalization_notes=notes,
                     ocr_warnings=warnings,
+                    row_band=_row_band([b[0], b[1], b[2], b[3]], rules, img_h) if rules else [],
                 )
 
     summary = f"用户上传招标文件（共 {total_pages} 页，本次解析 {len(target_pages)} 页，切分 {len(fragments)} 个定位区域"
@@ -233,11 +290,159 @@ def _squash(text: str) -> str:
 def _clean_clause_title(text: str, seq: int) -> str:
     line = re.sub(r"\s+", " ", text).strip()
     # Extract title before first colon if present (e.g. "1）门诊费用统计：...")
-    m = re.match(r"^(?:[（(]?\d{1,3}[)）\.、]\s*)?[▲★\*]?\s*([^：:。；;]{2,26})[：:]", line)
+    m = re.match(r"^[▲★]?\s*(?:[（(]?\d{1,3}[)）\.、]\s*)?[▲★\*]?\s*([^：:。；;]{2,26})[：:]", line)
     if m:
         return m.group(1).strip()
-    stripped = re.sub(r"^[（(]?\d{1,3}[)）\.、]\s*[▲★\*]?\s*", "", line)
+    stripped = re.sub(r"^[▲★]?\s*(?:[（(]?\d{1,3}[)）\.、])?\s*[▲★\*]?\s*", "", line)
     return stripped[:20] + ("…" if len(stripped) > 20 else "") or f"技术条款 {seq}"
+
+
+def _is_marked_heading(frag: DocumentFragment) -> bool:
+    text = frag.normalized_text.strip()
+    first, _, rest = text.partition("\n")
+    # A label wrapped inside its ruled cell ("▲交货时间和" / "交货地点") is still one label.
+    wrapped_label = bool(frag.row_band) and not any(
+        _MARK_RE.search(ln) or _NUMBERED_CLAUSE_RE.match(ln.strip()) for ln in rest.splitlines()
+    )
+    return (
+        bool(_MARK_RE.search(first))
+        and ("\n" not in text or wrapped_label)
+        and len(_squash(text)) <= _SHORT_HEADING_MAX
+        and not _MARK_EXPLANATION_RE.search(text)
+    )
+
+
+class _Continuation(NamedTuple):
+    """Text a short marked heading borrows. ``label_tail`` are the heading cell's own wrapped lines;
+    ``ruled_row`` means heading and body share one ruled table row, so they form a single clause."""
+
+    body: list[DocumentFragment]
+    label_tail: list[DocumentFragment]
+    ruled_row: bool
+
+
+def _heading_continuations(fragments: dict[str, DocumentFragment]) -> dict[str, _Continuation]:
+    """Pair each short marked heading with the text that carries its content.
+
+    Tender tables put "▲质保期" in a left cell and the clause in the right cell; numbered headings
+    ("1.★服务期限") put it on the next line. In a ruled table the whole right-hand cell of the same
+    row is the clause. Without ruling, prefer the same-line cell to the right, else the next line
+    directly below in the same column; candidates that are themselves numbered or marked are
+    separate clauses there and are never borrowed.
+    """
+    by_page: dict[int, list[DocumentFragment]] = {}
+    # Number-like lines inside a ruled row ("≥3000", a lone ")") are cell content, not page numbers.
+    in_rows: dict[int, list[DocumentFragment]] = {}
+    for frag in fragments.values():
+        if frag.label == "text" and len(frag.bbox) == 4:
+            by_page.setdefault(frag.pdf_page, []).append(frag)
+        if frag.label in {"text", "number"} and len(frag.bbox) == 4 and len(frag.row_band) == 2:
+            in_rows.setdefault(frag.pdf_page, []).append(frag)
+
+    def standalone(f: DocumentFragment) -> bool:
+        t = f.normalized_text.strip()
+        return bool(_MARK_RE.search(t) or _NUMBERED_CLAUSE_RE.match(t))
+
+    def same_band(a: DocumentFragment, b: DocumentFragment) -> bool:
+        return (
+            len(a.row_band) == 2
+            and len(b.row_band) == 2
+            and abs(a.row_band[0] - b.row_band[0]) <= 1.5
+            and abs(a.row_band[1] - b.row_band[1]) <= 1.5
+        )
+
+    def chain_below(h: DocumentFragment, candidates: list[DocumentFragment], line_h: float) -> list[DocumentFragment]:
+        # Lines hanging directly under h, one after another, up to the first gap or new clause.
+        chain: list[DocumentFragment] = []
+        edge = h.bbox[3]
+        for f in sorted(candidates, key=lambda f: f.bbox[1]):
+            if f.bbox[1] < h.bbox[3] - 1:
+                continue
+            if f.bbox[1] - edge > 1.5 * line_h or standalone(f):
+                break
+            chain.append(f)
+            edge = f.bbox[3]
+        return chain
+
+    out: dict[str, _Continuation] = {}
+    for page_frags in by_page.values():
+        for h in page_frags:
+            if not _is_marked_heading(h):
+                # A ruled cell whose lines are separate text blocks: a marked clause opens the block's
+                # last line (the block may have fused with the neighbouring cell, "深度模式\n▲能够针对复杂")
+                # and, left unterminated, runs on down that cell.
+                text = h.normalized_text.strip()
+                last = text.rsplit("\n", 1)[-1].strip()
+                if (
+                    len(h.row_band) == 2
+                    and _MARK_RE.search(last)
+                    and (last[:1] in "★▲" or _NUMBERED_CLAUSE_RE.match(last))
+                    and last[-1] not in "。；;"
+                    and not _MARK_EXPLANATION_RE.search(last)
+                ):
+                    hx0, _, hx1, _ = h.bbox
+                    cell = [
+                        f
+                        for f in in_rows.get(h.pdf_page, [])
+                        if f is not h and same_band(f, h) and hx0 - 2 <= f.bbox[0] < hx1
+                    ]
+                    # The fused block's lines may sit side by side, so its height says nothing about
+                    # line spacing: use the cell's own lines.
+                    heights = sorted(f.bbox[3] - f.bbox[1] for f in cell)
+                    tail = chain_below(h, cell, max(1.0, heights[len(heights) // 2])) if cell else []
+                    if tail:
+                        out[h.fragment_id] = _Continuation([], tail, True)
+                continue
+            hx0, hy0, hx1, hy1 = h.bbox
+            h_height = max(1.0, hy1 - hy0)
+            if len(h.row_band) == 2:
+                row = [f for f in in_rows.get(h.pdf_page, []) if f is not h and same_band(f, h)]
+                # The heading's own cell: lines overlapping its column. Its wrapped tail ("交货时间和"
+                # / "交货地点") must hang directly below it; anything else in that column means the
+                # "row" is really several rows inside an outer border, so the ruling is not trusted.
+                column = sorted(
+                    (f for f in row if f.bbox[0] < hx1 - 2 and f.bbox[2] > hx0 + 2),
+                    key=lambda f: f.bbox[1],
+                )
+                tail: list[DocumentFragment] = []
+                edge = hy1
+                for f in column:
+                    if f.bbox[1] >= hy0 and f.bbox[1] - edge <= 1.5 * h_height and not standalone(f):
+                        tail.append(f)
+                        edge = f.bbox[3]
+                body = [f for f in row if f.bbox[0] >= hx1 - 2 and not _MARK_RE.search(f.normalized_text)]
+                if body and len(tail) == len(column):
+                    out[h.fragment_id] = _Continuation(
+                        sorted(body, key=lambda f: (f.bbox[1], f.bbox[0])), tail, True
+                    )
+                    continue
+                if not body and tail and len(tail) == len(column):
+                    # The mark opens the row's last cell, whose lines are separate text blocks: the
+                    # clause is the whole cell.
+                    out[h.fragment_id] = _Continuation([], tail, True)
+                    continue
+            right = [
+                f
+                for f in page_frags
+                if f is not h
+                and f.bbox[0] >= hx1 - 2
+                and min(hy1, f.bbox[3]) - max(hy0, f.bbox[1]) >= 0.5 * h_height
+                and not standalone(f)
+            ]
+            if right:
+                out[h.fragment_id] = _Continuation([min(right, key=lambda f: f.bbox[0])], [], False)
+                continue
+            below = [
+                f
+                for f in page_frags
+                if f is not h
+                and 0 <= f.bbox[1] - hy1 + 1 <= 2.5 * h_height
+                and abs(f.bbox[0] - hx0) <= 3 * h_height
+                and not standalone(f)
+            ]
+            if below:
+                out[h.fragment_id] = _Continuation([min(below, key=lambda f: f.bbox[1])], [], False)
+    return out
 
 
 def extract_requirements_from_uploaded_fragments(
@@ -251,9 +456,25 @@ def extract_requirements_from_uploaded_fragments(
     warnings = processing_warnings if processing_warnings is not None else []
     reqs: dict[str, RequirementItem] = {}
     seq = 0
+    # Appended 节能产品政府采购品目清单 pages: their ★ marks catalogue items, not tender clauses.
+    catalog_hits: dict[int, int] = {}
+    for frag in fragments.values():
+        catalog_hits[frag.pdf_page] = catalog_hits.get(frag.pdf_page, 0) + len(
+            _CATALOG_LINE_RE.findall(frag.normalized_text)
+        )
+    catalog_pages = {page for page, hits in catalog_hits.items() if hits >= 3}
+    continuations = _heading_continuations(fragments)
+    borrowed = {
+        f.fragment_id
+        for cont in continuations.values()
+        for f in cont.body + cont.label_tail
+        if len(f.normalized_text.strip()) <= _CONTINUATION_MAX
+    }
 
     for frag in fragments.values():
         if frag.label in {"number", "header", "footer"}:
+            continue
+        if frag.fragment_id in borrowed:
             continue
         if frag.label == "scanned_page":
             if len(reqs) >= max_items:
@@ -279,31 +500,57 @@ def extract_requirements_from_uploaded_fragments(
 
         # Split multi-clause blocks cleanly when numbered items appear on separate lines
         text = frag.normalized_text.strip()
-        if len(text) < 16:
+        if len(text) < 16 and not _MARK_RE.search(text):
             continue
+        cont = continuations.get(frag.fragment_id)
+        conts: list[DocumentFragment] = []
+        if cont:
+            conts = cont.label_tail + cont.body
+            if cont.ruled_row and _is_marked_heading(frag):
+                text = text.replace("\n", "")
+            text += "".join(f.normalized_text.strip() for f in cont.label_tail)
+            body = "".join(f.normalized_text.strip()[:_CONTINUATION_MAX] for f in cont.body)
+            # One ruled row is one clause, and a bare label ("▲3.14.3") always owns the text after it:
+            # glue them so a numbered first line ("1.配备…") does not split off as an unmarked clause.
+            bare_label = not re.sub(r"[★▲\*\s\d（）()、.．:：;；]", "", text)
+            text += (" " if cont.ruled_row or bare_label else "\n") + body
 
         chunks: list[str] = []
         buf: list[str] = []
+        carry = ""
         for ln in (raw_ln.strip() for raw_ln in text.splitlines()):
+            # "…支持热插拔；▲" + "4、支持硬件数据调零": a mark after the clause terminator opens the next
+            # clause. A mark with no terminator before it ("…不低于80KHz▲") trails its own clause.
+            if carry and ln:
+                ln, carry = carry + ln, ""
+            if len(ln) > 1 and ln[-1] in "★▲" and ln[-2] in "；;。":
+                ln, carry = ln[:-1], ln[-1]
             if not ln:
                 # A blank line separates table rows / paragraphs: never glue across it.
                 if buf:
                     chunks.append("".join(buf))
                     buf = []
                 continue
-            if _NUMBERED_CLAUSE_RE.match(ln) and buf:
+            if (_NUMBERED_CLAUSE_RE.match(ln) or ln[0] in "★▲") and buf:
                 chunks.append("".join(buf))
                 buf = [ln]
             else:
                 buf.append(ln)
+        if carry:
+            buf.append(carry)
         if buf:
             chunks.append("".join(buf))
 
         for chunk in chunks:
             looks_numbered = bool(_NUMBERED_CLAUSE_RE.match(chunk))
+            # Marks left after removing explanations ("以上▲内容需提供检测报告") are applied to this clause.
+            applied = "" if frag.pdf_page in catalog_pages else _MARK_EXPLANATION_RE.sub("", chunk)
+            # A ★/▲ applied to a clause is never dropped for being short ("▲质保期", "(2)★厢体容积≥10m3").
+            marked = bool(_MARK_RE.search(applied))
+            marked_body = len(re.sub(r"[★▲\*\s\d（）()、.．:：;；]", "", chunk)) >= 2
             # Short numbered parameter lines ("2、★亮度:≥3400 流明;") are real requirements.
-            short_spec = looks_numbered and len(chunk) >= 8 and bool(re.search(r"[★▲≥≤<>＞＜]", chunk))
-            if len(chunk) < 18 and not short_spec:
+            short_spec = looks_numbered and len(chunk) >= 8 and bool(re.search(r"[≥≤<>＞＜]", chunk))
+            if len(chunk) < 18 and not short_spec and not (marked and marked_body):
                 continue
             has_hint = any(k in chunk for k in _REQUIREMENT_HINT_KEYWORDS)
             if not (looks_numbered or has_hint):
@@ -326,8 +573,8 @@ def extract_requirements_from_uploaded_fragments(
                 if chunk_warned and hit_lines and hit_lines[0] < len(frag.ocr_warning_line_bboxes)
                 else []
             )
-            is_tri = "▲" in chunk
-            is_mand = "★" in chunk or "无效投标" in chunk or "否决" in chunk
+            is_tri = "▲" in applied
+            is_mand = "★" in applied or "无效投标" in chunk or "否决" in chunk
 
             numeric_spec = None
             m_months = re.search(r"(?:免费维护|质保)[^\d]{0,10}(\d{1,3})\s*个月", chunk)
@@ -351,7 +598,7 @@ def extract_requirements_from_uploaded_fragments(
                 is_mandatory=is_mand,
                 raw_text=chunk,
                 numeric_spec=numeric_spec,
-                fragment_ids=[frag.fragment_id],
+                fragment_ids=[frag.fragment_id, *(f.fragment_id for f in conts)],
                 pdf_pages=[frag.pdf_page],
                 printed_pages=[frag.printed_page],
                 source_status=SourceStatus.OCR_WARNING if chunk_warned else SourceStatus.BOUND,

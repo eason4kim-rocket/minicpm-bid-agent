@@ -1,0 +1,186 @@
+{
+ "pdf": "pdfs/T09.pdf",
+ "tech_pages": "6-14",
+ "textless_pages": [],
+ "method": "text_layer_draft + manual review of every marked line + rendered-page spot checks",
+ "clauses": [
+  {
+   "page": 6,
+   "mark": "star",
+   "snippet": "”的（详见本章后附的节能产品",
+   "line": "品目清单内标注“★”的（详见本章后附的节能产品政府采购品目清单），投标人的投标货",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 6,
+   "mark": "star",
+   "snippet": "”的产品时，应优先采购，具体",
+   "line": "项目包含的货物属于品目清单内非标注“★”的产品时，应优先采购，具体详见“第四章评",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 6,
+   "mark": "triangle",
+   "snippet": "”的条款。",
+   "line": "的条款，或者采购需求中带“▲”的条款。",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 7,
+   "mark": "triangle",
+   "snippet": "全中文操作系统，具有报警、治",
+   "line": "2.▲全中文操作系统，具有报警、治疗等功能自我解释功能；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 7,
+   "mark": "triangle",
+   "snippet": "配备≥15英寸彩色液晶触摸显",
+   "line": "4.▲配备≥15 英寸彩色液晶触摸显示屏，彩色液晶触摸显示屏旋",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 7,
+   "mark": "triangle",
+   "snippet": "设计使用寿命≥10年",
+   "line": "5.▲设计使用寿命≥10 年",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 7,
+   "mark": "triangle",
+   "snippet": "透析液流量：至少支持300m",
+   "line": "6.▲透析液流量：至少支持300 ml/min～800 ml/min,可调",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 7,
+   "mark": "triangle",
+   "snippet": "反馈式电导度监测及配比机制，",
+   "line": "9.▲反馈式电导度监测及配比机制，可分别监测B 液电导度与总电",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 7,
+   "mark": "triangle",
+   "snippet": "待机模式时，透析液流量可自动",
+   "line": "10.▲待机模式时，透析液流量可自动降至0ml/min",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 7,
+   "mark": "triangle",
+   "snippet": "肝素注射:0～10ml/h可",
+   "line": "19.▲肝素注射: 0～10ml/h 可编写停止时间，读数累积肝素容量，",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "超滤方式:容量式平衡腔控制",
+   "line": "21.▲超滤方式: 容量式平衡腔控制",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "钠离子曲线功能提供个性化透析",
+   "line": "25.▲钠离子曲线功能提供个性化透析方案",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "透析液流量曲线功能提供个性化",
+   "line": "28.▲透析液流量曲线功能提供个性化透析方案",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "透析液温度曲线功能提供个性化",
+   "line": "29.▲透析液温度曲线功能提供个性化透析方案",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "标配Kt/V值监测装置",
+   "line": "33.▲标配Kt/V 值监测装置",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "37.水质:必须符合当前的国",
+   "line": "▲37.水质: 必须符合当前的国家或国际标准，如ANSI/AAMI",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "在线血压监测：随机配有血压自",
+   "line": "42.▲在线血压监测：随机配有血压自动监测模块，实现实时可控",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "43.配置清单：",
+   "line": "▲43.配置清单：",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 9,
+   "mark": "triangle",
+   "snippet": "一、商务要求",
+   "line": "▲一、商务要求",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 13,
+   "mark": "triangle",
+   "snippet": "2.以上货物供应商所投产品（",
+   "line": "▲2.以上货物供应商所投产品（或配件、耗材）属医疗器械管理范畴的，投标产品属第二、三类医疗",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 14,
+   "mark": "triangle",
+   "snippet": "3、投标人所提供的仪器、设备",
+   "line": "▲3、投标人所提供的仪器、设备、资料等主要货物均必须符合国家相关行业强制性标准。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 14,
+   "mark": "triangle",
+   "snippet": "号的参数为实质性参数，其他为",
+   "line": "5、相关参数（▲号的参数为实质性参数，其他为一般参数）同时附有证明材料（如说明书、技术白皮",
+   "keep": false,
+   "cell_end": null
+  }
+ ],
+ "printed_offset": 0,
+ "exclusion_rule": "释义句不计入"
+}

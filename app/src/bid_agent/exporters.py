@@ -169,6 +169,11 @@ def compute_export_preflight(state: ProjectState) -> dict:
     recheck = list(dict.fromkeys([*recheck, *stale_confirmation]))
     unconfirmed = [r.req_id for r in state.rows if r.status != RowStatus.CONFIRMED]
     copy_paste = [r.req_id for r in state.rows if any(i.category == "copy_paste" for i in r.issues)]
+    # A ★/实质性 clause answered with 负偏离 is invalid in every tender seen (research/invalid_bid_reasons):
+    # an honest declaration, but submitting it as a "confirmed" deviation table only gets the bid voided.
+    mandatory_negative = [
+        r.req_id for r in state.rows if r.is_mandatory and r.deviation in {"负偏差", "负偏离"}
+    ]
 
     warnings: list[str] = []
     if missing:
@@ -181,12 +186,18 @@ def compute_export_preflight(state: ProjectState) -> dict:
         warnings.append(f"存在 {len(recheck)} 项响应或证据确认快照失效：{', '.join(recheck[:8])}")
     if copy_paste:
         warnings.append(f"存在 {len(copy_paste)} 项疑似照抄招标原文风险：{', '.join(copy_paste[:8])}")
+    if mandatory_negative:
+        warnings.append(
+            f"存在 {len(mandatory_negative)} 项★/实质性条款填写负偏离，按招标文件将作无效投标处理："
+            f"{', '.join(mandatory_negative[:8])}"
+        )
     if unconfirmed and not (missing or mismatch or needs_review):
         warnings.append(f"尚有 {len(unconfirmed)} 项已有证据支撑但未点击人工最终确认。")
 
     can_export_confirmed = (
         len(unconfirmed) == 0
         and len(copy_paste) == 0
+        and len(mandatory_negative) == 0
         and len(recheck) == 0
         and len(stale_confirmation) == 0
         and len(state.rows) > 0
@@ -201,6 +212,7 @@ def compute_export_preflight(state: ProjectState) -> dict:
         "needs_review": needs_review,
         "recheck": recheck,
         "copy_paste": copy_paste,
+        "mandatory_negative": mandatory_negative,
         "warnings": warnings,
     }
 
@@ -502,7 +514,7 @@ def export_project_bundle(
     preflight = compute_export_preflight(state)
     if mode == "confirmed" and not preflight["can_export_confirmed"]:
         raise ValueError(
-            "确认版导出门禁拦截：仍有未确认条目、高风险缺口或防照抄警报。"
+            "确认版导出门禁拦截：仍有未确认条目、高风险缺口、防照抄警报或★条款负偏离。"
             f" 详情：{'；'.join(preflight['warnings'])}"
         )
 

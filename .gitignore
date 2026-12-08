@@ -17,3 +17,6 @@ __pycache__/
 *.safetensors
 /app/.runtime/
 
+
+# Generalization-eval tenders: re-fetch via research/generalization/manifest.json (url + sha256)
+/research/generalization/pdfs/

@@ -70,6 +70,9 @@ class DocumentFragment(BaseModel):
     ocr_warning_lines: list[str] = Field(default_factory=list)
     # Page-point boxes [x0, y0, x1, y1] of those lines, parallel to ocr_warning_lines ([] if unknown).
     ocr_warning_line_bboxes: list[list[float]] = Field(default_factory=list)
+    # [top, bottom] of the ruled table row holding this text (page points), from the PDF's drawn
+    # horizontal rules; empty when the text is not inside a ruled table (or the page is a scan).
+    row_band: list[float] = Field(default_factory=list)
 
 
 class RequirementItem(BaseModel):

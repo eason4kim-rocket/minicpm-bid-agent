@@ -1,0 +1,279 @@
+{
+ "pdf": "pdfs/T01.pdf",
+ "tech_pages": "22-41",
+ "textless_pages": [],
+ "method": "text_layer_draft + manual review of every marked line + rendered-page spot checks",
+ "clauses": [
+  {
+   "page": 22,
+   "mark": "star",
+   "snippet": "”的，供应商必须在响应文件中",
+   "line": "标注“★”的，供应商必须在响应文件中提供所竞标产品的节能产品认证证书复印件（加盖供应",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "star",
+   "snippet": "”的",
+   "line": "商电子签章），否则响应文件按无效处理。如本项目包含的货物属于品目清单内非标注“★”的",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "”的条款或者不能负偏离的条款",
+   "line": "5.“实质性要求”是指采购需求中带“▲”的条款或者不能负偏离的条款或者已经指明不满",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "”号条款为实质性内容要求，必",
+   "line": "标注“▲”号条款为实质性内容要求，必须满足，否则视为竞标无效处理。",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 31,
+   "mark": "triangle",
+   "snippet": "交货时间和",
+   "line": "▲交货时间和",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 31,
+   "mark": "triangle",
+   "snippet": "报价",
+   "line": "▲报价",
+   "keep": true,
+   "snippet_from_next_line": false,
+   "revision_note": "2026-12-08: p31 \"▲报价\" 是带文字的标题，不是孤立符号，改用标题本身作匹配片段（原误用下一行\"1、报价以人民币结算\"）。",
+   "cell_end": null
+  },
+  {
+   "page": 32,
+   "mark": "triangle",
+   "snippet": "质保期",
+   "line": "▲质保期",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 32,
+   "mark": "triangle",
+   "snippet": "付款条件",
+   "line": "▲付款条件",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 32,
+   "mark": "triangle",
+   "snippet": "售后服务",
+   "line": "▲售后服务",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 33,
+   "mark": "triangle",
+   "snippet": "验收标准、验",
+   "line": "▲验收标准、验",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 34,
+   "mark": "triangle",
+   "snippet": "其他要求",
+   "line": "▲其他要求",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "备品备件及",
+   "line": "▲备品备件及",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "进口产品说",
+   "line": "▲进口产品说",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "核心产品",
+   "line": "▲核心产品",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "产品质量要",
+   "line": "▲产品质量要",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "1.竞标时响应文件中必须提供",
+   "line": "▲1.竞标时响应文件中必须提供所报价产品属于2 类、3 类医疗器械的医疗器械注册证",
+   "keep": true,
+   "cell_end": "商单位电子签章）"
+  },
+  {
+   "page": 35,
+   "mark": "triangle",
+   "snippet": "2．供应商竞标时响应文件中必",
+   "line": "▲2．供应商竞标时响应文件中必须列出其所报价产品的品牌、型号、生产厂家、产地及",
+   "keep": true,
+   "cell_end": "参数、技术性能。"
+  },
+  {
+   "page": 36,
+   "mark": "star",
+   "snippet": "A02010105",
+   "line": "★A02010105",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 36,
+   "mark": "star",
+   "snippet": "A02010108",
+   "line": "★A02010108",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 36,
+   "mark": "star",
+   "snippet": "A02010109",
+   "line": "★A02010109",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 36,
+   "mark": "star",
+   "snippet": "A02021104",
+   "line": "★A02021104",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "A02052301",
+   "line": "★A02052301",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "A02052305",
+   "line": "★A02052305",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "A02052309",
+   "line": "★A02052309",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "A02060900",
+   "line": "★A02060900",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 37,
+   "mark": "star",
+   "snippet": "A02061804",
+   "line": "★A02061804",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "电热水器",
+   "line": "★电热水器",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "普通照明用",
+   "line": "★普通照明用",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "A02091000",
+   "line": "★A02091000",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "A02091100",
+   "line": "★A02091100",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 38,
+   "mark": "star",
+   "snippet": "A05020105",
+   "line": "★A05020105",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "star",
+   "snippet": "A05020106",
+   "line": "★A05020106",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "star",
+   "snippet": "”标注的为政府强制采购产品。",
+   "line": "2.以“★”标注的为政府强制采购产品。",
+   "keep": false,
+   "cell_end": null
+  }
+ ],
+ "printed_offset": 0,
+ "exclusion_rule": "品目清单★(政府强制采购品目标记)与★/▲释义句不计入",
+ "revisions": [
+  "2026-12-08: p31 \"▲报价\" 是带文字的标题，不是孤立符号，改用标题本身作匹配片段（原误用下一行\"1、报价以人民币结算\"）。"
+ ]
+}

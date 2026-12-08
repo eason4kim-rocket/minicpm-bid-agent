@@ -1,0 +1,512 @@
+{
+ "pdf": "pdfs/T06.pdf",
+ "tech_pages": "22-60",
+ "textless_pages": [],
+ "method": "text_layer_draft + manual review of every marked line + rendered-page spot checks",
+ "clauses": [
+  {
+   "page": 22,
+   "mark": "star",
+   "snippet": "投标报价超过预算金额为无效投",
+   "line": "2. 项目预算：37703391.00元，★投标报价超过预算金额为无效投标。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 30,
+   "mark": "triangle",
+   "snippet": "7、支持Windows、麒麟",
+   "line": "▲7、支持Windows、麒麟、统信、鸿蒙等操作系统。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 30,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 31,
+   "mark": "triangle",
+   "snippet": "8、传感器所用材料铅、砷、汞",
+   "line": "持Windows、麒麟、统信、鸿蒙等操作系统。▲8、传感器所用材料铅、砷、汞、甲醛含量符合国家",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 31,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 32,
+   "mark": "triangle",
+   "snippet": "4、支持硬件数据调零和软件数",
+   "line": "分度：0.1mV；2、面板标有产品名称、型号标记；3、接口具有方向性和自锁功能，支持热插拔；▲",
+   "keep": true,
+   "snippet_from_next_line": true,
+   "cell_end": null
+  },
+  {
+   "page": 32,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 32,
+   "mark": "triangle",
+   "snippet": "②测量范围、分度分别为：-2",
+   "line": "▲②测量范围、分度分别为：-20V～+20V、0.01V；-2V～+2V、0.001V；-0.2V～+0.2V、0.0001V。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 32,
+   "mark": "triangle",
+   "snippet": "②测量范围、分度分别为：-3",
+   "line": "▲②测量范围、分度分别为：-3A～+3A、0.01A；-300mA～+300mA、0.1mA；-30mA～+30mA、0.01mA。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 33,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "triangle",
+   "snippet": "2.器材所用材料铅、砷、汞、",
+   "line": "▲2.器材所用材料铅、砷、汞、甲醛含量符合国家GB 6675.4-2014、GB 18583-2008 要求。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 39,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 40,
+   "mark": "triangle",
+   "snippet": "测量范围：-35到120°C",
+   "line": "▲测量范围：-35 到120°C；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 40,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 40,
+   "mark": "triangle",
+   "snippet": "分辨率：≦0.02PH；",
+   "line": "▲分辨率：≦0.02PH；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 40,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 40,
+   "mark": "triangle",
+   "snippet": "分辨率：≦0.02uS/cm",
+   "line": "▲分辨率：≦0.02 uS/cm；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 40,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 40,
+   "mark": "triangle",
+   "snippet": "可用范围：0.1至1（吸光度",
+   "line": "▲可用范围：0.1 至1（吸光度）",
+   "keep": true,
+   "cell_end": "1至1（吸光度）"
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "测量范围：0至400kPa；",
+   "line": "▲测量范围：0 至400 kPa；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "分辨率：≦0.05kPa；",
+   "line": "▲分辨率：≦0.05kPa；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "分辨率（对应测量范围）:≦0",
+   "line": "▲分辨率（对应测量范围）:≦0.031 mA （±1A 范围）和≦0.003 mA（±0.1A 范围）；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "输入阻抗（接地）：≧10MΩ",
+   "line": "▲输入阻抗（接地）：≧10 MΩ；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 41,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 47,
+   "mark": "triangle",
+   "snippet": "量程：0–99%(0–990",
+   "line": "▲量程：0–99% (0–990 ppt)O₂",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 47,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "测量通道：DO浓度、DO饱和",
+   "line": "▲测量通道：DO 浓度、DO 饱和度、温度、压强；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "压强量程：不低于230mmH",
+   "line": "▲压强量程：不低于230 mmHg～1500 mmHg",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "测量参数：二氧化碳、温度、相",
+   "line": "▲测量参数：二氧化碳、温度、相对湿度；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "分辨率：≦5ppmCO₂；",
+   "line": "▲分辨率：≦5ppm CO₂ ；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 54,
+   "mark": "triangle",
+   "snippet": "传感器含5个测量通道：光，U",
+   "line": "▲传感器含5 个测量通道：光，UV，615nm，525nm 和465nm。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 54,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 57,
+   "mark": "star",
+   "snippet": "所投产品若涉及国家强制性3C",
+   "line": "3. ★所投产品若涉及国家强制性3C 认证产品、强制性节能认证产品，投标文件须提供国家规定认证机构出",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 57,
+   "mark": "star",
+   "snippet": "投标文件须提供：",
+   "line": "5. ★投标文件须提供：",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 57,
+   "mark": "star",
+   "snippet": "”的要求为资格符合性检查项，",
+   "line": "注：标有“★”的要求为资格符合性检查项，若不满足资格检查作不通过处理，为无效投标。",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 58,
+   "mark": "triangle",
+   "snippet": "”参数",
+   "line": "附：“▲”参数",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 58,
+   "mark": "triangle",
+   "snippet": "数",
+   "line": "▲",
+   "keep": false,
+   "snippet_from_next_line": true,
+   "revision_note": "2026-12-08: p58 孤立\"▲\"经版面核对是竖排表头\"▲数量\"（bbox x≈550, 文字\"▲\\n数\\n量\"），属列级标记，按与 T03\"★规格\"相同的口径不计入。",
+   "cell_end": null
+  },
+  {
+   "page": 58,
+   "mark": "triangle",
+   "snippet": "7、支持Windows、麒麟",
+   "line": "▲7、支持Windows、麒麟、统信、鸿蒙等操作系统。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 58,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 58,
+   "mark": "triangle",
+   "snippet": "8、传感器所用材料铅、砷、汞",
+   "line": "▲8、传感器所用材料铅、砷、汞、甲醛含量符合国家GB 6675.4-2014、GB 18583-2008 要求。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 58,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 58,
+   "mark": "triangle",
+   "snippet": "4、支持硬件数据调零和软件数",
+   "line": "▲4、支持硬件数据调零和软件数据调零；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 58,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 58,
+   "mark": "triangle",
+   "snippet": "②测量范围、分度分别为：-2",
+   "line": "▲②测量范围、分度分别为：-20V～+20V、0.01V；-2V～+2V、0.001V；-0.2V～+0.2V、0.0001V。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 59,
+   "mark": "triangle",
+   "snippet": "②测量范围、分度分别为：-3",
+   "line": "▲②测量范围、分度分别为：-3A～+3A、0.01A；-300mA～+300mA、0.1mA；-30mA～+30mA、0.01mA。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "2.器材所用材料铅、砷、汞、",
+   "line": "▲2.器材所用材料铅、砷、汞、甲醛含量符合国家GB 6675.4-2014、GB 18583-2008 要求。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "测量范围：-35到120°C",
+   "line": "▲测量范围：-35 到120°C；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "分辨率：≦0.02PH；",
+   "line": "▲分辨率：≦0.02PH；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "分辨率：≦0.02uS/cm",
+   "line": "▲分辨率：≦0.02 uS/cm；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "可用范围：0.1至1（吸光度",
+   "line": "▲可用范围：0.1 至1（吸光度）",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "内容需提供权威第三方出具的检",
+   "line": "以上▲内容需提供权威第三方出具的检测报告",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 60,
+   "mark": "triangle",
+   "snippet": "测量范围：0至400kPa；",
+   "line": "▲测量范围：0 至400 kPa；",
+   "keep": true,
+   "cell_end": "至400kPa；"
+  }
+ ],
+ "printed_offset": 2,
+ "exclusion_rule": "“以上▲内容需提供检测报告”为对上文▲的说明，不单独计条款",
+ "revisions": [
+  "2026-12-08: p58 孤立\"▲\"经版面核对是竖排表头\"▲数量\"（bbox x≈550, 文字\"▲\\n数\\n量\"），属列级标记，按与 T03\"★规格\"相同的口径不计入。"
+ ]
+}

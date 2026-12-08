@@ -1,0 +1,146 @@
+{
+ "pdf": "pdfs/heldout2/H06.pdf",
+ "tech_pages": "24-29",
+ "textless_pages": [],
+ "printed_offset": 1,
+ "heldout": true,
+ "heldout_batch": 2,
+ "method": "held-out batch 2: annotated from text layer + rendered-page review + symbol-font/PUA/image scan BEFORE the tool was run on it; the tool was frozen at v3 (row_band fix) before these files were fetched. No mark dropped as explanation; H07 page images are a repeated watermark.",
+ "clauses": [
+  {
+   "page": 24,
+   "mark": "star",
+   "snippet": "处理器：CPU≥2颗；主频≥",
+   "line": "（1）★处理器：CPU≥2 颗；主频≥2.4 GHz，≥48 核心，≥96 线程；须",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "内存：提供≥2048GBDD",
+   "line": "（2）▲内存：提供≥2048GB DDR5 RECC 4800MHz 内存，内存插槽≥32",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "硬盘：提供NVMe3.84T",
+   "line": "（3）▲硬盘：提供NVMe 3.84TB 硬盘≥2 块（支持RAID1），提供NVMe",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "star",
+   "snippet": "算力：配置GPU≥8张,单张",
+   "line": "（4）★算力：配置GPU≥8 张,单张卡芯片配置≥80GB。GPU/NPU 卡之间",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "网络和接口配置：2口10G网",
+   "line": "（5）▲网络和接口配置：2 口10G 网卡≥2 个, 单口400G IB 网卡≥8 个。",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "系统需求：Ubuntu24.",
+   "line": "（6）▲系统需求：Ubuntu 24.04 版本Linux 操作系统，Lightdm 桌面管",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "triangle",
+   "snippet": "处理器：CPU≥2颗。主频≥",
+   "line": "（1）▲处理器：CPU≥2 颗。主频≥2.6GHz，≥32 核心，≥64 线程；须",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "triangle",
+   "snippet": "内存：提供≥2048GBDD",
+   "line": "（2）▲内存：提供≥2048GB DDR4 RECC 3200MHz 内存，内存插槽≥32",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "triangle",
+   "snippet": "硬盘:提供NVMe3.84T",
+   "line": "（3）▲硬盘:提供NVMe 3.84TB 硬盘≥2 块（支持RAID1），提供NVMe",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "star",
+   "snippet": "算力：配置GPU≥8张,单张",
+   "line": "（4）★算力：配置GPU≥8 张,单张卡芯片配置≥80GB。GPU/NPU 卡之间",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "triangle",
+   "snippet": "网络和接口配置：2口10G网",
+   "line": "（5）▲网络和接口配置：2 口10G 网卡≥2 个。USB 3.0 接口≥2 个，VGA",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "triangle",
+   "snippet": "系统需求：Ubuntu24.",
+   "line": "（6）▲系统需求：Ubuntu 24.04 版本Linux 操作系统，Lightdm 桌面管",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "star",
+   "snippet": "免费质保期：3年，且承诺质保",
+   "line": "5.★免费质保期：3 年，且承诺质保期内设备硬件、系统及主要部件的免费更换及维修，",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "star",
+   "snippet": "为保障货物稳定性及质量，要求",
+   "line": "6.★为保障货物稳定性及质量，要求投标供应商提供中标后将提供全新产品的承诺函原件。",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 28,
+   "mark": "star",
+   "snippet": "售后服务内容、响应流程、联系",
+   "line": "5. ★售后服务内容、响应流程、联系方式、备件保障等，须形成书面承诺文件（含服务",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  }
+ ]
+}

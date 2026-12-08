@@ -237,7 +237,8 @@ class BidAgentOrchestrator:
         product_model: str = "",
         template_id: str = "HN-F02",
         page_range: str = "",
-        max_items: int = 45,
+        max_items: int = 800,
+        llm_row_budget: int = 45,
         use_llm: bool = False,
         use_ocr: bool = True,
         max_ocr_pages: int = 6,
@@ -415,6 +416,17 @@ class BidAgentOrchestrator:
 
         rows: list[ResponseRow] = []
         used_models: set[str] = set()
+        # Extraction is never truncated for speed; only LLM drafting is budgeted, ★/▲ clauses first.
+        llm_req_ids: set[str] = set()
+        draft_budget_note = ""
+        if use_llm:
+            ranked = sorted(reqs.values(), key=lambda r: not (r.is_mandatory or r.is_triangle))
+            llm_req_ids = {r.req_id for r in ranked[: max(0, llm_row_budget)]}
+            if len(reqs) > len(llm_req_ids):
+                draft_budget_note = (
+                    f"本次共 {len(reqs)} 条要求，大模型只起草其中 {len(llm_req_ids)} 条（★/▲ 优先），"
+                    "其余行使用规则引擎草稿，可在工作台逐行重新起草。"
+                )
         for seq, req in enumerate(reqs.values(), start=1):
             matched = match_facts_for_requirement(req, state.facts)
             row = ResponseRow(
@@ -428,7 +440,9 @@ class BidAgentOrchestrator:
                 is_triangle=req.is_triangle,
                 is_mandatory=req.is_mandatory,
             )
-            llm_draft, model_used = self.gateway.draft_grounded_response(req, matched, use_llm=use_llm)
+            llm_draft, model_used = self.gateway.draft_grounded_response(
+                req, matched, use_llm=req.req_id in llm_req_ids
+            )
             used_models.add(model_used)
             row = evaluate_row(state, row, req, matched, llm_draft=llm_draft, llm_model_name=model_used)
             rows.append(row)
@@ -442,6 +456,14 @@ class BidAgentOrchestrator:
             model_used=", ".join(sorted(used_models)),
             details=self.compute_summary_counts(state),
         )
+        if draft_budget_note:
+            self._add_step(
+                state,
+                AgentStage.VERIFY_RULES,
+                "llm_draft_budget",
+                draft_budget_note,
+                details={"llm_drafted": len(llm_req_ids), "requirements": len(reqs)},
+            )
 
         triage = self.compute_gap_triage(state)
         self._add_step(
@@ -525,7 +547,19 @@ class BidAgentOrchestrator:
                 }
             )
 
-        blocking_rows = missing_rows + mismatch_rows + review_rows
+        mandatory_negative = [r for r in confirmed if r.is_mandatory and r.deviation in {"负偏差", "负偏离"}]
+        if mandatory_negative:
+            next_actions.append(
+                {
+                    "priority": 1,
+                    "type": "mandatory_negative_deviation",
+                    "title": f"{len(mandatory_negative)} 项★/实质性条款为负偏离，投标将被判无效",
+                    "rows": [r.req_id for r in mandatory_negative],
+                    "detail": "★/实质性条款不允许负偏离；请补齐满足该条款的产品与证明，或放弃本次投标。",
+                }
+            )
+
+        blocking_rows = missing_rows + mismatch_rows + review_rows + mandatory_negative
         can_export_confirmed = len(blocking_rows) == 0 and len(supported_unconfirmed) == 0 and len(confirmed) > 0
 
         if can_export_confirmed:
@@ -536,9 +570,10 @@ class BidAgentOrchestrator:
             # Same definition as the workbench chip: any row still carrying an OCR-doubt issue.
             ocr_doubt = sum(1 for r in state.rows if any(i.category == "ocr_warning" for i in r.issues))
             ocr_hint = f"（其中 {ocr_doubt} 项 OCR 存疑，需对照原件核对）" if ocr_doubt else ""
+            star_hint = f"、{len(mandatory_negative)} 项★条款负偏离（将被判无效投标）" if mandatory_negative else ""
             headline = (
                 f"Agent 缺口分诊：发现 {len(missing_rows)} 项缺材料、{len(mismatch_rows)} 项不符、"
-                f"{len(review_rows)} 项待复核{ocr_hint}；建议优先补件触发局部重核（当前仅可导出草稿版）。"
+                f"{len(review_rows)} 项待复核{ocr_hint}{star_hint}；建议优先补件触发局部重核（当前仅可导出草稿版）。"
             )
 
         return {

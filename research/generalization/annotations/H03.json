@@ -1,0 +1,83 @@
+{
+ "pdf": "pdfs/heldout/H03.pdf",
+ "tech_pages": "42-62",
+ "textless_pages": [],
+ "printed_offset": 3,
+ "heldout": true,
+ "method": "held-out: annotated from text layer + table cells + symbol-font/image scan BEFORE the tool was run on it; rules were not tuned on this file",
+ "clauses": [
+  {
+   "page": 43,
+   "mark": "star",
+   "snippet": "4、扫描距离：最大扫描距离≥",
+   "line": "★4、扫描距离：最大扫描距离≥500m，最小扫描距离≤0.8m；",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 45,
+   "mark": "triangle",
+   "snippet": "8、支持点云绘图，兼容多种格",
+   "line": "▲8、支持点云绘图，兼容多种格式的点云数据，支持多种点云渲染模式。针对复杂",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 46,
+   "mark": "triangle",
+   "snippet": "ESIM卡：内置ESIM卡，",
+   "line": "17.▲ESIM卡：内置ESIM卡，标配3年测绘流量，同时保留外置卡槽配置。",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 48,
+   "mark": "triangle",
+   "snippet": "最长飞行时间：≥49分钟",
+   "line": "3．▲最长飞行时间：≥49分钟",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 55,
+   "mark": "triangle",
+   "snippet": "最大负荷：3000kN",
+   "line": "1）▲最大负荷：3000kN",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 56,
+   "mark": "triangle",
+   "snippet": "1）主机结构采用高刚性四立柱",
+   "line": "▲1）主机结构采用高刚性四立柱框架结构",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 59,
+   "mark": "triangle",
+   "snippet": "系统使用为教师后台管理员账号",
+   "line": "17.▲系统使用为教师后台管理员账号分配使用，可分配学生账号≥100人同时使用，",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": "护费且免费升级。"
+  },
+  {
+   "page": 62,
+   "mark": "star",
+   "snippet": "\"参数条款未响应（偏离）即投",
+   "line": "标\"★\"参数条款未响应（偏离）即投标无效。",
+   "keep": false,
+   "snippet_source": "text_after_mark",
+   "why_dropped": "释义：标★参数未响应即无效",
+   "cell_end": null
+  }
+ ]
+}

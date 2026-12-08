@@ -1,0 +1,362 @@
+{
+ "pdf": "pdfs/heldout/H01.pdf",
+ "tech_pages": "8-31",
+ "textless_pages": [],
+ "printed_offset": 0,
+ "heldout": true,
+ "method": "held-out: annotated from text layer + table cells + symbol-font/image scan BEFORE the tool was run on it; rules were not tuned on this file",
+ "clauses": [
+  {
+   "page": 17,
+   "mark": "triangle",
+   "snippet": "1.具备多类型教学辅助工具，",
+   "line": "▲1.具备多类型教学辅助工具，包含教学组件教学互动工",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 17,
+   "mark": "triangle",
+   "snippet": "2.教学任务推送具备自由、闯",
+   "line": "▲2.教学任务推送具备自由、闯关两种模式。其中，通过",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 18,
+   "mark": "triangle",
+   "snippet": "5.具有能力分析模块，能够生",
+   "line": "▲5.具有能力分析模块，能够生成学生能力报告，包含不",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 18,
+   "mark": "triangle",
+   "snippet": "6.系统预制品牌策划AI模块",
+   "line": "▲6.系统预制品牌策划AI 模块课并预制职场、写作、编程、",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 18,
+   "mark": "triangle",
+   "snippet": "7.支持通用对话服务，通过大",
+   "line": "▲7.支持通用对话服务，通过大模型生成式AI 解答学生疑",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 18,
+   "mark": "triangle",
+   "snippet": "2.支持品牌SWOT分析、品",
+   "line": "▲2.支持品牌SWOT 分析、品牌预算投入、品牌形象设计、",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 18,
+   "mark": "triangle",
+   "snippet": "3.支持使用GPT工具进行品",
+   "line": "▲3.支持使用GPT 工具进行品牌名称智能优化，支持行业",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 19,
+   "mark": "triangle",
+   "snippet": "8.支持STP市场分析、产品",
+   "line": "▲8.支持STP 市场分析、产品组合策略、用户标签、用户",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 19,
+   "mark": "triangle",
+   "snippet": "11.广告策划项目模块须包含",
+   "line": "▲11.广告策划项目模块须包含广告策略规划、广告创意输",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 19,
+   "mark": "triangle",
+   "snippet": "2.须支持学生对行业经济运行",
+   "line": "▲2.须支持学生对行业经济运行情况，消费市场情况，企",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 20,
+   "mark": "triangle",
+   "snippet": "5.系统学生端须包含数字营销",
+   "line": "▲5.系统学生端须包含数字营销市场分析、数字营销广告",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 21,
+   "mark": "triangle",
+   "snippet": "13.搜索竞价营销和推荐引擎",
+   "line": "▲13.搜索竞价营销和推荐引擎营销任务结束后，均反馈营",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 21,
+   "mark": "triangle",
+   "snippet": "14.搜索排名信息撰写任务要",
+   "line": "▲14.搜索排名信息撰写任务要能够进行标题和关键词的",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 21,
+   "mark": "triangle",
+   "snippet": "17.广告精准度提升优化模块",
+   "line": "▲17.广告精准度提升优化模块，包含竞价关键词结构优",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "19.关键词智能体具备多维度",
+   "line": "▲19.关键词智能体具备多维度筛选模式，支持品牌曝光、",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "22.关键词智能体支持四象限",
+   "line": "▲22.关键词智能体支持四象限分析方法，能够对所有关键",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "23.关键词智能体可以通过大",
+   "line": "▲23.关键词智能体可以通过大模型对关键词优化建议进",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "24.数字营销智能体支持利用",
+   "line": "▲24.数字营销智能体支持利用大模型基于关键词、推广产",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "27.智能体架构搭建阶段，须",
+   "line": "▲27.智能体架构搭建阶段，须提供任务介绍，包括任务目",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "28.智能体架构搭建阶段，可",
+   "line": "▲28.智能体架构搭建阶段，可对工作流/对话流运行调试，",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "1.平台须涵盖新媒体营销的完",
+   "line": "▲1.平台须涵盖新媒体营销的完整流程，包括新媒体平台",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "triangle",
+   "snippet": "7.平台须支持模板场景、设计",
+   "line": "▲7.平台须支持模板场景、设计风格、主题颜色等分类查",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "12.平台须提供新媒体图文在",
+   "line": "▲12.平台须提供新媒体图文在线编辑工具，提供新媒体图",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "15.平台须提供新媒体视频在",
+   "line": "▲15.平台须提供新媒体视频在线剪辑工具，提供媒体库、",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "17.平台须提供新媒体H5在",
+   "line": "▲17.平台须提供新媒体H5 在线设计工具，提供H5 模板，",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "18.平台须具备图片智能生成",
+   "line": "▲18.平台须具备图片智能生成功能，提供文生图和图生图",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "19.平台须具备数据分析功能",
+   "line": "▲19.平台须具备数据分析功能，提供图表组件、模型组件",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "23.文案生成方向智能体须能",
+   "line": "▲23.文案生成方向智能体须能够基于不同推广主体（产",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "triangle",
+   "snippet": "24.短视频创作方向智能体须",
+   "line": "▲24.短视频创作方向智能体须具备原创编写、深度改写、",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "triangle",
+   "snippet": "25.数据分析方向智能体须能",
+   "line": "▲25.数据分析方向智能体须能够基于分析年度、数据周期",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "triangle",
+   "snippet": "4.学员训练系统能够模拟企业",
+   "line": "▲4.学员训练系统能够模拟企业人力资源管理的典型工作",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": "等典型工作任务。"
+  },
+  {
+   "page": 26,
+   "mark": "triangle",
+   "snippet": "5.教师教学指导平台须具备人",
+   "line": "▲5.教师教学指导平台须具备人力资源管理的典型分析指",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "triangle",
+   "snippet": "11.运行简历筛选智能体模块",
+   "line": "▲11.运行简历筛选智能体模块须实现简历与招聘简章智",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "triangle",
+   "snippet": "17.智能体认知阶段须具备智",
+   "line": "▲17.智能体认知阶段须具备智能体体验功能，在弹出的开",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "triangle",
+   "snippet": "24.智能体架构搭建阶段要具",
+   "line": "▲24.智能体架构搭建阶段要具备插件等工具，要显示已安",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "triangle",
+   "snippet": "25.智能体架构搭建阶段，须",
+   "line": "▲25.智能体架构搭建阶段，须在左侧提供任务介绍，包括",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "triangle",
+   "snippet": "26.智能体架构搭建阶段，须",
+   "line": "▲26.智能体架构搭建阶段，须具备插入示例功能，用户可",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "triangle",
+   "snippet": "28.智能体应用创新阶段须提",
+   "line": "▲28.智能体应用创新阶段须提供完整的工作流，可以通过",
+   "keep": true,
+   "snippet_source": "text_after_mark",
+   "cell_end": null
+  },
+  {
+   "page": 29,
+   "mark": "triangle",
+   "snippet": "号部分进",
+   "line": "6、中标人须在供货前对所投软件“技术规格及主要参数”中响应的▲号部分进",
+   "keep": false,
+   "snippet_source": "text_after_mark",
+   "why_dropped": "释义：对上文“▲号部分”的说明",
+   "cell_end": null
+  }
+ ]
+}

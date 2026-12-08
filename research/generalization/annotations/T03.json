@@ -1,0 +1,386 @@
+{
+ "pdf": "pdfs/T03.pdf",
+ "tech_pages": "1-30",
+ "textless_pages": [],
+ "method": "text_layer_draft + manual review of every marked line + rendered-page spot checks",
+ "clauses": [
+  {
+   "page": 2,
+   "mark": "star",
+   "snippet": "规格",
+   "line": "★规格",
+   "keep": false,
+   "cell_end": null
+  },
+  {
+   "page": 2,
+   "mark": "triangle",
+   "snippet": "1、基材冷轧钢板：金属涂层耐",
+   "line": "▲1、基材冷轧钢板：金属涂层耐腐蚀等级-乙酸盐雾试验连续喷雾不少于100h 涂层对基体",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 2,
+   "mark": "triangle",
+   "snippet": "2、粉末涂料：外观色泽均匀，",
+   "line": "▲2、粉末涂料：外观色泽均匀，无异物，呈松散粉末状；筛余物(125μm)全部通过；涂膜",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 3,
+   "mark": "star",
+   "snippet": "1、基材中密度纤维板：甲醛释",
+   "line": "★1、基材中密度纤维板：甲醛释放量＜0.05mg/m³。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 3,
+   "mark": "triangle",
+   "snippet": "8、铰链：垂直静载荷（过载）",
+   "line": "▲8、铰链：垂直静载荷（过载）B 型门，30kg，10 次试验后应无损；垂直静载荷（功能：B",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 5,
+   "mark": "star",
+   "snippet": "1、基材中密度纤维板：甲醛释",
+   "line": "★1、基材中密度纤维板：甲醛释放量＜0.05mg/m³。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 5,
+   "mark": "triangle",
+   "snippet": "2、基材中密度纤维板：密度0",
+   "line": "▲2、基材中密度纤维板：密度0.6-0.9g/cm³；静曲强度≥24MPa；表面胶合强度≥0.6MPa；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 5,
+   "mark": "triangle",
+   "snippet": "3、面材木皮：含水率6-14",
+   "line": "▲3、面材木皮：含水率6-14%。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 5,
+   "mark": "triangle",
+   "snippet": "4、水基型胶粘剂：黏度≥0.",
+   "line": "▲4、水基型胶粘剂：黏度≥0.5Pa·s；不挥发物≥35%；压缩剪切强度-湿强度≥3MPa；外",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 5,
+   "mark": "triangle",
+   "snippet": "5、水性油漆（面漆）：耐醇性",
+   "line": "▲5、水性油漆（面漆）：耐醇性(50%，1h)无异常；耐水性（24h）无异常；耐划伤性(100g)：",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 5,
+   "mark": "triangle",
+   "snippet": "6、水性油漆（底漆）：耐冻融",
+   "line": "▲6、水性油漆（底漆）：耐冻融性不变质；涂膜外观正常；耐沸水性（15min）无异常；在",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 5,
+   "mark": "triangle",
+   "snippet": "7、三合一连接件：三合一偏心",
+   "line": "▲7、三合一连接件：三合一偏心连接件偏心体抗压强度应≥240N；电镀件应无露底、毛刺、",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 5,
+   "mark": "triangle",
+   "snippet": "8、锁具：保密度-弹子锁互开",
+   "line": "▲8、锁具：保密度-弹子锁互开率≤0.575%；锁头、钥匙表面应平整光洁、商标字迹应清晰、",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 6,
+   "mark": "triangle",
+   "snippet": "9、拉手：金属电镀件外观应无",
+   "line": "▲9、拉手：金属电镀件外观应无露底、毛刺、镀层脱落、锈蚀、起泡、烧焦，无光泽(整体",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 6,
+   "mark": "triangle",
+   "snippet": "10、阻尼导轨：金属件喷漆（",
+   "line": "▲10、阻尼导轨：金属件喷漆（塑）涂层外观应光滑均匀，色泽一致应无流挂、疙瘩、皱皮、",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 7,
+   "mark": "star",
+   "snippet": "1、基材实木颗粒板：甲醛释放",
+   "line": "★1、基材实木颗粒板：甲醛释放量＜0.124mg/m³。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "star",
+   "snippet": "1、基材实木颗粒板：甲醛释放",
+   "line": "★1、基材实木颗粒板：甲醛释放量＜0.124mg/m³。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "2、基材实木颗粒板：抗菌性能",
+   "line": "▲2、基材实木颗粒板：抗菌性能白色念珠菌抑菌率≥99% ；外观质量不允许有断痕、透裂；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "3、面材三聚氰胺饰面纸：外观",
+   "line": "▲3、面材三聚氰胺饰面纸：外观质量不准许有污斑、漏胶、黏连；挥发物含量5.5-9.5%；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "4、封边条：塑料封边条外观未",
+   "line": "▲4、封边条：塑料封边条外观未见缺陷；邻苯二甲酸酯DBP、BBP、DEHP、DNOP、DINP 和DIDP",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 8,
+   "mark": "triangle",
+   "snippet": "7、防退螺丝：金属件喷漆（塑",
+   "line": "▲7、防退螺丝：金属件喷漆（塑）涂层应无漏喷、锈蚀、脱色、掉色等；化学成分C：0.32-0.39%、",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 9,
+   "mark": "star",
+   "snippet": "1、基材实木颗粒板：甲醛释放",
+   "line": "★1、基材实木颗粒板：甲醛释放量＜0.124mg/m³。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 9,
+   "mark": "triangle",
+   "snippet": "7、钢脚架：金属涂层耐腐蚀等",
+   "line": "▲7、钢脚架：金属涂层耐腐蚀等级-乙酸盐雾试验连续喷雾不少于100h 涂层对基体的保护",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 11,
+   "mark": "star",
+   "snippet": "1、基材中密度纤维板：甲醛释",
+   "line": "★1、基材中密度纤维板：甲醛释放量＜0.05mg/m³。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 13,
+   "mark": "star",
+   "snippet": "1、基材中密度纤维板：甲醛释",
+   "line": "★1、基材中密度纤维板：甲醛释放量＜0.05mg/m³。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 14,
+   "mark": "triangle",
+   "snippet": "8、写字皮板面材环保皮：摩擦",
+   "line": "▲8、写字皮板面材环保皮：摩擦色牢度湿擦（250 次）≥3/4 级；摩擦色牢度碱性汗液（80",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 15,
+   "mark": "triangle",
+   "snippet": "1、面材牛皮：摩擦色牢度干擦",
+   "line": "▲1、面材牛皮：摩擦色牢度干擦（500 次）≥4 级；摩擦色牢度湿擦（250 次）≥3/4 级；摩擦色牢",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 15,
+   "mark": "triangle",
+   "snippet": "2、海绵：表观密度偏差±2.",
+   "line": "▲2、海绵：表观密度偏差±2.5kg/m³；外观污渍：不应有严重污渍；65%/25%压陷比≥1.8；撕裂强度",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 15,
+   "mark": "triangle",
+   "snippet": "3、坐背板采用多层曲木板：含",
+   "line": "▲3、坐背板采用多层曲木板：含水率5-16%；弹性模量顺纹≥5500MPa；静曲强度顺纹≥24MPa；浸渍",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 15,
+   "mark": "triangle",
+   "snippet": "4、脚架采用橡胶木：木材应无",
+   "line": "▲4、脚架采用橡胶木：木材应无贯通裂缝；气干密度≥0.5g/cm³；木材五氯苯酚（PCP）未检出；板",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 15,
+   "mark": "triangle",
+   "snippet": "5、一次成型静音防滑脚垫：塑",
+   "line": "▲5、一次成型静音防滑脚垫：塑料件外观未见缺陷；耐冷热循环：应无裂纹、鼓泡、变色、起皱；邵",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 16,
+   "mark": "triangle",
+   "snippet": "3、脚架钢管：表面涂层的可溶",
+   "line": "▲3、脚架钢管：表面涂层的可溶性元素：铅、镉、铬、汞均未检出；金属喷涂层厚度60-130",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 18,
+   "mark": "triangle",
+   "snippet": "1、面料聚酯纤维：耐摩擦色牢",
+   "line": "▲1、面料聚酯纤维：耐摩擦色牢度-干摩擦≥3 级；起毛起球≥3 级；邻苯二甲酸酯总量未",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 18,
+   "mark": "triangle",
+   "snippet": "3、椅架采用PP材料一次成型",
+   "line": "▲3、椅架采用PP 材料一次成型，PP 材料：塑料件外观表面应光洁，应无划痕、毛刺、拉毛、",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 18,
+   "mark": "triangle",
+   "snippet": "4、椅子的底盘：金属件管材外",
+   "line": "▲4、椅子的底盘：金属件管材外观应无裂缝、叠缝，外露管口端面应封闭；金属电镀件外",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 18,
+   "mark": "triangle",
+   "snippet": "5、气压棒：金属涂层耐腐蚀等",
+   "line": "▲5、气压棒：金属涂层耐腐蚀等级-乙酸盐雾试验连续喷雾不少于100h 涂层对基体的保护",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 19,
+   "mark": "triangle",
+   "snippet": "6、五星脚架带脚轮：邻苯二甲",
+   "line": "▲6、五星脚架带脚轮：邻苯二甲酸酯总量未检出；多环芳烃-苯并[a]芘未检出；多溴二苯",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 21,
+   "mark": "triangle",
+   "snippet": "3、弹簧：电镀件应无露底、毛",
+   "line": "▲3、弹簧：电镀件应无露底、毛刺、镀层脱落、锈蚀、起泡、烧焦，无光泽(整体异色)、",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "4、实木框架：木材含水率3-",
+   "line": "▲4、实木框架：木材含水率3-10%；气干密度≥0.6g/cm³；绝干密度≥0.6g/cm³；抗弯强度",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 23,
+   "mark": "star",
+   "snippet": "1、基材中密度纤维板：甲醛释",
+   "line": "★1、基材中密度纤维板：甲醛释放量＜0.05mg/m³。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "star",
+   "snippet": "1、基材中密度纤维板：甲醛释",
+   "line": "★1、基材中密度纤维板：甲醛释放量＜0.05mg/m³。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "6、立柱：涂层厚度60～13",
+   "line": "▲6、立柱：涂层厚度60～130μm；人造气氛腐蚀试验-经不少于24h 中性盐雾试验后保护评",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "triangle",
+   "snippet": "7、拉杆：金属件管材外观应无",
+   "line": "▲7、拉杆：金属件管材外观应无裂缝、叠缝，外露管口端面应封闭；电镀件外观应无露底、",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 25,
+   "mark": "star",
+   "snippet": "1、基材中密度纤维板：甲醛释",
+   "line": "★1、基材中密度纤维板：甲醛释放量＜0.05mg/m³。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "star",
+   "snippet": "1、基材实木颗粒板：甲醛释放",
+   "line": "★1、基材实木颗粒板：甲醛释放量＜0.124mg/m³。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "triangle",
+   "snippet": "8、脚轮：金属件的表面应光滑",
+   "line": "▲8、脚轮：金属件的表面应光滑平整，应无锈蚀、毛刺刃口、露底等缺陷；装配：转动零",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 27,
+   "mark": "star",
+   "snippet": "1、基材实木颗粒板：甲醛释放",
+   "line": "★1、基材实木颗粒板：甲醛释放量＜0.124mg/m³。",
+   "keep": true,
+   "cell_end": null
+  }
+ ],
+ "printed_offset": null,
+ "exclusion_rule": "表头“★规格”为列级标记，工具不支持，单独记为已知局限，不计入条款"
+}

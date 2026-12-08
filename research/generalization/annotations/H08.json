@@ -1,0 +1,263 @@
+{
+ "pdf": "pdfs/heldout2/H08.pdf",
+ "tech_pages": "13-31",
+ "textless_pages": [],
+ "printed_offset": 0,
+ "heldout": true,
+ "heldout_batch": 2,
+ "method": "held-out batch 2: annotated from text layer + rendered-page review + symbol-font/PUA/image scan BEFORE the tool was run on it; the tool was frozen at v3 (row_band fix) before these files were fetched. No mark dropped as explanation; H07 page images are a repeated watermark.",
+ "clauses": [
+  {
+   "page": 13,
+   "mark": "star",
+   "snippet": "2.总载液量（kg）：≥18",
+   "line": "★2.总载液量（kg）：≥18000，其中载泡沫量（kg）：≥9000",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 13,
+   "mark": "star",
+   "snippet": "1.发动机额定功率（kW）：",
+   "line": "★1.发动机额定功率（kW）：≥400",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 13,
+   "mark": "star",
+   "snippet": "7.取力器：底盘原装全功率取",
+   "line": "★7.取力器：底盘原装全功率取力器",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 14,
+   "mark": "star",
+   "snippet": "9.整体底盘需带有泡沫喷淋保",
+   "line": "★9.整体底盘需带有泡沫喷淋保护功能",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "泡沫喷淋保护功能"
+  },
+  {
+   "page": 14,
+   "mark": "star",
+   "snippet": "7.整体上装需要有水喷淋保护",
+   "line": "★7.整体上装需要有水喷淋保护功能",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "有水喷淋保护功能"
+  },
+  {
+   "page": 14,
+   "mark": "star",
+   "snippet": "1.消防泵额定压力及流量：1",
+   "line": "★1.消防泵额定压力及流量：1.0Mpa 时≥166L/S。",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 14,
+   "mark": "triangle",
+   "snippet": "4.1结构形式:泵原装自带或",
+   "line": "▲4.1 结构形式:泵原装自带或与泵匹配优良的双活塞真空泵(附相关证",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 16,
+   "mark": "star",
+   "snippet": "2.额定流量：1.0Mpa时",
+   "line": "★2.额定流量：1.0Mpa 时≥150L/s。",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 16,
+   "mark": "star",
+   "snippet": "4.射程：水≥100m，泡沫",
+   "line": "★4.射程：水≥100m，泡沫≥90m。",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 16,
+   "mark": "triangle",
+   "snippet": "5.1驾驶室内设有车载消防炮",
+   "line": "▲5.1 驾驶室内设有车载消防炮的控制器，可旋转、俯仰并停止在任",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 16,
+   "mark": "star",
+   "snippet": "6.炮筒：原装自带发泡筒，带",
+   "line": "★6.炮筒：原装自带发泡筒，带鸭嘴，可实现扇面喷射",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 17,
+   "mark": "triangle",
+   "snippet": "10.通过与驾驶室炮控制控制",
+   "line": "▲10.通过与驾驶室炮控制控制器联动，可不下车启动泵、炮、泡沫系",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "炮、泡沫系统等。"
+  },
+  {
+   "page": 18,
+   "mark": "star",
+   "snippet": "2.自保系统：",
+   "line": "★2.自保系统：",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 18,
+   "mark": "star",
+   "snippet": "4.配置车辆行驶安全装置，驾",
+   "line": "★4.配置车辆行驶安全装置，驾驶室内配备360 度行车记录仪（内存",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 19,
+   "mark": "star",
+   "snippet": "1.发动机（额定）功率：≥4",
+   "line": "★1.发动机（额定）功率：≥400KW",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 19,
+   "mark": "star",
+   "snippet": "9.整体底盘需带有泡沫喷淋保",
+   "line": "★9.整体底盘需带有泡沫喷淋保护功能",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 19,
+   "mark": "star",
+   "snippet": "1.8配备臂架的泡沫自保系统",
+   "line": "★1.8 配备臂架的泡沫自保系统，设置独立臂架直供接口，不与出水",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": "出水口混合使用。"
+  },
+  {
+   "page": 20,
+   "mark": "star",
+   "snippet": "1.9臂架油泵和消防泵可以同",
+   "line": "★1.9 臂架油泵和消防泵可以同时使用。",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 20,
+   "mark": "star",
+   "snippet": "1.消防泵额定压力及流量：1",
+   "line": "★1.消防泵额定压力及流量：1.0Mpa 时≥120L/S。",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 20,
+   "mark": "triangle",
+   "snippet": "5.1结构形式:泵原装自带或",
+   "line": "▲5.1 结构形式:泵原装自带或与泵匹配优良的双活塞真空泵(附相",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 21,
+   "mark": "star",
+   "snippet": "1.2泡沫罐容量：B类泡沫≥",
+   "line": "★1.2 泡沫罐容量：B 类泡沫≥9000KG",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "star",
+   "snippet": "1.额定流量：1.0Mpa时",
+   "line": "★1.额定流量：1.0Mpa 时≥80L/s；",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "3.射程：水≥85m，泡沫≥",
+   "line": "▲3.射程：水≥85m，泡沫≥80m；",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "star",
+   "snippet": "6.臂架：需配有臂架照明系统",
+   "line": "★6.臂架：需配有臂架照明系统，同时原装需配有副臂整臂架喷淋保",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 22,
+   "mark": "triangle",
+   "snippet": "5、水炮操作：水炮通过有线遥",
+   "line": "▲5、水炮操作：水炮通过有线遥控器、无线遥控器及30-50m 有线遥",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "star",
+   "snippet": "2.自保系统",
+   "line": "★2.自保系统",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 24,
+   "mark": "star",
+   "snippet": "4.配置车辆行驶安全装置，驾",
+   "line": "★4.配置车辆行驶安全装置，驾驶室内配备360 度行车记录仪（内存",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  },
+  {
+   "page": 26,
+   "mark": "star",
+   "snippet": "二、售后服务",
+   "line": "★二、售后服务",
+   "keep": true,
+   "snippet_source": "line_text",
+   "cell_end": null
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "pdf": "pdfs/T04.pdf",
+ "tech_pages": "99-146",
+ "textless_pages": [],
+ "method": "text_layer_draft + manual review of every marked line + rendered-page spot checks",
+ "clauses": [
+  {
+   "page": 110,
+   "mark": "triangle",
+   "snippet": "（1）投标货物应通过GB47",
+   "line": "▲（1）投标货物应通过GB 4793.1-2007 测量、控制和实验室用电气设",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 111,
+   "mark": "triangle",
+   "snippet": "（2）投标货物应通过GB/T",
+   "line": "▲（2）投标货物应通过GB/T 18268.1-2010 测量、控制和实验室用的",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 111,
+   "mark": "triangle",
+   "snippet": "提供符合上述检测内容的的检测",
+   "line": "▲提供符合上述检测内容的的检测报告。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 115,
+   "mark": "triangle",
+   "snippet": "（1）投标货物应通过GB47",
+   "line": "▲（1）投标货物应通过GB 4793.1-2007 测量、控制和实验室用电气设",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 116,
+   "mark": "triangle",
+   "snippet": "（2）投标货物应通过GB/T",
+   "line": "▲（2）投标货物应通过GB/T 18268.1-2010 测量、控制和实验室用的",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 116,
+   "mark": "triangle",
+   "snippet": "提供符合上述检测内容的的检测",
+   "line": "▲提供符合上述检测内容的的检测报告。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 128,
+   "mark": "triangle",
+   "snippet": "测量范围：0至400kPa；",
+   "line": "▲测量范围：0 至400 kPa；",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 128,
+   "mark": "triangle",
+   "snippet": "提供符合上述检测内容的的检测",
+   "line": "▲提供符合上述检测内容的的检测报告。",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 136,
+   "mark": "triangle",
+   "snippet": "21、显微镜底座带智能显示器",
+   "line": "▲21、显微镜底座带智能显示器，智能显示器可以对光的亮度、上下光",
+   "keep": true,
+   "cell_end": null
+  },
+  {
+   "page": 136,
+   "mark": "triangle",
+   "snippet": "提供符合上述检测内容的的检测",
+   "line": "▲提供符合上述检测内容的的检测报告。",
+   "keep": true,
+   "cell_end": null
+  }
+ ],
+ "printed_offset": 0,
+ "exclusion_rule": ""
+}
