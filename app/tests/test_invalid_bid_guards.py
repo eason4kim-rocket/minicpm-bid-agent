@@ -370,3 +370,58 @@ def test_unnumbered_short_tender_still_lists_the_proofs(tmp_path: Path):
     reqs = list(state.requirements.values())
     assert reqs and all(r.category == "待确认条目" for r in reqs)
     assert {tuple(r.required_materials) for r in reqs} == {(), ("test_report",)}
+
+
+# --- Warranty periods written in years (IB-058: ★质保期自验收合格之日起低于五年) ---
+
+from bid_agent.periods import fact_period, warranty_spec  # noqa: E402
+
+
+def test_warranty_spec_reads_years_months_and_chinese_numerals():
+    assert warranty_spec("★质保期：自验收合格之日起不少于五年。")["value"] == 5
+    assert warranty_spec("★质保期：自验收合格之日起不少于五年。")["unit"] == "years"
+    assert warranty_spec("所有货物保修期从最终验收合格之日起计算不少于三年(含三年)")["value"] == 3
+    assert warranty_spec("整机质保≥12 个月")["unit"] == "months"
+    assert warranty_spec("整机免费维护二十四个月")["value"] == 24
+    # A scoring step, a period after the warranty and a date are not the warranty asked for.
+    assert warranty_spec("延长质保期每增加1年得1分") is None
+    assert warranty_spec("质保期满后3年内提供备件") is None
+    assert warranty_spec("质保期从2024年起计算") is None
+
+
+def test_fact_period_ignores_dates_and_prefers_the_warranty():
+    # "2023年" used to be read as a 23-year warranty, which passes any years threshold.
+    assert fact_period("公司成立于2023年，所投设备质保3年。") == (3.0, "years")
+    assert fact_period("近3年业绩良好，整机保修5年。") == (5.0, "years")
+    assert fact_period("公司成立于2019年。") is None
+    assert fact_period("提供36个月原厂服务") == (36.0, "months")
+
+
+def test_star_warranty_in_years_below_the_threshold_is_a_mismatch(tmp_path: Path):
+    clause = "1、★设备整机质保期自验收合格之日起不少于五年。"
+    orch, state, row = _upload_with_company(
+        tmp_path, clause, "UP-R001 公司成立于2023年，所投设备XH-YB-V3.2整机质保期为3年，自验收合格之日起计算。"
+    )
+    assert row.matched_fact_ids
+    assert "NUMERIC_THRESHOLD_MISMATCH" in _codes(row)
+    state = orch.update_row(state.project_id, row.row_id, deviation="无偏离")
+    with pytest.raises(ValueError, match="参数不符"):
+        orch.confirm_row(state.project_id, row.row_id, actor="复核员", review_note="已核对")
+    # Declared honestly as 负偏离, the ★ clause still blocks the confirmed export.
+    state = orch.update_row(state.project_id, row.row_id, user_response="质保3年", deviation="负偏离")
+    state = orch.confirm_row(
+        state.project_id, row.row_id, actor="复核员", allow_negative_deviation=True, review_note="如实申报"
+    )
+    assert compute_export_preflight(state)["can_export_confirmed"] is False
+
+    (tmp_path / "ok").mkdir()
+    (tmp_path / "months").mkdir()
+    orch2, state2, row2 = _upload_with_company(
+        tmp_path / "ok", clause, "UP-R001 所投设备XH-YB-V3.2整机质保期为五年，自验收合格之日起计算。"
+    )
+    assert not _codes(row2) & {"NUMERIC_THRESHOLD_MISMATCH", "NUMERIC_VALUE_MISSING"}
+
+    orch3, state3, row3 = _upload_with_company(
+        tmp_path / "months", clause, "UP-R001 所投设备XH-YB-V3.2整机质保60个月，自验收合格之日起计算。"
+    )
+    assert not _codes(row3) & {"NUMERIC_THRESHOLD_MISMATCH", "NUMERIC_VALUE_MISSING"}

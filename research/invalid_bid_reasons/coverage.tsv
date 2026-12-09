@@ -56,7 +56,7 @@ IB-054	Y	R	偏离表未写明尺寸/转速/轴距数值：数值缺失规则只�
 IB-055	N	N	不同投标人同型号参数不一致：跨投标人比对
 IB-056	N	N	资质许可证
 IB-057	N	N	法定代表人社保证明
-IB-058	Y	R	★质保低于五年：数值规则只认“X个月”，“五年”不触发，靠★复核
+IB-058	Y	A	★质保低于五年：条款“质保不少于五年”抽出≥5年数值规则，企业资料写3年时报 NUMERIC_THRESHOLD_MISMATCH，禁止确认为无偏差，只能申报★负偏离，确认版导出被阻止（test_star_warranty_in_years_below_the_threshold_is_a_mismatch）
 IB-059	N	N	未确认修正报价
 IB-060	N	N	报价超最高限价
 IB-061	Y	R	缺《商务文件偏离表》：同 IB-003

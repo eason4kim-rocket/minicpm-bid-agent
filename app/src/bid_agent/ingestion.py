@@ -14,6 +14,7 @@ import fitz  # PyMuPDF
 from docx import Document as DocxDocument
 
 from .model_gateway import LocalMiniCPMGateway
+from .periods import fact_period, warranty_spec
 from .proofs import first_model, required_proofs
 from .models import (
     CompanyFact,
@@ -579,16 +580,7 @@ def extract_requirements_from_uploaded_fragments(
             is_tri = "▲" in applied
             is_mand = "★" in applied or "无效投标" in chunk or "否决" in chunk
 
-            numeric_spec = None
-            m_months = re.search(r"(?:免费维护|质保)[^\d]{0,10}(\d{1,3})\s*个月", chunk)
-            if m_months:
-                numeric_spec = {
-                    "metric": "warranty_months",
-                    "op": ">=",
-                    "value": int(m_months.group(1)),
-                    "unit": "months",
-                    "label": f"免费维护/质保≥{m_months.group(1)}个月",
-                }
+            numeric_spec = warranty_spec(chunk)
 
             reqs[rid] = RequirementItem(
                 req_id=rid,
@@ -750,16 +742,7 @@ def extract_company_facts_from_uploaded_doc(
         if "查验" in para:
             material_types.append("invoice_lookup")
 
-        metric_val = None
-        metric_unit = None
-        m_m = re.search(r"(\d{1,3})\s*个月", para)
-        m_y = re.search(r"(\d{1,2})\s*年", para)
-        if m_m:
-            metric_val = float(m_m.group(1))
-            metric_unit = "months"
-        elif m_y:
-            metric_val = float(m_y.group(1))
-            metric_unit = "years"
+        metric_val, metric_unit = fact_period(para) or (None, None)
 
         actor_role = "affiliate" if "关联公司" in para or "关联研究院" in para else "bidder"
         # Not "Wi-Fi", a standard number or the clause id the paragraph cites (UP-R001).

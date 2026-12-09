@@ -4,12 +4,12 @@
   "in_scope": 51,
   "out_of_scope": 16,
   "unclear": 1,
-  "auto_block": 23,
-  "forced_review": 27,
-  "forced_review_marked": 13,
+  "auto_block": 24,
+  "forced_review": 26,
+  "forced_review_marked": 12,
   "forced_review_unmarked": 14,
   "no_rule": 1,
-  "auto_block_rate": 0.451,
+  "auto_block_rate": 0.471,
   "auto_or_review_rate": 0.98,
   "auto_or_row_by_row_rate": 0.706
  },
@@ -46,12 +46,12 @@
   "in_scope": 54,
   "out_of_scope": 37,
   "unclear": 1,
-  "auto_block": 24,
-  "forced_review": 29,
-  "forced_review_marked": 13,
+  "auto_block": 25,
+  "forced_review": 28,
+  "forced_review_marked": 12,
   "forced_review_unmarked": 16,
   "no_rule": 1,
-  "auto_block_rate": 0.444,
+  "auto_block_rate": 0.463,
   "auto_or_review_rate": 0.981,
   "auto_or_row_by_row_rate": 0.685
  },
@@ -90,8 +90,8 @@
    "NN": 2
   },
   "STAR_NOT_MET": {
-   "YA": 6,
-   "YR": 11,
+   "YA": 7,
+   "YR": 10,
    "NN": 1
   }
  }

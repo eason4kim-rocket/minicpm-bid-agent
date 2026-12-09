@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from typing import Any, Optional
 
 from .models import CompanyFact, RequirementItem
+from .periods import fact_period
 
 
 MATERIAL_TYPES = ["contract", "acceptance", "first_invoice", "invoice_lookup"]
@@ -356,16 +357,7 @@ class LocalMiniCPMGateway:
             if "查验" in excerpt:
                 material_types.append("invoice_lookup")
 
-            metric_val = None
-            metric_unit = None
-            m_months = re.search(r"(\d+)\s*个月", excerpt)
-            m_years = re.search(r"(\d+)\s*年", excerpt)
-            if m_months:
-                metric_val = float(m_months.group(1))
-                metric_unit = "months"
-            elif m_years:
-                metric_val = float(m_years.group(1))
-                metric_unit = "years"
+            metric_val, metric_unit = fact_period(excerpt) or (None, None)
 
             facts.append(
                 CompanyFact(
