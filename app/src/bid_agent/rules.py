@@ -43,6 +43,8 @@ def compute_copy_paste_similarity(tender_text: str, response_text: str) -> float
     return round(SequenceMatcher(None, a, b).ratio(), 3)
 
 
+BID_MODEL_MISSING = "BID_MODEL_MISSING"
+
 # Fields added after projects were first stored: left out of the hash while unset, so a saved
 # confirmation does not go stale just because the schema grew.
 _LATER_FACT_FIELDS = ("source_page", "source_bbox", "source_kind", "ocr_warnings", "retrieval_score")
@@ -402,6 +404,24 @@ def evaluate_row(
                 and not _NON_PRODUCT_PROOF.search(req.raw_text or "")
             ):
                 product_proofs.append("proof")
+            # No 所投型号 on file: a clause whose proof is about the offered goods cannot be checked at all.
+            # Skipping the model checks silently would let a wrong-model report pass, so say so and block.
+            wants_product_proof = "test_report" in proof_kinds or (
+                "proof" in proof_kinds
+                and _PRODUCT_CLAUSE.search(req.raw_text or "")
+                and not _NON_PRODUCT_PROOF.search(req.raw_text or "")
+            )
+            if not bid_model and (wants_product_proof or any(f.model_explicit for f in matched_facts)):
+                has_missing_material = True
+                issues.append(
+                    CheckIssue(
+                        code=BID_MODEL_MISSING,
+                        severity="high",
+                        category="missing_material",
+                        message="未填写所投型号：本条的证明材料须与所投产品型号核对，当前无法判断材料是否属于所投产品。",
+                        suggested_action="在项目顶部填写所投型号，系统会自动重新核对全部条款",
+                    )
+                )
             if bid_model and product_proofs:
                 reports = [f for f in matched_facts if any(provides(f, k) for k in product_proofs)]
                 if not any(names_bid(f) or other_models(f) for f in reports):

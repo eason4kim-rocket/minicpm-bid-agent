@@ -31,6 +31,7 @@ from .models import (
 )
 from .ocr_index import load_tender_requirements_from_frozen_sample
 from .rules import (
+    BID_MODEL_MISSING,
     compute_copy_paste_similarity,
     compute_evidence_hash,
     compute_response_hash,
@@ -832,6 +833,43 @@ class BidAgentOrchestrator:
             "triage": triage,
         }
 
+    def set_product_model(self, project_id: str, product_model: str) -> ProjectState:
+        """Set (or correct) the bid's 所投型号 and re-check every row against it.
+
+        Every row's answer is about this model, so earlier confirmations no longer hold.
+        """
+        state = self.store.load(project_id)
+        if not state:
+            raise KeyError(f"Project not found: {project_id}")
+        model = (product_model or "").strip()
+        if not model:
+            raise ValueError("所投型号不能为空")
+        old = state.product_model
+        if model == old:
+            return state
+        state.product_model = model
+        for idx, row in enumerate(state.rows):
+            req = state.requirements[row.req_id]
+            matched = match_facts_for_requirement(req, state.facts)
+            if not row.user_edited and (not row.product_model or row.product_model == old):
+                row.product_model = model
+            if row.confirmed_at:
+                row.confirmed_by = None
+                row.confirmed_at = None
+                row.confirmed_evidence_hash = None
+                row.confirmed_response_hash = None
+                row.needs_recheck = True
+                row.recheck_reason = f"所投型号已由【{old or '未填写'}】改为【{model}】，旧版人工确认自动失效，需重新复核确认。"
+            state.rows[idx] = evaluate_row(state, row, req, matched)
+        triage = self.compute_gap_triage(state)
+        self._add_step(
+            state,
+            AgentStage.VERIFY_RULES,
+            "set_product_model",
+            f"所投型号设为【{model}】，已按新型号重新核对全部 {len(state.rows)} 行。{triage['headline']}",
+        )
+        return self.store.save(state)
+
     def update_row(
         self,
         project_id: str,
@@ -912,6 +950,9 @@ class BidAgentOrchestrator:
             raise ValueError(
                 f"当前响应文本与招标原文相似度高达 {sim:.0%}，存在按第51页注作无效投标风险，请改写为所投产品实际指标后再确认。"
             )
+
+        if any(i.code == BID_MODEL_MISSING for i in row.issues):
+            raise ValueError("未填写所投型号，本条证明材料无法核对型号，不能确认；请先在项目顶部填写所投型号。")
 
         is_negative = row.deviation in {"负偏差", "负偏离"}
         blocking_issues = [

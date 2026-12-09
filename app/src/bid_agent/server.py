@@ -29,6 +29,10 @@ class CreateProjectRequest(BaseModel):
     use_llm: bool = False
 
 
+class ProductModelRequest(BaseModel):
+    product_model: str
+
+
 class UpdateRowRequest(BaseModel):
     user_response: Optional[str] = None
     deviation: Optional[str] = None
@@ -198,6 +202,16 @@ def create_app(
         except ValueError as exc:
             raise HTTPException(status_code=404, detail=str(exc)) from exc
         return Response(content=png, media_type="image/png")
+
+    @app.post("/api/projects/{project_id}/product_model")
+    def set_product_model(project_id: str, body: ProductModelRequest):
+        try:
+            state = orchestrator.set_product_model(project_id, body.product_model)
+            return _project_response(state, orchestrator)
+        except KeyError as exc:
+            raise HTTPException(status_code=404, detail=str(exc)) from exc
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
 
     @app.patch("/api/projects/{project_id}/rows/{row_id}")
     def patch_row(project_id: str, row_id: str, body: UpdateRowRequest):

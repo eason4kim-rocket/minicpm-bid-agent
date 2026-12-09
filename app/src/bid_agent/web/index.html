@@ -397,6 +397,13 @@
       </div>
     </div>
 
+    <!-- 所投型号: shown as a blocking error while empty, editable afterwards -->
+    <div id="modelBar" class="notice" style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+      <span id="modelBarText"></span>
+      <input type="text" id="modelBarInput" placeholder="如 XH-YB-V3.2" style="max-width:200px; padding:5px 10px;" />
+      <button class="btn btn-sm btn-primary" onclick="saveProductModel()">保存并重新核对</button>
+    </div>
+
     <!-- Last incremental recheck inline banner (only shown right after a supplement!) -->
     <div id="recheckBanner" class="notice notice-ok" style="display:none; justify-content:space-between; align-items:center;">
       <div id="recheckBannerText"></div>
@@ -679,9 +686,37 @@ function renderAll() {
   document.getElementById('headerSubtitle').textContent = `${p.name} · ${currentData.template.name}`;
   renderTimeline();
   renderTopBar();
+  renderModelBar();
   renderTable();
   renderDetailDrawer();
   renderExportView();
+}
+
+function renderModelBar() {
+  const model = (currentData.project.product_model || '').trim();
+  const blocked = (currentData.preflight.model_missing || []).length;
+  const bar = document.getElementById('modelBar');
+  bar.className = 'notice ' + (model ? 'notice-ok' : (blocked ? 'notice-warn' : ''));
+  document.getElementById('modelBarText').innerHTML = model
+    ? `所投型号：<strong>${esc(model)}</strong>（所有证明材料按此型号核对）`
+    : `<strong>未填写所投型号</strong>${blocked ? `：${blocked} 项证明材料无法核对型号，确认版导出已锁定。` : '：证明材料无法核对型号。'}`;
+  const input = document.getElementById('modelBarInput');
+  if (document.activeElement !== input) input.value = model;
+}
+
+async function saveProductModel() {
+  const value = document.getElementById('modelBarInput').value.trim();
+  if (!value) { alert('请填写所投型号'); return; }
+  try {
+    currentData = await api(`/api/projects/${currentData.project.project_id}/product_model`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ product_model: value }),
+    });
+    renderAll();
+  } catch (e) {
+    alert(e.message);
+  }
 }
 
 function renderTimeline() {

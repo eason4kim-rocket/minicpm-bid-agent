@@ -171,11 +171,17 @@ def compute_export_preflight(state: ProjectState) -> dict:
     copy_paste = [r.req_id for r in state.rows if any(i.category == "copy_paste" for i in r.issues)]
     # A ★/实质性 clause answered with 负偏离 is invalid in every tender seen (research/invalid_bid_reasons):
     # an honest declaration, but submitting it as a "confirmed" deviation table only gets the bid voided.
+    model_missing = [r.req_id for r in state.rows if any(i.code == "BID_MODEL_MISSING" for i in r.issues)]
     mandatory_negative = [
         r.req_id for r in state.rows if r.is_mandatory and r.deviation in {"负偏差", "负偏离"}
     ]
 
     warnings: list[str] = []
+    if model_missing:
+        warnings.append(
+            f"未填写所投型号，{len(model_missing)} 项证明材料无法核对型号（{', '.join(model_missing[:8])}），"
+            "请先在项目顶部填写所投型号"
+        )
     if missing:
         warnings.append(f"存在 {len(missing)} 项缺失企业资料：{', '.join(missing[:8])}")
     if mismatch:
@@ -198,6 +204,7 @@ def compute_export_preflight(state: ProjectState) -> dict:
         len(unconfirmed) == 0
         and len(copy_paste) == 0
         and len(mandatory_negative) == 0
+        and len(model_missing) == 0
         and len(recheck) == 0
         and len(stale_confirmation) == 0
         and len(state.rows) > 0
@@ -213,6 +220,7 @@ def compute_export_preflight(state: ProjectState) -> dict:
         "recheck": recheck,
         "copy_paste": copy_paste,
         "mandatory_negative": mandatory_negative,
+        "model_missing": model_missing,
         "warnings": warnings,
     }
 
