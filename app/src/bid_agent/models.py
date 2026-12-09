@@ -171,6 +171,10 @@ class ResponseRow(BaseModel):
     needs_recheck: bool = False
     recheck_reason: str = ""
     last_updated_by_model: str = "deterministic_rule_engine"
+    # MiniCPM's quoted judgement of model and figure (judge.py); applied only while its key still matches.
+    evidence_judgement: Optional[dict[str, Any]] = None
+    # Which quotes the rules found in the source, and the figure they re-computed (for display).
+    judgement_check: dict[str, Any] = Field(default_factory=dict)
 
 
 class AgentStep(BaseModel):

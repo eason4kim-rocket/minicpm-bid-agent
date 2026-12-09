@@ -692,6 +692,42 @@ function renderAll() {
   renderExportView();
 }
 
+const JUDGE_ZH = {
+  match: '型号一致', mismatch: '型号不符', meets: '满足', fails: '不满足',
+  not_stated: '资料未写', not_applicable: '无数值指标',
+};
+function renderJudgement(row, facts) {
+  const j = row.evidence_judgement;
+  const chk = row.judgement_check || {};
+  if (!j || !chk.current) return '';
+  const byId = Object.fromEntries(facts.map(f => [f.fact_id, f]));
+  const quoteLine = (quote, factId, checked) => {
+    if (!quote) return '';
+    if (!checked) return `<div style="font-size:12.5px; margin-top:3px;">“${esc(quote)}”</div>`;
+    const f = byId[factId];
+    const where = f ? `${f.doc_name}${f.source_page ? ` 第 ${f.source_page} 页` : ''}` : '';
+    const mark = f
+      ? `<span style="color:#15803d;">✓ 原文已核实（${esc(where)}）</span>`
+      : `<span style="color:#b91c1c;">✗ 资料中找不到这句话，判断不予采信</span>`;
+    return `<div style="font-size:12.5px; margin-top:3px;">“${esc(quote)}” ${mark}</div>`;
+  };
+  const c = chk.computed;
+  const calc = c
+    ? `<div style="font-size:12.5px; margin-top:3px;">规则核算：要求 ${c.op === '>=' ? '≥' : '≤'}${c.need}${esc(c.unit)}，原文 ${c.have}${esc(c.unit)} → <strong>${c.meets ? '满足' : '不满足'}</strong></div>`
+    : '';
+  return `
+    <div class="drawer-block">
+      <div class="drawer-label"><span>模型判证据（${esc(j.engine || 'MiniCPM')}）</span></div>
+      <div class="notice notice-info">
+        <div><strong>型号：</strong>${esc(JUDGE_ZH[j.model_verdict] || j.model_verdict)}</div>
+        ${quoteLine(j.model_quote, chk.model_fact_id, chk.model_checked)}
+        <div style="margin-top:6px;"><strong>数值：</strong>${esc(JUDGE_ZH[j.value_verdict] || j.value_verdict)}${j.reason ? `<span class="muted">（${esc(j.reason)}）</span>` : ''}</div>
+        ${quoteLine(j.value_quote, chk.value_fact_id, chk.value_checked)}
+        ${calc}
+      </div>
+    </div>`;
+}
+
 function renderModelBar() {
   const model = (currentData.project.product_model || '').trim();
   const blocked = (currentData.preflight.model_missing || []).length;
@@ -911,6 +947,7 @@ function renderDetailDrawer() {
       `).join('')
     : '<div class="notice notice-ok">核验通过：已有对应企业依据，未检测到冲突或照抄风险。</div>';
 
+  const judgeHtml = renderJudgement(row, facts);
   const hasLineBox = lineBoxed;
   const cropUrl = frag
     ? `/api/projects/${esc(currentData.project.project_id)}/fragments/${encodeURIComponent(frag.fragment_id)}/crop.png${hasLineBox ? `?req_id=${encodeURIComponent(row.req_id)}` : ''}`
@@ -947,6 +984,7 @@ function renderDetailDrawer() {
     </div>
 
     <div class="drawer-block">${issuesHtml}</div>
+    ${judgeHtml}
 
     <div class="drawer-block">
       <div class="drawer-label"><span>招标原文与原件定位</span></div>

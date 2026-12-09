@@ -24,12 +24,14 @@ from .models import (
     CompanyFact,
     DocumentRecord,
     ProjectState,
+    RequirementItem,
     ResponseRow,
     RowStatus,
     SourceStatus,
     utc_now,
 )
 from .ocr_index import load_tender_requirements_from_frozen_sample
+from .judge import judge_evidence, judgement_key
 from .rules import (
     BID_MODEL_MISSING,
     compute_copy_paste_similarity,
@@ -215,6 +217,7 @@ class BidAgentOrchestrator:
             )
             llm_draft, model_used = self.gateway.draft_grounded_response(req, matched, use_llm=use_llm)
             used_models.add(model_used)
+            self._judge(state, row, req, matched, use_llm)
             row = evaluate_row(state, row, req, matched, llm_draft=llm_draft, llm_model_name=model_used)
             rows.append(row)
 
@@ -502,6 +505,7 @@ class BidAgentOrchestrator:
                 req, matched, use_llm=req.req_id in llm_req_ids
             )
             used_models.add(model_used)
+            self._judge(state, row, req, matched, req.req_id in llm_req_ids)
             row = evaluate_row(state, row, req, matched, llm_draft=llm_draft, llm_model_name=model_used)
             rows.append(row)
 
@@ -777,6 +781,7 @@ class BidAgentOrchestrator:
             matched = match_facts_for_requirement(req, state.facts)
             # If evidence changed on an unedited row, refresh draft; if user edited, preserve their text unless empty!
             llm_draft, draft_model = self.gateway.draft_grounded_response(req, matched, use_llm=use_llm)
+            self._judge(state, row, req, matched, use_llm)
             updated_row = evaluate_row(
                 state,
                 row,
@@ -833,7 +838,18 @@ class BidAgentOrchestrator:
             "triage": triage,
         }
 
-    def set_product_model(self, project_id: str, product_model: str) -> ProjectState:
+    def _judge(self, state: ProjectState, row: ResponseRow, req: RequirementItem, matched: list, use_llm: bool) -> None:
+        """Ask MiniCPM for a quoted judgement of model and figure, unless the one on the row still holds."""
+        bid_model = (state.product_model or "").strip()
+        if not use_llm or not matched or not bid_model:
+            return
+        if row.evidence_judgement and row.evidence_judgement.get("key") == judgement_key(req, matched, bid_model):
+            return
+        judgement = judge_evidence(self.gateway, req, matched, bid_model)
+        if judgement is not None:
+            row.evidence_judgement = judgement
+
+    def set_product_model(self, project_id: str, product_model: str, *, use_llm: bool = True) -> ProjectState:
         """Set (or correct) the bid's 所投型号 and re-check every row against it.
 
         Every row's answer is about this model, so earlier confirmations no longer hold.
@@ -860,6 +876,7 @@ class BidAgentOrchestrator:
                 row.confirmed_response_hash = None
                 row.needs_recheck = True
                 row.recheck_reason = f"所投型号已由【{old or '未填写'}】改为【{model}】，旧版人工确认自动失效，需重新复核确认。"
+            self._judge(state, row, req, matched, use_llm)
             state.rows[idx] = evaluate_row(state, row, req, matched)
         triage = self.compute_gap_triage(state)
         self._add_step(
@@ -1018,6 +1035,7 @@ class BidAgentOrchestrator:
             raise ValueError("该行尚无关联的企业事实，模型禁止无据编造草稿；请先上传补件。")
 
         draft, model_used = self.gateway.draft_grounded_response(req, matched, use_llm=True)
+        self._judge(state, row, req, matched, True)
         row.user_edited = False
         row = evaluate_row(state, row, req, matched, llm_draft=draft, llm_model_name=model_used)
         state.rows[target_idx] = row

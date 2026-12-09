@@ -8,6 +8,7 @@ import re
 from difflib import SequenceMatcher
 from typing import Optional
 
+from .judge import check_judgement
 from .periods import UNIT_ZH, to_months, warranty_periods
 from .proofs import PROOF_LABELS_ZH, fact_content, fact_text, mentions_model, model_tokens, provides
 from .models import (
@@ -188,6 +189,7 @@ def evaluate_row(
     evidence_hash = compute_evidence_hash(matched_facts)
     evidence_changed = bool(row.confirmed_evidence_hash and row.confirmed_evidence_hash != evidence_hash)
 
+    row.judgement_check = {}
     row.matched_fact_ids = [f.fact_id for f in matched_facts]
     row.fact_versions = {f.fact_id: f.doc_version for f in matched_facts}
     row.is_triangle = req.is_triangle
@@ -507,6 +509,21 @@ def evaluate_row(
                             suggested_action="逐项核对整机与各部件的期限后填写复核备注",
                         )
                     )
+
+        # 2d'. MiniCPM's quoted judgement of model and figure, accepted only as far as the rules can verify it.
+        judge_issues, row.judgement_check = check_judgement(
+            row.evidence_judgement,
+            req,
+            matched_facts,
+            (state.product_model or "").strip(),
+            existing_codes={i.code for i in issues},
+        )
+        for issue in judge_issues:
+            if issue.category == "mismatch":
+                has_mismatch = True
+            else:
+                has_ambiguous = True
+        issues.extend(judge_issues)
 
         # 2e. Ambiguous condition / scope check (e.g., HN-T049 WeChat vs Enterprise WeChat!)
         if "条件依赖" in (primary.scope or "") or "待与采购人确认" in (primary.actual_response_spec or ""):
