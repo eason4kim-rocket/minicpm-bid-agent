@@ -237,3 +237,18 @@ def test_a_service_clause_does_not_borrow_the_file_model(tmp_path: Path):
     (row,) = state.rows
     assert "PRODUCT_MODEL_MISMATCH" not in {i.code for i in row.issues}
     assert all("doc_model" not in state.facts[fid].extra_metrics for fid in row.matched_fact_ids)
+
+
+def test_a_meets_the_rules_cannot_recompute_goes_to_a_person(tmp_path: Path):
+    report = "第三方检测报告：受检投影机型号XH-TY-V3.0，投影机亮度实测值为中心3800lm、边缘3500lm，检测结论合格。"
+    quote = "亮度实测值为中心3800lm、边缘3500lm"
+    _, _, _, row = _run(tmp_path, _reply(value_verdict="meets", value_quote=quote), report=report)
+    issue = next(i for i in row.issues if i.code == "JUDGE_NEEDS_REVIEW")
+    assert "无法" in issue.message and quote in issue.message
+    assert "computed" not in row.judgement_check
+    assert row.status.value == "needs_review"
+
+
+def test_a_meets_on_a_requirement_without_a_figure_adds_no_issue(tmp_path: Path):
+    _, _, _, row = _run(tmp_path, _reply(value_verdict="meets", requirement_quote="须提供第三方检测报告"))
+    assert not [i for i in row.issues if i.code.startswith("JUDGE_")]

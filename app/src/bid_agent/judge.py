@@ -292,6 +292,21 @@ def check_judgement(
                         suggested_action="打开原件核对实测数值与招标指标",
                     )
                 )
+            elif computed is None and re.search(r"\d", norm_text(req_quote)):
+                # The requirement sets a figure but the rules cannot re-compute it (several figures, other
+                # units): a "meets" the rules cannot back is not taken on the model's word.
+                issues.append(
+                    CheckIssue(
+                        code="JUDGE_NEEDS_REVIEW",
+                        severity="medium",
+                        category="needs_review",
+                        message=(
+                            f"模型判断数值满足（{judgement.get('reason', '')}），但规则无法从原句中核算数值，需人工核对。"
+                            f"招标原句：“{req_quote}”；依据原句：“{judgement['value_quote']}”。"
+                        ),
+                        suggested_action="打开原件核对实测数值与招标指标",
+                    )
+                )
 
     if unsupported:
         issues.append(
