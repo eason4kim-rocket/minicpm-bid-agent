@@ -16,6 +16,7 @@ from bid_agent.agent import BidAgentOrchestrator  # noqa: E402
 from bid_agent.judge import check_judgement, judgement_key, parse_threshold, values_in  # noqa: E402
 from bid_agent.model_gateway import LocalMiniCPMGateway  # noqa: E402
 from bid_agent.models import CompanyFact, RequirementItem  # noqa: E402
+from bid_agent.rules import evaluate_row  # noqa: E402
 from bid_agent.storage import ProjectStore  # noqa: E402
 
 CLAUSE = "1、★投影机亮度不低于3600lm，须提供第三方检测报告。"
@@ -161,6 +162,12 @@ def test_threshold_parsing():
     assert parse_threshold("亮度不低于3600lm，对比度不低于2000:1，功率不超过300W") is None
     assert values_in("实测 3450 lm，功率280W", "lm") == {3450}
     assert parse_threshold("最低照度0.01lx") is None
+    # Contrast ratios: "10000:1" (full-width colon too); a picture format or a time is not one.
+    assert parse_threshold("对比度≥10000:1，须提供检测报告") == (">=", 10000, ":1")
+    assert parse_threshold("对比度不低于10000：1") == (">=", 10000, ":1")
+    assert parse_threshold("画面比例16:9") is None
+    assert values_in("投影机对比度实测值为12000:1。", ":1") == {12000}
+    assert values_in("画面16:9，开机时间10:15", ":1") == set()
 
 
 def _lines_pdf(lines: list[str], x: float = 60) -> bytes:
@@ -252,3 +259,59 @@ def test_a_meets_the_rules_cannot_recompute_goes_to_a_person(tmp_path: Path):
 def test_a_meets_on_a_requirement_without_a_figure_adds_no_issue(tmp_path: Path):
     _, _, _, row = _run(tmp_path, _reply(value_verdict="meets", requirement_quote="须提供第三方检测报告"))
     assert not [i for i in row.issues if i.code.startswith("JUDGE_")]
+
+
+def test_a_contrast_ratio_is_recomputed(tmp_path: Path):
+    clause = "2、★投影机对比度不低于10000:1，须提供第三方检测报告。"
+    report = "第三方检测报告：受检投影机型号XH-TY-V3.0，投影机对比度实测值为8000:1。"
+    reply = _reply(value_verdict="fails", requirement_quote="投影机对比度不低于10000:1", value_quote="对比度实测值为8000:1")
+    gw = FakeJudge(reply)
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "db.sqlite3"), gateway=gw, upload_root=tmp_path / "up")
+    state = orch.create_project_from_upload(
+        tender_filename="t.pdf",
+        tender_bytes=_pdf(clause),
+        company_files=[("检测报告.pdf", _pdf(report, 60))],
+        product_model="XH-TY-V3.0",
+        use_ocr=False,
+        use_llm=True,
+    )
+    (row,) = state.rows
+    assert "JUDGE_VALUE_FAILS" in {i.code for i in row.issues}
+    assert row.judgement_check.get("computed")
+
+
+def _with_stray_report(tmp_path: Path, stray_text: str):
+    """The lm clause, its V3.0 report, and another report retrieval pulled in through "第三方检测报告"."""
+    _, _, state, row = _run(tmp_path, _reply(), report="第三方检测报告：受检投影机型号XH-TY-V3.0，投影机亮度实测值为3800lm。")
+    req = state.requirements[row.req_id]
+    matched = [state.facts[f] for f in row.matched_fact_ids]
+    stray = CompanyFact(
+        fact_id="F-STRAY",
+        doc_id=matched[0].doc_id,  # same upload: not replaced by a later one
+        doc_name="噪声检测报告.pdf",
+        actual_response_spec=stray_text,
+        raw_excerpt=stray_text,
+        product_model="XH-TY-V2.0",
+        model_explicit=True,
+        retrieval_score=0.33,
+    )
+    return state, row, req, [stray, *matched]
+
+
+def test_an_old_model_report_for_another_figure_does_not_spoil_this_clause(tmp_path: Path):
+    state, row, req, facts = _with_stray_report(tmp_path, "第三方检测报告 受检投影机型号XH-TY-V2.0 投影机工作噪声实测值为32dB。")
+    row.evidence_judgement = None
+    assert "PRODUCT_MODEL_MISMATCH" not in {i.code for i in evaluate_row(state, row, req, facts).issues}
+    # The judge quoting that report's model raises nothing either.
+    judged = _reply(model_verdict="mismatch", model_quote="受检投影机型号XH-TY-V2.0", value_verdict="meets",
+                    value_quote="亮度实测值为3800lm", reason="")
+    row.evidence_judgement = {**judged, "key": judgement_key(req, facts, "XH-TY-V3.0")}
+    codes = {i.code for i in evaluate_row(state, row, req, facts).issues}
+    assert not codes & {"PRODUCT_MODEL_MISMATCH", "JUDGE_MODEL_MISMATCH"}
+    assert row.judgement_check.get("model_discounted")
+
+
+def test_an_old_model_report_giving_this_figure_is_still_a_mismatch(tmp_path: Path):
+    state, row, req, facts = _with_stray_report(tmp_path, "第三方检测报告 受检投影机型号XH-TY-V2.0 投影机亮度实测值为3700lm。")
+    row.evidence_judgement = None
+    assert "PRODUCT_MODEL_MISMATCH" in {i.code for i in evaluate_row(state, row, req, facts).issues}

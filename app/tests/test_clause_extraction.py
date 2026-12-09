@@ -263,3 +263,18 @@ def test_cell_tail_lines_are_never_also_their_own_clause(tmp_path: Path, monkeyp
     assert len(tri) == 1 and "加盖供应商公章" in tri[0].raw_text, [r.raw_text for r in reqs]
     assert len(tri[0].fragment_ids) == 3
     assert len(reqs) == 1, [r.raw_text for r in reqs]
+
+
+def test_short_numbered_clause_with_a_comparison_is_kept(tmp_path: Path):
+    # "4、整机质保不少于3年。" is 12 characters with no ★/▲ and no ≥, but it sets a figure.
+    pdf = _pdf_with_lines(
+        tmp_path / "t.pdf",
+        [
+            (300, "1、★投影机亮度≥3600lm，须提供第三方检测报告。"),
+            (330, "4、整机质保不少于3年。"),
+            (360, "5、目录"),
+        ],
+    )
+    texts = [r.raw_text for r in _upload_reqs(pdf)]
+    assert any("整机质保不少于3年" in t for t in texts)
+    assert not any(t.strip() == "5、目录" for t in texts)

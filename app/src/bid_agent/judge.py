@@ -89,7 +89,7 @@ def judge_evidence(gateway: Any, req: RequirementItem, facts: list[CompanyFact],
     if not gateway.health_status()["llm"]["online"]:
         return None
     lines: list[str] = []
-    for i, f in enumerate(facts, start=1):
+    for i, f in enumerate(relevant_facts(req, facts), start=1):
         lines.append(f"[E{i}] {_fact_label(f)}：{_fact_source(f)}")
         if _doc_model_quote(f):
             page = (f.extra_metrics.get("doc_model") or {}).get("page")
@@ -120,7 +120,7 @@ def judge_evidence(gateway: Any, req: RequirementItem, facts: list[CompanyFact],
 # Rule side: verify the quotes and re-compute the figure.
 
 _UNIT = (
-    r"ansi\s*lm|ansi流明|lm|流明|lx|cd/m2|cd/㎡|nits?|dpi|ppi|fps|hz|khz|mhz|ghz|db|dba|db\(a\)|kva|kw|w|瓦|v|伏|ma|mah|a|安"
+    r":1(?!\d)|ansi\s*lm|ansi流明|lm|流明|lx|cd/m2|cd/㎡|nits?|dpi|ppi|fps|hz|khz|mhz|ghz|db|dba|db\(a\)|kva|kw|w|瓦|v|伏|ma|mah|a|安"
     r"|tb|gb|mb|kb|mbps|gbps|kg|千克|公斤|g|克|mm|毫米|cm|厘米|m|米|℃|°c|%|小时|h|分钟|min|秒|s|ms|毫秒"
     r"|个月|月|年|天|日|次|人|台|套|路|个|英寸|寸"
 )
@@ -163,18 +163,33 @@ def values_in(text: str, unit: str) -> set[float]:
     return {float(m.group(1)) for m in _VALUE_RE.finditer(t) if _unit(m.group(2)) == unit}
 
 
-def _locate(quote: str, facts: list[CompanyFact]) -> Optional[CompanyFact]:
+def relevant_facts(req: RequirementItem, facts: list[CompanyFact]) -> list[CompanyFact]:
+    """For a clause setting a figure, the material stating a figure in that unit.
+
+    A test report retrieved for its "第三方检测报告" heading but giving only dB is not the proof of a lm
+    clause; its model says nothing about this clause. With no such material, all of it is kept.
+    """
+    spec = parse_threshold(req.raw_text)
+    if not spec or not spec[2]:
+        return facts
+    keep = [f for f in facts if values_in(f"{_fact_source(f)} {f.raw_excerpt}", spec[2])]
+    return keep or facts
+
+
+def _holders(quote: str, facts: list[CompanyFact]) -> list[CompanyFact]:
+    """The facts whose text (or file model page) contains the quote, latest first."""
     q = norm_text(quote)
     if len(q) < 4:
-        return None
-    return next(
-        (
-            f
-            for f in reversed(facts)
-            if q in norm_text(_fact_source(f)) or q in norm_text(f.raw_excerpt) or q in norm_text(_doc_model_quote(f))
-        ),
-        None,
-    )
+        return []
+    return [
+        f
+        for f in reversed(facts)
+        if q in norm_text(_fact_source(f)) or q in norm_text(f.raw_excerpt) or q in norm_text(_doc_model_quote(f))
+    ]
+
+
+def _locate(quote: str, facts: list[CompanyFact]) -> Optional[CompanyFact]:
+    return next(iter(_holders(quote, facts)), None)
 
 
 def _fmt(v: float, unit: str) -> str:
@@ -188,11 +203,14 @@ def check_judgement(
     bid_model: str,
     *,
     existing_codes: set[str],
+    discounted_fact_ids: frozenset[str] = frozenset(),
 ) -> tuple[list[CheckIssue], dict]:
     """Turn a quoted judgement into issues the rules stand behind.
 
     Returns (issues, verified) where ``verified`` records which quotes were found and where, for display.
-    A stale judgement (other evidence, clause or bid model) is ignored.
+    A stale judgement (other evidence, clause or bid model) is ignored. A model quoted from material the rules
+    do not count for this clause (``discounted_fact_ids``: replaced by a later upload, or not about this figure)
+    raises no mismatch.
     """
     issues: list[CheckIssue] = []
     verified: dict[str, Any] = {}
@@ -218,7 +236,9 @@ def check_judgement(
             others = {
                 t for t in model_tokens(judgement["model_quote"], ignore=req.raw_text) if norm_text(t) != norm_text(bid_model)
             }
-            if mv == "mismatch" and "PRODUCT_MODEL_MISMATCH" not in existing_codes:
+            if mv == "mismatch" and all(g.fact_id in discounted_fact_ids for g in _holders(judgement["model_quote"], facts)):
+                verified["model_discounted"] = True
+            elif mv == "mismatch" and "PRODUCT_MODEL_MISMATCH" not in existing_codes:
                 if others and not quote_names_bid:
                     issues.append(
                         CheckIssue(

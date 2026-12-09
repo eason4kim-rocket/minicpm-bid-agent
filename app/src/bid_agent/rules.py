@@ -8,7 +8,7 @@ import re
 from difflib import SequenceMatcher
 from typing import Optional
 
-from .judge import check_judgement
+from .judge import check_judgement, relevant_facts
 from .periods import UNIT_ZH, to_months, warranty_periods
 from .proofs import PROOF_LABELS_ZH, fact_content, fact_text, mentions_model, model_tokens, provides
 from .models import (
@@ -234,6 +234,8 @@ def evaluate_row(
     has_missing_material = False
     has_mismatch = False
     has_ambiguous = False
+    # Matched material the rules do not count for this clause; the judge raises no mismatch from it.
+    discounted: frozenset[str] = frozenset()
 
     if not matched_facts:
         has_missing_material = True
@@ -370,10 +372,13 @@ def evaluate_row(
                         for g in matched_facts
                     )
 
+                relevant = {f.fact_id for f in relevant_facts(req, matched_facts)}
+
                 def is_evidence(f: CompanyFact) -> bool:
                     # A loosely retrieved neighbour (a brochure line about another product) is context, not
                     # the proof: only the best excerpt and excerpts that carry a required proof are judged.
-                    return (
+                    # Material giving no figure in the clause's unit (a dB report for a lm clause) is not its proof.
+                    return f.fact_id in relevant and (
                         f.retrieval_score is None
                         or f is matched_facts[-1]
                         or any(provides(f, k) for k in proof_kinds)
@@ -396,6 +401,7 @@ def evaluate_row(
                             )
                         )
                         break
+                discounted = frozenset(f.fact_id for f in matched_facts if f.fact_id not in relevant or superseded(f))
             # A product proof (检测报告; 彩页等证明材料 of the offered goods) must name a model when the bid is
             # for a modelled product. Certificates, letters and 业绩/人员 proofs are about the company or staff.
             product_proofs = [k for k in ("test_report",) if k in proof_kinds and k not in absent]
@@ -517,6 +523,7 @@ def evaluate_row(
             matched_facts,
             (state.product_model or "").strip(),
             existing_codes={i.code for i in issues},
+            discounted_fact_ids=discounted,
         )
         for issue in judge_issues:
             if issue.category == "mismatch":

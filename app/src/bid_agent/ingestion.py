@@ -31,6 +31,8 @@ _NUMBERED_CLAUSE_RE = re.compile(
     r"^[▲★]?\s*(?:[（(]?\d{1,3}[)）\.、]|[一二三四五六七八九十]+[、\.])\s*[▲★\*]?"
 )
 _MARK_RE = re.compile(r"[★▲]")
+# A comparison against a figure: "≥3400 流明", "不少于3年", "不高于35dB".
+_SPEC_COMPARE_RE = re.compile(r"[≥≤<>＞＜]|(?:不低于|不少于|不小于|不高于|不大于|不超过|至少)\s*\d")
 # "标注★的条款为实质性要求" / "以上▲内容需提供检测报告": the mark is being explained, not applied.
 _MARK_EXPLANATION_RE = re.compile(
     r"(标注|标有|带有|注有|凡|打|加|以)[“\"‘]?[★▲]|[★▲][”\"’]?(号|标识|标记|标注|标明)"
@@ -592,7 +594,7 @@ def extract_requirements_from_uploaded_fragments(
 
         # Split multi-clause blocks cleanly when numbered items appear on separate lines
         text = frag.normalized_text.strip()
-        if len(text) < 16 and not _MARK_RE.search(text):
+        if len(text) < 16 and not _MARK_RE.search(text) and not _SPEC_COMPARE_RE.search(text):
             continue
         cont = continuations.get(frag.fragment_id)
         conts: list[DocumentFragment] = []
@@ -641,7 +643,7 @@ def extract_requirements_from_uploaded_fragments(
             marked = bool(_MARK_RE.search(applied))
             marked_body = len(re.sub(r"[★▲\*\s\d（）()、.．:：;；]", "", chunk)) >= 2
             # Short numbered parameter lines ("2、★亮度:≥3400 流明;") are real requirements.
-            short_spec = looks_numbered and len(chunk) >= 8 and bool(re.search(r"[≥≤<>＞＜]", chunk))
+            short_spec = looks_numbered and len(chunk) >= 8 and bool(_SPEC_COMPARE_RE.search(chunk))
             if len(chunk) < 18 and not short_spec and not (marked and marked_body):
                 continue
             has_hint = any(k in chunk for k in _REQUIREMENT_HINT_KEYWORDS)
