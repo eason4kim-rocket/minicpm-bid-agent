@@ -12,6 +12,8 @@ from .ingestion import (
     DEFAULT_UPLOAD_ROOT,
     extract_company_facts_from_uploaded_doc,
     extract_requirements_from_uploaded_fragments,
+    find_triangle_rule,
+    find_triangle_rule_in_pdf,
     parse_uploaded_tender_pdf,
     save_uploaded_bytes,
 )
@@ -300,11 +302,13 @@ class BidAgentOrchestrator:
                 tender_doc.summary += (
                     f"；{len(ocr_report.pages)} 页扫描页已由 MiniCPM-OCR 1.0 实时识别为 {ocr_report.regions} 个区域"
                 )
+        triangle_rule = find_triangle_rule(fragments) or find_triangle_rule_in_pdf(pdf_path)
         reqs = extract_requirements_from_uploaded_fragments(
             fragments,
             source_id=source_id,
             max_items=max_items,
             processing_warnings=processing_warnings,
+            triangle_rule=triangle_rule,
         )
         if not reqs:
             raise ValueError("未能从上传的 PDF 指定页码中识别到有效条款，请检查页码范围或确认是否为扫描件")
@@ -380,6 +384,15 @@ class BidAgentOrchestrator:
                 "scanned_pages": scanned_pages,
             },
         )
+        if triangle_rule:
+            self._add_step(
+                state,
+                AgentStage.INGEST_TENDER,
+                "triangle_clauses_are_substantive",
+                f"招标文件第{triangle_rule[0]}页规定▲条款为实质性要求（“{triangle_rule[1][:60]}”），"
+                "本项目▲条款与★条款一样不允许负偏离，负偏离将阻止导出确认版。",
+                details={"pdf_page": triangle_rule[0], "sentence": triangle_rule[1]},
+            )
         if ocr_report is not None:
             self._add_step(
                 state,
@@ -577,7 +590,7 @@ class BidAgentOrchestrator:
             # Same definition as the workbench chip: any row still carrying an OCR-doubt issue.
             ocr_doubt = sum(1 for r in state.rows if any(i.category == "ocr_warning" for i in r.issues))
             ocr_hint = f"（其中 {ocr_doubt} 项 OCR 存疑，需对照原件核对）" if ocr_doubt else ""
-            star_hint = f"、{len(mandatory_negative)} 项★条款负偏离（将被判无效投标）" if mandatory_negative else ""
+            star_hint = f"、{len(mandatory_negative)} 项★/实质性条款负偏离（将被判无效投标）" if mandatory_negative else ""
             headline = (
                 f"Agent 缺口分诊：发现 {len(missing_rows)} 项缺材料、{len(mismatch_rows)} 项不符、"
                 f"{len(review_rows)} 项待复核{ocr_hint}{star_hint}；建议优先补件触发局部重核（当前仅可导出草稿版）。"

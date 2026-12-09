@@ -38,6 +38,62 @@ _MARK_EXPLANATION_RE = re.compile(
     # 节能/环保产品政府采购品目清单: "★A02010105 台式计算机" marks a mandatory-purchase catalogue code.
     r"|[★▲]\s*A\d{6,}|[★▲][^。；]{0,16}能效"
 )
+_SENTENCE_RE = re.compile(r"[^。；;!?！？]+")
+_Q = r"[“\"‘”’]?"
+# "凡标注“▲”的条款不满足的，投标无效": the ▲ mark itself is what is being declared.
+_TRI_EXPLAINED_RE = re.compile(
+    r"(?:标注|标有|带有|注有|带|凡|打|加|以)" + _Q + r"▲|▲" + _Q + r"(?:号|符号|标识|标记|标注|的|条款|项|参数|指标)"
+)
+_SUBSTANTIVE_RE = re.compile(r"实质性|无效|否决|废标")
+_SCORING_RE = re.compile(r"扣|得分|加分|分值|评分|不作为")
+# "“实质性要求”是指……或者采购需求中带“▲”的条款" / "评定有实质上“▲”条款的负偏离的"
+_TRI_DEFINITION_RE = re.compile(r"实质性要求" + _Q + r"(?:是指|指)[^。；]{0,60}▲|实质[性上]?" + _Q + r"▲")
+
+
+def triangle_rule_sentence(text: str) -> Optional[str]:
+    """The sentence declaring ▲ clauses substantive (a 负偏离 voids the bid), or None.
+
+    Most tenders use ▲ for 扣分 items ("▲负偏离每项扣3分"); only some make it 实质性.
+    """
+    found: list[str] = []
+    for m in _SENTENCE_RE.finditer(re.sub(r"\s+", "", text or "")):
+        s = m.group()
+        if "▲" not in s:
+            continue
+        hit = bool(_TRI_DEFINITION_RE.search(s))
+        for t in re.finditer("▲", s):
+            if hit:
+                break
+            if not _TRI_EXPLAINED_RE.search(s, max(0, t.start() - 4), t.end() + 4):
+                continue
+            # Up to the next mark or ①② item: "★为实质性要求；③标注▲的需提供检测报告" is about ★.
+            tail = re.split(r"[★①②③④⑤⑥⑦⑧⑨⑩]", s[t.end() : t.end() + 50])[0]
+            hit = bool(_SUBSTANTIVE_RE.search(tail)) and not _SCORING_RE.search(tail)
+        if hit:
+            found.append(s)
+    return next((s for s in found if re.search(r"无效|否决|废标", s)), found[0] if found else None)
+
+
+def find_triangle_rule(fragments: dict[str, DocumentFragment]) -> Optional[tuple[int, str]]:
+    """(PDF page, sentence) of the first page declaring ▲ clauses substantive, or None."""
+    for page in sorted({f.pdf_page for f in fragments.values()}):
+        page_text = "".join(f.normalized_text for f in fragments.values() if f.pdf_page == page)
+        sentence = triangle_rule_sentence(page_text)
+        if sentence:
+            return page, sentence
+    return None
+
+
+def find_triangle_rule_in_pdf(pdf_path: Path) -> Optional[tuple[int, str]]:
+    """Same, over every page of the text layer: the rule often sits in 投标须知, outside the chosen pages."""
+    with fitz.open(pdf_path) as pdf:
+        for i, page in enumerate(pdf):
+            sentence = triangle_rule_sentence(page.get_text())
+            if sentence:
+                return i + 1, sentence
+    return None
+
+
 _CATALOG_LINE_RE = re.compile(r"A0\d{5,}|能效限定值|品目清单")
 # A marked heading this short is a label ("▲质保期", "1.★服务期限") whose content sits in the next cell/line.
 _SHORT_HEADING_MAX = 16
@@ -453,8 +509,12 @@ def extract_requirements_from_uploaded_fragments(
     *,
     max_items: int = 50,
     processing_warnings: Optional[list[str]] = None,
+    triangle_rule: Optional[tuple[int, str]] = None,
 ) -> dict[str, RequirementItem]:
-    """Deterministically extract requirement items directly bound to verified PDF fragments."""
+    """Deterministically extract requirement items directly bound to verified PDF fragments.
+
+    triangle_rule: where the tender makes ▲ clauses substantive, if found outside these fragments.
+    """
     warnings = processing_warnings if processing_warnings is not None else []
     reqs: dict[str, RequirementItem] = {}
     seq = 0
@@ -466,6 +526,7 @@ def extract_requirements_from_uploaded_fragments(
         )
     catalog_pages = {page for page, hits in catalog_hits.items() if hits >= 3}
     continuations = _heading_continuations(fragments)
+    triangle_rule = triangle_rule or find_triangle_rule(fragments)
     # label_tail lines are glued in whole, so they are always consumed; a body cell longer than
     # _CONTINUATION_MAX is only quoted (truncated) and still stands as its own clause.
     borrowed = {f.fragment_id for cont in continuations.values() for f in cont.label_tail} | {
@@ -578,7 +639,7 @@ def extract_requirements_from_uploaded_fragments(
                 else []
             )
             is_tri = "▲" in applied
-            is_mand = "★" in applied or "无效投标" in chunk or "否决" in chunk
+            is_mand = "★" in applied or "无效投标" in chunk or "否决" in chunk or (is_tri and bool(triangle_rule))
 
             numeric_spec = warranty_spec(chunk)
 

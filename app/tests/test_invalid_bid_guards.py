@@ -478,3 +478,79 @@ def test_several_warranty_periods_need_a_person_not_a_false_mismatch(tmp_path: P
         tmp_path / "low", clause, "UP-R001 所投XH-YB-V3.2整机质保6个月，核心部件质保6个月。"
     )
     assert "NUMERIC_THRESHOLD_MISMATCH" in _codes(low)
+
+
+def test_triangle_rule_sentence_tells_substantive_from_scoring_marks():
+    from bid_agent.ingestion import triangle_rule_sentence
+
+    # Wording from T01 / T02 / T11 and IB-065: a ▲ 负偏离 voids the bid.
+    for text in [
+        "第一部分：技术要求标注“▲”号条款为实质性内容要求，必须满足，否则视为竞标无效处理。",
+        "本项目凡标注“▲”的条款或要求不响应或不满足的，投标文件即作无效投标处理。",
+        "2.“实质性要求”是指招标文件中已经指明不满足则投标无效的条款，或者采购需求中带“▲”的条款。",
+        "4.“技术参数”中带“▲”符号的为实质性技术参数，不提供或如为负偏离按无效投标处理。",
+        "25.8评审委员会评定有实质上“▲”条款的负偏离的。",
+    ]:
+        assert triangle_rule_sentence(text), text
+    # Wording from H02 / H07 / H08 / T03 / T01: ▲ is a scoring mark, or the 无效 is about something else.
+    for text in [
+        "技术要求中标注“★”条款为实质性要求条款，负偏离或未响应的，作无效标处理；技术要求中标注“▲”条款为关键技术参数，负偏离或未响应的扣4分。",
+        "加“▲”号的技术条款为重要技术指标，每一项负偏离扣1分。",
+        "标注“★”的为实质性指标，必须满足，否则按无效投标处理；负偏离扣分项：标注“▲”的为重要指标。",
+        "②标注“★”的条款为本项目实质性要求，不作为本项评审③标注“▲”的技术参数需提供检验检测报告佐证。",
+        "▲进口产品说明本项目中所有产品不接受进口产品参与竞标，如有此类产品参与竞标的做无效竞标处理。",
+        "▲3、测量范围：0至400kPa，否则无效。",
+    ]:
+        assert triangle_rule_sentence(text) is None, text
+
+
+def _triangle_row_after_negative(tmp_path: Path, rule: str):
+    orch, state = _upload(
+        tmp_path,
+        [rule, "1、供应商应提供设备安装调试及操作培训服务。", "2、▲测量范围：0至400kPa，分辨率不低于0.1kPa。"],
+    )
+    (tri,) = [r for r in state.rows if r.is_triangle]
+    state = orch.update_row(state.project_id, tri.row_id, user_response="所投产品量程为0至300kPa", deviation="负偏离")
+    state = orch.confirm_row(
+        state.project_id, tri.row_id, actor="复核员", allow_negative_deviation=True, review_note="如实申报"
+    )
+    return state, tri
+
+
+def test_triangle_negative_blocks_export_when_the_tender_makes_triangle_substantive(tmp_path: Path):
+    # IB-065: "评审委员会评定有实质上“▲”条款的负偏离的" voids the bid in that tender.
+    state, tri = _triangle_row_after_negative(
+        tmp_path, "说明：本项目凡标注“▲”的条款不满足的，投标文件即作无效投标处理。"
+    )
+    assert tri.is_mandatory
+    pf = compute_export_preflight(state)
+    assert tri.req_id in pf["mandatory_negative"]
+    assert pf["can_export_confirmed"] is False
+    assert any("▲条款为实质性要求" in s.summary for s in state.agent_steps)
+
+
+def test_triangle_negative_only_costs_points_when_triangle_is_a_scoring_mark(tmp_path: Path):
+    state, tri = _triangle_row_after_negative(tmp_path, "说明：加“▲”号的技术条款为重要技术指标，每一项负偏离扣1分。")
+    assert not tri.is_mandatory
+    assert tri.req_id not in compute_export_preflight(state)["mandatory_negative"]
+    assert not any("▲条款为实质性要求" in s.summary for s in state.agent_steps)
+
+
+def test_triangle_rule_in_the_instructions_applies_to_a_chosen_technical_page_range(tmp_path: Path):
+    # The 投标须知 page declaring ▲ substantive is usually outside the pages the user picks.
+    doc = fitz.open()
+    doc.new_page(width=595, height=842).insert_text(
+        (75, 100), "2.“实质性要求”是指不能负偏离的条款，或者采购需求中带“▲”的条款。", fontname="china-s", fontsize=10
+    )
+    page = doc.new_page(width=595, height=842)
+    for i, text in enumerate(["1、供应商应提供设备安装调试及操作培训服务。", "2、▲测量范围：0至400kPa，分辨率不低于0.1kPa。"]):
+        page.insert_text((75, 100 + 30 * i), text, fontname="china-s", fontsize=10)
+    pdf = tmp_path / "t.pdf"
+    doc.save(pdf)
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "db.sqlite3"), upload_root=tmp_path / "up")
+    state = orch.create_project_from_upload(
+        tender_filename="t.pdf", tender_bytes=pdf.read_bytes(), page_range="2", use_llm=False, use_ocr=False
+    )
+    (tri,) = [r for r in state.rows if r.is_triangle]
+    assert tri.is_mandatory
+    assert any("第1页规定▲条款为实质性要求" in s.summary for s in state.agent_steps)

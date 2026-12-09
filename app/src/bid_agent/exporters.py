@@ -419,7 +419,7 @@ def _export_audit_xlsx(state: ProjectState, dest: Path, mode: str, preflight: di
 
     for r in state.rows:
         req = state.requirements[r.req_id]
-        mark = "▲核心" if r.is_triangle else ("★实质" if r.is_mandatory else "普通")
+        mark = ("▲实质" if r.is_mandatory else "▲核心") if r.is_triangle else ("★实质" if r.is_mandatory else "普通")
         pdf_pages = ",".join(str(p) for p in req.pdf_pages)
         printed_pages = ",".join(str(p) if p is not None else "未知" for p in req.printed_pages)
         frag_ids = ",".join(req.fragment_ids) or "未绑定"
@@ -514,7 +514,7 @@ def export_project_bundle(
     preflight = compute_export_preflight(state)
     if mode == "confirmed" and not preflight["can_export_confirmed"]:
         raise ValueError(
-            "确认版导出门禁拦截：仍有未确认条目、高风险缺口、防照抄警报或★条款负偏离。"
+            "确认版导出门禁拦截：仍有未确认条目、高风险缺口、防照抄警报或★/实质性条款负偏离。"
             f" 详情：{'；'.join(preflight['warnings'])}"
         )
 

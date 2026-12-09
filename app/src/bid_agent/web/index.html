@@ -749,7 +749,7 @@ function renderTopBar() {
     const ocrHint = ocrN ? `；其中 ${ocrN} 项 OCR 存疑需对照原件核对` : '';
     let headline;
     if (parts.length) {
-      const starHint = starNegN ? `；另有 ${starNegN} 项★条款负偏离（将被判无效投标）` : '';
+      const starHint = starNegN ? `；另有 ${starNegN} 项★/实质性条款负偏离（将被判无效投标）` : '';
       headline = `还有 ${parts.join('、')}${ocrHint}${starHint}，建议点击右侧“+ 补件重核”处理`;
     } else if (starNegN) {
       headline = `${starNegN} 项★/实质性条款为负偏离，按招标文件将被判无效投标；补件无法解除，需换用满足条款的产品（当前仅可导出草稿版）`;
@@ -806,8 +806,9 @@ function renderTable() {
       <td>
         <div class="row-title">
           ${esc(r.item_name)}
-          ${r.is_triangle ? '<span class="pill pill-tri">▲核心</span>' : ''}
-          ${currentData.project.requirements[r.req_id]?.is_mandatory ? '<span class="pill pill-star" title="实质性条款：不满足将导致投标无效">★实质性</span>' : ''}
+          ${r.is_triangle && r.is_mandatory ? '<span class="pill pill-star" title="本招标文件规定▲条款为实质性要求：负偏离将导致投标无效">▲实质性</span>' : ''}
+          ${r.is_triangle && !r.is_mandatory ? '<span class="pill pill-tri">▲核心</span>' : ''}
+          ${!r.is_triangle && currentData.project.requirements[r.req_id]?.is_mandatory ? '<span class="pill pill-star" title="实质性条款：不满足将导致投标无效">★实质性</span>' : ''}
         </div>
         <div class="row-snippet">${esc(r.tender_requirement)}</div>
       </td>
@@ -902,7 +903,7 @@ function renderDetailDrawer() {
     <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:14px;">
       <div>
         <div style="font-size:15px; font-weight:600;">${esc(row.item_name)}</div>
-        <div class="muted">${esc(row.req_id)}${row.is_triangle ? ' · ▲核心评分项' : ''}${req.is_mandatory ? ' · ★实质性条款' : ''}</div>
+        <div class="muted">${esc(row.req_id)}${row.is_triangle ? (req.is_mandatory ? ' · ▲实质性条款（本招标文件规定）' : ' · ▲核心评分项') : (req.is_mandatory ? ' · ★实质性条款' : '')}</div>
       </div>
       <span class="pill pill-${esc(row.status)}">${STATUS_ZH[row.status] || row.status}</span>
     </div>
