@@ -11,6 +11,7 @@ from pydantic import BaseModel
 from starlette.concurrency import run_in_threadpool
 
 from .agent import BidAgentOrchestrator
+from .company_docs import render_company_page_png
 from .exporters import DEFAULT_EXPORT_ROOT, compute_export_preflight, export_project_bundle
 from .ingestion import DEFAULT_UPLOAD_ROOT
 from .model_gateway import LocalMiniCPMGateway
@@ -178,6 +179,26 @@ def create_app(
             raise HTTPException(status_code=500, detail=str(exc)) from exc
         return Response(content=png, media_type="image/png")
 
+    @app.get("/api/projects/{project_id}/facts/{fact_id}/page.png")
+    def get_fact_page(project_id: str, fact_id: str):
+        state = proj_store.load(project_id)
+        if not state:
+            raise HTTPException(status_code=404, detail="项目不存在")
+        fact = state.facts.get(fact_id)
+        if not fact:
+            raise HTTPException(status_code=404, detail=f"未找到企业事实：{fact_id}")
+        doc = next((d for d in state.docs if d.doc_id == fact.doc_id), None)
+        if not doc or not doc.stored_name or fact.source_page is None:
+            raise HTTPException(status_code=404, detail="该证据没有可打开的原件页")
+        path = up_root / state.project_id / doc.stored_name
+        if not path.is_file():
+            raise HTTPException(status_code=404, detail="原件文件已不在上传目录中")
+        try:
+            png = render_company_page_png(doc.stored_name, path.read_bytes(), fact.source_page, fact.source_bbox)
+        except ValueError as exc:
+            raise HTTPException(status_code=404, detail=str(exc)) from exc
+        return Response(content=png, media_type="image/png")
+
     @app.patch("/api/projects/{project_id}/rows/{row_id}")
     def patch_row(project_id: str, row_id: str, body: UpdateRowRequest):
         try:
@@ -241,6 +262,7 @@ def create_app(
         project_id: str,
         file: UploadFile = File(...),
         use_llm: bool = Form(False),
+        use_ocr: bool = Form(True),
     ):
         raw_bytes = await file.read()
         try:
@@ -249,6 +271,7 @@ def create_app(
                 filename=file.filename or "upload.txt",
                 file_bytes=raw_bytes,
                 use_llm=use_llm,
+                use_ocr=use_ocr,
             )
             out = _project_response(res["state"], orchestrator)
             out["changes"] = res["changes"]

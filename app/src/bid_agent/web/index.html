@@ -312,8 +312,8 @@
           <input type="file" id="upTenderPdf" accept=".pdf" style="margin-top:4px; width:100%;" />
         </div>
         <div>
-          <label class="muted">2. 企业产品/资质资料（可选，支持多选 .docx/.pdf/.txt）</label>
-          <input type="file" id="upCompanyDocs" accept=".docx,.pdf,.txt,.md,.json" multiple style="margin-top:4px; width:100%;" />
+          <label class="muted">2. 企业产品/资质资料（可选，支持多选 .docx/.pdf/.txt，扫描件和图片 .png/.jpg 由 MiniCPM-OCR 识别）</label>
+          <input type="file" id="upCompanyDocs" accept=".docx,.pdf,.png,.jpg,.jpeg,.txt,.md,.json" multiple style="margin-top:4px; width:100%;" />
         </div>
         <div>
           <label class="muted">3. 技术参数页码范围（可选，如 33-41）</label>
@@ -463,8 +463,8 @@
     </div>
     <div id="builtinSuppList"></div>
     <div style="margin-top:14px; padding-top:14px; border-top:1px solid var(--border); display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
-      <span class="muted">上传自定义补件（.docx / .pdf / .json / .txt / .md）：</span>
-      <input type="file" id="uploadSuppFile" accept=".docx,.pdf,.json,.txt,.md" style="max-width:240px;" />
+      <span class="muted">上传自定义补件（.docx / .pdf / 图片 / .json / .txt / .md）：</span>
+      <input type="file" id="uploadSuppFile" accept=".docx,.pdf,.png,.jpg,.jpeg,.json,.txt,.md" style="max-width:240px;" />
       <button class="btn btn-sm btn-primary" onclick="uploadCustomSupplement()">上传并重核</button>
     </div>
   </div>
@@ -893,8 +893,11 @@ function renderDetailDrawer() {
   const factSummaryHtml = facts.length
     ? facts.map(f => `
         <div class="notice notice-info" style="margin-bottom:6px;">
-          <div style="font-weight:600;">${esc(f.doc_name)} · ${esc(f.evidence_page_hint)}</div>
+          <div style="font-weight:600;">${esc(f.doc_name)} · ${esc(f.evidence_page_hint)}
+            ${f.source_page ? `<button class="btn btn-soft btn-sm" style="margin-left:6px;" onclick="openImgModal('/api/projects/${esc(currentData.project.project_id)}/facts/${encodeURIComponent(f.fact_id)}/page.png')">查看原件</button>` : ''}
+          </div>
           <div style="font-size:12.5px; margin-top:3px;">${esc(f.summary)}</div>
+          ${(f.ocr_warnings || []).length ? `<div style="font-size:12px; margin-top:3px; color:#b45309;">OCR 识别存疑，请对照原件：${esc(f.ocr_warnings.join('；'))}</div>` : ''}
         </div>
       `).join('')
     : `<div class="muted">暂无匹配的企业资料。<button class="btn btn-soft btn-sm" style="margin-left:6px;" onclick="openSuppModal()">去上传补件</button></div>`;

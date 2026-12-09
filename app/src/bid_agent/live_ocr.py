@@ -280,7 +280,7 @@ def _reread_suspicious_line(
 
 
 def recognize_scanned_pages(
-    pdf_path: Path,
+    pdf_path: "Path | bytes",
     pages: list[int],
     *,
     doc_id: str,
@@ -288,13 +288,17 @@ def recognize_scanned_pages(
     gateway: OcrGateway,
     max_pages: int = 6,
 ) -> tuple[dict[str, DocumentFragment], LiveOcrReport]:
-    """Run live MiniCPM-OCR over scanned pages and return bbox-bound fragments plus a loop report."""
+    """Run live MiniCPM-OCR over scanned pages and return bbox-bound fragments plus a loop report.
+
+    pdf_path may also be the PDF's bytes (company documents are read from the upload payload).
+    """
     report = LiveOcrReport(pages=list(pages[:max_pages]), skipped_pages=list(pages[max_pages:]))
     fragments: dict[str, DocumentFragment] = {}
     started = time.monotonic()
 
     consecutive_failures = 0
-    with fitz.open(pdf_path) as pdf:
+    opened = fitz.open(stream=pdf_path, filetype="pdf") if isinstance(pdf_path, (bytes, bytearray)) else fitz.open(pdf_path)
+    with opened as pdf:
         for page_idx, page_no in enumerate(list(report.pages)):
             page = pdf[page_no - 1]
             gray = _render_gray(page, OCR_ZOOM)

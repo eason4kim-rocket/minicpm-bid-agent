@@ -43,11 +43,21 @@ def compute_copy_paste_similarity(tender_text: str, response_text: str) -> float
     return round(SequenceMatcher(None, a, b).ratio(), 3)
 
 
+# Fields added after projects were first stored: left out of the hash while unset, so a saved
+# confirmation does not go stale just because the schema grew.
+_LATER_FACT_FIELDS = ("source_page", "source_bbox", "source_kind", "ocr_warnings", "retrieval_score")
+
+
+def _hashable_fact(f: CompanyFact) -> dict:
+    d = f.model_dump(exclude={"updated_at"})
+    for k in _LATER_FACT_FIELDS:
+        if not d.get(k):
+            d.pop(k, None)
+    return d
+
+
 def compute_evidence_hash(facts: list[CompanyFact]) -> str:
-    payload = [
-        f.model_dump(exclude={"updated_at"})
-        for f in sorted(facts, key=lambda x: x.fact_id)
-    ]
+    payload = [_hashable_fact(f) for f in sorted(facts, key=lambda x: x.fact_id)]
     return hashlib.sha256(json.dumps(payload, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:16]
 
 
@@ -63,7 +73,8 @@ def compute_response_hash(row: ResponseRow) -> str:
 
 def match_facts_for_requirement(req: RequirementItem, facts: dict[str, CompanyFact]) -> list[CompanyFact]:
     matched = [f for f in facts.values() if req.req_id in f.target_req_ids]
-    return sorted(matched, key=lambda x: (x.doc_version, x.fact_id))
+    # Latest version last; within a version the closest retrieved excerpt last (it is the primary).
+    return sorted(matched, key=lambda x: (x.doc_version, x.retrieval_score or 0.0, x.fact_id))
 
 
 def default_deviation_label(template_id: str, kind: str) -> str:
@@ -201,6 +212,19 @@ def evaluate_row(
                 suggested_action="点击右侧原件裁图核对真实指标后再确认",
             )
         )
+
+    # 1b. Company evidence read by OCR with an unresolved recognition problem: the excerpt may be wrong.
+    for f in matched_facts:
+        if f.ocr_warnings:
+            issues.append(
+                CheckIssue(
+                    code="COMPANY_OCR_WARNING",
+                    severity="high",
+                    category="ocr_warning",
+                    message=f"企业资料《{f.doc_name}》{f.evidence_page_hint}的 OCR 识别存疑：{'；'.join(f.ocr_warnings)[:160]}",
+                    suggested_action="打开企业资料原件对应页核对后再确认",
+                )
+            )
 
     # 2. Missing enterprise material check
     has_missing_material = False
@@ -342,8 +366,17 @@ def evaluate_row(
                         for g in matched_facts
                     )
 
+                def is_evidence(f: CompanyFact) -> bool:
+                    # A loosely retrieved neighbour (a brochure line about another product) is context, not
+                    # the proof: only the best excerpt and excerpts that carry a required proof are judged.
+                    return (
+                        f.retrieval_score is None
+                        or f is matched_facts[-1]
+                        or any(provides(f, k) for k in proof_kinds)
+                    )
+
                 for f in matched_facts:
-                    others = other_models(f)
+                    others = other_models(f) if is_evidence(f) else set()
                     if others and not names_bid(f) and not superseded(f):
                         has_mismatch = True
                         issues.append(

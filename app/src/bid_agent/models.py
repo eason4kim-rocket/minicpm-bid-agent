@@ -46,6 +46,8 @@ class DocumentRecord(BaseModel):
     sha256: str = ""
     is_synthetic: bool = False
     page_count: int = 0
+    # File name under the project's upload folder, for opening the original.
+    stored_name: str = ""
     uploaded_at: str = Field(default_factory=utc_now)
     summary: str = ""
 
@@ -122,6 +124,13 @@ class CompanyFact(BaseModel):
     material_types: list[str] = Field(default_factory=list)
     evidence_page_hint: str = ""
     raw_excerpt: str = ""
+    # Where the excerpt sits in the uploaded original: 1-based page (PDF/image) and box in PDF points.
+    source_page: Optional[int] = None
+    source_bbox: Optional[list[float]] = None
+    source_kind: str = ""  # text | ocr ("" for facts not read from an uploaded file)
+    ocr_warnings: list[str] = Field(default_factory=list)
+    # Rank of this excerpt for its requirement (higher is closer); None when not retrieved.
+    retrieval_score: Optional[float] = None
     is_synthetic: bool = True
     updated_at: str = Field(default_factory=utc_now)
 

@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import hashlib
-import io
 import json
 import re
 from pathlib import Path
@@ -11,8 +10,8 @@ from typing import Any, NamedTuple, Optional
 from uuid import uuid4
 
 import fitz  # PyMuPDF
-from docx import Document as DocxDocument
 
+from .company_docs import read_company_document, retrieve_passages
 from .model_gateway import LocalMiniCPMGateway
 from .periods import fact_period, warranty_spec
 from .proofs import first_model, required_proofs
@@ -214,36 +213,6 @@ def save_uploaded_bytes(
     dest.write_bytes(content)
     sha = hashlib.sha256(content).hexdigest()
     return dest, sha
-
-
-def extract_text_from_document_bytes(filename: str, content: bytes) -> str:
-    """Extract clean plain text from .pdf, .docx, .txt, .md, or .json files."""
-    ext = Path(filename).suffix.lower()
-    if ext == ".docx":
-        doc = DocxDocument(io.BytesIO(content))
-        parts: list[str] = []
-        for p in doc.paragraphs:
-            t = p.text.strip()
-            if t:
-                parts.append(t)
-        for tbl in doc.tables:
-            for row in tbl.rows:
-                cells = [c.text.strip().replace("\n", " ") for c in row.cells]
-                line = " | ".join(c for c in cells if c)
-                if line:
-                    parts.append(line)
-        return "\n".join(parts)
-
-    if ext == ".pdf":
-        parts = []
-        with fitz.open(stream=content, filetype="pdf") as pdf:
-            for idx, page in enumerate(pdf, start=1):
-                txt = (page.get_text("text") or "").strip()
-                if txt:
-                    parts.append(f"【第{idx}页】\n{txt}")
-        return "\n\n".join(parts)
-
-    return content.decode("utf-8", errors="ignore")
 
 
 def _horizontal_rules(page: "fitz.Page") -> list[tuple[float, float, float]]:
@@ -753,13 +722,6 @@ def extract_requirements_from_uploaded_fragments(
     return reqs
 
 
-def _char_bigrams(text: str) -> set[str]:
-    cleaned = re.sub(r"[^\u4e00-\u9fffA-Za-z0-9]+", "", text or "").lower()
-    if len(cleaned) < 2:
-        return set()
-    return {cleaned[i : i + 2] for i in range(len(cleaned) - 1)}
-
-
 def extract_company_facts_from_uploaded_doc(
     filename: str,
     content: bytes,
@@ -771,8 +733,16 @@ def extract_company_facts_from_uploaded_doc(
     gateway: Optional[LocalMiniCPMGateway] = None,
     use_llm: bool = False,
     processing_warnings: Optional[list[str]] = None,
+    use_ocr: bool = True,
+    max_ocr_pages: int = 6,
+    reading_log: Optional[dict[str, Any]] = None,
 ) -> tuple[list[CompanyFact], str]:
-    """Parse an uploaded company file (.json / .docx / .pdf / .txt / .md) into CompanyFacts."""
+    """Parse an uploaded company file (.json / .docx / .pdf / image / .txt / .md) into CompanyFacts.
+
+    Every page is read (scanned pages and images through MiniCPM-OCR) and, for each requirement, the
+    closest passages of the whole file become facts that remember their page. `use_llm` is accepted
+    for API compatibility: the model no longer extracts facts from a truncated copy of the text.
+    """
     warnings = processing_warnings if processing_warnings is not None else []
     ext = Path(filename).suffix.lower()
 
@@ -802,85 +772,59 @@ def extract_company_facts_from_uploaded_doc(
         except Exception:
             pass
 
-    # 2. Extract plain text from DOCX / PDF / TXT / MD
-    raw_text = extract_text_from_document_bytes(filename, content)
-    if not raw_text.strip():
+    # 2. Read every page (scanned pages / images through MiniCPM-OCR), each passage with its page.
+    reading = read_company_document(
+        filename,
+        content,
+        doc_id=doc_id,
+        gateway=gateway,
+        use_ocr=use_ocr,
+        max_ocr_pages=max_ocr_pages,
+        warnings=warnings,
+    )
+    if reading_log is not None:
+        reading_log.update(
+            page_count=reading.page_count,
+            ocr_pages=reading.ocr_pages,
+            unread_pages=reading.unread_pages,
+            passages=len(reading.passages),
+            ocr=reading.ocr_report.as_details() if reading.ocr_report else None,
+        )
+    if not reading.passages:
         return [], "empty_document"
 
-    req_ids = list(requirements.keys())
-
-    # 3. Prefer local MiniCPM when online & requested
-    if gateway and use_llm:
-        facts, model_used = gateway.extract_facts_from_free_text(
-            raw_text,
-            doc_id=doc_id,
-            doc_name=filename,
-            req_ids_catalog=req_ids,
-            default_bidder=default_bidder,
-            default_model=default_model,
-            processing_warnings=warnings,
-        )
-        if facts and model_used.startswith("minicpm_local"):
-            return facts, model_used
-
-    # 4. Deterministic paragraph matching (explicit req IDs OR strong Chinese bigram overlap)
-    paragraphs = [p.strip() for p in re.split(r"\n{1,}", raw_text) if len(p.strip()) >= 12]
+    # 3. For each requirement, the closest passages from the whole document (no length cut-off).
     facts: list[CompanyFact] = []
-    matched_pairs: set[tuple[str, int]] = set()
+    for rid, hits in retrieve_passages(requirements, reading.passages).items():
+        for score, psg in hits:
+            para = psg.text
+            material_types: list[str] = []
+            if "合同" in para:
+                material_types.append("contract")
+            if "验收" in para:
+                material_types.append("acceptance")
+            if "首款发票" in para or "发票" in para:
+                material_types.append("first_invoice")
+            if "查验" in para:
+                material_types.append("invoice_lookup")
 
-    for p_idx, para in enumerate(paragraphs):
-        explicit_hits = [rid for rid in req_ids if rid in para]
-        targets = list(explicit_hits)
-
-        if not targets:
-            p_grams = _char_bigrams(para)
-            if len(p_grams) >= 6:
-                scored: list[tuple[float, str]] = []
-                for rid, req in requirements.items():
-                    r_grams = _char_bigrams(req.title + " " + req.raw_text[:80])
-                    if not r_grams:
-                        continue
-                    overlap = len(p_grams & r_grams) / max(1, min(len(p_grams), len(r_grams)))
-                    if overlap >= 0.34:
-                        scored.append((overlap, rid))
-                scored.sort(reverse=True)
-                if scored:
-                    targets = [scored[0][1]]
-
-        if not targets:
-            continue
-
-        # Extract deterministic attributes from paragraph
-        material_types: list[str] = []
-        if "合同" in para:
-            material_types.append("contract")
-        if "验收" in para:
-            material_types.append("acceptance")
-        if "首款发票" in para or "发票" in para:
-            material_types.append("first_invoice")
-        if "查验" in para:
-            material_types.append("invoice_lookup")
-
-        metric_val, metric_unit = fact_period(para) or (None, None)
-
-        actor_role = "affiliate" if "关联公司" in para or "关联研究院" in para else "bidder"
-        # Not "Wi-Fi", a standard number or the clause id the paragraph cites (UP-R001).
-        found_model = first_model(para)
-        detected_model = found_model or default_model
-
-        for rid in targets:
-            if (rid, p_idx) in matched_pairs:
-                continue
-            matched_pairs.add((rid, p_idx))
+            metric_val, metric_unit = fact_period(para) or (None, None)
+            actor_role = "affiliate" if "关联公司" in para or "关联研究院" in para else "bidder"
+            # Not "Wi-Fi", a standard number or the clause id the paragraph cites (UP-R001).
+            found_model = first_model(para)
+            if psg.page is not None:
+                hint = f"第{psg.page}页" + ("（MiniCPM-OCR 识别）" if psg.source == "ocr" else "")
+            else:
+                hint = f"第{psg.index + 1}段"
             facts.append(
                 CompanyFact(
-                    fact_id=f"FACT-UP-{doc_id}-{rid}-{p_idx:02d}",
+                    fact_id=f"FACT-UP-{doc_id}-{rid}-{psg.index:02d}",
                     doc_id=doc_id,
                     doc_name=filename,
                     doc_version=2,
                     actor_role=actor_role,
                     actor_name=default_bidder,
-                    product_model=detected_model,
+                    product_model=found_model or default_model,
                     model_explicit=bool(found_model),
                     target_req_ids=[rid],
                     summary=para[:160],
@@ -889,10 +833,18 @@ def extract_company_facts_from_uploaded_doc(
                     metric_unit=metric_unit,
                     extra_metrics={"authorized_by_company": ("授权" in para or "承诺函" in para or "公章" in para)},
                     material_types=material_types,
-                    evidence_page_hint=f"{filename} 第{p_idx + 1}段",
+                    evidence_page_hint=hint,
                     raw_excerpt=para[:260],
+                    source_page=psg.page,
+                    source_bbox=psg.bbox,
+                    source_kind=psg.source,
+                    ocr_warnings=psg.ocr_warnings,
+                    retrieval_score=score,
                     is_synthetic=False,
                 )
             )
 
-    return facts, f"deterministic_{ext.lstrip('.') or 'text'}_parser"
+    engine = f"deterministic_{ext.lstrip('.') or 'text'}_retrieval"
+    if reading.ocr_pages:
+        engine = "minicpm_ocr_1.0+" + engine
+    return facts, engine

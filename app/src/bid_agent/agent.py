@@ -50,6 +50,21 @@ from .seed_data import (
 )
 from .storage import ProjectStore
 
+def _pages_zh(pages: list[int]) -> str:
+    return "、".join(str(p) for p in pages)
+
+
+def _company_doc_summary(log: dict[str, Any], n_facts: int, engine: str) -> str:
+    parts = ["用户上传企业资料"]
+    if log.get("page_count"):
+        parts.append(f"共 {log['page_count']} 页")
+    if log.get("ocr_pages"):
+        parts.append(f"第 {_pages_zh(log['ocr_pages'])} 页由 MiniCPM-OCR 1.0 识别")
+    if log.get("unread_pages"):
+        parts.append(f"第 {_pages_zh(log['unread_pages'])} 页未读取")
+    parts.append(f"检索出 {n_facts} 条带出处的证据段落（{engine}）")
+    return "，".join(parts)
+
 
 class BidAgentOrchestrator:
     """Single persistent state machine coordinating OCR indexing, matching, rules, supplements, and export gate."""
@@ -243,6 +258,7 @@ class BidAgentOrchestrator:
         use_llm: bool = False,
         use_ocr: bool = True,
         max_ocr_pages: int = 6,
+        max_company_ocr_pages: int = 12,
     ) -> ProjectState:
         """Create a real project from any user-uploaded tender PDF + optional company docs."""
         if not tender_filename.lower().endswith(".pdf"):
@@ -315,14 +331,17 @@ class BidAgentOrchestrator:
         comp_docs: list[DocumentRecord] = []
         comp_facts: dict[str, CompanyFact] = {}
         parse_engines: set[str] = set()
+        comp_reading: list[dict[str, Any]] = []
+        comp_ocr_budget = max_company_ocr_pages
 
         for idx, (c_name, c_bytes) in enumerate(company_files or [], start=1):
             if not c_bytes:
                 continue
-            _, c_sha = save_uploaded_bytes(
+            c_path, c_sha = save_uploaded_bytes(
                 project_id, f"company-{idx:02d}-{Path(c_name).name}", c_bytes, upload_root=self.upload_root
             )
             c_doc_id = f"doc-company-{idx:02d}-{uuid4().hex[:4]}"
+            log: dict[str, Any] = {}
             extracted, engine_used = extract_company_facts_from_uploaded_doc(
                 c_name,
                 c_bytes,
@@ -333,7 +352,12 @@ class BidAgentOrchestrator:
                 gateway=self.gateway,
                 use_llm=use_llm,
                 processing_warnings=processing_warnings,
+                use_ocr=use_ocr,
+                max_ocr_pages=max(0, comp_ocr_budget),  # shared across all company files of this upload
+                reading_log=log,
             )
+            comp_ocr_budget -= len(log.get("ocr_pages") or [])
+            comp_reading.append({"doc": c_name, **log})
             parse_engines.add(engine_used)
             comp_docs.append(
                 DocumentRecord(
@@ -343,8 +367,9 @@ class BidAgentOrchestrator:
                     version=1,
                     sha256=c_sha,
                     is_synthetic=False,
-                    page_count=len(extracted),
-                    summary=f"用户上传企业资料，提取并匹配 {len(extracted)} 条事实（{engine_used}）",
+                    page_count=log.get("page_count") or 0,
+                    stored_name=c_path.name,
+                    summary=_company_doc_summary(log, len(extracted), engine_used),
                 )
             )
             for f in extracted:
@@ -435,8 +460,15 @@ class BidAgentOrchestrator:
                 state,
                 AgentStage.INGEST_COMPANY_DOCS,
                 "ingest_uploaded_company_docs",
-                f"已解析 {len(comp_docs)} 份上传企业资料，提取 {len(comp_facts)} 条事实。",
+                f"已逐页读取 {len(comp_docs)} 份上传企业资料"
+                + (
+                    f"（其中 {sum(len(r.get('ocr_pages') or []) for r in comp_reading)} 页扫描页/图片由 MiniCPM-OCR 1.0 实时识别）"
+                    if any(r.get("ocr_pages") for r in comp_reading)
+                    else ""
+                )
+                + f"，按每条要求从全文检索出 {len(comp_facts)} 条带页码的证据段落。",
                 model_used=", ".join(sorted(parse_engines)) or "deterministic_parser",
+                details={"company_docs": comp_reading},
             )
 
         rows: list[ResponseRow] = []
@@ -627,6 +659,7 @@ class BidAgentOrchestrator:
         raw_content: Optional[str] = None,
         file_bytes: Optional[bytes] = None,
         use_llm: bool = False,
+        use_ocr: bool = True,
     ) -> dict[str, Any]:
         """Apply a supplement package and selectively recalculate ONLY affected rows!"""
         state = self.store.load(project_id)
@@ -636,6 +669,8 @@ class BidAgentOrchestrator:
         new_facts: list[CompanyFact] = []
         model_used = "deterministic_rule_engine"
         processing_warnings: list[str] = []
+        supp_log: dict[str, Any] = {}
+        stored_name = ""
 
         if builtin_supplement_id:
             if builtin_supplement_id not in BUILTIN_SUPPLEMENTS:
@@ -665,12 +700,13 @@ class BidAgentOrchestrator:
             doc_id = f"doc-upload-{uuid4().hex[:6]}"
             doc_name = Path(filename).name if filename else "上传补件资料.txt"
             doc_summary = f"用户上传补件：{doc_name}"
-            _, sha = save_uploaded_bytes(
+            supp_path, sha = save_uploaded_bytes(
                 project_id,
                 f"supplement-{doc_id}-{doc_name}",
                 payload_bytes,
                 upload_root=self.upload_root,
             )
+            stored_name = supp_path.name
             new_facts, model_used = extract_company_facts_from_uploaded_doc(
                 doc_name,
                 payload_bytes,
@@ -681,9 +717,19 @@ class BidAgentOrchestrator:
                 gateway=self.gateway,
                 use_llm=use_llm,
                 processing_warnings=processing_warnings,
+                use_ocr=use_ocr,
+                reading_log=supp_log,
             )
+            if supp_log.get("ocr_pages"):
+                doc_summary += f"；{len(supp_log['ocr_pages'])} 页扫描页/图片由 MiniCPM-OCR 1.0 实时识别"
+            # A supplement is newer than every fact already on file, so it ranks as the latest evidence.
+            supp_ver = max([d.version for d in state.docs] + [f.doc_version for f in state.facts.values()] + [1]) + 1
+            for f in new_facts:
+                f.doc_version = supp_ver
 
         if not new_facts:
+            if processing_warnings:
+                raise ValueError("补件未提取到企业事实：" + "；".join(processing_warnings))
             raise ValueError("未能从补件中提取到匹配当前项目条款编号（如 HN-T013、HN-R050）的企业事实")
 
         # Register supplement document; user uploads retain the original file hash.
@@ -700,7 +746,8 @@ class BidAgentOrchestrator:
             version=max((d.version for d in state.docs), default=1) + 1,
             sha256=sha,
             is_synthetic=bool(builtin_supplement_id),
-            page_count=len(new_facts),
+            page_count=supp_log.get("page_count") or 0,
+            stored_name=stored_name,
             summary=doc_summary,
         )
         state.docs.append(supp_doc)
