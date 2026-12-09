@@ -705,7 +705,8 @@ function renderJudgement(row, facts) {
     if (!quote) return '';
     if (!checked) return `<div style="font-size:12.5px; margin-top:3px;">“${esc(quote)}”</div>`;
     const f = byId[factId];
-    const where = f ? `${f.doc_name}${f.source_page ? ` 第 ${f.source_page} 页` : ''}` : '';
+    const page = (factId === chk.model_fact_id && chk.model_page) ? chk.model_page : (f && f.source_page);
+    const where = f ? `${f.doc_name}${page ? ` 第 ${page} 页` : ''}` : '';
     const mark = f
       ? `<span style="color:#15803d;">✓ 原文已核实（${esc(where)}）</span>`
       : `<span style="color:#b91c1c;">✗ 资料中找不到这句话或它不能支撑判断，不予采信</span>`;

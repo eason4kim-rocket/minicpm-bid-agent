@@ -160,6 +160,7 @@ def test_threshold_parsing():
     assert parse_threshold("响应时间不超过15ms") == ("<=", 15, "ms")
     assert parse_threshold("亮度不低于3600lm，对比度不低于2000:1，功率不超过300W") is None
     assert values_in("实测 3450 lm，功率280W", "lm") == {3450}
+    assert parse_threshold("最低照度0.01lx") is None
 
 
 def _lines_pdf(lines: list[str], x: float = 60) -> bytes:
@@ -214,3 +215,25 @@ def test_same_model_verdict_needs_the_bid_model_in_the_quote():
     issues, checked = check_judgement(judged, req, [fact], "XH-TY-V3.0", existing_codes=set())
     assert [i.code for i in issues] == ["JUDGE_QUOTE_NOT_FOUND"]
     assert "model_fact_id" not in checked
+
+
+def test_only_model_or_figure_clauses_are_judged():
+    from bid_agent.judge import wants_judgement
+
+    assert wants_judgement(RequirementItem(req_id="R", source_id="s", raw_text=CLAUSE))
+    assert wants_judgement(RequirementItem(req_id="R", source_id="s", raw_text="续航8小时以上"))
+    assert not wants_judgement(RequirementItem(req_id="R", source_id="s", raw_text="投标人须承诺提供7×24小时售后服务响应。"))
+
+
+def test_a_service_clause_does_not_borrow_the_file_model(tmp_path: Path):
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "db.sqlite3"), upload_root=tmp_path / "up")
+    state = orch.create_project_from_upload(
+        tender_filename="t.pdf",
+        tender_bytes=_pdf("1、投标人须承诺提供7×24小时售后服务响应，售后服务网点覆盖全省。"),
+        company_files=[("资料.pdf", _lines_pdf(["原XH-TY-V2.0用户可免费升级。", "我公司承诺提供7×24小时售后服务响应，售后服务网点覆盖全省。"]))],
+        product_model="XH-TY-V3.0",
+        use_ocr=False,
+    )
+    (row,) = state.rows
+    assert "PRODUCT_MODEL_MISMATCH" not in {i.code for i in row.issues}
+    assert all("doc_model" not in state.facts[fid].extra_metrics for fid in row.matched_fact_ids)

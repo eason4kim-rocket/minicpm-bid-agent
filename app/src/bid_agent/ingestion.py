@@ -12,6 +12,7 @@ from uuid import uuid4
 import fitz  # PyMuPDF
 
 from .company_docs import read_company_document, retrieve_passages
+from .judge import wants_judgement
 from .model_gateway import LocalMiniCPMGateway
 from .periods import fact_period, warranty_spec
 from .proofs import first_model, model_tokens, required_proofs
@@ -826,7 +827,7 @@ def extract_company_facts_from_uploaded_doc(
             else:
                 hint = f"第{psg.index + 1}段"
             extra: dict[str, Any] = {"authorized_by_company": ("授权" in para or "承诺函" in para or "公章" in para)}
-            if not found_model and doc_model is not None:
+            if not found_model and doc_model is not None and wants_judgement(requirements[rid]):
                 found_model, model_psg = doc_model
                 extra["doc_model"] = {"model": found_model, "quote": model_psg.text, "page": model_psg.page}
                 where = f"第{model_psg.page}页" if model_psg.page is not None else f"第{model_psg.index + 1}段"

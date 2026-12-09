@@ -59,6 +59,14 @@ def _doc_model_quote(f: CompanyFact) -> str:
     return str((f.extra_metrics.get("doc_model") or {}).get("quote") or "")
 
 
+def wants_judgement(req: RequirementItem) -> bool:
+    """Clauses where model and figure matter: a test report / product proof is asked for, or a threshold is set."""
+    if any(m in {"test_report", "proof"} for m in req.required_materials):
+        return True
+    t = unicodedata.normalize("NFKC", req.raw_text or "")
+    return bool(_REQ_PREFIX_RE.search(t) or _REQ_SUFFIX_RE.search(t))
+
+
 def judgement_key(req: RequirementItem, facts: list[CompanyFact], bid_model: str) -> str:
     """A judgement holds only for the clause, evidence and bid model it was made on."""
     payload = {
@@ -76,7 +84,7 @@ def _fact_label(f: CompanyFact) -> str:
 
 def judge_evidence(gateway: Any, req: RequirementItem, facts: list[CompanyFact], bid_model: str) -> Optional[dict]:
     """Ask the local 15B model for a quoted judgement; None when there is nothing to judge or it is offline."""
-    if not facts or not (bid_model or "").strip():
+    if not facts or not (bid_model or "").strip() or not wants_judgement(req):
         return None
     if not gateway.health_status()["llm"]["online"]:
         return None
@@ -116,8 +124,9 @@ _UNIT = (
     r"|tb|gb|mb|kb|mbps|gbps|kg|千克|公斤|g|克|mm|毫米|cm|厘米|m|米|℃|°c|%|小时|h|分钟|min|秒|s|ms|毫秒"
     r"|个月|月|年|天|日|次|人|台|套|路|个|英寸|寸"
 )
-_GE = r"不低于|不少于|不小于|不得低于|不得少于|不应低于|大于等于|≥|>=|至少|最低"
-_LE = r"不高于|不大于|不超过|不得高于|不得大于|不得超过|小于等于|≤|<=|最高|最大"
+# Not 最低/最高: "最低照度0.01lx" is a figure where lower is better, not a floor.
+_GE = r"不低于|不少于|不小于|不得低于|不得少于|不应低于|大于等于|≥|>=|至少"
+_LE = r"不高于|不大于|不超过|不得高于|不得大于|不得超过|小于等于|≤|<="
 _NUM = r"(\d+(?:\.\d+)?)"
 _REQ_PREFIX_RE = re.compile(rf"({_GE}|{_LE})\s*{_NUM}\s*(?:({_UNIT})(?![a-z]))?", re.I)
 _REQ_SUFFIX_RE = re.compile(rf"{_NUM}\s*({_UNIT})(?![a-z])\s*(及以上|以上|及以下|以下)", re.I)
@@ -203,6 +212,9 @@ def check_judgement(
             unsupported.append("型号")
         else:
             verified["model_fact_id"] = f.fact_id
+            doc_model = f.extra_metrics.get("doc_model") or {}
+            if norm_text(judgement["model_quote"]) in norm_text(str(doc_model.get("quote") or "")):
+                verified["model_page"] = doc_model.get("page")
             others = {
                 t for t in model_tokens(judgement["model_quote"], ignore=req.raw_text) if norm_text(t) != norm_text(bid_model)
             }

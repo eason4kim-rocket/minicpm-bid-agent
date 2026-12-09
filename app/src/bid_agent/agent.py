@@ -31,7 +31,7 @@ from .models import (
     utc_now,
 )
 from .ocr_index import load_tender_requirements_from_frozen_sample
-from .judge import judge_evidence, judgement_key
+from .judge import judge_evidence, judgement_key, wants_judgement
 from .rules import (
     BID_MODEL_MISSING,
     compute_copy_paste_similarity,
@@ -849,7 +849,9 @@ class BidAgentOrchestrator:
         if judgement is not None:
             row.evidence_judgement = judgement
 
-    def set_product_model(self, project_id: str, product_model: str, *, use_llm: bool = True) -> ProjectState:
+    def set_product_model(
+        self, project_id: str, product_model: str, *, use_llm: bool = True, judge_budget: int = 20
+    ) -> ProjectState:
         """Set (or correct) the bid's 所投型号 and re-check every row against it.
 
         Every row's answer is about this model, so earlier confirmations no longer hold.
@@ -864,6 +866,12 @@ class BidAgentOrchestrator:
         if model == old:
             return state
         state.product_model = model
+        # Re-judge the rows judged before, then ★/▲ clauses first, within a budget: this runs in one request.
+        ranked = sorted(
+            (r for r in state.rows if wants_judgement(state.requirements[r.req_id])),
+            key=lambda r: (r.evidence_judgement is None, not (r.is_mandatory or r.is_triangle)),
+        )
+        judge_ids = {r.row_id for r in ranked[: max(0, judge_budget)]} if use_llm else set()
         for idx, row in enumerate(state.rows):
             req = state.requirements[row.req_id]
             matched = match_facts_for_requirement(req, state.facts)
@@ -876,7 +884,7 @@ class BidAgentOrchestrator:
                 row.confirmed_response_hash = None
                 row.needs_recheck = True
                 row.recheck_reason = f"所投型号已由【{old or '未填写'}】改为【{model}】，旧版人工确认自动失效，需重新复核确认。"
-            self._judge(state, row, req, matched, use_llm)
+            self._judge(state, row, req, matched, row.row_id in judge_ids)
             state.rows[idx] = evaluate_row(state, row, req, matched)
         triage = self.compute_gap_triage(state)
         self._add_step(
