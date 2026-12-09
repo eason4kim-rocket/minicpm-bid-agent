@@ -359,7 +359,7 @@ def test_unnumbered_short_tender_still_lists_the_proofs(tmp_path: Path):
     doc = fitz.open()
     page = doc.new_page(width=595, height=842)
     # Too short for a clause (<18 chars) and unnumbered, so only the short-document fallback picks it up.
-    for i, line in enumerate(["本页为采购需求补充说明附页", "附第三方机构的检测报告原件一份", "其余事项另行书面通知各供应商"]):
+    for i, line in enumerate(["本页为采购需求补充说明附页", "附第三方机构的检测报告原件一份", "所投整机质保期应不少于五年"]):
         page.insert_text((75, 100 + 200 * i), line, fontname="china-s", fontsize=10)
     pdf = tmp_path / "t.pdf"
     doc.save(pdf)
@@ -370,6 +370,7 @@ def test_unnumbered_short_tender_still_lists_the_proofs(tmp_path: Path):
     reqs = list(state.requirements.values())
     assert reqs and all(r.category == "待确认条目" for r in reqs)
     assert {tuple(r.required_materials) for r in reqs} == {(), ("test_report",)}
+    assert [r.numeric_spec["value"] for r in reqs if r.numeric_spec] == [5]
 
 
 # --- Warranty periods written in years (IB-058: ★质保期自验收合格之日起低于五年) ---
@@ -387,6 +388,16 @@ def test_warranty_spec_reads_years_months_and_chinese_numerals():
     assert warranty_spec("延长质保期每增加1年得1分") is None
     assert warranty_spec("质保期满后3年内提供备件") is None
     assert warranty_spec("质保期从2024年起计算") is None
+    assert warranty_spec("每增加1年质保得1分") is None
+    assert warranty_spec("质保期满后提供3年维护") is None
+    # A deposit, an obligation during the warranty, and 运维保障 are not the warranty period either.
+    assert warranty_spec("质保金在验收合格满1年后无息退还。") is None
+    assert warranty_spec("质保期内，提供5年免费软件升级。") is None
+    assert warranty_spec("质保期内提供5年免费软件升级") is None
+    assert warranty_spec("运维保障期不少于3年") is None
+    assert warranty_spec("提供3年质保")["value"] == 3
+    multi = warranty_spec("整机质保期不少于1年，核心部件质保期不少于5年。")
+    assert (multi["value"], multi.get("min_value")) == (5, 1)
 
 
 def test_fact_period_ignores_dates_and_prefers_the_warranty():
@@ -394,6 +405,8 @@ def test_fact_period_ignores_dates_and_prefers_the_warranty():
     assert fact_period("公司成立于2023年，所投设备质保3年。") == (3.0, "years")
     assert fact_period("近3年业绩良好，整机保修5年。") == (5.0, "years")
     assert fact_period("公司成立于2019年。") is None
+    assert fact_period("我公司成立十年，提供整机保修服务。") is None
+    assert fact_period("在满足36个月基础维护前提下，承诺提供6年免费质保服务") == (36.0, "months")
     assert fact_period("提供36个月原厂服务") == (36.0, "months")
 
 
@@ -404,6 +417,8 @@ def test_star_warranty_in_years_below_the_threshold_is_a_mismatch(tmp_path: Path
     )
     assert row.matched_fact_ids
     assert "NUMERIC_THRESHOLD_MISMATCH" in _codes(row)
+    message = next(i.message for i in row.issues if i.code == "NUMERIC_THRESHOLD_MISMATCH")
+    assert "要求≥5年" in message and "3年" in message and "years" not in message
     state = orch.update_row(state.project_id, row.row_id, deviation="无偏离")
     with pytest.raises(ValueError, match="参数不符"):
         orch.confirm_row(state.project_id, row.row_id, actor="复核员", review_note="已核对")
@@ -425,3 +440,41 @@ def test_star_warranty_in_years_below_the_threshold_is_a_mismatch(tmp_path: Path
         tmp_path / "months", clause, "UP-R001 所投设备XH-YB-V3.2整机质保60个月，自验收合格之日起计算。"
     )
     assert not _codes(row3) & {"NUMERIC_THRESHOLD_MISMATCH", "NUMERIC_VALUE_MISSING"}
+
+
+def test_a_bare_company_age_is_no_warranty_period(tmp_path: Path):
+    _, _, row = _upload_with_company(
+        tmp_path,
+        "1、★设备整机质保期自验收合格之日起不少于五年。",
+        "UP-R001 我公司成立十年，所投XH-YB-V3.2提供整机保修服务。",
+    )
+    assert "NUMERIC_VALUE_MISSING" in _codes(row)
+
+
+def test_a_later_commitment_letter_does_not_hide_the_stated_period(tmp_path: Path):
+    orch, state, row = _upload_with_company(
+        tmp_path,
+        "1、★设备整机质保期自验收合格之日起不少于五年，并提供质保承诺函。",
+        "UP-R001 所投XH-YB-V3.2整机质保5年。",
+    )
+    orch.apply_supplement(state.project_id, filename="补件.txt", raw_content="UP-R001 已提供XH-YB-V3.2质保承诺函，见第3页。")
+    row = _row(orch.store.load(state.project_id), row.row_id)
+    assert not {c for c in _codes(row) if c.startswith("NUMERIC")}
+
+
+def test_several_warranty_periods_need_a_person_not_a_false_mismatch(tmp_path: Path):
+    clause = "1、核心部件质保期不少于5年，整机质保期自验收合格之日起不少于1年。"
+    orch, state, row = _upload_with_company(
+        tmp_path, clause, "UP-R001 所投XH-YB-V3.2整机质保1年，核心部件质保5年。"
+    )
+    assert "NUMERIC_NEEDS_REVIEW" in _codes(row)
+    assert "NUMERIC_THRESHOLD_MISMATCH" not in _codes(row)
+    state = orch.update_row(state.project_id, row.row_id, deviation="无偏离")
+    with pytest.raises(ValueError, match="复核备注"):
+        orch.confirm_row(state.project_id, row.row_id, actor="复核员", review_note="")
+
+    (tmp_path / "low").mkdir()
+    _, _, low = _upload_with_company(
+        tmp_path / "low", clause, "UP-R001 所投XH-YB-V3.2整机质保6个月，核心部件质保6个月。"
+    )
+    assert "NUMERIC_THRESHOLD_MISMATCH" in _codes(low)

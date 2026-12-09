@@ -8,6 +8,7 @@ import re
 from difflib import SequenceMatcher
 from typing import Optional
 
+from .periods import UNIT_ZH, to_months, warranty_periods
 from .proofs import PROOF_LABELS_ZH, fact_content, fact_text, mentions_model, model_tokens, provides
 from .models import (
     CheckIssue,
@@ -387,29 +388,40 @@ def evaluate_row(
             spec = req.numeric_spec
             target_val = float(spec["value"])
             target_unit = spec.get("unit", "")
-            actual_val = primary.metric_value
-            actual_unit = primary.metric_unit or ""
+            label = spec.get("label", "")
+            # The latest matched fact that states a figure: a later 承诺函 without one must not hide it.
+            num_fact = next((f for f in reversed(matched_facts) if f.metric_value is not None), None)
 
-            if actual_val is None:
+            if num_fact is None:
                 has_missing_material = True
                 issues.append(
                     CheckIssue(
                         code="NUMERIC_VALUE_MISSING",
                         severity="high",
                         category="missing_material",
-                        message=f"企业资料未载明可核对的数值指标（{spec.get('label', '')}），不得默认判定为满足。",
+                        message=f"企业资料未载明可核对的数值指标（{label}），不得默认判定为满足。",
                         suggested_action="补充包含明确数值与单位的企业资料后重新核验",
                     )
                 )
             else:
-                # Normalize years <-> months when comparing warranty periods cleanly
-                comparable_actual = float(actual_val)
-                if target_unit == "months" and actual_unit == "years":
-                    comparable_actual = float(actual_val) * 12.0
-                elif target_unit == "years" and actual_unit == "months":
-                    comparable_actual = float(actual_val) / 12.0
+                actual_val = float(num_fact.metric_value)
+                actual_unit = num_fact.metric_unit or ""
+                is_period = target_unit in {"months", "years"}
+                # Every period the source text states (整机1年、核心部件5年 → 1, 5), plus the parsed figure.
+                # Only raw_excerpt: a summary may quote the tender's own figure ("低于招标要求36个月").
+                stated = list(warranty_periods(num_fact.raw_excerpt or "")) if is_period else []
+                if (actual_val, actual_unit) not in [(float(v), u) for v, u in stated]:
+                    stated.append((actual_val, actual_unit))
+                if is_period:
+                    scale = 12.0 if target_unit == "years" else 1.0
+                    have = [to_months(v, u) / scale if u in {"months", "years"} else float(v) for v, u in stated]
+                else:
+                    have = [float(v) for v, _ in stated]
+                need_hi = target_val
+                need_lo = float(spec.get("min_value", target_val))
+                shown_have = "、".join(dict.fromkeys(f"{v:g}{UNIT_ZH.get(u, u)}" for v, u in stated))
 
-                if spec.get("op") == ">=" and comparable_actual < target_val:
+                if spec.get("op") == ">=" and max(have) < need_lo:
                     has_mismatch = True
                     extra_tip = ""
                     if spec.get("metric") == "extended_warranty_years":
@@ -420,10 +432,26 @@ def evaluate_row(
                             severity="high",
                             category="mismatch",
                             message=(
-                                f"数值不满足要求（{spec.get('label', '')}）：要求≥{spec['value']}{target_unit}，"
-                                f"当前企业资料仅载明 {actual_val:g}{actual_unit}{extra_tip}。"
+                                f"数值不满足要求（{label}）：要求≥{spec['value']}{UNIT_ZH.get(target_unit, target_unit)}，"
+                                f"当前企业资料仅载明 {shown_have}{extra_tip}。"
                             ),
                             suggested_action="补充专项授权承诺或如实标注负偏差",
+                        )
+                    )
+                elif spec.get("op") == ">=" and min(have) < need_hi:
+                    # Several periods on one side or both (整机/核心部件): which figure answers which
+                    # part needs a person, but it must not pass silently.
+                    has_ambiguous = True
+                    issues.append(
+                        CheckIssue(
+                            code="NUMERIC_NEEDS_REVIEW",
+                            severity="medium",
+                            category="needs_review",
+                            message=(
+                                f"条款或企业资料含多个期限（{label}；企业资料载明 {shown_have}），"
+                                "需逐项核对每个部件的期限是否达标。"
+                            ),
+                            suggested_action="逐项核对整机与各部件的期限后填写复核备注",
                         )
                     )
 

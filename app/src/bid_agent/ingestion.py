@@ -624,6 +624,7 @@ def extract_requirements_from_uploaded_fragments(
                     origin="uploaded_pdf",
                     raw_text=frag.normalized_text.strip(),
                     required_materials=required_proofs(frag.normalized_text.strip()),
+                    numeric_spec=warranty_spec(frag.normalized_text.strip()),
                     fragment_ids=[frag.fragment_id],
                     pdf_pages=[frag.pdf_page],
                     printed_pages=[frag.printed_page],
