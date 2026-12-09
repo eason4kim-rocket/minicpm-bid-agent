@@ -553,4 +553,45 @@ def test_triangle_rule_in_the_instructions_applies_to_a_chosen_technical_page_ra
     )
     (tri,) = [r for r in state.rows if r.is_triangle]
     assert tri.is_mandatory
-    assert any("第1页规定▲条款为实质性要求" in s.summary for s in state.agent_steps)
+    assert any("第1页（不在选定页码内）规定▲条款为实质性要求" in s.summary for s in state.agent_steps)
+
+
+def test_one_triangle_clause_with_its_own_invalidity_is_no_rule_for_every_triangle():
+    from bid_agent.ingestion import triangle_rule_sentence
+
+    # Review: a single ▲ clause, a negated definition, and "不作为有效投标" wording.
+    assert triangle_rule_sentence("▲项目负责人须具有一级建造师证书，否则投标无效。") is None
+    assert triangle_rule_sentence("▲参数测量范围0至400kPa，不满足按无效投标处理。") is None
+    assert triangle_rule_sentence("“实质性要求”是指已经指明不满足则投标无效的条款，不包括带“▲”的条款。") is None
+    assert triangle_rule_sentence("本项目非实质性▲条款允许负偏离。") is None
+    assert triangle_rule_sentence("标注▲的条款为实质性条款，不满足的不作为有效投标。")
+
+
+def _tender_pages(tmp_path: Path, pages: list[list[str]]) -> Path:
+    doc = fitz.open()
+    for lines in pages:
+        page = doc.new_page(width=595, height=842)
+        for i, text in enumerate(lines):
+            page.insert_text((75, 100 + 30 * i), text, fontname="china-s", fontsize=10)
+    pdf = tmp_path / "t.pdf"
+    doc.save(pdf)
+    return pdf
+
+
+def test_a_tender_that_also_scores_triangle_negatives_is_flagged_not_upgraded(tmp_path: Path):
+    pdf = _tender_pages(
+        tmp_path,
+        [
+            ["2.“实质性要求”是指不能负偏离的条款，或者采购需求中带“▲”的条款。"],
+            ["技术评分：标注“▲”的技术参数每有一项负偏离扣1分。"],
+            ["1、供应商应提供设备安装调试及操作培训服务。", "2、▲测量范围：0至400kPa，分辨率不低于0.1kPa。"],
+        ],
+    )
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "db.sqlite3"), upload_root=tmp_path / "up")
+    state = orch.create_project_from_upload(
+        tender_filename="t.pdf", tender_bytes=pdf.read_bytes(), page_range="3", use_llm=False, use_ocr=False
+    )
+    (tri,) = [r for r in state.rows if r.is_triangle]
+    assert not tri.is_mandatory
+    step = next(s for s in state.agent_steps if s.action == "triangle_rule_conflict")
+    assert step.status == "waiting_user" and "第2页" in step.summary

@@ -13,7 +13,6 @@ from .ingestion import (
     extract_company_facts_from_uploaded_doc,
     extract_requirements_from_uploaded_fragments,
     find_triangle_rule,
-    find_triangle_rule_in_pdf,
     parse_uploaded_tender_pdf,
     save_uploaded_bytes,
 )
@@ -302,7 +301,7 @@ class BidAgentOrchestrator:
                 tender_doc.summary += (
                     f"；{len(ocr_report.pages)} 页扫描页已由 MiniCPM-OCR 1.0 实时识别为 {ocr_report.regions} 个区域"
                 )
-        triangle_rule = find_triangle_rule(fragments) or find_triangle_rule_in_pdf(pdf_path)
+        triangle_rule = find_triangle_rule(fragments, pdf_path)
         reqs = extract_requirements_from_uploaded_fragments(
             fragments,
             source_id=source_id,
@@ -385,13 +384,26 @@ class BidAgentOrchestrator:
             },
         )
         if triangle_rule:
+            where = f"招标文件第{triangle_rule.page}页" + ("" if triangle_rule.chosen_pages else "（不在选定页码内）")
+            if triangle_rule.substantive:
+                summary = (
+                    f"{where}规定▲条款为实质性要求（“{triangle_rule.sentence[:60]}”），"
+                    "本项目▲条款与★条款一样不允许负偏离，负偏离将阻止导出确认版。"
+                    + ("" if triangle_rule.chosen_pages else "多包招标请核对该规定是否适用于本包。")
+                )
+            else:
+                summary = (
+                    f"招标文件对▲条款的规定不一致：{where}称▲条款为实质性要求（“{triangle_rule.sentence[:40]}”），"
+                    f"第{triangle_rule.scoring_page}页又规定▲负偏离扣分（“{triangle_rule.scoring_sentence[:40]}”）。"
+                    "▲条款未自动升级为不允许负偏离，请人工核对，必要时向采购人澄清。"
+                )
             self._add_step(
                 state,
                 AgentStage.INGEST_TENDER,
-                "triangle_clauses_are_substantive",
-                f"招标文件第{triangle_rule[0]}页规定▲条款为实质性要求（“{triangle_rule[1][:60]}”），"
-                "本项目▲条款与★条款一样不允许负偏离，负偏离将阻止导出确认版。",
-                details={"pdf_page": triangle_rule[0], "sentence": triangle_rule[1]},
+                "triangle_clauses_are_substantive" if triangle_rule.substantive else "triangle_rule_conflict",
+                summary,
+                status="completed" if triangle_rule.substantive and triangle_rule.chosen_pages else "waiting_user",
+                details=triangle_rule._asdict(),
             )
         if ocr_report is not None:
             self._add_step(
