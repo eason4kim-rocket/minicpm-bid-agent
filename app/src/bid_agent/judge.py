@@ -54,12 +54,17 @@ def _fact_source(f: CompanyFact) -> str:
     return f.actual_response_spec or f.raw_excerpt or f.summary
 
 
+def _doc_model_quote(f: CompanyFact) -> str:
+    """The sentence elsewhere in the same file that names its model (a report header), if any."""
+    return str((f.extra_metrics.get("doc_model") or {}).get("quote") or "")
+
+
 def judgement_key(req: RequirementItem, facts: list[CompanyFact], bid_model: str) -> str:
     """A judgement holds only for the clause, evidence and bid model it was made on."""
     payload = {
         "req": req.raw_text,
         "model": (bid_model or "").strip(),
-        "facts": sorted((f.fact_id, norm_text(_fact_source(f))) for f in facts),
+        "facts": sorted((f.fact_id, norm_text(_fact_source(f)), norm_text(_doc_model_quote(f))) for f in facts),
     }
     return hashlib.sha256(json.dumps(payload, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
 
@@ -75,7 +80,13 @@ def judge_evidence(gateway: Any, req: RequirementItem, facts: list[CompanyFact],
         return None
     if not gateway.health_status()["llm"]["online"]:
         return None
-    evidence = "\n".join(f"[E{i}] {_fact_label(f)}：{_fact_source(f)}" for i, f in enumerate(facts, start=1))
+    lines: list[str] = []
+    for i, f in enumerate(facts, start=1):
+        lines.append(f"[E{i}] {_fact_label(f)}：{_fact_source(f)}")
+        if _doc_model_quote(f):
+            page = (f.extra_metrics.get("doc_model") or {}).get("page")
+            lines.append(f"[E{i}所在文件的型号页] 《{f.doc_name}》{f'第{page}页' if page else ''}：{_doc_model_quote(f)}")
+    evidence = "\n".join(lines)
     user_prompt = (
         f"【招标要求】\n{req.raw_text}\n\n【所投型号】{bid_model.strip()}\n\n【企业资料】\n{evidence}\n\n"
         "请按要求输出 JSON："
@@ -147,7 +158,14 @@ def _locate(quote: str, facts: list[CompanyFact]) -> Optional[CompanyFact]:
     q = norm_text(quote)
     if len(q) < 4:
         return None
-    return next((f for f in reversed(facts) if q in norm_text(_fact_source(f)) or q in norm_text(f.raw_excerpt)), None)
+    return next(
+        (
+            f
+            for f in reversed(facts)
+            if q in norm_text(_fact_source(f)) or q in norm_text(f.raw_excerpt) or q in norm_text(_doc_model_quote(f))
+        ),
+        None,
+    )
 
 
 def _fmt(v: float, unit: str) -> str:
@@ -179,14 +197,15 @@ def check_judgement(
     if mv in {"match", "mismatch"}:
         verified["model_checked"] = True
         f = _locate(judgement.get("model_quote", ""), facts)
-        if f is None:
+        quote_names_bid = norm_text(bid_model) in norm_text(judgement.get("model_quote", ""))
+        if f is None or (mv == "match" and not quote_names_bid):
+            # A "same model" verdict stands only on a sentence that prints the bid model.
             unsupported.append("型号")
         else:
             verified["model_fact_id"] = f.fact_id
             others = {
                 t for t in model_tokens(judgement["model_quote"], ignore=req.raw_text) if norm_text(t) != norm_text(bid_model)
             }
-            quote_names_bid = norm_text(bid_model) in norm_text(judgement["model_quote"])
             if mv == "mismatch" and "PRODUCT_MODEL_MISMATCH" not in existing_codes:
                 if others and not quote_names_bid:
                     issues.append(
@@ -269,7 +288,7 @@ def check_judgement(
                 severity="medium",
                 category="needs_review",
                 message=(
-                    f"模型对{'、'.join(unsupported)}的判断所引原句在资料中找不到，判断不予采信，需人工核对。"
+                    f"模型对{'、'.join(unsupported)}的判断所引原句在资料中找不到或不能支撑该判断，不予采信，需人工核对。"
                 ),
                 suggested_action="打开原件人工核对型号与数值",
             )

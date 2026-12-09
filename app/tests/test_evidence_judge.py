@@ -160,3 +160,57 @@ def test_threshold_parsing():
     assert parse_threshold("响应时间不超过15ms") == ("<=", 15, "ms")
     assert parse_threshold("亮度不低于3600lm，对比度不低于2000:1，功率不超过300W") is None
     assert values_in("实测 3450 lm，功率280W", "lm") == {3450}
+
+
+def _lines_pdf(lines: list[str], x: float = 60) -> bytes:
+    doc = fitz.open()
+    page = doc.new_page(width=595, height=842)
+    for k, t in enumerate(lines):
+        page.insert_text((x, 100 + 30 * k), t, fontname="china-s", fontsize=10)
+    return doc.tobytes()
+
+
+def _offline(tmp_path: Path, company_lines: list[str], model: str = "XH-TY-V3.0"):
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "db.sqlite3"), upload_root=tmp_path / "up")
+    state = orch.create_project_from_upload(
+        tender_filename="t.pdf",
+        tender_bytes=_pdf(CLAUSE),
+        company_files=[("检测报告.pdf", _lines_pdf(company_lines))],
+        product_model=model,
+        use_ocr=False,
+    )
+    (row,) = state.rows
+    return state, row
+
+
+def test_a_report_header_model_covers_figures_further_down(tmp_path: Path):
+    lines = ["第三方检测报告", "受检产品：投影机，型号XH-TY-V3.0。", "投影机亮度实测值为3450lm，第三方检测报告结论见下。"]
+    state, row = _offline(tmp_path, lines)
+    codes = {i.code for i in row.issues}
+    assert "PROOF_WITHOUT_MODEL" not in codes and "PRODUCT_MODEL_MISMATCH" not in codes
+    fact = state.facts[row.matched_fact_ids[-1]]
+    assert fact.product_model == "XH-TY-V3.0" and fact.model_explicit
+    assert "型号见本文件第1页" in fact.evidence_page_hint
+
+
+def test_a_report_header_naming_another_model_is_a_mismatch(tmp_path: Path):
+    lines = ["第三方检测报告", "受检产品：投影机，型号XH-TY-V2.0。", "投影机亮度实测值为3450lm，第三方检测报告结论见下。"]
+    _, row = _offline(tmp_path, lines)
+    assert "PRODUCT_MODEL_MISMATCH" in {i.code for i in row.issues}
+
+
+def test_a_file_naming_several_models_lends_none(tmp_path: Path):
+    lines = ["产品彩页：XH-TY-V3.0、XH-TY-V2.0 两款投影机。", "投影机亮度实测值为3450lm，第三方检测报告结论见下。"]
+    state, _ = _offline(tmp_path, lines)
+    figure = next(f for f in state.facts.values() if "3450" in f.raw_excerpt)
+    assert "doc_model" not in figure.extra_metrics
+
+
+def test_same_model_verdict_needs_the_bid_model_in_the_quote():
+    req = RequirementItem(req_id="R1", source_id="s", raw_text=CLAUSE, origin="uploaded_pdf")
+    fact = CompanyFact(fact_id="F1", doc_id="d", doc_name="检测报告.pdf", actual_response_spec=REPORT, raw_excerpt=REPORT)
+    key = judgement_key(req, [fact], "XH-TY-V3.0")
+    judged = {**_reply(model_quote="投影机亮度实测值为3450lm", value_verdict="not_stated"), "key": key}
+    issues, checked = check_judgement(judged, req, [fact], "XH-TY-V3.0", existing_codes=set())
+    assert [i.code for i in issues] == ["JUDGE_QUOTE_NOT_FOUND"]
+    assert "model_fact_id" not in checked

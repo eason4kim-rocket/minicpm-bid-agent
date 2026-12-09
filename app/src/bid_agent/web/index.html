@@ -708,7 +708,7 @@ function renderJudgement(row, facts) {
     const where = f ? `${f.doc_name}${f.source_page ? ` 第 ${f.source_page} 页` : ''}` : '';
     const mark = f
       ? `<span style="color:#15803d;">✓ 原文已核实（${esc(where)}）</span>`
-      : `<span style="color:#b91c1c;">✗ 资料中找不到这句话，判断不予采信</span>`;
+      : `<span style="color:#b91c1c;">✗ 资料中找不到这句话或它不能支撑判断，不予采信</span>`;
     return `<div style="font-size:12.5px; margin-top:3px;">“${esc(quote)}” ${mark}</div>`;
   };
   const c = chk.computed;

@@ -14,7 +14,7 @@ import fitz  # PyMuPDF
 from .company_docs import read_company_document, retrieve_passages
 from .model_gateway import LocalMiniCPMGateway
 from .periods import fact_period, warranty_spec
-from .proofs import first_model, required_proofs
+from .proofs import first_model, model_tokens, required_proofs
 from .models import (
     CompanyFact,
     DocumentFragment,
@@ -793,6 +793,15 @@ def extract_company_facts_from_uploaded_doc(
     if not reading.passages:
         return [], "empty_document"
 
+    # A document that names exactly one model (a test report's header) is about that model: a passage
+    # further down giving only a figure still belongs to it. Models the tender itself cites do not count.
+    tender_text = " ".join(r.raw_text for r in requirements.values())
+    doc_models: dict[str, tuple[str, Any]] = {}
+    for psg in reading.passages:
+        for tok in sorted(model_tokens(psg.text, ignore=tender_text)):
+            doc_models.setdefault(tok.casefold().replace(" ", ""), (tok, psg))
+    doc_model = next(iter(doc_models.values())) if len(doc_models) == 1 else None
+
     # 3. For each requirement, the closest passages from the whole document (no length cut-off).
     facts: list[CompanyFact] = []
     for rid, hits in retrieve_passages(requirements, reading.passages).items():
@@ -816,6 +825,12 @@ def extract_company_facts_from_uploaded_doc(
                 hint = f"第{psg.page}页" + ("（MiniCPM-OCR 识别）" if psg.source == "ocr" else "")
             else:
                 hint = f"第{psg.index + 1}段"
+            extra: dict[str, Any] = {"authorized_by_company": ("授权" in para or "承诺函" in para or "公章" in para)}
+            if not found_model and doc_model is not None:
+                found_model, model_psg = doc_model
+                extra["doc_model"] = {"model": found_model, "quote": model_psg.text, "page": model_psg.page}
+                where = f"第{model_psg.page}页" if model_psg.page is not None else f"第{model_psg.index + 1}段"
+                hint += f"（型号见本文件{where}）"
             facts.append(
                 CompanyFact(
                     fact_id=f"FACT-UP-{doc_id}-{rid}-{psg.index:02d}",
@@ -831,7 +846,7 @@ def extract_company_facts_from_uploaded_doc(
                     actual_response_spec=para,
                     metric_value=metric_val,
                     metric_unit=metric_unit,
-                    extra_metrics={"authorized_by_company": ("授权" in para or "承诺函" in para or "公章" in para)},
+                    extra_metrics=extra,
                     material_types=material_types,
                     evidence_page_hint=hint,
                     raw_excerpt=para[:260],
