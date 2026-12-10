@@ -374,8 +374,11 @@ def _squash(text: str) -> str:
 
 def _clean_clause_title(text: str, seq: int) -> str:
     line = re.sub(r"\s+", " ", text).strip()
-    # Extract title before first colon if present (e.g. "1）门诊费用统计：...")
-    m = re.match(r"^[▲★]?\s*(?:[（(]?\d{1,3}[)）\.、]\s*)?[▲★\*]?\s*([^：:。；;]{2,26})[：:]", line)
+    # Extract title before first colon if present (e.g. "1）门诊费用统计：..."); an ASCII colon between digits is a
+    # ratio ("对比度不低于10000:1"), not a label.
+    m = re.match(
+        r"^[▲★]?\s*(?:[（(]?\d{1,3}[)）\.、]\s*)?[▲★\*]?\s*((?:[^：:。；;]|(?<=\d):(?=\d)){2,26}?)(?:：|:(?!\d))", line
+    )
     if m:
         return m.group(1).strip()
     stripped = re.sub(r"^[▲★]?\s*(?:[（(]?\d{1,3}[)）\.、])?\s*[▲★\*]?\s*", "", line)

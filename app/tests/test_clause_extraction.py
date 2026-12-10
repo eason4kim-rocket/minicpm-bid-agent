@@ -12,7 +12,11 @@ if str(APP_SRC) not in sys.path:
     sys.path.insert(0, str(APP_SRC))
 
 from bid_agent.agent import BidAgentOrchestrator
-from bid_agent.ingestion import extract_requirements_from_uploaded_fragments, parse_uploaded_tender_pdf
+from bid_agent.ingestion import (
+    _clean_clause_title,
+    extract_requirements_from_uploaded_fragments,
+    parse_uploaded_tender_pdf,
+)
 from bid_agent.models import DocumentFragment
 from bid_agent.storage import ProjectStore
 
@@ -278,3 +282,9 @@ def test_short_numbered_clause_with_a_comparison_is_kept(tmp_path: Path):
     texts = [r.raw_text for r in _upload_reqs(pdf)]
     assert any("整机质保不少于3年" in t for t in texts)
     assert not any(t.strip() == "5、目录" for t in texts)
+
+
+def test_a_ratio_colon_does_not_cut_the_clause_title():
+    assert _clean_clause_title("2、投影机对比度不低于10000:1，须提供第三方检测报告。", 2).startswith("投影机对比度不低于10000:1")
+    assert _clean_clause_title("1）门诊费用统计：支持按科室统计", 1) == "门诊费用统计"
+    assert _clean_clause_title("对比度10000:1：须满足", 1) == "对比度10000:1"
