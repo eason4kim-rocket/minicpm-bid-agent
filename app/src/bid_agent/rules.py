@@ -167,6 +167,26 @@ def _fact_text(f: CompanyFact) -> str:
     )
 
 
+def draft_facts(state: ProjectState, req: RequirementItem, matched_facts: list[CompanyFact]) -> list[CompanyFact]:
+    """The excerpts handed to the drafting model. On an uploaded tender with a bid model, once some material names
+    that model, excerpts naming only other models are left out: a response must not offer another model's figures."""
+    bid_model = (state.product_model or "").strip()
+    if req.origin != "uploaded_pdf" or not bid_model:
+        return matched_facts
+
+    def names_bid(f: CompanyFact) -> bool:
+        return mentions_model(fact_text(f), bid_model) or (
+            f.model_explicit and _norm_model(f.product_model) == _norm_model(bid_model)
+        )
+
+    def names_other(f: CompanyFact) -> bool:
+        return any(_norm_model(m) != _norm_model(bid_model) for m in model_tokens(fact_content(f), ignore=req.raw_text))
+
+    if not any(names_bid(f) for f in matched_facts):
+        return matched_facts
+    return [f for f in matched_facts if names_bid(f) or not names_other(f)]
+
+
 def evaluate_row(
     state: ProjectState,
     row: ResponseRow,
@@ -636,6 +656,23 @@ def evaluate_row(
                         f"（企业事实记录型号为【{', '.join(sorted(expected_models))}】），疑似模型改写失真。"
                     ),
                     suggested_action="核对并修正为企业事实中的准确型号后再确认",
+                )
+            )
+
+    # 4b. A model draft for an uploaded tender names only the bid model; another model's figures are not this bid's.
+    bid_model = (state.product_model or "").strip()
+    if req.origin == "uploaded_pdf" and bid_model and not row.user_edited and row.model_draft:
+        others = sorted(
+            m for m in model_tokens(row.model_draft, ignore=req.raw_text) if _norm_model(m) != _norm_model(bid_model)
+        )
+        if others:
+            issues.append(
+                CheckIssue(
+                    code="DRAFT_NAMES_OTHER_MODEL",
+                    severity="high",
+                    category="needs_review",
+                    message=f"响应草稿提到非所投型号【{'、'.join(others)}】（本项目所投型号【{bid_model}】），不能直接作为投标响应。",
+                    suggested_action=f"删去或改写为所投型号 {bid_model} 的参数与证明后再确认",
                 )
             )
 

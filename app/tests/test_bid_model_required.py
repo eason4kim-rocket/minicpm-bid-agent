@@ -103,3 +103,29 @@ def test_product_model_endpoint(tmp_path: Path):
     assert res.json()["preflight"]["model_missing"] == []
     bad = client.post(f"/api/projects/{state.project_id}/product_model", json={"product_model": ""})
     assert bad.status_code == 400
+
+
+def test_draft_sees_only_the_bid_model_and_a_draft_naming_another_model_is_held(tmp_path: Path, monkeypatch):
+    orch = BidAgentOrchestrator(store=ProjectStore(db_path=tmp_path / "db.sqlite3"), upload_root=tmp_path / "up")
+    seen: list[str] = []
+
+    def fake_draft(req, facts, *, use_llm=True):
+        seen.extend(f.raw_excerpt for f in facts)
+        return "我方XH-YB-V2.0、XH-YB-V3.2防护等级均为IP65，附检测报告。", "minicpm_local_regression"
+
+    monkeypatch.setattr(orch.gateway, "draft_grounded_response", fake_draft)
+    state = orch.create_project_from_upload(
+        tender_filename="t.pdf",
+        tender_bytes=_pdf(REPORT_CLAUSE),
+        company_files=[
+            ("资料.pdf", _company(REPORT)),
+            ("新报告.pdf", _company(REPORT.replace("XH-YB-V2.0", "XH-YB-V3.2"))),
+        ],
+        product_model="XH-YB-V3.2",
+        use_ocr=False,
+    )
+    assert seen and all("V2.0" not in t for t in seen), "the old-model report is not handed to the drafting model"
+    (row,) = state.rows
+    held = [i for i in row.issues if i.code == "DRAFT_NAMES_OTHER_MODEL"]
+    assert held and "XH-YB-V2.0" in held[0].message
+    assert row.status.value != "supported"

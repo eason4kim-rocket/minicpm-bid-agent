@@ -37,6 +37,7 @@ from .rules import (
     compute_copy_paste_similarity,
     compute_evidence_hash,
     compute_response_hash,
+    draft_facts,
     evaluate_row,
     finalize_deviation_note,
     match_facts_for_requirement,
@@ -215,7 +216,7 @@ class BidAgentOrchestrator:
                 is_triangle=req.is_triangle,
                 is_mandatory=req.is_mandatory,
             )
-            llm_draft, model_used = self.gateway.draft_grounded_response(req, matched, use_llm=use_llm)
+            llm_draft, model_used = self.gateway.draft_grounded_response(req, draft_facts(state, req, matched), use_llm=use_llm)
             used_models.add(model_used)
             self._judge(state, row, req, matched, use_llm)
             row = evaluate_row(state, row, req, matched, llm_draft=llm_draft, llm_model_name=model_used)
@@ -502,7 +503,7 @@ class BidAgentOrchestrator:
                 is_mandatory=req.is_mandatory,
             )
             llm_draft, model_used = self.gateway.draft_grounded_response(
-                req, matched, use_llm=req.req_id in llm_req_ids
+                req, draft_facts(state, req, matched), use_llm=req.req_id in llm_req_ids
             )
             used_models.add(model_used)
             self._judge(state, row, req, matched, req.req_id in llm_req_ids)
@@ -780,7 +781,7 @@ class BidAgentOrchestrator:
             before_confirmed = bool(row.confirmed_at)
             matched = match_facts_for_requirement(req, state.facts)
             # If evidence changed on an unedited row, refresh draft; if user edited, preserve their text unless empty!
-            llm_draft, draft_model = self.gateway.draft_grounded_response(req, matched, use_llm=use_llm)
+            llm_draft, draft_model = self.gateway.draft_grounded_response(req, draft_facts(state, req, matched), use_llm=use_llm)
             self._judge(state, row, req, matched, use_llm)
             updated_row = evaluate_row(
                 state,
@@ -1042,7 +1043,7 @@ class BidAgentOrchestrator:
         if not matched:
             raise ValueError("该行尚无关联的企业事实，模型禁止无据编造草稿；请先上传补件。")
 
-        draft, model_used = self.gateway.draft_grounded_response(req, matched, use_llm=True)
+        draft, model_used = self.gateway.draft_grounded_response(req, draft_facts(state, req, matched), use_llm=True)
         self._judge(state, row, req, matched, True)
         row.user_edited = False
         row = evaluate_row(state, row, req, matched, llm_draft=draft, llm_model_name=model_used)
