@@ -80,9 +80,11 @@ def required_proofs(clause_text: str) -> list[str]:
             rest = re.split(r"[，,。；;]", text[m.end() :], 1)[0]
             if len(segments) > 1 and _OTHER_PARTY.search(segments[-1] + rest):
                 continue
-            found.append(key)
+            # "须提供产品彩页或者产品白皮书或者制造商网页截图等证明材料": the forms are alternatives, so any
+            # proof will do, not the last one named.
+            found.append("proof" if key != "proof" and "或" in m.group(0) else key)
             break
-    return found
+    return list(dict.fromkeys(found))
 
 
 def fact_content(f: CompanyFact) -> str:

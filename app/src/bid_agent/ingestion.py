@@ -31,6 +31,22 @@ _NUMBERED_CLAUSE_RE = re.compile(
     r"^[▲★]?\s*(?:[（(]?\d{1,3}[)）\.、]|[一二三四五六七八九十]+[、\.])\s*[▲★\*]?"
 )
 _MARK_RE = re.compile(r"[★▲]")
+# A figure wrapped onto the next line reads like item "2." / "7.": "主频≥" + "2.6GHz", "厚度不小于" + "1.5mm",
+# "提供NVMe" + "7.68TB 硬盘". It continues the line when that line stops before the number it introduces.
+_WRAPPED_DECIMAL_RE = re.compile(r"^\d{1,3}\.\d")
+_ENDS_BEFORE_FIGURE_RE = re.compile(r"(?:[≥≤<>＞＜]|不小于|不低于|不少于|不大于|不高于|不超过|厚度|采用|为|约)$")
+# After a Latin word ("NVMe"), only a figure glued to its unit ("7.68TB") continues; "1.2 泡沫罐…" after
+# "≥9000KG" is the next item.
+_WRAPPED_UNIT_FIGURE_RE = re.compile(r"^\d{1,3}\.\d+[A-Za-z]")
+
+
+def _wrapped_figure(prev: str, line: str) -> bool:
+    if not _WRAPPED_DECIMAL_RE.match(line):
+        return False
+    return bool(_ENDS_BEFORE_FIGURE_RE.search(prev)) or (prev[-1:].isascii() and prev[-1:].isalpha() and bool(_WRAPPED_UNIT_FIGURE_RE.match(line)))
+
+
+_SECTION_HEADING_RE = re.compile(r"^[一二三四五六七八九十]+[、.][^，,。；;:：\d]{2,38}$")
 # A comparison against a figure: "≥3400 流明", "不少于3年", "不高于35dB".
 _SPEC_COMPARE_RE = re.compile(r"[≥≤<>＞＜]|(?:不低于|不少于|不小于|不高于|不大于|不超过|至少)\s*\d")
 # "标注★的条款为实质性要求" / "以上▲内容需提供检测报告": the mark is being explained, not applied.
@@ -443,13 +459,18 @@ def _heading_continuations(fragments: dict[str, DocumentFragment]) -> dict[str, 
         # Lines hanging directly under h, one after another, up to the first gap or new clause.
         chain: list[DocumentFragment] = []
         edge = h.bbox[3]
+        prev = h
         for f in sorted(candidates, key=lambda f: f.bbox[1]):
             if f.bbox[1] < h.bbox[3] - 1:
                 continue
-            if f.bbox[1] - edge > 1.5 * line_h or standalone(f):
+            prev_line = prev.normalized_text.strip().rsplit("\n", 1)[-1].strip()
+            if f.bbox[1] - edge > 1.5 * line_h or (
+                standalone(f) and not _wrapped_figure(prev_line, f.normalized_text.strip())
+            ):
                 break
             chain.append(f)
             edge = f.bbox[3]
+            prev = f
         return chain
 
     out: dict[str, _Continuation] = {}
@@ -628,7 +649,8 @@ def extract_requirements_from_uploaded_fragments(
                     chunks.append("".join(buf))
                     buf = []
                 continue
-            if (_NUMBERED_CLAUSE_RE.match(ln) or ln[0] in "★▲") and buf:
+            wrapped = bool(buf) and _wrapped_figure(buf[-1], ln)
+            if (_NUMBERED_CLAUSE_RE.match(ln) or ln[0] in "★▲") and buf and not wrapped:
                 chunks.append("".join(buf))
                 buf = [ln]
             else:
@@ -648,6 +670,9 @@ def extract_requirements_from_uploaded_fragments(
             # Short numbered parameter lines ("2、★亮度:≥3400 流明;") are real requirements.
             short_spec = looks_numbered and len(chunk) >= 8 and bool(_SPEC_COMPARE_RE.search(chunk))
             if len(chunk) < 18 and not short_spec and not (marked and marked_body):
+                continue
+            # A section heading ("二、采购标的需满足的质量、安全、技术规格、物理特性等要求") is not a clause.
+            if _SECTION_HEADING_RE.match(chunk) and not marked and not _SPEC_COMPARE_RE.search(chunk):
                 continue
             has_hint = any(k in chunk for k in _REQUIREMENT_HINT_KEYWORDS)
             if not (looks_numbered or has_hint):

@@ -146,6 +146,47 @@ def _unit(u: str) -> str:
 
 def parse_threshold(text: str) -> Optional[tuple[str, float, str]]:
     """The one numeric threshold in a clause sentence: (">=" | "<=", value, unit); None if absent or several."""
+    found = _all_thresholds(text)
+    return found[0] if len(set(found)) == 1 else None
+
+
+def compute_figure(req_quote: str, value_quote: str) -> Optional[tuple[tuple[str, float, str], float, bool]]:
+    """Re-compute a quoted requirement against a quoted figure: ((op, need, unit), have, meets), or None.
+
+    A sentence may set several figures ("CPU≥2颗;主频≥2.4GHz,≥48核心"). Each figure with a unit of its own
+    that the value sentence states once is compared; any failing one decides. All must be checked to pass.
+    Alternatives ("FP8≥3900TFLOPS 或 FP16≥1900TFLOPS") are never failed on one branch.
+    """
+    single = parse_threshold(req_quote)
+    if single and single[2]:
+        have = values_in(value_quote, single[2])
+        if len(have) == 1:
+            (actual,) = have
+            return single, actual, (actual >= single[1] if single[0] == ">=" else actual <= single[1])
+        return None
+    found = _all_thresholds(req_quote)
+    if len(found) < 2 or "或" in unicodedata.normalize("NFKC", req_quote or ""):
+        return None
+    by_unit: dict[str, set[tuple[str, float, str]]] = {}
+    for spec in found:
+        by_unit.setdefault(spec[2], set()).add(spec)
+    results = []
+    for unit, specs in by_unit.items():
+        have = values_in(value_quote, unit) if unit else set()
+        if len(specs) != 1 or len(have) != 1:
+            continue
+        ((op, need, _),) = specs
+        (actual,) = have
+        results.append(((op, need, unit), actual, actual >= need if op == ">=" else actual <= need))
+    failing = [r for r in results if not r[2]]
+    if failing:
+        return failing[0]
+    if results and len(results) == len(by_unit) and all(by_unit):
+        return results[0]
+    return None
+
+
+def _all_thresholds(text: str) -> list[tuple[str, float, str]]:
     found: list[tuple[str, float, str]] = []
     t = unicodedata.normalize("NFKC", text or "")
     for m in _REQ_PREFIX_RE.finditer(t):
@@ -154,8 +195,7 @@ def parse_threshold(text: str) -> Optional[tuple[str, float, str]]:
     for m in _REQ_SUFFIX_RE.finditer(t):
         op = ">=" if "上" in m.group(3) else "<="
         found.append((op, float(m.group(1)), _unit(m.group(2))))
-    distinct = set(found)
-    return found[0] if len(distinct) == 1 else None
+    return found
 
 
 def values_in(text: str, unit: str) -> set[float]:
@@ -192,8 +232,15 @@ def _locate(quote: str, facts: list[CompanyFact]) -> Optional[CompanyFact]:
     return next(iter(_holders(quote, facts)), None)
 
 
+# Units are compared lower-cased; show them as tenders write them.
+_UNIT_DISPLAY = {
+    u.lower(): u
+    for u in ("GHz", "MHz", "kHz", "Hz", "GB", "TB", "MB", "KB", "dB", "TFLOPS", "Gbps", "Mbps", "W", "kW", "V", "A", "mAh")
+}
+
+
 def _fmt(v: float, unit: str) -> str:
-    return f"{v:g}{unit}"
+    return f"{v:g}{_UNIT_DISPLAY.get(unit, unit)}"
 
 
 def check_judgement(
@@ -277,13 +324,18 @@ def check_judgement(
             unsupported.append("数值")
         else:
             verified["value_fact_id"] = f.fact_id
-            spec = parse_threshold(req_quote)
-            have = values_in(judgement["value_quote"], spec[2]) if spec and spec[2] else set()
+            figure = compute_figure(req_quote, judgement["value_quote"])
             computed: Optional[bool] = None
-            if spec and len(have) == 1:
-                (actual,) = have
-                computed = actual >= spec[1] if spec[0] == ">=" else actual <= spec[1]
-                verified["computed"] = {"op": spec[0], "need": spec[1], "have": actual, "unit": spec[2], "meets": computed}
+            if figure:
+                spec, actual, computed = figure
+                verified["computed"] = {
+                    "op": spec[0],
+                    "need": spec[1],
+                    "have": actual,
+                    "unit": spec[2],
+                    "unit_label": _UNIT_DISPLAY.get(spec[2], spec[2]),
+                    "meets": computed,
+                }
             if computed is False:
                 op_zh = "≥" if spec[0] == ">=" else "≤"
                 issues.append(

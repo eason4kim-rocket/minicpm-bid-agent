@@ -13,7 +13,7 @@ if str(APP_SRC) not in sys.path:
     sys.path.insert(0, str(APP_SRC))
 
 from bid_agent.agent import BidAgentOrchestrator  # noqa: E402
-from bid_agent.judge import check_judgement, judgement_key, parse_threshold, values_in  # noqa: E402
+from bid_agent.judge import check_judgement, compute_figure, judgement_key, parse_threshold, values_in  # noqa: E402
 from bid_agent.model_gateway import LocalMiniCPMGateway  # noqa: E402
 from bid_agent.models import CompanyFact, RequirementItem  # noqa: E402
 from bid_agent.rules import evaluate_row  # noqa: E402
@@ -83,7 +83,7 @@ def test_value_below_requirement_is_a_mismatch_with_the_quoted_sentence(tmp_path
     assert issue.category == "mismatch"
     assert "亮度实测值为3450lm" in issue.message and "3600lm" in issue.message and "第1页" in issue.message
     assert row.status.value == "mismatch"
-    assert row.judgement_check["computed"] == {"op": ">=", "need": 3600, "have": 3450, "unit": "lm", "meets": False}
+    assert row.judgement_check["computed"] == {"op": ">=", "need": 3600, "have": 3450, "unit": "lm", "unit_label": "lm", "meets": False}
     assert row.judgement_check["value_fact_id"] in row.matched_fact_ids
 
 
@@ -315,3 +315,14 @@ def test_an_old_model_report_giving_this_figure_is_still_a_mismatch(tmp_path: Pa
     state, row, req, facts = _with_stray_report(tmp_path, "第三方检测报告 受检投影机型号XH-TY-V2.0 投影机亮度实测值为3700lm。")
     row.evidence_judgement = None
     assert "PRODUCT_MODEL_MISMATCH" in {i.code for i in evaluate_row(state, row, req, facts).issues}
+
+
+def test_a_sentence_with_several_figures_is_recomputed_per_unit():
+    req = "CPU≥2 颗;主频≥2.4 GHz,≥48 核心,≥96 线程"
+    assert compute_figure(req, "配置2颗处理器,主频2.2GHz,48核心,96线程") == ((">=", 2.4, "ghz"), 2.2, False)
+    # Figures without a unit of their own cannot all be checked, so a pass is left to a person.
+    assert compute_figure(req, "主频2.6GHz,48核心") is None
+    # When every figure has a unit and each is stated once, all passing is a pass.
+    assert compute_figure("内存≥1024 GB,频率≥4800 MHz", "内存2048GB DDR5 4800MHz") == ((">=", 1024.0, "gb"), 2048.0, True)
+    # Alternatives are never failed on one branch.
+    assert compute_figure("FP8≥3900TFLOPS 或 主频≥2.4GHz", "主频2.2GHz") is None

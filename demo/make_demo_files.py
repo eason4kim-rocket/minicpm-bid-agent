@@ -3,7 +3,13 @@
 Every file is invented for the demo and carries a 【合成演示资料】 banner: the company,
 report numbers, models and figures are fictional, not real qualifications.
 
-Run:  python3 demo/make_demo_files.py   (writes into demo/files/)
+Two sets:
+  files/      a synthetic projector tender plus company files;
+  files/h06/  company files for a real public tender, H06 in research/generalization/manifest.json
+              (南京师范大学高性能计算平台项目（二次）, PDF page 24, the GPU workstation). The tender itself
+              is not stored here; download it from the manifest link and check its sha256.
+
+Run:  python3 demo/make_demo_files.py
 """
 
 from pathlib import Path
@@ -26,7 +32,7 @@ def text_pdf(lines: list[str], name: str) -> None:
     doc.save(OUT / name)
 
 
-def scanned_pdf(lines: list[str], name: str) -> None:
+def scanned_pdf(lines: list[str], name: str, out: Path | None = None) -> None:
     """Render text, then keep only a 150 dpi grey image: a page with no text layer, read by OCR."""
     src = fitz.open()
     page = src.new_page(width=595, height=842)
@@ -38,9 +44,35 @@ def scanned_pdf(lines: list[str], name: str) -> None:
             page.insert_text((70, y), line, fontname=FONT, fontsize=12)
         y += 30
     pix = page.get_pixmap(dpi=150, colorspace=fitz.csGRAY)
-    out = fitz.open()
-    out.new_page(width=595, height=842).insert_image(fitz.Rect(0, 0, 595, 842), stream=pix.tobytes("png"))
-    out.save(OUT / name, deflate=True, garbage=4)
+    doc = fitz.open()
+    doc.new_page(width=595, height=842).insert_image(fitz.Rect(0, 0, 595, 842), stream=pix.tobytes("png"))
+    doc.save((out or OUT) / name, deflate=True, garbage=4)
+
+
+def make_h06_files() -> None:
+    """Company files for the H06 GPU workstation: the CPU is too slow (2.2GHz < 2.4GHz), and the memory/disk
+    sheet names another model (XH-AI6000); the supplement is the same sheet for the bid model XH-AI8000."""
+    out = OUT / "h06"
+    out.mkdir(parents=True, exist_ok=True)
+    scanned_pdf([
+        "【合成演示资料】",
+        "示例科技有限公司（虚构） 产品白皮书（节选）",
+        "产品名称：高性能GPU工作站  型号：XH-AI8000",
+        "一、处理器",
+        "配置2颗处理器，主频2.2GHz，48核心，96线程。",
+        "二、加速卡",
+        "配置GPU 8张，单张卡显存80GB，支持8卡高效互联。",
+        "单张卡FP8运算能力3958TFLOPS。",
+    ], "企业_产品白皮书_扫描件.pdf", out)
+    for model, name in (("XH-AI6000", "企业_内存硬盘配置说明_扫描件.pdf"), ("XH-AI8000", "补件_内存硬盘配置说明_扫描件.pdf")):
+        scanned_pdf([
+            "【合成演示资料】",
+            "示例科技有限公司（虚构） 整机配置说明",
+            f"产品名称：高性能GPU工作站  型号：{model}",
+            "1. 内存：2048GB DDR5 RECC 4800MHz，内存插槽32个。",
+            "2. 硬盘：NVMe 3.84TB硬盘2块（支持RAID1），",
+            "   NVMe 7.68TB硬盘6块。",
+        ], name, out)
 
 
 def main() -> None:
@@ -85,6 +117,7 @@ def main() -> None:
         "1. 投影机工作噪声实测值为31dB。",
         "检测结论：所检项目符合委托要求。",
     ], "补件_噪声检测报告V3_扫描件.pdf")
+    make_h06_files()
     print("written to", OUT)
 
 

@@ -288,3 +288,12 @@ def test_a_ratio_colon_does_not_cut_the_clause_title():
     assert _clean_clause_title("2、投影机对比度不低于10000:1，须提供第三方检测报告。", 2).startswith("投影机对比度不低于10000:1")
     assert _clean_clause_title("1）门诊费用统计：支持按科室统计", 1) == "门诊费用统计"
     assert _clean_clause_title("对比度10000:1：须满足", 1) == "对比度10000:1"
+
+
+def test_wrapped_decimal_and_section_heading_are_not_clauses():
+    # Real tender (南京师范大学 GPU 工作站): a figure wraps to "7.68TB…", under a section heading.
+    reqs = _extract(
+        _frag(1, "二、采购标的需满足的质量、安全、技术规格、物理特性等要求"),
+        _frag(2, "（3）▲硬盘：提供NVMe 3.84TB 硬盘≥2 块（支持RAID1），提供NVMe\n7.68TB 硬盘≥6 块；"),
+    )
+    assert [r.raw_text for r in reqs] == ["（3）▲硬盘：提供NVMe 3.84TB 硬盘≥2 块（支持RAID1），提供NVMe7.68TB 硬盘≥6 块；"]

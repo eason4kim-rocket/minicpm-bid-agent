@@ -143,6 +143,8 @@ def test_required_proofs_reads_what_the_clause_asks_for():
     assert required_proofs("应提供绿色施工承诺函，格式自拟") == ["commitment"]
     assert required_proofs("提供软件功能截图并加盖投标人公章") == ["screenshot"]
     assert required_proofs("须提供产品彩页等相关证明材料") == ["proof"]
+    # Forms joined by "或者" are alternatives: any proof will do, not only the last one named.
+    assert required_proofs("须提供产品彩页或者产品白皮书或者制造商网页(提供查询网址)截图等相关证明材料") == ["proof"]
     # A service promise is not a document to attach, and a waived proof is not asked for.
     assert required_proofs("供应商承诺7×24小时响应，2小时内到场") == []
     assert required_proofs("本项目无需提供检测报告") == []

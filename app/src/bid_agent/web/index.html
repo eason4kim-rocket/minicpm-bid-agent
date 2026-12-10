@@ -714,7 +714,7 @@ function renderJudgement(row, facts) {
   };
   const c = chk.computed;
   const calc = c
-    ? `<div style="font-size:12.5px; margin-top:3px;">规则核算：要求 ${c.op === '>=' ? '≥' : '≤'}${c.need}${esc(c.unit)}，原文 ${c.have}${esc(c.unit)} → <strong>${c.meets ? '满足' : '不满足'}</strong></div>`
+    ? `<div style="font-size:12.5px; margin-top:3px;">规则核算：要求 ${c.op === '>=' ? '≥' : '≤'}${c.need}${esc(c.unit_label || c.unit)}，原文 ${c.have}${esc(c.unit_label || c.unit)} → <strong>${c.meets ? '满足' : '不满足'}</strong></div>`
     : '';
   return `
     <div class="drawer-block">
