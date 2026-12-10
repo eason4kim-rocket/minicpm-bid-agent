@@ -20,3 +20,6 @@ __pycache__/
 
 # Generalization-eval tenders: re-fetch via research/generalization/manifest.json (url + sha256)
 /research/generalization/pdfs/
+
+# Submission drafts for the competition form (filled in by hand, not published)
+/投稿材料/
